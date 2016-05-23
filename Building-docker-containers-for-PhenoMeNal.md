@@ -5,7 +5,7 @@ PhenoMeNal aims to isolate bioinformatics tools as micro services through the us
 A Dockerfile aims to capture all the necessary steps to provision a starting Linux distribution with all the dependencies and configuration needed to run a software of choice. An example Dockerfile is:
 ```dockerfile
 FROM ubuntu:14.04
-MAINTAINER Payam Emami, payam.emami@medsci.uu.se
+MAINTAINER Payam Emami, payams@his.email.domain
 RUN apt-get update && apt-get install --yes openms
 ENTRYPOINT ["FeatureLinkerLabeled"]
 ```
