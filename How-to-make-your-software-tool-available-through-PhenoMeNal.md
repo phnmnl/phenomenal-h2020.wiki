@@ -39,12 +39,14 @@ Building docker containers requires the use of so called Dockerfiles. They conta
 Dockerfiles are plain-text files that contain simple rules what kind of commands are needed to build a container image. A very simple docker container that provides an R-script can be realised with just 4 lines of code. In our demo, we want to run a script called myscript.R that calculates pi in the directory in which the Dockerfile is located in. We are using the official r-base docker container image, thus, avoiding to build R ourselves.
 
 Dockerfile:
+
     FROM r-base:latest
     ADD . /usr/local/src/myscripts
     WORKDIR /usr/local/src/myscripts
     ENTRYPOINT ["Rscript", "/usr/local/src/myscripts/myscript.R"]
 
 myscript.R:
+
     x <- 0.5
     pi <- 2 * (asin(sqrt(1 - x^2)) + abs(asin(x)))
     print(pi)
