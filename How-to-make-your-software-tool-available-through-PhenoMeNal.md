@@ -27,7 +27,14 @@ Within PhenoMeNal we also use docker-compose - a docker component that automates
 
 ## Contributing to PhenoMeNal
 
-Building docker containers requires the use of so called Dockerfiles. They contain a list of commands needed for installing the application with all of its dependencies. One great advantage of docker is that it can build upon other pre-built docker images. Thus, there are only a few rules to add to a Dockerfile to get a certain application to build and configure successfully.
+PhenoMeNal aims to isolate bioinformatics tools as micro services through the use of [Docker](https://www.docker.com/) containers. If you haven't used Docker containers in the past, the official [Docker guide](https://docs.docker.com/engine/userguide/) is an excellent starting point.
+
+Building docker containers requires the use of so called Dockerfiles. They contain a list of commands needed for installing the application with all of its dependencies. One great advantage of docker is that it can build upon other pre-built docker images. Thus, there are only a few rules to add to a Dockerfile to get a certain application to build and configure successfully. An example Dockerfile could look like this:
+
+    FROM ubuntu:14.04
+    MAINTAINER Payam Emami, payams@his.email.domain
+    RUN apt-get update && apt-get install --yes openms
+    ENTRYPOINT ["FeatureLinkerLabeled"]
 
 Dockerfiles are plain-text files that contain simple rules what kind of commands are needed to build a container image. A very simple docker container that provides an R-script can be realised with just 4 lines of code. In our demo, we want to run a script called myscript.R that calculates pi in the directory in which the Dockerfile is located in. We are using the official r-base docker container image, thus, avoiding to build R ourselves.
 
@@ -53,5 +60,7 @@ After having built the container image successfully, you can run the container:
     docker run --name=simple-run -it simple
 
 Here is another simple example from one of our workshops we did within PhenoMeNal: <https://github.com/pierrickrogermele/uppsala-pierrick-log2trans>
+
+Once you have gained practice with writing Dockerfiles, the main way of defining of a Docker image, you should consider some best practices to improve your Dockerfiles and, consequently, Docker images. The official [Docker Best Practices](https://docs.docker.com/engine/userguide/eng-image/dockerfile_best-practices/) is an excellent resource to read.
 
 In order to make your ‘containerised’ application available in PhenoMenal, you should add your Dockerfile with the required accompanying files (as few as possible, try to fetch files from a github repository instead) to our PhenoMeNal github repository. You can also ask someone who can to fork it to the [PhenoMeNal github repository](https://github.com/phnmnl) and register it with the [PhenoMeNal Jenkins Continuous Integration Server](http://phenomenal-h2020.eu/jenkins/). As a result, your docker container image should be available through our [docker registry](https://docker-registry.phenomenal-h2020.eu/) “automagically”.
