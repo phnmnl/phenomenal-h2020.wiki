@@ -1,4 +1,4 @@
-# Welcome to the PhenoMeNal H2020 wiki!
+# Weelcome to the PhenoMeNal H2020 wiki!
 
 The markdown documents in this wiki should make an important part of the VRE documentation part.
 
