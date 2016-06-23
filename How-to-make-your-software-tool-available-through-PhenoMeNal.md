@@ -4,9 +4,9 @@ PhenoMeNal is a comprehensive and standardised e-infrastructure that will suppor
 
 PhenoMeNal encourages bioinformaticians and software developers to submit and prepare their applications and tools to be available through our e-infrastructure. The primary place of development and contribution is the [PhenoMeNal Github Repository](https://github.com/phnmnl). Here, we compile most of our technical efforts to be included in the e-infrastructure. We encourage bioinformaticians and software developers and gladly assist with preparing applications to be available through PhenoMeNal.
 
-Within PhenoMeNal software will be packaged into containers. We use a technology called [docker](http://www.docker.com/) for packaging applications and all of their dependencies. Docker is available natively for Linux, but also runs on FreeBSD, Windows and Apple macOS and can be installed via the [Docker Toolbox](https://www.docker.com/toolbox). The docker container images can be deployed easily throughout the e-infrastructure and are also available for anybody to be pulled from the [PhenoMeNal Docker Registry](https://docker-registry.phenomenal-h2020.eu/) (only available through the ‘docker pull’ command, pull is passwordless, push requires authentication and only allowed from the continuous integration server). Further read on docker can be [obtained here](http://wiki.zenoss.org/download/core/drich_slides/DockerSlides.pdf).
+Within PhenoMeNal software will be packaged into containers. We use a technology called [docker](http://www.docker.com/) for packaging applications and all of their dependencies. Docker is available natively for Linux, but also runs on FreeBSD, Windows and Apple macOS and can be installed via the [Docker Toolbox](https://www.docker.com/toolbox). The docker container images can be deployed easily throughout the e-infrastructure and are also available for anybody to be pulled from the [PhenoMeNal Docker Registry](https://docker-registry.phenomenal-h2020.eu/) (only available through the ‘docker pull’ command). Further read on docker can be [obtained here](http://wiki.zenoss.org/download/core/drich_slides/DockerSlides.pdf).
 
-Installation of docker is easy. Unexperienced users just need to follow the instructions of the graphical installer supplied with the [Docker Toolbox](https://www.docker.com/toolbox). While recent Linux distributions come with docker to be available as packages, some older Debian-based Linux (64-bit version) need some hand grips. On Ubuntu trusty (14.05), docker can be installed with the following commands:
+Installation of docker is easy. Unexperienced users just need to follow the instructions of the graphical installer supplied with the [Docker Toolbox](https://www.docker.com/toolbox). While recent Linux distributions come with Docker packages, some older Debian-based Linux distributions require manual intervention to properly install Docker. On Ubuntu Trusty (14.05), Docker can be installed with the following commands:
     
     sudo apt-key adv --keyserver hkp://p80.pool.sks-keyservers.net:80 --recv-keys 58118E89F3A912897C070ADBF76221572C52609D
     sudo echo "deb https://apt.dockerproject.org/repo ubuntu-trusty main" > /etc/apt/sources.list.d/docker.list
@@ -19,7 +19,7 @@ Please note that the kernel needs some additional starting parameters to run doc
     sudo echo 'GRUB_CMDLINE_LINUX="cgroup_enable=memory swapaccount=1"' >> /etc/default/grub
     sudo update-grub
 
-Within PhenoMeNal we also use docker-compose - a docker component that automates the management of docker containers. While with Docker Toolbox it is automatically installed, docker-compose can be installed on any distribution using pip (the python package manager):
+Within PhenoMeNal we also use docker-compose – a docker component that automates the management of docker containers. While with Docker Toolbox it is automatically installed, docker-compose can be installed on any distribution using pip (the python package manager):
 
     sudo apt-get install python-pip
     sudo pip install docker-compose
@@ -29,29 +29,33 @@ Within PhenoMeNal we also use docker-compose - a docker component that automates
 
 PhenoMeNal aims to isolate bioinformatics tools as micro services through the use of [Docker](https://www.docker.com/) containers. If you haven't used Docker containers in the past, the official [Docker guide](https://docs.docker.com/engine/userguide/) is an excellent starting point.
 
-Building docker containers requires the use of so called Dockerfiles. They contain a list of commands needed for installing the application with all of its dependencies. One great advantage of docker is that it can build upon other pre-built docker images. Thus, there are only a few rules to add to a Dockerfile to get a certain application to build and configure successfully. An example Dockerfile could look like this:
+Building Docker containers requires the use of so called Dockerfiles. They contain a list of commands needed for installing the application with all of its dependencies. One great feature of Docker is that new images can build upon other pre-built Docker images. Thus, usually only a few rules are needed in a Dockerfile to get a given application to build and configure successfully. An example Dockerfile could look like this:
 
     FROM ubuntu:14.04
     MAINTAINER Payam Emami, payams@his.email.domain
     RUN apt-get update && apt-get install --yes openms
     ENTRYPOINT ["FeatureLinkerLabeled"]
 
-Dockerfiles are plain-text files that contain simple rules what kind of commands are needed to build a container image. A very simple docker container that provides an R-script can be realised with just 4 lines of code. In our demo, we want to run a script called myscript.R that calculates pi in the directory in which the Dockerfile is located in. We are using the official r-base docker container image, thus, avoiding to build R ourselves.
+Dockerfiles are plain-text files that contain simple rules what kind of commands are needed to build a container image. The tag 'FROM' specifies the pre-built container image the Dockerfile is based on. Everything that is written after 'RUN' is treated as a command. Finally, the 'ENTRYPOINT' tag specifies which command is being started when running the container. A very simple Docker container that provides an R-script can be realised with just 4 lines of code. In our demo, we want to run a script called myscript.R that calculates pi in the directory in which the Dockerfile is located in. We are using the official r-base Docker container image, thus avoiding building R ourselves.
 
 Dockerfile:
 
     FROM r-base:latest
-    ADD . /usr/local/src/myscripts
-    WORKDIR /usr/local/src/myscripts
-    ENTRYPOINT ["Rscript", "/usr/local/src/myscripts/myscript.R"]
+    ADD myScript.R /usr/local/bin/myScript.R
+    RUN chmod a+x /usr/local/bin/myScript.R
+    
+    ENTRYPOINT ["myscript.R"]
 
 myscript.R:
 
+    #!/usr/bin/env Rscript
     x <- 0.5
     pi <- 2 * (asin(sqrt(1 - x^2)) + abs(asin(x)))
     print(pi)
 
 Please refer the [Dockerfile reference](https://docs.docker.com/engine/reference/builder/) for instructions on which commands can be used additionally. You can also refer the Dockerfiles in the official [PhenoMeNal github repository](https://github.com/phnmnl) which can serve as examples.
+
+If the R script or Python script is more complex and depends on other files, a better way is to make an R package (doesn’t need to be added to CRAN, but just accessible at a public Git repo) or Python pip installable (doesn’t need to be added to pip, again only accessible at a public Git repo). This is to avoid things like embedded 'source(my_other_script.R)' calls, which break when the working directory is not the one set by the container (this can be very easily overridden and it is the case in some use cases). A quick alternative workaround for this is to use absolute paths for those sources, so that they don’t depend on the working directory.
 
 After having written the Dockerfile, you just need to build the docker container image:
 
@@ -63,6 +67,6 @@ After having built the container image successfully, you can run the container:
 
 Here is another simple example from one of our workshops we did within PhenoMeNal: <https://github.com/pierrickrogermele/uppsala-pierrick-log2trans>
 
-Once you have gained practice with writing Dockerfiles, the main way of defining of a Docker image, you should consider some best practices to improve your Dockerfiles and, consequently, Docker images. The official [Docker Best Practices](https://docs.docker.com/engine/userguide/eng-image/dockerfile_best-practices/) is an excellent resource to read.
+Once you have gained some experience with writing Dockerfiles – the main way to define a Docker image – you should consider reading up on the best practices to improve your Dockerfiles and, consequently, your Docker images. The official [Docker Best Practices](https://docs.docker.com/engine/userguide/eng-image/dockerfile_best-practices/) is an excellent resource to read.
 
 In order to make your ‘containerised’ application available in PhenoMenal, you should add your Dockerfile with the required accompanying files (as few as possible, try to fetch files from a github repository instead) to our PhenoMeNal github repository. You can also ask someone who can to fork it to the [PhenoMeNal github repository](https://github.com/phnmnl) and register it with the [PhenoMeNal Jenkins Continuous Integration Server](http://phenomenal-h2020.eu/jenkins/). As a result, your docker container image should be available through our [docker registry](https://docker-registry.phenomenal-h2020.eu/) “automagically”.
