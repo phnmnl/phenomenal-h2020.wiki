@@ -16,11 +16,10 @@ PhenoMeNal Developers have the responsibility of building and maintaining the e-
 
 - The PhenoMeNal architecture
 - [How to make your software tool available through PhenoMeNal](How-to-make-your-software-tool-available-through-PhenoMeNal)
+- Notes on container streamlining, testing & statistics (Merge Google doc here)
 - [Using Docker](Using-Docker)
 - [Using docker-compose](Using-docker-compose) (Work-in-progress)
 - Using kubernetes
 - Using Mesos
 - Using Mantl
-
 - Configure Workflows and Microservices
-- Notes on container streamlining, testing & statistics (Merge Google doc here)
