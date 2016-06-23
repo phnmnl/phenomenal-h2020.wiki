@@ -14,12 +14,15 @@ The PhenoMeNal infrastructure will be available for deployment in public and pri
 
 PhenoMeNal Developers have the responsibility of building and maintaining the e-infrastructure, and for porting bioinformatics tools to it. We rely heavily on the use of microservices and container orchestration. 
 
+### Guidelines
 - The PhenoMeNal architecture
 - [How to make your software tool available through PhenoMeNal](How-to-make-your-software-tool-available-through-PhenoMeNal)
 - Notes on container streamlining, testing & statistics (Merge Google doc here)
+- Configure Workflows and Microservices
+
+### Tutorials
 - [Using Docker](Using-Docker)
 - [Using docker-compose](Using-docker-compose) (Work-in-progress)
 - Using kubernetes
 - Using Mesos
 - Using Mantl
-- Configure Workflows and Microservices
