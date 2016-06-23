@@ -2,9 +2,13 @@
 
 The markdown documents in this wiki should make an important part of the VRE documentation part.
 
-## Using PhenoMeNal
+## Documentation for PhenoMeNal Users
 
 The PhenoMeNal infrastructure will be available for deployment in public and private clouds, as well as local hardware. The main access for users will be through our Virtual Research Environment (VRE).
+
+- The PhenoMeNal VRE
+- Configuring the PhenoMeNal infrastructure
+- Using PhenoMeNal
 
 ## Documentation for PhenoMeNal Developers
 
