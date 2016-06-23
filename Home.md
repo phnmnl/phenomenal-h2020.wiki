@@ -12,3 +12,4 @@ PhenoMeNal Developers have the responsibility of building and maintaining the e-
 
 - The PhenoMeNal architecture.
 - [How to make your software tool available through PhenoMeNal](How-to-make-your-software-tool-available-through-PhenoMeNal)
+- [Using Docker](Using-Docker)
