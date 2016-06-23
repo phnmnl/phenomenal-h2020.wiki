@@ -21,3 +21,6 @@ PhenoMeNal Developers have the responsibility of building and maintaining the e-
 - Using kubernetes
 - Using Mesos
 - Using Mantl
+
+- Configure Workflows and Microservices
+- Notes on container streamlining, testing & statistics (Merge Google doc here)
