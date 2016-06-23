@@ -14,3 +14,6 @@ PhenoMeNal Developers have the responsibility of building and maintaining the e-
 - [How to make your software tool available through PhenoMeNal](How-to-make-your-software-tool-available-through-PhenoMeNal)
 - [Using Docker](Using-Docker)
 - [Using docker-compose](Using-docker-compose) (Work-in-progress)
+- Using kubernetes
+- Using Mesos
+- Using Mantl
