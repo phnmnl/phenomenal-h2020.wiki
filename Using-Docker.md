@@ -10,31 +10,41 @@ Within PhenoMeNal we aim at providing our own PhenoMeNal docker registry. PhenoM
 ### Search for docker images
 Before pulling a docker image, you may want to search for it first.
 
-    docker search <name:tag>
-    docker search galaxy
+```bash
+docker search <name:tag>
+docker search galaxy
+```
 
 List all docker images in PhenoMeNal docker registry:
 
-    docker search docker-registry.phenomenal-h2020.eu/
+```bash
+docker search docker-registry.phenomenal-h2020.eu/
+```
     
 ### Pull images
 The aim of PhenoMeNal is to provide pre-built docker images in that way the users only have to pull the images to be able to just starting them without worrying about the underlying complexity of the used tools. Users are also able to pull certain versions by supplying a tag.
 
-    docker pull <name:tag>
-    docker pull debian:jessie
+```bash
+docker pull <name:tag>
+docker pull debian:jessie
+```
 
 Example how to pull an image from our registry:
 
-    docker pull docker-registry.phenomenal-h2020.eu/phnmnl/<image_name:tag>
+```
+docker pull docker-registry.phenomenal-h2020.eu/phnmnl/<image_name:tag>
+```
 
 Where tag, again, is optional.
 
 ### Push images
 Having built a docker container from an updated Dockerfile, changes should be committed. After committing, the image can be prepared to be shared between users, or pushed to the PhenoMeNal docker registry.
-    
-    docker commit <name-of-docker-container>
-    docker save -o <name.tar> <name-of-docker-image>
-    docker push …
+
+```bash    
+docker commit <name-of-docker-container>
+docker save -o <name.tar> <name-of-docker-image>
+docker push …
+```
 
 However, the intended use is that the pushing of docker images is done by the CI server (actually, authentication for pushing to the phenomenal repo will only be given to admins of the CI). The developer should make sure that his dockerfile is being watched by the CI system (jenkins).
 
@@ -44,9 +54,9 @@ Aufs is the underlying file system of Docker on most distributions, although it 
 ### Remove and clean-up images
 After a lot of testing and building, the aufs may contain lots of different file system states that are not needed anymore. Unused images can be removed with the following command:
 
-    docker rmi $(docker images | grep '^<none>' | awk '{print $3}')
-
-
+```bash
+docker rmi $(docker images | grep '^<none>' | awk '{print $3}')
+```
 
 ## Docker containers
 
@@ -61,60 +71,81 @@ In order to connect with the outside world, containers can be configured to shar
 ### Status of containers
 The status of running containers can be shown with the command. The overview also displays ports which are forwarded to the outside. Any container has a unique container id. If no name was specified before, a random name will be chosen by docker. Also displayed will be the image the container is being built upon.
 
-    $ docker ps 
-    CONTAINER ID   IMAGE   COMMAND              CREATED      STATUS         PORTS                    NAMES
-    ae830a1389d1   metfam  "/usr/bin/shiny-se"  3 days ago   Up 18 hours    0.0.0.0:9001->3838/tcp   metfam-run
+```bash
+$ docker ps 
+CONTAINER ID   IMAGE   COMMAND              CREATED      STATUS         PORTS                    NAMES
+ae830a1389d1   metfam  "/usr/bin/shiny-se"  3 days ago   Up 18 hours    0.0.0.0:9001->3838/tcp   metfam-run
+```
 
 The status of all running containers + stopped or exited containers can also be displayed.
 
-    $ docker ps -a
-    CONTAINER ID   IMAGE   COMMAND              CREATED      STATUS         PORTS                    NAMES
-    ae830a1389d1   metfam  "/usr/bin/shiny-se"  3 days ago   Up 18 hours    0.0.0.0:9001->3838/tcp   metfam-run
-    69ecd5a69f95   galaxy  "/usr/bin/startup"   2 days ago   Exited (137) 18 hours ago               thirsty_bar
+```bash
+$ docker ps -a
+CONTAINER ID   IMAGE   COMMAND              CREATED      STATUS         PORTS                    NAMES
+ae830a1389d1   metfam  "/usr/bin/shiny-se"  3 days ago   Up 18 hours    0.0.0.0:9001->3838/tcp   metfam-run
+69ecd5a69f95   galaxy  "/usr/bin/startup"   2 days ago   Exited (137) 18 hours ago               thirsty_bar
+```
 
 ### Create/Start containers
 There may be many ways container can be first started as the options also reflect part of the underlying infrastructure. Most importantly, shared file system between the host and the docker, as well as ports are supplied in the command line. A basic example:
 
-    docker run --publish=8080:80 --log-driver=syslog --volume=/home:/home:rw \ 
+```bash
+docker run --publish=8080:80 --log-driver=syslog --volume=/home:/home:rw \ 
     --volume=/mnt:/mnt:ro --name="debian-run" -i -t -d debian
+```
 
 Containers can be started interactive (option -i) or as a daemon in the background (option -d). Sometimes it is necessary to detach running containers. This can be achieved by pressing CTRL-P and CTRL-Q.
 
 Stopped docker containers can be started much easier. The state of stopped containers are saved by docker. The mechanisms involved can be compared to a suspended laptop whose lit has been closed.
 
-    docker stop debian-run
-    docker start debian-run
+```bash
+docker stop debian-run
+docker start debian-run
+```
 
 ### Create more than one instance of containers
 Although it is possible and intended to run several instances of containers, in PhenoMeNal we use orchestration frameworks such as docker-compose, kubernetes and Mesos (see below), which automate the process.
 
-    for ((i=1;i<=9;i++)); do
-        docker run --publish=$[$PORT_PUB+$i]:${PORT_DOCKER} --log-driver=syslog \
-        --volume="/vol/phenomenal/workshop:/workshop:ro" \
-        --name="${NAME}-run-$i" -i -t -d $NAME
-    done
+```bash
+for ((i=1;i<=9;i++)); do
+     docker run --publish=$[$PORT_PUB+$i]:${PORT_DOCKER} --log-driver=syslog \
+     --volume="/vol/phenomenal/workshop:/workshop:ro" \
+     --name="${NAME}-run-$i" -i -t -d $NAME
+done
+```
 
 ### See the output of containers
-    docker logs <container>
+
+```bash
+docker logs <container>
+```
 
 ### Enter running containers
 For several reasons, it is feasible to enter running or even stopped containers. This can be achieved with the following commands.
 
 Start shell inside running docker:
 
-    docker exec -i -t debian-run /bin/bash
+```bash
+docker exec -i -t debian-run /bin/bash
+```
 
 Start stopped or failed container with different entrypoint:
 
-    docker run -ti --entrypoint=/bin/bash debian-run
+```bash
+docker run -ti --entrypoint=/bin/bash debian-run
+```
 
 ### Stop and remove containers
 Accordingly, containers can be stopped and removed from docker.
-    
-    docker stop debian-run
-    docker rm debian-run
+
+```bash    
+docker stop debian-run
+docker rm debian-run
+```
 
 ### Remove and clean-up containers
 After a lot of testing and running, docker may contain lots of different stopped containers that are not needed anymore. Unused (not running, stopped, exited) containers can be removed with the following command:
-    
-    docker rm $(docker ps -a -f status=exited | grep -v CONTAINER\ ID | awk '{print $1}')
+
+```bash    
+docker rm $(docker ps -a -f status=exited | grep -v CONTAINER\ ID | awk '{print $1}')
+```
