@@ -21,5 +21,5 @@ In order to install OpenStack, please refer to the extensive OpenStack documenta
 ## Requirements for standalone server
 Information for how to provision PhenoMeNal VRE on a standalone server will be available soon.
 
-**Contact:**
+### Contact:
 Ola Spjuth <ola.spjuth@farmbio.uu.se>, PhenoMeNal WP5 leader
