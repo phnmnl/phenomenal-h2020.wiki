@@ -1,6 +1,6 @@
 # E-infrastructure requirements for deploying PhenoMeNal Virtual Research Environments (VRE) to local systems
 
-Version 1.0
+Version 1.0 ([previous versions](https://github.com/phnmnl/phenomenal-h2020/wiki/eInfra-requirements-local-systems/_history))
 
 ## Summary
 This document describes the IT requirements to provision the PhenoMeNal e-infrastructure or parts thereof in your local compute center or IT-infrastructure. It is a living document that evolves over time. Deployment on public cloud infrastructures such as Google Cloud Environment (GCE) or AWS will be described elsewhere. Provisioning PhenoMeNal VRE on a local system requires either a dedicated standalone server, or an OpenStack (www.openstack.com) private cloud installation.
