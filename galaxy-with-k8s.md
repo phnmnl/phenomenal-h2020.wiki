@@ -61,12 +61,40 @@ spec:
       storage: 20Gi
 ```
 
-To create this PVC, the content needs to be left in a file `pvc-galaxy.yaml` and then execute `kubectl create -f pvc-galaxy.yaml`. To check that the PV and PVC have been created, you can execute `kubectl get pv` and `kubectl get pvc`, and you should see the names and status of the created units. Take not of the PVC `metadata:name:` as this needs to be used in the Kubernetes runner setup in Galaxy.
+To create this PVC, the content needs to be left in a file `pvc-galaxy.yaml` and then execute `kubectl create -f pvc-galaxy.yaml`. To check that the PV and PVC have been created, you can execute `kubectl get pv` and `kubectl get pvc`, and you should see the names and status of the created units. Take not of the PVC `metadata:name:` as this needs to be used in the Kubernetes runner setup in Galaxy. Please note that the storage requirement made by the PVC (`spec:resources:requests:storage`) should be smaller than the storage provided by the PV (`spec:capacity:storage`).
 
 ### Installation and setup for Galaxy
 
 The Kubernetes runner is currently part of the development version of Galaxy, and should be incorporated on stable version 16.07. In the meantime, we need to install the currently bleeding development version of Galaxy.
 
+```bash
+git clone https://github.com/galaxyproject/galaxy.git
+cd galaxy
+```
+
+The main requirement in terms of Python code for the Kubernetes runner is to have pykube (a Python client library for Kubernetes REST API), which is still an optional Galaxy install. To make sure it is installed by Galaxy on its virtual environment when running:
+
+```bash
+echo "-e git+https://github.com/pcm32/pykube.git@feature/allMergedFeatures#egg=pykube" >> requirements.txt
+```
+
+And now you need to setup the Kubernetes runner to talk to your Kubernetes installation. For this you need add the following on your `config/job_config.xml` file in Galaxy:
+
+- In the `<job_conf><plugins>...</plugins>` add:
+
+```xml
+<plugin id="k8s" type="runner" load="galaxy.jobs.runners.kubernetes:KubernetesJobRunner">
+   <param id="k8s_config_path">/Users/jdoe/.kube/config</param>
+   <param id="k8s_persistent_volume_claim_name">galaxy-pvc</param>
+   <!-- The following mount path needs to be the initial part of the "file_path" and "new_file_path" paths
+    set in universe_wsgi.ini (or equivalent general galaxy config file).
+   -->
+   <param id="k8s_persistent_volume_claim_mount_path">/Users/jdoe/galaxy_data</param>
+   <param id="k8s_namespace">default</param>
+   <!-- Allows pods to retry up to this number of times, before marking the Job as failed -->
+   <param id="k8s_pod_retrials">1</param>
+</plugin>
+```
 
 
 
