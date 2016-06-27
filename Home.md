@@ -16,7 +16,7 @@ PhenoMeNal Developers have the responsibility of building and maintaining the e-
 
 ### Guidelines
 - The PhenoMeNal architecture
-- [eInfra requirements local systems](e-infrastructure requirements for provisioning PhenoMeNal VRE on local systems)
+- [e-infrastructure requirements for provisioning PhenoMeNal VRE on local systems](eInfra requirements local systems)
 - [How to make your software tool available through PhenoMeNal](How-to-make-your-software-tool-available-through-PhenoMeNal)
 - Notes on container streamlining, testing & statistics (Merge Google doc here)
 - Configure Workflows and Microservices
