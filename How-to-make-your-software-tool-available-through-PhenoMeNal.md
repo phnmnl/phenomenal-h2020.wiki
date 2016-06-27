@@ -71,7 +71,7 @@ pi <- 2 * (asin(sqrt(1 - x^2)) + abs(asin(x)))
 print(pi)
 ```
 
-Please refer the [Dockerfile reference](https://docs.docker.com/engine/reference/builder/) for instructions on which commands can be used additionally. You can also refer the Dockerfiles in the official [PhenoMeNal github repository](https://github.com/phnmnl) which can serve as examples. You may also want to keep an eye on the type of metadata needed to describe the software, to make it citable and discoverable (also outside PhenoMeNal), see [https://codemeta.github.io](codemeta.github.io) for further details.
+Please refer the [Dockerfile reference](https://docs.docker.com/engine/reference/builder/) for instructions on which commands can be used additionally. You can also refer the Dockerfiles in the official [PhenoMeNal github repository](https://github.com/phnmnl) which can serve as examples. You may also want to keep an eye on the type of metadata needed to describe the software, to make it citable and discoverable (also outside PhenoMeNal), see [codemeta.github.io](https://codemeta.github.io) for further details.
 
 If the R script or Python script is more complex and depends on other files, a better way is to make an R package (doesn’t need to be added to CRAN, but just accessible at a public Git repo) or Python pip installable (doesn’t need to be added to pip, again only accessible at a public Git repo). This is to avoid things like embedded 'source(my_other_script.R)' calls, which break when the working directory is not the one set by the container (this can be very easily overridden and it is the case in some use cases). A quick alternative workaround for this is to use absolute paths for those sources, so that they don’t depend on the working directory.
 
