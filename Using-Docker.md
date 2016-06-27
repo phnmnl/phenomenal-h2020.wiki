@@ -15,7 +15,7 @@ Before pulling a docker image, you may want to search for it first.
 
 List all docker images in PhenoMeNal docker registry:
 
-    docker search docker-registry.phenomenal-h2020.eu
+    docker search docker-registry.phenomenal-h2020.eu/
     
 ### Pull images
 The aim of PhenoMeNal is to provide pre-built docker images in that way the users only have to pull the images to be able to just starting them without worrying about the underlying complexity of the used tools. Users are also able to pull certain versions by supplying a tag.
