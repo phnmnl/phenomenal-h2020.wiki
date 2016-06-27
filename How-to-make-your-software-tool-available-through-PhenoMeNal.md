@@ -6,7 +6,7 @@ PhenoMeNal encourages bioinformaticians and software developers to submit and pr
 
 Within PhenoMeNal software will be packaged into containers. We use a technology called [docker](http://www.docker.com/) for packaging applications and all of their dependencies. Docker is available natively for Linux, but also runs on FreeBSD, Windows and Apple macOS and can be installed via the [Docker Toolbox](https://www.docker.com/toolbox). The docker container images can be deployed easily throughout the e-infrastructure and are also available for anybody to be pulled from the [PhenoMeNal Docker Registry](https://docker-registry.phenomenal-h2020.eu/) (only available through the `docker pull` command). For example, to obtain our [Mass IPO container](https://github.com/phnmnl/ipo_docker) to use locally on a machine with docker installed, you would need to execute:
 
-`docker pull docker-registry.phenomenal-h2020.eu/phnmnl/docker-ipo`
+`docker pull docker-registry.phenomenal-h2020.eu/phnmnl/ipo`
 
 which would download for you the container.
 
