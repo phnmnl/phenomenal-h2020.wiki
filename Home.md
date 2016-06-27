@@ -24,6 +24,7 @@ PhenoMeNal Developers have the responsibility of building and maintaining the e-
 ### Tutorials
 - [Using Docker](Using-Docker)
 - [Using docker-compose](Using-docker-compose) (Work-in-progress)
-- Using kubernetes
+- Using Kubernetes
+- [Using Galaxy with Kubernetes to run containerized tools](galaxy-with-k8s)
 - Using Mesos
 - Using Mantl
