@@ -26,23 +26,21 @@ The Kubernetes Galaxy runner makes use of Persistent Volume Claim, which is a wa
 
 For a Mac OS X development environment using Kube-Cluster, this is through the NFS share of the `/Users/<you>` that Kube-Cluster exposes to the running Kubernetes. The `yaml` definition for this looks like this:
 
-```yaml
-kind: PersistentVolume
-apiVersion: v1
-metadata:
-  name: pv-galaxy-jdoe-nfs
-  labels:
-    type: nfs
-spec:
-  capacity:
-    storage: 30Gi
-  accessModes:
-    - ReadWriteMany
-  persistentVolumeReclaimPolicy: Retained
-  nfs:
-    path: /Users/jdoe/galaxy_data
-    server: 192.168.64.1
-```
+    kind: PersistentVolume
+    apiVersion: v1
+    metadata:
+      name: pv-galaxy-jdoe-nfs
+      labels:
+        type: nfs
+    spec:
+      capacity:
+        storage: 30Gi
+      accessModes:
+        - ReadWriteMany
+      persistentVolumeReclaimPolicy: Retained
+      nfs:
+        path: /Users/jdoe/galaxy_data
+        server: 192.168.64.1
 
 This needs to be modified accordingly so that the `spec:nfs:path` is inside the NFS share already put in place by the server at the defined IP on `spec:nfs:server` (and so does the IP need to be amended accordingly). This content needs to be placed inside a `pv-for-galaxy.yaml` and then the PV created inside Kubernetes by issuing `kubectl create -f pv-for-galaxy.yaml`. Please note that since we will be using Galaxy from outside Kubernetes initially, we will setup galaxy to leave or its temporary and working files on the same path in this PV (`/Users/jdoe/galaxy_data`).
 
