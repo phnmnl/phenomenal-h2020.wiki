@@ -14,27 +14,24 @@ Further read on docker can be [obtained here](http://wiki.zenoss.org/download/co
 
 Installation of docker is easy. Unexperienced users just need to follow the instructions of the graphical installer supplied with the [Docker Toolbox](https://www.docker.com/toolbox). While recent Linux distributions come with Docker packages, some older Debian-based Linux distributions require manual intervention to properly install Docker. On Ubuntu Trusty (14.05), Docker can be installed with the following commands:
 
-```bash    
-sudo apt-key adv --keyserver hkp://p80.pool.sks-keyservers.net:80 --recv-keys 58118E89F3A912897C070ADBF76221572C52609D
-sudo echo "deb https://apt.dockerproject.org/repo ubuntu-trusty main" > /etc/apt/sources.list.d/docker.list
-sudo apt-get remove docker.io
-sudo apt-get update
-sudo apt-get install docker-engine
-```
+    sudo apt-key adv --keyserver hkp://p80.pool.sks-keyservers.net:80 --recv-keys 58118E89F3A912897C070ADBF76221572C52609D
+    sudo echo "deb https://apt.dockerproject.org/repo ubuntu-trusty main" > /etc/apt/sources.list.d/docker.list
+    sudo apt-get remove docker.io
+    sudo apt-get update
+    sudo apt-get install docker-engine
 
 Please note that the kernel needs some additional starting parameters to run docker containers smoothly:
 
-```bash
-sudo echo 'GRUB_CMDLINE_LINUX="cgroup_enable=memory swapaccount=1"' >> /etc/default/grub
-sudo update-grub
-```
+    sudo echo 'GRUB_CMDLINE_LINUX="cgroup_enable=memory swapaccount=1"' >> /etc/default/grub
+    sudo update-grub
+
 
 Within PhenoMeNal we also use docker-compose – a docker component that automates the management of docker containers. While with Docker Toolbox it is automatically installed, docker-compose can be installed on any distribution using pip (the python package manager):
 
-```bash
-sudo apt-get install python-pip
-sudo pip install docker-compose
-```
+
+    sudo apt-get install python-pip
+    sudo pip install docker-compose
+
 
 
 ## Contributing to PhenoMeNal
@@ -43,33 +40,32 @@ PhenoMeNal aims to isolate bioinformatics tools as micro services through the us
 
 Building Docker containers requires the use of so called Dockerfiles. They contain a list of commands needed for installing the application with all of its dependencies. One great feature of Docker is that new images can build upon other pre-built Docker images. Thus, usually only a few rules are needed in a Dockerfile to get a given application to build and configure successfully. An example Dockerfile could look like this:
 
-```docker
-FROM ubuntu:14.04
-MAINTAINER Payam Emami, payams@his.email.domain
-RUN apt-get update && apt-get install --yes openms
-ENTRYPOINT ["FeatureLinkerLabeled"]
-```
+
+    FROM ubuntu:14.04
+    MAINTAINER Payam Emami, payams@his.email.domain
+    RUN apt-get update && apt-get install --yes openms
+    ENTRYPOINT ["FeatureLinkerLabeled"]
+
 
 Dockerfiles are plain-text files that contain simple rules what kind of commands are needed to build a container image. The tag 'FROM' specifies the pre-built container image the Dockerfile is based on. Everything that is written after 'RUN' is treated as a command. Finally, the 'ENTRYPOINT' tag specifies which command is being started when running the container. A very simple Docker container that provides an R-script can be realised with just 4 lines of code. In our demo, we want to run a script called myscript.R that calculates pi in the directory in which the Dockerfile is located in. We are using the official r-base Docker container image, thus avoiding building R ourselves.
 
 Dockerfile:
 
-```docker
-FROM r-base:latest
-ADD myScript.R /usr/local/bin/myScript.R
-RUN chmod a+x /usr/local/bin/myScript.R
 
-ENTRYPOINT ["myscript.R"]
-```
+    FROM r-base:latest
+    ADD myScript.R /usr/local/bin/myScript.R
+    RUN chmod a+x /usr/local/bin/myScript.R
+
+    ENTRYPOINT ["myscript.R"]
 
 myscript.R:
 
-```R
-#!/usr/bin/env Rscript
-x <- 0.5
-pi <- 2 * (asin(sqrt(1 - x^2)) + abs(asin(x)))
-print(pi)
-```
+
+    #!/usr/bin/env Rscript
+    x <- 0.5
+    pi <- 2 * (asin(sqrt(1 - x^2)) + abs(asin(x)))
+    print(pi)
+
 
 Please refer the [Dockerfile reference](https://docs.docker.com/engine/reference/builder/) for instructions on which commands can be used additionally. You can also refer the Dockerfiles in the official [PhenoMeNal github repository](https://github.com/phnmnl) which can serve as examples. You may also want to keep an eye on the type of metadata needed to describe the software, to make it citable and discoverable (also outside PhenoMeNal), see [codemeta.github.io](https://codemeta.github.io) for further details.
 
@@ -77,15 +73,15 @@ If the R script or Python script is more complex and depends on other files, a b
 
 After having written the Dockerfile, you just need to build the docker container image:
 
-```bash
-docker build -t simple .
-```
+
+    docker build -t simple .
+
 
 After having built the container image successfully, you can run the container:
 
-```bash
-docker run --name=simple-run -it simple
-```
+
+    docker run --name=simple-run -it simple
+
 
 Here is another simple example from one of our workshops we did within PhenoMeNal: <https://github.com/pierrickrogermele/uppsala-pierrick-log2trans>
 
