@@ -129,13 +129,13 @@ On this file, we need to make sure that dataset files and temporary files are wi
 ###Files and directories
 
 Dataset files are stored in this directory.
-```
-file_path = /Users/jdoe/galaxy_data/files
-```
+
+    file_path = /Users/jdoe/galaxy_data/files
+
 Temporary files are stored in this directory.
-```
-new_file_path = /Users/jdoe/galaxy_data/tmp
-```
+
+    new_file_path = /Users/jdoe/galaxy_data/tmp
+
 
 ## Run Galaxy
 
