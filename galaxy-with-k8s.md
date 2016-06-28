@@ -125,13 +125,15 @@ Which essentially links the galaxy tool, with ID `iso2flux` to the docker contai
 
 On this file, we need to make sure that dataset files and temporary files are within the scope of the shared filsystem that both Galaxy and Kubernetes see, and they should match the settings used in the k8s PV, k8s PVC and Galaxy runner (plugin) setup written before:
 
-```xml
--Files and directories
 
--Dataset files are stored in this directory.
+###Files and directories
+
+Dataset files are stored in this directory.
+```bash
 file_path = /Users/jdoe/galaxy_data/files
-
--Temporary files are stored in this directory.
+```
+Temporary files are stored in this directory.
+```bash
 new_file_path = /Users/jdoe/galaxy_data/tmp
 ```
 
