@@ -129,11 +129,11 @@ On this file, we need to make sure that dataset files and temporary files are wi
 ###Files and directories
 
 Dataset files are stored in this directory.
-```bash
+```
 file_path = /Users/jdoe/galaxy_data/files
 ```
 Temporary files are stored in this directory.
-```bash
+```
 new_file_path = /Users/jdoe/galaxy_data/tmp
 ```
 
