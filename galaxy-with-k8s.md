@@ -96,5 +96,29 @@ And now you need to setup the Kubernetes runner to talk to your Kubernetes insta
 </plugin>
 ```
 
+then, you need to make galaxy aware of the containers where your tools will run. For that, we add, for each container desired, within the `<destinations>...</destinations>` section of the same `job_conf.xml`:
+
+```xml
+<destination id="iso2flux-container" runner="k8s">
+      <param id="docker_repo_override">docker-registry.phenomenal-h2020.eu</param>
+      <param id="docker_owner_override">phnmnl</param>
+      <param id="docker_image_override">iso2flux</param>
+      <param id="docker_tag_override">latest</param>
+      <param id="max_pod_retrials">1</param>
+      <param id="docker_enabled">true</param>
+</destination>
+```
+
+please not that the Kubernetes runner is also able to trust the tool's set docker container, but still the destination placeholder is needed. If you want the runner to prefer the tool's set container, then instead of using `override` in all the parameters, such as `<param id="docker_repo_override"...>, use `default` instead. Please note that the set repo needs to fit with where your docker image is available (on which registry). To use docker hub, simply remove the line for `docker_repo_[override|default]`. In the same manner, the owner and the tag are as well optional. Without owner, we would be talking about an official image, like the Perl or Wordpress official image, but this is not something that would have a lot of sense in our context. Please note as well that on the destination definition line, the internal parameter runner needs to point to the Kubernetes runner ID (as set in the plugins).
+
+Up to this point, we have made Galaxy aware of a Kubernetes installation and of container, but now we need to link Galaxy tools to the destinations associated to the containers. For this, we add again to the same file, a tool entry in the `<tools>...</tools>`, like this
+
+```xml
+<tool id="iso2flux" destination="iso2flux-container"/>
+```
+
+Which essentially links the galaxy tool, with ID `iso2flux` to the docker container set in the destination with id `iso2flux-container`. This of course means that Galaxy has a tool with that id, which has an `.xml` wrapper within the tools directories and an entry in `config/tool_conf.xml`.
+
+
 
 
