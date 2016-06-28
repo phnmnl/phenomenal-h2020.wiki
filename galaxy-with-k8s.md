@@ -78,6 +78,8 @@ The main requirement in terms of Python code for the Kubernetes runner is to hav
 echo "-e git+https://github.com/pcm32/pykube.git@feature/allMergedFeatures#egg=pykube" >> requirements.txt
 ```
 
+#### Galaxy `job_config.xml` setup
+
 And now you need to setup the Kubernetes runner to talk to your Kubernetes installation. For this you need add the following on your `config/job_config.xml` file in Galaxy:
 
 - In the `<job_conf><plugins>...</plugins>` add:
@@ -119,6 +121,23 @@ Up to this point, we have made Galaxy aware of a Kubernetes installation and of 
 
 Which essentially links the galaxy tool, with ID `iso2flux` to the docker container set in the destination with id `iso2flux-container`. This of course means that Galaxy has a tool with that id, which has an `.xml` wrapper within the tools directories and an entry in `config/tool_conf.xml`.
 
+### Galaxy `galaxy.ini` setup
+
+On this file, we need to make sure that dataset files and temporary files are within the scope of the shared filsystem that both Galaxy and Kubernetes see, and they should match the settings used in the k8s PV, k8s PVC and Galaxy runner (plugin) setup written before:
+
+```
+# -- Files and directories
+
+# Dataset files are stored in this directory.
+file_path = /Users/jdoe/galaxy_data/files
+
+# Temporary files are stored in this directory.
+new_file_path = /Users/jdoe/galaxy_data/tmp
+```
+
+## Run Galaxy
+
+Finally, you can run Galaxy by issuing `./run.sh` on the Galaxy root directory, it should expose your tools and allow you to run them through Kubernetes.
 
 
 
