@@ -14,12 +14,13 @@ Further read on docker can be [obtained here](http://wiki.zenoss.org/download/co
 
 Installation of docker is easy. Unexperienced users just need to follow the instructions of the graphical installer supplied with the [Docker Toolbox](https://www.docker.com/toolbox). While recent Linux distributions come with Docker packages, some older Debian-based Linux distributions require manual intervention to properly install Docker. On Ubuntu Trusty (14.05), Docker can be installed with the following commands:
 
+```bash
     sudo apt-key adv --keyserver hkp://p80.pool.sks-keyservers.net:80 --recv-keys 58118E89F3A912897C070ADBF76221572C52609D
     sudo echo "deb https://apt.dockerproject.org/repo ubuntu-trusty main" > /etc/apt/sources.list.d/docker.list
     sudo apt-get remove docker.io
     sudo apt-get update
     sudo apt-get install docker-engine
-
+```
 Please note that the kernel needs some additional starting parameters to run docker containers smoothly:
 
     sudo echo 'GRUB_CMDLINE_LINUX="cgroup_enable=memory swapaccount=1"' >> /etc/default/grub
