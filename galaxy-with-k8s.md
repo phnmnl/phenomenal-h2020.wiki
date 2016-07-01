@@ -47,7 +47,24 @@ spec:
 
 This needs to be modified accordingly so that the `spec:nfs:path` is inside the NFS share already put in place by the server at the defined IP on `spec:nfs:server` (and so does the IP need to be amended accordingly). This content needs to be placed inside a `pv-for-galaxy.yaml` and then the PV created inside Kubernetes by issuing `kubectl create -f pv-for-galaxy.yaml`. Please note that since we will be using Galaxy from outside Kubernetes initially, we will setup galaxy to leave or its temporary and working files on the same path in this PV (`/Users/jdoe/galaxy_data`).
 
-Once the PV is in place in Kubernetes, we can setup the Persistent Volume Claim that Galaxy will ultimately use. This will vary for the two installations.
+Once the PV is in place in Kubernetes, we can setup the Persistent Volume Claim that Galaxy and the tools will ultimately use. 
+
+To do this, for the case of Kube-Cluster on Mac OS X, the `yaml` file looks like this:
+
+```yaml
+kind: PersistentVolumeClaim
+apiVersion: v1
+metadata:
+  name: galaxy-pvc
+spec:
+  accessModes:
+    - ReadWriteMany
+  resources:
+    requests:
+      storage: 20Gi
+```
+
+To create this PVC, the content needs to be left in a file `pvc-galaxy.yaml` and then execute `kubectl create -f pvc-galaxy.yaml`. To check that the PV and PVC have been created, you can execute `kubectl get pv` and `kubectl get pvc`, and you should see the names and status of the created units. Take not of the PVC `metadata:name:` as this needs to be used in the Kubernetes runner setup in Galaxy. Please note that the storage requirement made by the PVC (`spec:resources:requests:storage`) should be smaller than the storage provided by the PV (`spec:capacity:storage`).
 
 ## Setup
 
