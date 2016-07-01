@@ -1,5 +1,3 @@
-# DISCLAIMER: haven't added yet the dockerfile to jenkins, as this is done I will update the docker container name and this should work. Will remove this notice then.
-
 # Running Galaxy inside Kubernetes
 
 In this installation, the Galaxy server runs as a Kubernetes Pod (controlled by a Replication Controller) inside Kubernetes, and uses the Service Account to communicate to the master nodes to send jobs to run. This simplifies greatly the installation of Galaxy as compared to the other schema, as in this case Galaxy runs inside a container and we only need to specify this the cluster.
@@ -38,11 +36,9 @@ spec:
       labels:
          app: galaxy-k8s
     spec:
-      nodeSelector:
-        node: worker1
       containers:
       - name: galaxy-k8s
-        image: phnmnl/galaxy-k8s
+        image: docker-registry.phenomenal-h2020.eu/phnmnl/galaxy-k8s-runtime
         imagePullPolicy: IfNotPresent
         ports:
           - containerPort: 8080
@@ -87,11 +83,9 @@ spec:
       labels:
          app: galaxy-k8s
     spec:
-      nodeSelector:
-        node: worker1
       containers:
       - name: galaxy-k8s
-        image: phnmnl/galaxy-k8s
+        image: docker-registry.phenomenal-h2020.eu/phnmnl/galaxy-k8s-runtime
         imagePullPolicy: IfNotPresent
         ports:
           - containerPort: 8080
