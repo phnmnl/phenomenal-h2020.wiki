@@ -5,27 +5,9 @@ This installation implies that Galaxy runs as a process in a computer that share
 ## Additional requirements
 
 - A shared filesystem between the machine(s) where Kubernetes runs and the machine where Galaxy will run.
+ - This is covered as long as the Persistent Volume created before relies on a disk that is accessible with the same path naming by Galaxy.
 
-## Setup
-
-The common setup left us needing a way to access the shared filesystem, exposed through the created Persistent Volume (PV). To access this PV, we need to create a Persistent Volume Claim. To do this, for the case of Kube-Cluster on Mac OS X, the `yaml` file looks like this:
-
-```yaml
-kind: PersistentVolumeClaim
-apiVersion: v1
-metadata:
-  name: galaxy-pvc
-spec:
-  accessModes:
-    - ReadWriteMany
-  resources:
-    requests:
-      storage: 20Gi
-```
-
-To create this PVC, the content needs to be left in a file `pvc-galaxy.yaml` and then execute `kubectl create -f pvc-galaxy.yaml`. To check that the PV and PVC have been created, you can execute `kubectl get pv` and `kubectl get pvc`, and you should see the names and status of the created units. Take not of the PVC `metadata:name:` as this needs to be used in the Kubernetes runner setup in Galaxy. Please note that the storage requirement made by the PVC (`spec:resources:requests:storage`) should be smaller than the storage provided by the PV (`spec:capacity:storage`).
-
-### Installation and setup for Galaxy
+## Installation and setup for Galaxy
 
 The Kubernetes runner is currently part of the development version of Galaxy, and should be incorporated on stable version 16.07. In the meantime, we need to install the currently bleeding development version of Galaxy.
 
