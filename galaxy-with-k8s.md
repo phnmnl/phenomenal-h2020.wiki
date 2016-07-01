@@ -8,17 +8,25 @@ A container orchestrator is something like "a cluster for containers". [Kubernet
 
 The Kubernetes runner for Galaxy contributed by PhenoMeNal was added to main Galaxy Project GitHub repo through a number of pull requests ([2314](https://github.com/galaxyproject/galaxy/pull/2314), [2559](https://github.com/galaxyproject/galaxy/pull/2559) among others).
 
-## Requirements
+Currently, there are two ways of running:
+- Galaxy running outside of the Kubernetes cluster: might be easier for tool wrapper development purposes, but harder to setup.
+- Galaxy running within the Kubernetes cluster: easier setup, but possibly more constrained for development of galaxy tools.
+
+## Common Requirements
 
 - An installation of Kubernetes. See "Creating a cluster" [here](http://kubernetes.io/docs/) for alternatives.
  - Currently this is necessary as the PhenoMeNal MANTL immutable images do not have yet support for Kubernetes. This is expected to change soon.
  - For a single machine development environment on a Mac OS X machine, we have succesfully worked with [Kube-Cluster](https://github.com/TheNewNormal/kube-cluster-osx).
  - For a single machine development environment on Ubuntu, currently the official Kubernetes recommendation is to use [Mini-Kube](http://kubernetes.io/docs/getting-started-guides/minikube/).
 - Credentials to access and use that Kubernetes installation.
+ - Normally in the form of a `~/.kube/config` file.
 - A shared filesystem between the machine(s) where Kubernetes runs and the machine where Galaxy will run.
  - This is as well a transitory requirement, as we expect in short time to be able to run Galaxy from within Kubernetes, once the pykube library is modified accordingly to authenticate to the container orchestrator from the inside.
 
 ## Setup
+
+- [Galaxy inside Kubernetes setup](Galaxy inside Kubernetes)
+- [Galaxy outside Kubernetes setup](Galaxy outside Kubernetes)
 
 ### Access to shared filesystem
 
