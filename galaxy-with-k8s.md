@@ -19,7 +19,8 @@ Currently, there are two ways of running:
  - For a single machine development environment on a Mac OS X machine, we have succesfully worked with [Kube-Cluster](https://github.com/TheNewNormal/kube-cluster-osx).
  - For a single machine development environment on Ubuntu, currently the official Kubernetes recommendation is to use [Mini-Kube](http://kubernetes.io/docs/getting-started-guides/minikube/).
 - Credentials to access and use that Kubernetes installation.
- - Normally in the form of a `~/.kube/config` file.
+ - Normally in the form of a `~/.kube/config` file, generated during installation. If you can issue `kubectl cluster-info` and you don't get an error, then you already have this in place.
+- Shared filesystem accessible from Kubernetes.
 
 ## Common setup: shared filesystem
 
@@ -64,7 +65,7 @@ spec:
       storage: 20Gi
 ```
 
-To create this PVC, the content needs to be left in a file `pvc-galaxy.yaml` and then execute `kubectl create -f pvc-galaxy.yaml`. To check that the PV and PVC have been created, you can execute `kubectl get pv` and `kubectl get pvc`, and you should see the names and status of the created units. Take not of the PVC `metadata:name:` as this needs to be used in the Kubernetes runner setup in Galaxy. Please note that the storage requirement made by the PVC (`spec:resources:requests:storage`) should be smaller than the storage provided by the PV (`spec:capacity:storage`).
+To create this PVC, the content needs to be left in a file `pvc-galaxy.yaml` and then execute `kubectl create -f pvc-galaxy.yaml`. To check that the PV and PVC have been created, you can execute `kubectl get pv` and `kubectl get pvc`, and you should see the names and status of the created units. Take note of the PVC `metadata:name:` as this needs to be used in the Kubernetes runner setup in Galaxy. Please note that the storage requirement made by the PVC (`spec:resources:requests:storage`) should be smaller than the storage provided by the PV (`spec:capacity:storage`).
 
 ## Setup
 
