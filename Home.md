@@ -9,6 +9,7 @@ The PhenoMeNal infrastructure will be available for deployment in public and pri
 - The PhenoMeNal VRE
 - Configuring the PhenoMeNal infrastructure
 - Using PhenoMeNal
+- [Vocabulary and definitions in PhenoMeNal]
 
 ## Documentation for PhenoMeNal Developers
 
