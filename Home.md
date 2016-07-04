@@ -1,9 +1,7 @@
-# Welcome to the PhenoMeNal H2020 wiki!
-
-The markdown documents in this wiki should make an important part of the VRE documentation part.
+# PhenoMeNal H2020 wiki
+PhenoMeNal provides Virtual Research Environments (VRE) for scalable metabolomics analysis. This wiki holds information pertaining to its usage and development.
 
 ## PhenoMeNal Users
-
 The PhenoMeNal infrastructure will be available for deployment in public and private clouds, as well as local hardware. The main access for users will be through our Virtual Research Environment (VRE).
 
 - Overview of the PhenoMeNal landscape
