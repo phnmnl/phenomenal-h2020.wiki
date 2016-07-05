@@ -7,7 +7,7 @@ The PhenoMeNal infrastructure will be available for deployment in public and pri
 - Overview of the PhenoMeNal landscape
 - Using the PhenoMeNal VRE on a public cloud provider
 - Using the PhenoMeNal VRE on a local infrastructure (e.g. private server, private cloud)
-- [Vocabulary and definitions in PhenoMeNal](Vocabulary and definitions in PhenoMeNal)
+- [Vocabulary and definitions in PhenoMeNal](Vocabulary-and-definitions-in-PhenoMeNal)
 
 ## PhenoMeNal Developers
 PhenoMeNal Developers maintains all the components that enable the VRE, including setting up the virtual infrastructures, continuous integration, developing and containerizing tools, and providing means and resources for extensive testing of all components.
