@@ -24,7 +24,9 @@ Currently, there are two ways of running:
 
 ## Common setup: shared filesystem
 
-The Kubernetes Galaxy runner makes use of Persistent Volume Claim, which is a way in Kubernetes for abstracting access to filesystem (which can be provided on the other side in many ways, such as GlusterFS, Ceph, NFS, local FS, iSCSI, etc.). For this we need to create first on the Kubernetes a [Persistent Volume](http://kubernetes.io/docs/user-guide/persistent-volumes/walkthrough/)(PV), which will vary depending on the local Kubernetes cluster that you use.
+The Kubernetes Galaxy runner makes use of Persistent Volume Claim, which is a way in Kubernetes for abstracting access to filesystem (which can be provided on the other side in many ways, such as GlusterFS, Ceph, NFS, local FS, iSCSI, etc.). For this we need to create first on the Kubernetes a [Persistent Volume](http://kubernetes.io/docs/user-guide/persistent-volumes/walkthrough/) (PV), which can vary depending on the local Kubernetes cluster that you use.
+
+### PV for Kube-cluster on OS X
 
 For a Mac OS X development environment using Kube-Cluster, this is through the NFS share of the `/Users/<you>` that Kube-Cluster exposes to the running Kubernetes. The `yaml` definition for this looks like this:
 
@@ -48,9 +50,34 @@ spec:
 
 This needs to be modified accordingly so that the `spec:nfs:path` is inside the NFS share already put in place by the server at the defined IP on `spec:nfs:server` (and so does the IP need to be amended accordingly). This content needs to be placed inside a `pv-for-galaxy.yaml` and then the PV created inside Kubernetes by issuing `kubectl create -f pv-for-galaxy.yaml`. Please note that since we will be using Galaxy from outside Kubernetes initially, we will setup galaxy to leave or its temporary and working files on the same path in this PV (`/Users/jdoe/galaxy_data`).
 
+### PV for minikube on Linux/Mac
+
+On `minikube` the only accepted persistent volume supported is currently `hostPath`. As such, we can create a PV using the following `yaml` content:
+
+```yaml
+apiVersion: v1
+kind: PersistentVolume
+metadata:
+  name: pv0001
+  labels:
+    type: local
+spec:
+  capacity:
+    storage: 25Gi
+  accessModes:
+    - ReadWriteMany
+  hostPath:
+    path: "/opt/mk-galaxy-data"
+```
+
+again, you copy paste this content on a `pv_minikube_internal.yaml` and then execute `kubectl create -f pv_minikube_internal.yaml`. Notice that the `/opt/mk-galaxy-data` is internal to the minikube VM and is not shared with your host machine. This means that galaxy will create all its files in internal storage of the minikube VM and that this won't be exposed to your host. The reason for this is that Galaxy makes use of hard links for handling data uploads, and hard links are not supported by VirtualBox on shared folders. We have asked to get support on minikube for NFS mounts instead of shared folders on the boot2docker minikube VM.
+
+
+### Create PVC
+
 Once the PV is in place in Kubernetes, we can setup the Persistent Volume Claim that Galaxy and the tools will ultimately use. 
 
-To do this, for the case of Kube-Cluster on Mac OS X, the `yaml` file looks like this:
+To do this (applicable to any installation), the `yaml` file looks like this:
 
 ```yaml
 kind: PersistentVolumeClaim
@@ -65,7 +92,7 @@ spec:
       storage: 20Gi
 ```
 
-To create this PVC, the content needs to be left in a file `pvc-galaxy.yaml` and then execute `kubectl create -f pvc-galaxy.yaml`. To check that the PV and PVC have been created, you can execute `kubectl get pv` and `kubectl get pvc`, and you should see the names and status of the created units. Take note of the PVC `metadata:name:` as this needs to be used in the Kubernetes runner setup in Galaxy. Please note that the storage requirement made by the PVC (`spec:resources:requests:storage`) should be smaller than the storage provided by the PV (`spec:capacity:storage`).
+To create this PVC, the content needs to be left in a file `pvc-galaxy.yaml` and then execute `kubectl create -f pvc-galaxy.yaml`. To check that the PV and PVC have been created, you can execute `kubectl get pv` and `kubectl get pvc`, and you should see the names and status of the created units. Take note of the PVC `metadata:name:` as this needs to be used in the Kubernetes runner setup in Galaxy. Please note that the storage requirement made by the PVC (`spec:resources:requests:storage`) should be smaller than the storage provided by the PV (`spec:capacity:storage`), otherwise it won't be allocated.
 
 ## Setup
 
