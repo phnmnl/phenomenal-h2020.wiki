@@ -20,7 +20,7 @@ spec:
     app: galaxy-k8s
 ```
 
-Put this in a file named `galaxy-k8s-service.yaml` and issue `kubectl create -f galaxy-k8s-service.yaml`
+Put this in a file named `galaxy-k8s-service.yaml` and issue `kubectl create -f galaxy-k8s-service.yaml`. Take note of the output, it will tell you on which port you can access it later as galaxy becomes available.
 
 And the Replication Controller:
 
@@ -51,7 +51,24 @@ spec:
               claimName: galaxy-pvc
 ```
 
-again, save this file as `galaxy-k8s-rc.yaml` and execute `kubectl create -f galaxy-k8s-rc.yaml`.
+again, save this file as `galaxy-k8s-rc.yaml` and execute `kubectl create -f galaxy-k8s-rc.yaml`. If you didn't take notice on the message of the created service, you can execute `kubectl describe svc/galaxy-svc-k8s` and you should get an output like this (which shows the port that you need to access):
+
+```
+Name:			galaxy-svc-k8s
+Namespace:		default
+Labels:			app=galaxy-k8s
+Selector:		app=galaxy-k8s
+Type:			NodePort
+IP:			10.0.0.111
+Port:			<unset>	8080/TCP
+NodePort:		<unset>	32328/TCP
+Endpoints:		172.17.0.3:8080
+Session Affinity:	None
+No events.
+```
+
+This means that to access Galaxy, you need to point to your browser to port 32328 of your Kubernetes cluster IP.
+
 
 # TL;DR
 
