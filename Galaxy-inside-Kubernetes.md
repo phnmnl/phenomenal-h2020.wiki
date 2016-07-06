@@ -51,7 +51,25 @@ spec:
               claimName: galaxy-pvc
 ```
 
-again, save this file as `galaxy-k8s-rc.yaml` and execute `kubectl create -f galaxy-k8s-rc.yaml`. If you didn't take notice on the message of the created service, you can execute `kubectl describe svc/galaxy-svc-k8s` and you should get an output like this (which shows the port that you need to access):
+again, save this file as `galaxy-k8s-rc.yaml` and execute `kubectl create -f galaxy-k8s-rc.yaml`. 
+
+## Accessing the Galaxy instance
+
+To access Galaxy deployed like we showed, you need to know the IP of your Kubernetes master (or of one of its nodes) and the port number in which Galaxy is being served. The IP can be obtained by executing:
+
+```
+kubectl cluster-info
+```
+
+which should produce something like:
+
+```
+Kubernetes master is running at https://192.168.99.100:443
+kubernetes-dashboard is running at https://192.168.99.100:443/api/v1/proxy/namespaces/kube-system/services/kubernetes-dashboard
+```
+In this case `192.168.99.100` is the IP of the Kubernetes master.
+
+If you didn't take notice on the message of the created service, you can execute `kubectl describe svc/galaxy-svc-k8s` and you should get an output like this (which shows the port that you need to access):
 
 ```
 Name:			galaxy-svc-k8s
@@ -67,7 +85,7 @@ Session Affinity:	None
 No events.
 ```
 
-This means that to access Galaxy, you need to point to your browser to port 32328 of your Kubernetes cluster IP.
+This means that to access Galaxy, you need to point to your browser to port 32328 of your Kubernetes cluster IP. So for our example, Galaxy should be accessible on `http://192.168.99.100:32328/`.
 
 
 # TL;DR
