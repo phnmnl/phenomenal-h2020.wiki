@@ -43,7 +43,7 @@ spec:
         ports:
           - containerPort: 8080
         volumeMounts:
-          - mountPath: "/opt/galaxy-data"
+          - mountPath: "/opt/galaxy_data"
             name: galaxy-pvc
       volumes:
         - name: galaxy-pvc
@@ -125,7 +125,7 @@ spec:
         ports:
           - containerPort: 8080
         volumeMounts:
-          - mountPath: "/opt/galaxy-data"
+          - mountPath: "/opt/galaxy_data"
             name: galaxy-pvc
       volumes:
         - name: galaxy-pvc
