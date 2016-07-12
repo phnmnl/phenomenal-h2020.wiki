@@ -27,3 +27,4 @@ PhenoMeNal Developers maintains all the components that enable the VRE, includin
 - [Using Galaxy with Kubernetes to run containerized tools](galaxy-with-k8s)
 - Using Mesos
 - Using Mantl
+- (Deploy your workflow with Ansible)
