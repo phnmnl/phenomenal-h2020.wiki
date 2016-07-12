@@ -179,92 +179,96 @@ In our example, the worker node has 3 components:
 - proxy: needed for kubectl
 Please note that we have to specify (again) the IP of the master node.
     
-flannel:
-  image: quay.io/coreos/flannel:0.5.5
-  net: "host"
-  privileged: true
-  volumes:
-    - /dev/net:/dev/net
-  command: /opt/bin/flanneld --ip-masq=true --etcd-endpoints=http://192.168.1.95:4001 --iface=eth0
-master:
-  image: gcr.io/google_containers/hyperkube-amd64:v1.2.2
-  net: "host"
-  privileged: true
-  pid: "host"
-  volumes:
-    - /:/rootfs:ro
-    - /sys:/sys:ro
-    - /dev:/dev
-    - /var/lib/docker/:/var/lib/docker:ro
-    - /var/lib/kubelet/:/var/lib/kubelet:rw
-    - /var/run:/var/run:rw
-  command: /hyperkube kubelet --containerized --allow-privileged=true --api-servers=http://localhost:8080,http://192.168.1.95:8080 --address=0.0.0.0 --enable-server --cluster-dns=10.0.0.10 --cluster-domain=cluster.local
-proxy:
-  image: gcr.io/google_containers/hyperkube-amd64:v1.2.2
-  net: "host"
-  privileged: true
-  command: /hyperkube proxy --master=http://192.168.1.95:8080
+`flannel:`
+  `image: quay.io/coreos/flannel:0.5.5`
+  `net: "host"`
+  `privileged: true`
+  `volumes:`
+    `- /dev/net:/dev/net`
+  `command: /opt/bin/flanneld --ip-masq=true --etcd-endpoints=http://192.168.1.95:4001 --iface=eth0`
+`master:`
+  `image: gcr.io/google_containers/hyperkube-amd64:v1.2.2`
+  `net: "host"`
+  `privileged: true`
+  `pid: "host"`
+  `volumes:`
+    `- /:/rootfs:ro`
+    `- /sys:/sys:ro`
+    `- /dev:/dev`
+    `- /var/lib/docker/:/var/lib/docker:ro`
+    `- /var/lib/kubelet/:/var/lib/kubelet:rw`
+    `- /var/run:/var/run:rw`
+  `command: /hyperkube kubelet --containerized --allow-privileged=true --api-servers=http://localhost:8080,http://192.168.1.95:8080 --address=0.0.0.0 --enable-server --cluster-dns=10.0.0.10 --cluster-domain=cluster.local`
+`proxy:`
+  `image: gcr.io/google_containers/hyperkube-amd64:v1.2.2`
+  `net: "host"`
+  `privileged: true`
+  `command: /hyperkube proxy --master=http://192.168.1.95:8080`
 
-Submitting jobs / Deploying services:
+### Submitting jobs / Deploying services
+
 Is very similar as on the single node setup above.
+
 Is being done on the master node!
+
 Example for deploying three instances of GALAXY on the worker node. If there would be three different worker nodes, kubernetes would automatically distribute between the nodes in a round-robin way without the need to configure anything.
 
-apiVersion: v1
-kind: List
-- kind: ReplicationController
-  metadata:
-    name: galaxy-rc
-  spec:
-    replicas: 3
-    template:
-      metadata:
-        labels:
-          app: galaxy
-      spec:
-        containers:
-        - name: galaxy
-          image: bgruening/galaxy-stable
-          volumeMounts:
-            - name: galaxy-tmp
-              mountPath: "/tmp"
-              readOnly: false
-          ports:
-          - containerPort: 80
-        volumes:
-          - name: galaxy-tmp
-            hostPath:
-              path: "/tmp"
-- kind: Service
-  metadata:
-    name: galaxy-service
-    labels:
-      app: galaxy
-  spec:
-    selector:
-      app: galaxy
-    type: NodePort
-    ports:
-    - port: 9080
-      targetPort: 80
-      protocol: TCP
-    sessionAffinity: ClientIP
+`apiVersion: v1`
+`kind: List`
+`- kind: ReplicationController`
+  `metadata:`
+    `name: galaxy-rc`
+  `spec:`
+    `replicas: 3`
+    `template:`
+      `metadata:`
+        `labels:`
+          `app: galaxy`
+      `spec:`
+        `containers:`
+        `- name: galaxy`
+          `image: bgruening/galaxy-stable`
+          `volumeMounts:`
+            `- name: galaxy-tmp`
+              `mountPath: "/tmp"`
+              `readOnly: false`
+          `ports:`
+          `- containerPort: 80`
+        `volumes:`
+          `- name: galaxy-tmp`
+            `hostPath:`
+              `path: "/tmp"`
+`- kind: Service`
+  `metadata:`
+    `name: galaxy-service`
+    `labels:`
+      `app: galaxy`
+  `spec:`
+    `selector:`
+      `app: galaxy`
+    `type: NodePort`
+    `ports:`
+    `- port: 9080`
+      `targetPort: 80`
+      `protocol: TCP`
+    `sessionAffinity: ClientIP`
 
-Testing the nodes:
-You are able to scale the number of pods. They are distributed evenly between the worker nodes.
+Testing the nodes: You are able to scale the number of pods. They are distributed evenly between the worker nodes.
 
-kubectl scale rc galaxy --replicas=6
+`kubectl scale rc galaxy --replicas=6`
 
 List all pods:
 
-kubectl get pods
+`kubectl get pods`
 
 List everything:
 
-kubectl get all
+`kubectl get all`
 
-1.7. Kubernetes: Deploy services to the cloud
+# Kubernetes: Deploy services to the cloud
+
 Clouds supported: gcloud (Google), Amazon Cloud, Microsoft, other
+
 http://kubernetes.github.io/docs/getting-started-guides/
 
 TODO
