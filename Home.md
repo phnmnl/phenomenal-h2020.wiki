@@ -23,7 +23,7 @@ PhenoMeNal Developers maintains all the components that enable the VRE, includin
 ### Tutorials
 - [Using Docker](Using-Docker)
 - [Using docker-compose](Using-docker-compose) (Work-in-progress)
-- Using Kubernetes
+- [Using Kubernetes](Using-kubernetes) (Work-in-progress)
 - [Using Galaxy with Kubernetes to run containerized tools](galaxy-with-k8s)
 - Using Mesos
 - Using Mantl
