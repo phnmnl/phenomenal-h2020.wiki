@@ -103,7 +103,7 @@ and click "Settings"
 - Click the ```Webhooks & Services``` tab, and then the ```Add service``` drop-down
 - Select the Jenkins (GitHub plugin) service
 - Add the following as the Jenkins hook url (the xxx.xxx.xxx.xxx should be your Jenkins servers IP address):
-	```http://xxx.xxx.xxx.xxx:8080/github-webhook/```
+	``` http://xxx.xxx.xxx.xxx:8080/github-webhook/ ```
 
 -Click "Add" service
 - Your project is now ready
