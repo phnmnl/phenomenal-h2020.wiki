@@ -20,7 +20,7 @@ Set up the JAVA_HOME Environment Variable. In your /etc/environment ..
 Run command like:
    ``` sudo nano /etc/environment ```
   And put the following line as a new line at the end:
-```JAVA_HOME="/usr/lib/jvm/java-8-oracle"```
+``` JAVA_HOME="/usr/lib/jvm/java-8-oracle" ```
 
 Now let’s install Jenkins:
 First we need to add a new apt repository before starting the install
