@@ -55,8 +55,8 @@ Run command like:
 and you'll see the Jenkins landing page
 
 - When you run Jenkins for the first time, you will be asked to unlock it. To ensure Jenkins is securely set up by the administrator, a password has been written to the log (it will give you the location, just copy and paste the password from there)
-    - For any reasons, if errors occur when you click “save” or “apply” in the “configure global security” page. You will be redirected to a login page. Oops, you don’t know the username and password. You can’t login. You need to reset Jenkins by running the command “sudo nano /var/lib/jenkins/config.xml” and changing ``` “<useSecurity>true</useSecurity>” ``` to ``` “<useSecurity>false</useSecurity>” ```. After saved, you need to restart jenkins service by running:  sudo service jenkins restart Then you will be able to redo jenkins security settings.
-    - In the “configure global security” setting page, if you want to use “Unix user/group database” as “security realm”, you need to add user “jenkins” to “shadow” group by the command: sudo usermod -a -G shadow jenkins
+    - For any reasons, if errors occur when you click “save” or “apply” in the “configure global security” page. You will be redirected to a login page. Oops, you don’t know the username and password. You can’t login. You need to reset Jenkins by running the command ``` sudo nano /var/lib/jenkins/config.xml``` and changing ``` “<useSecurity>true</useSecurity>” ``` to ``` “<useSecurity>false</useSecurity>” ```. After saved, you need to restart jenkins service by running:  sudo service jenkins restart Then you will be able to redo jenkins security settings.
+    - In the ```configure global security``` setting page, if you want to use ```Unix user/group database``` as ```security realm```, you need to add user ```jenkins``` to ```shadow``` group by the command: ```sudo usermod -a -G shadow jenkins```
 - If all goes well, you will be greeted by the “Customize Jenkins” page .. feel free to close it!
 
 - On the Jenkins landing page, click the “Manage Jenkins“ link, and then the“ Manage Plugins“ link. Switch to the “Available“ tab, and search for the “GitHub Plugin“. Click the “Install“ checkbox, and then the “Download now and install after restart button“.
@@ -87,10 +87,10 @@ I'm hoping that you are familiar with github .. create a github repository and a
 - New fields will appear, add the URL to our GitHub project repo to the Repository URL field (don't worry about the credentials):
 ``` https://github.com/<your-github-name>/JavaHelloWorlds.git ```
 
-- From the check boxes below this, you need to tick "Build when a change is pushed to GitHub"
+- From the check boxes below this, you need to tick ```Build when a change is pushed to GitHub```
 - By doing this, our project will build each time we push to our GitHub repository.
 - Always bear in mind, we need to tell Jenkins what to do when it runs a build
-- To do this, click the "Add build step" drop-down, and select "Execute shell"
+- To do this, click the ```Add build step``` drop-down, and select ```Execute shell```
 
 
 - Bullet list
