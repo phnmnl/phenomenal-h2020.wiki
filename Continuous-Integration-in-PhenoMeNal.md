@@ -92,11 +92,94 @@ I'm hoping that you are familiar with github .. create a github repository and a
 - Always bear in mind, we need to tell Jenkins what to do when it runs a build
 - To do this, click the ```Add build step``` drop-down, and select ```Execute shell```
 
+- This will make a Command dialogue available, and what we put in this dialogue will be run when a build initiates. Add the following to it:
+```javac HelloWorld.java```
+```java HelloWorld```
 
-- Bullet list
-    - Nested bullet
-- Sub-nested bullet etc
-- Bullet list item 2
+- Click ```Save```
+
+- Now go to your GitHub repository ```https://github.com/<your-github-name>/JavaHelloWorld/```
+and click "Settings"
+- Click the ```Webhooks & Services``` tab, and then the ```Add service``` drop-down
+- Select the Jenkins (GitHub plugin) service
+- Add the following as the Jenkins hook url (the xxx.xxx.xxx.xxx should be your Jenkins servers IP address):
+	```http://xxx.xxx.xxx.xxx:8080/github-webhook/```
+
+-Click "Add" service
+- Your project is now ready
+
+- Edit the java class by adding something to:
+```System.out.println("Hello World .. Jenkins is here!"); ```
+
+- Save the change and commit it (you can do this your web-browser of course):
+- Now push your changes to GitHub and KEEP your eye on Jenkins
+- Almost instantly you should see that a new job has been started for your hello-world-jenkins project in Jenkins
+- Congrats .. your continuous integration works!
+- On Jenkins’ main page, you'll see a list your projects (currently it has only one project) and there is a column called "Last Success" .. the name is self-explanatory .. and it displays build numbers
+- Click on any number to see more details about this build
+- You can view the output by clicking on "Console Output"
+- BTW, you can actually build manually by clicking the “Schedule a build” button next you your project on Jenkins’ main page (clock and green play symbols) 
+
+
+
+## How to add Dockerfile from github ##
+- To Install Docker, use:
+``` sudo apt install docker.io ```
+
+- Add the user to the docker group
+- Add the docker group if it doesn't already exist:
+ ```sudo groupadd docker```
+
+- Add the connected user "${USER}" to the docker group:
+    ```sudo gpasswd -a ${USER} docker```
+
+- Restart the Docker daemon:
+ ```sudo service docker restart```
+
+- Either do a ```newgrp docker``` or log out/in to activate the changes to groups.
+
+
+- In your Ubuntu terminal create a directory ```JavaHelloWorld``` and cd into it
+- Make sure you have the HelloWorld.java file in this directory
+- Create a file and name it "Dockerfile"
+- Add the following to the Dockerfile:
+```
+FROM java
+MAINTAINER Noureddin Sadawi, noureddin@somemail.com
+
+ADD HelloWorld.java /
+ENTRYPOINT ["javac","HelloWorld.java"]
+```
+- This will instruct docker to use the java base image, register you as a maintainer
+- It will add the HelloWorld.java to Docker's root directory
+- And it will run: javac HelloWorld.java as soon as the docker image is run!
+- Now the HelloWorld.class file will be in your docker image's root directory.
+(More exciting and interesting things can be done with docker and I am only giving a very very basic intro here!)
+
+- Build your docker image with:
+``` docker build -t javahelloworld . ```
+- Yeah, that dot needs to be there!
+
+- Run it with:
+``` docker run -it javahelloworld ```
+
+- Congrats .. you've built and run a simple docker image
+- Now add the Dockerfile and HelloWorld.java to github
+- Create a new free style Jenkins project (see previous steps) and provide the git repository as we did before.
+- The following steps are adapted from: ```https://github.com/phnmnl/workflow-demo```
+- Check ```Build when a change is pushed to GitHub```
+
+- Click on ```Add build step```, choose ```Execute Docker command```, and select the ```Create/build image``` command
+- Add the ```Build context folder```, that is the folder where the Docker context is saved
+- Setting this field to ```$WORKSPACE``` is enough if you saved the Docker context in the root of your github repository
+- If you saved the Docker context in a different folder, you need to specify the path to it (e.g. ```$WORKSPACE/context```)
+- It is also very important to name the "Tag of the resulting docker image" properly. In fact, to successfully push to DockerHub, the tag will have to be in the form: ```<dockerhub-user>/servicename```
+- To push the resulting image to GitHub, add another build step, but this time select the ```Push image```
+- Then, specify the ```Name of the image to push```, that is dockerhub-user/servicename, and the ```Docker registry URL: https://index.docker.io/v1/```
+- You need to provide the credentials for the dockerhub-user that you specified
+- In order to do that click on ```Add```, next to ```Registry credentials```, fill up the form that will show up, and finally select the credentials that you just created. 
+
+
 
 
 
