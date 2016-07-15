@@ -77,13 +77,13 @@ I'm hoping that you are familiar with github .. create a github repository and a
 - see here for an example:
 ``` https://github.com/nsadawi/JavaHelloWorld/ ```
 
-- Now, let's go back to Jenkins as it has restarted and let's add our project. Click the "New Item" button. Use "hello-world-jenkins" for the item name, choose "Build a free-style software project", and click "OK".
+- Now, let's go back to Jenkins as it has restarted and let's add our project. Click the ```New Item``` button. Use ```hello-world-jenkins``` for the item name, choose ```Build a free-style software project```, and click ```OK```.
 - Now you should be on the project's settings page
 - Feel free to add some project description
 - Add your project's GitHub URL to the GitHub project box:	
 ``` https://github.com/<your-github-name>/JavaHelloWorld/ ```
 
-- After that, from "Source Code Management" choose the "Git" option
+- After that, from ``` Source Code Management ``` choose the ``` Git ``` option
 - New fields will appear, add the URL to our GitHub project repo to the Repository URL field (don't worry about the credentials):
 ``` https://github.com/<your-github-name>/JavaHelloWorlds.git ```
 
@@ -99,13 +99,13 @@ I'm hoping that you are familiar with github .. create a github repository and a
 - Click ```Save```
 
 - Now go to your GitHub repository ```https://github.com/<your-github-name>/JavaHelloWorld/```
-and click "Settings"
+and click ```Settings```
 - Click the ```Webhooks & Services``` tab, and then the ```Add service``` drop-down
 - Select the Jenkins (GitHub plugin) service
 - Add the following as the Jenkins hook url (the xxx.xxx.xxx.xxx should be your Jenkins servers IP address):
 	``` http://xxx.xxx.xxx.xxx:8080/github-webhook/ ```
 
--Click "Add" service
+-Click ```Add``` service
 - Your project is now ready
 
 - Edit the java class by adding something to:
@@ -115,9 +115,9 @@ and click "Settings"
 - Now push your changes to GitHub and KEEP your eye on Jenkins
 - Almost instantly you should see that a new job has been started for your hello-world-jenkins project in Jenkins
 - Congrats .. your continuous integration works!
-- On Jenkins’ main page, you'll see a list your projects (currently it has only one project) and there is a column called "Last Success" .. the name is self-explanatory .. and it displays build numbers
+- On Jenkins’ main page, you'll see a list your projects (currently it has only one project) and there is a column called ```Last Success``` .. the name is self-explanatory .. and it displays build numbers
 - Click on any number to see more details about this build
-- You can view the output by clicking on "Console Output"
+- You can view the output by clicking on ```Console Output```
 - BTW, you can actually build manually by clicking the “Schedule a build” button next you your project on Jenkins’ main page (clock and green play symbols) 
 
 
@@ -130,7 +130,7 @@ and click "Settings"
 - Add the docker group if it doesn't already exist:
  ```sudo groupadd docker```
 
-- Add the connected user "${USER}" to the docker group:
+- Add the connected user ```${USER}``` to the docker group:
     ```sudo gpasswd -a ${USER} docker```
 
 - Restart the Docker daemon:
@@ -141,7 +141,7 @@ and click "Settings"
 
 - In your Ubuntu terminal create a directory ```JavaHelloWorld``` and cd into it
 - Make sure you have the HelloWorld.java file in this directory
-- Create a file and name it "Dockerfile"
+- Create a file and name it ```Dockerfile```
 - Add the following to the Dockerfile:
 ```
 FROM java
@@ -173,7 +173,7 @@ ENTRYPOINT ["javac","HelloWorld.java"]
 - Add the ```Build context folder```, that is the folder where the Docker context is saved
 - Setting this field to ```$WORKSPACE``` is enough if you saved the Docker context in the root of your github repository
 - If you saved the Docker context in a different folder, you need to specify the path to it (e.g. ```$WORKSPACE/context```)
-- It is also very important to name the "Tag of the resulting docker image" properly. In fact, to successfully push to DockerHub, the tag will have to be in the form: ```<dockerhub-user>/servicename```
+- It is also very important to name the ```Tag of the resulting docker image``` properly. In fact, to successfully push to DockerHub, the tag will have to be in the form: ```<dockerhub-user>/servicename```
 - To push the resulting image to GitHub, add another build step, but this time select the ```Push image```
 - Then, specify the ```Name of the image to push```, that is dockerhub-user/servicename, and the ```Docker registry URL: https://index.docker.io/v1/```
 - You need to provide the credentials for the dockerhub-user that you specified
