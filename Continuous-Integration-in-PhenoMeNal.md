@@ -94,7 +94,7 @@ To do this, click the "Add build step" drop-down, and select "Execute shell"
 
 
 - Bullet list
-- Nested bullet
+    - Nested bullet
 - Sub-nested bullet etc
 - Bullet list item 2
 
