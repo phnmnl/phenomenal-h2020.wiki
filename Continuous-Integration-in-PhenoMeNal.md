@@ -55,12 +55,12 @@ Run command like:
 and you'll see the Jenkins landing page
 
 - When you run Jenkins for the first time, you will be asked to unlock it. To ensure Jenkins is securely set up by the administrator, a password has been written to the log (it will give you the location, just copy and paste the password from there)
-    - For any reasons, if errors occur when you click “save” or “apply” in the “configure global security” page. You will be redirected to a login page. Oops, you don’t know the username and password. You can’t login. You need to reset Jenkins by running the command ``` sudo nano /var/lib/jenkins/config.xml``` and changing ``` “<useSecurity>true</useSecurity>” ``` to ``` “<useSecurity>false</useSecurity>” ```. After saved, you need to restart jenkins service by running:  sudo service jenkins restart Then you will be able to redo jenkins security settings.
+    - For any reasons, if errors occur when you click ```save``` or ```apply``` in the ```configure global security``` page. You will be redirected to a login page. Oops, you don’t know the username and password. You can’t login. You need to reset Jenkins by running the command ``` sudo nano /var/lib/jenkins/config.xml``` and changing ``` <useSecurity>true</useSecurity> ``` to ``` <useSecurity>false</useSecurity> ```. After saved, you need to restart jenkins service by running:  sudo service jenkins restart Then you will be able to redo jenkins security settings.
     - In the ```configure global security``` setting page, if you want to use ```Unix user/group database``` as ```security realm```, you need to add user ```jenkins``` to ```shadow``` group by the command: ```sudo usermod -a -G shadow jenkins```
 - If all goes well, you will be greeted by the “Customize Jenkins” page .. feel free to close it!
 
-- On the Jenkins landing page, click the “Manage Jenkins“ link, and then the“ Manage Plugins“ link. Switch to the “Available“ tab, and search for the “GitHub Plugin“. Click the “Install“ checkbox, and then the “Download now and install after restart button“.
-- This will initiate the install sequence. The “GitHub plugin“ has several dependencies, so multiple plugins will be installed. At the bottom of the page, check the “Restart Jenkins when installation is complete“ and make sure no jobs are running - this will prompt Jenkins to restart once the installations are complete.
+- On the Jenkins landing page, click the ```Manage Jenkins``` link, and then the ```Manage Plugins``` link. Switch to the ```Available``` tab, and search for the ```GitHub Plugin```. Click the ```Install``` checkbox, and then the ```Download now and install after restart button```.
+- This will initiate the install sequence. The ```GitHub plugin``` has several dependencies, so multiple plugins will be installed. At the bottom of the page, check the ```Restart Jenkins when installation is complete``` and make sure no jobs are running - this will prompt Jenkins to restart once the installations are complete.
 - Or you can restart Jenkins manually by doing:
  ``` sudo service jenkins restart ```
 
