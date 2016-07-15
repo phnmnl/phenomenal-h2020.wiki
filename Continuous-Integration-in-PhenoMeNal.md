@@ -93,10 +93,10 @@ Always bear in mind, we need to tell Jenkins what to do when it runs a build
 To do this, click the "Add build step" drop-down, and select "Execute shell"
 
 
-Markup : * Bullet list
-           * Nested bullet
-           * Sub-nested bullet etc
-          * Bullet list item 2
+        * Bullet list
+            * Nested bullet
+            * Sub-nested bullet etc
+         * Bullet list item 2
 
 
 
