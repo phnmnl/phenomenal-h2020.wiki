@@ -39,7 +39,7 @@ spec:
       containers:
       - name: galaxy-k8s
         image: docker-registry.phenomenal-h2020.eu/phnmnl/galaxy-k8s-runtime
-        imagePullPolicy: IfNotPresent
+        imagePullPolicy: Always
         ports:
           - containerPort: 8080
         volumeMounts:
@@ -121,7 +121,7 @@ spec:
       containers:
       - name: galaxy-k8s
         image: docker-registry.phenomenal-h2020.eu/phnmnl/galaxy-k8s-runtime
-        imagePullPolicy: IfNotPresent
+        imagePullPolicy: Always
         ports:
           - containerPort: 8080
         volumeMounts:
