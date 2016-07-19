@@ -16,8 +16,8 @@ Currently, there are two ways of running:
 
 - An installation of Kubernetes. See "Creating a cluster" [here](http://kubernetes.io/docs/) for alternatives.
  - Currently this is necessary as the PhenoMeNal MANTL immutable images do not have yet support for Kubernetes. This is expected to change soon.
- - For a single machine development environment on a Mac OS X machine, we have succesfully worked with [Kube-Cluster](https://github.com/TheNewNormal/kube-cluster-osx).
- - For a single machine development environment on Ubuntu, currently the official Kubernetes recommendation is to use [Mini-Kube](http://kubernetes.io/docs/getting-started-guides/minikube/).
+ - For a single machine development environment on Linux or Mac OS X, currently the official Kubernetes recommendation is to use [Mini-Kube](http://kubernetes.io/docs/getting-started-guides/minikube/). This is the current preferred way.
+ - For a single machine development environment on a Mac OS X machine, we have also succesfully worked with [Kube-Cluster](https://github.com/TheNewNormal/kube-cluster-osx).
 - Credentials to access and use that Kubernetes installation.
  - Normally in the form of a `~/.kube/config` file, generated during installation. If you can issue `kubectl cluster-info` and you don't get an error, then you already have this in place.
 - Shared filesystem accessible from Kubernetes.
