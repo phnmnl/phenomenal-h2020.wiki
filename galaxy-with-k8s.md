@@ -97,6 +97,7 @@ To create this PVC, the content needs to be left in a file `pvc-galaxy.yaml` and
 ## Setup
 
 - [Galaxy inside Kubernetes setup](Galaxy inside Kubernetes)
+ - [Galaxy inside Kubernetes for tool developers](Galaxy inside Kubernetes for tool developers)
 - [Galaxy outside Kubernetes setup](Galaxy outside Kubernetes)
 
 
