@@ -2,7 +2,7 @@
 
 Open the PowerShell.
 
-Download `kubectl` from [here](https://storage.googleapis.com/kubernetes-release/release/v1.3.1/bin/windows/amd64/kubectl.exe).
+Download `kubectl`:
 
 ```
 wget https://storage.googleapis.com/kubernetes-release/release/v1.3.1/bin/windows/amd64/kubectl.exe -OutFile kubectl.exe
