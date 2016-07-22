@@ -26,16 +26,22 @@ Check that you can access the cluster
 .\kubectl.exe cluster-info
 ```
 
-if you get an error, or don't see something like this
+you should get an output like this:
 ```
-Kubernetes master is running at...
+Kubernetes master is running at https://192.168.99.100:8443
+kubernetes-dashboard is running at https://192.168.99.100:8443/api/v1/proxy/namespaces/kube-system/services/kubernetes-d
+ashboard
+
+To further debug and diagnose cluster problems, use 'kubectl cluster-info dump'.
 ```
-then set the the `$KUBECONFIG` environment variable by issuing
+
+If you don't see something like this, then set the the `$KUBECONFIG` environment variable by issuing
 
 ```
 $env:KUBECONFIG = "C:\Users\<your_username\.kube\config
 ```
-which should have been created by `mini-kube`. Try the `cluster-info` command again to check that you can get to it. 
+
+which should have been created by `mini-kube`. Then try the `cluster-info` command again to check that you can get to it. 
 
 ## Deploy Galaxy with PhenoMeNal tools
 
