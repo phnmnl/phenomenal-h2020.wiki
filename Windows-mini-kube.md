@@ -45,6 +45,6 @@ which should have been created by `mini-kube`. Then try the `cluster-info` comma
 
 ## Deploy Galaxy with PhenoMeNal tools
 
-Follow [this tutorial](galaxy with k8s), sticking to the running galaxy inside Kubernetes on minikube strategy, keeping in mind that when the tutorial says `kubectl` you might need to write `.\kubectl.exe`. Always stay in the same directory where the executables where downloaded, or othwerwise add them to your windows `$Path`.
+Follow [this tutorial](galaxy with k8s), sticking to the running galaxy inside Kubernetes on minikube strategy, keeping in mind that when the tutorial says `kubectl` you might need to write `.\kubectl.exe`. Always stay in the same directory where the executables where downloaded, or othwerwise add them to your windows `$Path`. Remember that commands are always invoked from your PowerShell, you don't need to log into the mini-kube VM at all.
 
 
