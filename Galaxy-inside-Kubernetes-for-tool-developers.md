@@ -59,7 +59,7 @@ We would suggest having a folder where you leave your config and tools folders, 
 Supposing that you are developing a Galaxy wrapper for a tool called `MyTool`, these are the steps that you need to execute to make it visible inside Galaxy in Kubernetes:
 
 - Copy the wrapper to the tools/phenomenal folder. You can as well create a subsequent folder if your tools can be grouped somehow (for instance, NMR). Lets suppose for this example that `MyTool` is used for NMR data analysis:
-```
+```bash
 GALAXY_ROOT=/Users/jdoe/galaxy_central_dev
 mkdir -p $GALAXY_ROOT/tools/phenomenal/nmr
 cp MyTool.xml $GALAXY_ROOT/tools/phenomenal/nmr/
@@ -82,7 +82,7 @@ cp MyTool.xml $GALAXY_ROOT/tools/phenomenal/nmr/
 ...
 ```
 - Add tool assignment to docker destination on same `job_conf.xml` file:
-```
+```xml
 ...
 <tools>
        ...
@@ -91,7 +91,7 @@ cp MyTool.xml $GALAXY_ROOT/tools/phenomenal/nmr/
 </tools>
 ```
 - Adds path to tool in the `tool_conf.xml` file, under the PhenoMeNal label, NMR section in this case (create if doesn't exist):
-```
+```xml
 <label id="phenomenal" text="PhenoMeNal H2020 Tools" />
 <section name="NMR" id="pheno-nmr">
   <tool file="phenomenal/nmr/MyTool.xml"/>
