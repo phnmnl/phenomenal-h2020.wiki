@@ -1,3 +1,5 @@
+# Galaxy inside Kubernetes for tool developers
+
 The following setup will allow developers to run Galaxy inside Kubernetes, but injecting into it key files/folders that a developer might want to change:
 * Galaxy `config/config.ini`: general Galaxy settings configurations.
 * Galaxy `config/job_conf.xml`: where tools need to be associated to the Kubernetes runner. 
@@ -37,9 +39,6 @@ spec:
         - name: galaxy-pvc
           persistentVolumeClaim:
               claimName: galaxy-pvc
-        - name: galaxy-ini-file
-          hostPath:
-            path: [PATHTODEVFILES]/config/galaxy.ini
         - name: galaxy-job-conf
           hostPath:
             path: [PATHTODEVFILES]/config/job_conf.xml
@@ -52,3 +51,50 @@ spec:
 ```
 
 and replace all the `[PATHTODEVFILES]` with the path which would allow us to reach the `config/galaxy.ini`, `config/job_conf.xml`, `config/tool_conf.xml` and the `tools/phenomenal` folder.
+
+We would suggest having a folder where you leave your config and tools folders, which could well be part of a complete Galaxy installation (Kubernetes will only mount the specified files to the Galaxy pod). For the sake of this documentation, we will suppose that this folder's path is `/Users/jdoe/galaxy_central_dev`.
+
+## Adding a tool
+
+Supposing that you are developing a Galaxy wrapper for a tool called `MyTool`, these are the steps that you need to execute to make it visible inside Galaxy in Kubernetes:
+
+- Copy the wrapper to the tools/phenomenal folder. You can as well create a subsequent folder if your tools can be grouped somehow (for instance, NMR). Lets suppose for this example that `MyTool` is used for NMR data analysis:
+```
+GALAXY_ROOT=/Users/jdoe/galaxy_central_dev
+mkdir -p $GALAXY_ROOT/tools/phenomenal/nmr
+cp MyTool.xml $GALAXY_ROOT/tools/phenomenal/nmr/
+```
+- Add tool appropiate docker destination on the `job_conf.xml` file on `$GALAXY_ROOT/config/job_conf.xml`:
+```xml
+...
+<destinations default="local">
+        ...
+        <destination id="MyTool-container" runner="k8s">
+            <param id="docker_repo_override">docker-registry.phenomenal-h2020.eu</param>
+            <param id="docker_owner_override">phnmnl</param>
+            <param id="docker_image_override">mytool-container</param>
+            <param id="docker_tag_override">latest</param>
+            <param id="max_pod_retrials">1</param>
+            <param id="docker_enabled">true</param>
+        </destination>
+        ...
+</destinations>
+...
+```
+- Add tool assignment to docker destination on same `job_conf.xml` file:
+```
+...
+<tools>
+       ...
+       <tool id="MyTool" destination="MyTool-container"/>
+       ...
+</tools>
+```
+- Adds path to tool in the `tool_conf.xml` file, under the PhenoMeNal label, NMR section in this case (create if doesn't exist):
+```
+<label id="phenomenal" text="PhenoMeNal H2020 Tools" />
+<section name="NMR" id="pheno-nmr">
+  <tool file="phenomenal/nmr/MyTool.xml"/>
+</section>
+```
+
