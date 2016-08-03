@@ -27,8 +27,6 @@ spec:
         volumeMounts:
           - mountPath: "/opt/galaxy_data"
             name: galaxy-pvc
-          - mountPath: "/galaxy/config/galaxy.ini"
-            name: galaxy-ini-file
           - mountPath: "/galaxy/config/job_conf.xml"
             name: galaxy-job-conf 
           - mountPath: "/galaxy/config/tool_conf.xml"
