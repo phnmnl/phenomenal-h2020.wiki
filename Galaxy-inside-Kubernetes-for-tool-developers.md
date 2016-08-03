@@ -48,7 +48,7 @@ spec:
             path: [PATHTODEVFILES]/tools/phenomenal
 ```
 
-and replace all the `[PATHTODEVFILES]` with the path which would allow us to reach the `config/galaxy.ini`, `config/job_conf.xml`, `config/tool_conf.xml` and the `tools/phenomenal` folder.
+and replace all the `[PATHTODEVFILES]` with the path which would allow us to reach the `config/job_conf.xml`, `config/tool_conf.xml` and the `tools/phenomenal` folder. As starting point, you can use the `config/job_conf.xml`, `config/tool_comf.xml` and `tools` folder available in this [repo](https://github.com/phnmnl/docker-galaxy-k8s-runtime/tree/develop).
 
 We would suggest having a folder where you leave your config and tools folders, which could well be part of a complete Galaxy installation (Kubernetes will only mount the specified files to the Galaxy pod). For the sake of this documentation, we will suppose that this folder's path is `/Users/jdoe/galaxy_central_dev`.
 
