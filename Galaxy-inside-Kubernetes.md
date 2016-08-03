@@ -67,7 +67,7 @@ which should produce something like:
 Kubernetes master is running at https://192.168.99.100:443
 kubernetes-dashboard is running at https://192.168.99.100:443/api/v1/proxy/namespaces/kube-system/services/kubernetes-dashboard
 ```
-In this case `192.168.99.100` is the IP of the Kubernetes master.
+In this case `192.168.99.100` is the IP of the Kubernetes master. **DO NOT USE HTTPS, BUT HTTP ONLY**.
 
 If you didn't take notice on the message of the created service, you can execute `kubectl describe svc/galaxy-svc-k8s` and you should get an output like this (which shows the port that you need to access):
 
@@ -85,7 +85,7 @@ Session Affinity:	None
 No events.
 ```
 
-This means that to access Galaxy, you need to point to your browser to port 32328 of your Kubernetes cluster IP. So for our example, Galaxy should be accessible on `http://192.168.99.100:32328/`.
+This means that to access Galaxy, you need to point to your browser to port 32328 of your Kubernetes cluster IP. So for our example, Galaxy should be accessible on **http**://192.168.99.100:32328/. Please **DO NOT USE HTTPS, BUT HTTP ONLY**.
 
 
 # TL;DR
