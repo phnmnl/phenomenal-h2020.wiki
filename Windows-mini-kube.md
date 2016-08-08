@@ -10,11 +10,11 @@ wget https://storage.googleapis.com/kubernetes-release/release/v1.3.1/bin/window
 
 Download `mini-kube` from the official [github repo](https://github.com/kubernetes/minikube/releases/tag/v0.7.1).
 
-Please install a recent version of VirtualBox for Windows.
+If you have administrator rights, please install a recent version of VirtualBox for Windows. Otherwise, please ask an administrator to do this.
 
 # Run mini-kube and deploy galaxy runtime
 
-If you already have VirtualBox (otherwise, please install it, it might be good to have a recent version, so you might want to update yours), start mini-kube (standing on the same directory where the executable is):
+If you already have VirtualBox (otherwise, please install it, it might be good to have a recent version, so you might want to update yours), start mini-kube (standing on the same directory where the executable is; this step might require administrator privileges):
 
 ```
 .\minikube-windows-amd64.exe start
