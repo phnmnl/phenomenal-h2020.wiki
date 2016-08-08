@@ -9,6 +9,7 @@ A container orchestrator is something like "a cluster for containers". [Kubernet
 The Kubernetes runner for Galaxy contributed by PhenoMeNal was added to main Galaxy Project GitHub repo through a number of pull requests ([2314](https://github.com/galaxyproject/galaxy/pull/2314), [2559](https://github.com/galaxyproject/galaxy/pull/2559) among others).
 
 Currently, there are two ways of running:
+
 - Galaxy running outside of the Kubernetes cluster: might be easier for tool wrapper development purposes, but harder to setup.
 - Galaxy running within the Kubernetes cluster: easier setup, but possibly more constrained for development of galaxy tools.
 
