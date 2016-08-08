@@ -1,3 +1,7 @@
+DEPRECATED, please see [mini-kube installation](http://kubernetes.io/docs/getting-started-guides/minikube/) instead.
+
+Docker composed based installation shouldn't be used anymore. That part should be removed or changed to mini-kube.
+
 Installation of kubernetes: Go to the following address and follow instructions:
 https://github.com/kubernetes/kubernetes/releases
 
