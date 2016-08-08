@@ -29,77 +29,83 @@ First, start the needed core components. This is done with docker-compose. Pleas
     
 The docker-compose executable looks for a k8s.yaml-file in the current directory. The k8s.yaml-file includes the instructions which core components should be started. The entire configuration is done with this yaml-file. Although you can start the docker containers manually, the descriptions in the yaml-file make the process much easier.
 
-`etcd:`
-  `image: gcr.io/google_containers/etcd:2.0.12`
-  `net: "host"`
-  `command: /usr/local/bin/etcd --addr=127.0.0.1:4001 --bind-addr=0.0.0.0:4001 --data-dir=/var/etcd/data`
-`master:`
-  `image: gcr.io/google_containers/hyperkube:v1.1.3`
-  `net: "host"`
-  `privileged: true`
-  `pid: "host"`
-  `volumes:`
-    `- /:/rootfs:ro`
-    `- /sys:/sys:ro`
-    `- /dev:/dev`
-    `- /var/lib/docker/:/var/lib/docker:ro`
-    `- /var/lib/kubelet/:/var/lib/kubelet:rw`
-    `- /var/run:/var/run:rw`
-  `command: /hyperkube kubelet --containerized --api_servers=http://localhost:8080 --address=0.0.0.0 --hostname_override=127.0.0.1 --config=/etc/kubernetes/manifests`
-`proxy:`
-  `image: gcr.io/google_containers/hyperkube:v1.1.3`
-  `net: "host"`
-  `privileged: true`
-  `command: /hyperkube proxy --master=http://127.0.0.1:8080`
+```yaml
+etcd:
+  image: gcr.io/google_containers/etcd:2.0.12
+  net: "host"
+  command: /usr/local/bin/etcd --addr=127.0.0.1:4001 --bind-addr=0.0.0.0:4001 --data-dir=/var/etcd/data
+master:
+  image: gcr.io/google_containers/hyperkube:v1.1.3
+  net: "host"
+  privileged: true
+  pid: "host"
+  volumes:
+    - /:/rootfs:ro
+    - /sys:/sys:ro
+    - /dev:/dev
+    - /var/lib/docker/:/var/lib/docker:ro
+    - /var/lib/kubelet/:/var/lib/kubelet:rw
+    - /var/run:/var/run:rw
+  command: /hyperkube kubelet --containerized --api_servers=http://localhost:8080 --address=0.0.0.0 --hostname_override=127.0.0.1 --config=/etc/kubernetes/manifests
+proxy:
+  image: gcr.io/google_containers/hyperkube:v1.1.3
+  net: "host"
+  privileged: true
+  command: /hyperkube proxy --master=http://127.0.0.1:8080
+```
 
 In our example we have three pods. The first pod contains a container with a running etcd. The second container hosts a hyperkube-master, which is responsible for linking the docker containers with each other seemlessly in that way that they connect to themselves automatically. Hence, the volume-options are needed for the hyperkube-master. Finally, the third pod contains the kube-proxy component, which is responsible for load balancing between the service pods that contain a running GALAXY, which we will bring up next.
 
 For launching several instances of a service, kubernetes provides a “Replication Controller” component. This component is also configured with yaml. Please note that in our example, we use the galaxy-image by Björn Grüning.
 
-`apiVersion: v1`
-`kind: ReplicationController`
-`metadata:`
-  `name: galaxy-rc`
-`spec:`
-  `replicas: 3`
-  `template:`
-    `metadata:`
-      `labels:`
-        `app: galaxy`
-    `spec:`
-      `containers:`
-      `- name: galaxy`
-        `image: bgruening/galaxy-stable`
-        `volumeMounts:`
-          `- name: galaxy-tmp`
-            `mountPath: "/tmp"`
-            `readOnly: false`
-        `ports:`
-        `- containerPort: 80`
-      `volumes:`
-        `- name: galaxy-tmp`
-          `hostPath:`
-            `path: "/tmp"`
+```yaml
+apiVersion: v1
+kind: ReplicationController
+metadata:
+  name: galaxy-rc
+spec:
+  replicas: 3
+  template:
+    metadata:
+      labels:
+        app: galaxy
+    spec:
+      containers:
+      - name: galaxy
+        image: bgruening/galaxy-stable
+        volumeMounts:
+          - name: galaxy-tmp
+            mountPath: "/tmp"
+            readOnly: false
+        ports:
+        - containerPort: 80
+      volumes:
+        - name: galaxy-tmp
+          hostPath:
+            path: "/tmp"
+```
 
 The yaml-file should be self-explanatory. The important line is “replicas: 3”, which specifies to kubernetes that it should launch 3 instances of GALAXY.
 
 Next, we configure the kube-proxy component to act as a “Service” for the GALAXY pods:
 
-`apiVersion: v1`
-`kind: Service`
-`metadata:`
-  `name: galaxy-service`
-  `labels:`
-    `app: galaxy`
-`spec:`
-  `selector:`
-    `app: galaxy`
-  `type: NodePort`
-  `ports:`
-  `- port: 9080`
-    `targetPort: 80`
-    `protocol: TCP`
-  `sessionAffinity: ClientIP`
+```yaml
+apiVersion: v1
+kind: Service
+metadata:
+  name: galaxy-service
+  labels:
+    app: galaxy
+spec:
+  selector:
+    app: galaxy
+  type: NodePort
+  ports:
+  - port: 9080
+    targetPort: 80
+    protocol: TCP
+  sessionAffinity: ClientIP
+```
 
 That’s it. GALAXY can now be reached at port 9080. Kubernetes automatically assigns the users to one of the three GALAXY pods in a round robin fashion.
 
@@ -141,35 +147,37 @@ In our example, the master node has 4 components (a.k.a. pods):
 
 Please note that in this example, we have to specify an internal IP for the master (in our case 192.168.1.95). Otherwise it won’t work.
 
-`    etcd:`
-  `image: gcr.io/google_containers/etcd-amd64:2.2.5`
-  `net: "host"`
-  `command: /usr/local/bin/etcd --listen-client-urls=http://0.0.0.0:4001 --advertise-client-urls=http://0.0.0.0:4001 -data-dir=/var/etcd/data`
-`flannel:`
-  `image: quay.io/coreos/flannel:0.5.5`
-  `net: "host"`
-  `privileged: true`
-  `volumes:`
-    `- /dev/net:/dev/net`
-  `command: /opt/bin/flanneld --ip-masq=true --iface=eth0`
-`master:`
-  `image: gcr.io/google_containers/hyperkube-amd64:v1.2.2`
-  `net: "host"`
-  `privileged: true`
-  `pid: "host"`
-  `volumes:`
-    `- /:/rootfs:ro`
-    `- /sys:/sys:ro`
-    `- /dev:/dev`
-    `- /var/lib/docker/:/var/lib/docker:ro`
-    `- /var/lib/kubelet/:/var/lib/kubelet:rw`
-    `- /var/run:/var/run:rw`
-  `command: /hyperkube kubelet --containerized --api_servers=http://localhost:8080 --address=0.0.0.0 --allow-privileged=true --enable-server --hostname_override=127.0.0.1 --config=/etc/kubernetes/manifests-multi --cluster-dns=10.0.0.10 --cluster-domain=cluster.local`
-`proxy:`
-  `image: gcr.io/google_containers/hyperkube-amd64:v1.2.2`
-  `net: "host"`
-  `privileged: true`
-  `command: /hyperkube proxy --master=http://192.168.1.95:8080`
+```yaml
+etcd:
+  image: gcr.io/google_containers/etcd-amd64:2.2.5
+  net: "host"
+  command: /usr/local/bin/etcd --listen-client-urls=http://0.0.0.0:4001 --advertise-client-urls=http://0.0.0.0:4001 -data-dir=/var/etcd/data
+flannel:
+  image: quay.io/coreos/flannel:0.5.5
+  net: "host"
+  privileged: true
+  volumes:
+    - /dev/net:/dev/net
+  command: /opt/bin/flanneld --ip-masq=true --iface=eth0
+master:
+  image: gcr.io/google_containers/hyperkube-amd64:v1.2.2
+  net: "host"
+  privileged: true
+  pid: "host"
+  volumes:
+    - /:/rootfs:ro
+    - /sys:/sys:ro
+    - /dev:/dev
+    - /var/lib/docker/:/var/lib/docker:ro
+    - /var/lib/kubelet/:/var/lib/kubelet:rw
+    - /var/run:/var/run:rw
+  command: /hyperkube kubelet --containerized --api_servers=http://localhost:8080 --address=0.0.0.0 --allow-privileged=true --enable-server --hostname_override=127.0.0.1 --config=/etc/kubernetes/manifests-multi --cluster-dns=10.0.0.10 --cluster-domain=cluster.local
+proxy:
+  image: gcr.io/google_containers/hyperkube-amd64:v1.2.2
+  net: "host"
+  privileged: true
+  command: /hyperkube proxy --master=http://192.168.1.95:8080
+```
 
 ## Worker node
 
@@ -183,31 +191,33 @@ In our example, the worker node has 3 components:
 - proxy: needed for kubectl
 Please note that we have to specify (again) the IP of the master node.
     
-`flannel:`
-  `image: quay.io/coreos/flannel:0.5.5`
-  `net: "host"`
-  `privileged: true`
-  `volumes:`
-    `- /dev/net:/dev/net`
-  `command: /opt/bin/flanneld --ip-masq=true --etcd-endpoints=http://192.168.1.95:4001 --iface=eth0`
-`master:`
-  `image: gcr.io/google_containers/hyperkube-amd64:v1.2.2`
-  `net: "host"`
-  `privileged: true`
-  `pid: "host"`
-  `volumes:`
-    `- /:/rootfs:ro`
-    `- /sys:/sys:ro`
-    `- /dev:/dev`
-    `- /var/lib/docker/:/var/lib/docker:ro`
-    `- /var/lib/kubelet/:/var/lib/kubelet:rw`
-    `- /var/run:/var/run:rw`
-  `command: /hyperkube kubelet --containerized --allow-privileged=true --api-servers=http://localhost:8080,http://192.168.1.95:8080 --address=0.0.0.0 --enable-server --cluster-dns=10.0.0.10 --cluster-domain=cluster.local`
-`proxy:`
-  `image: gcr.io/google_containers/hyperkube-amd64:v1.2.2`
-  `net: "host"`
-  `privileged: true`
-  `command: /hyperkube proxy --master=http://192.168.1.95:8080`
+```yaml
+flannel:
+  image: quay.io/coreos/flannel:0.5.5
+  net: "host"
+  privileged: true
+  volumes:
+    - /dev/net:/dev/net
+  command: /opt/bin/flanneld --ip-masq=true --etcd-endpoints=http://192.168.1.95:4001 --iface=eth0
+master:
+  image: gcr.io/google_containers/hyperkube-amd64:v1.2.2
+  net: "host"
+  privileged: true
+  pid: "host"
+  volumes:
+    - /:/rootfs:ro
+    - /sys:/sys:ro
+    - /dev:/dev
+    - /var/lib/docker/:/var/lib/docker:ro
+    - /var/lib/kubelet/:/var/lib/kubelet:rw
+    - /var/run:/var/run:rw
+  command: /hyperkube kubelet --containerized --allow-privileged=true --api-servers=http://localhost:8080,http://192.168.1.95:8080 --address=0.0.0.0 --enable-server --cluster-dns=10.0.0.10 --cluster-domain=cluster.local
+proxy:
+  image: gcr.io/google_containers/hyperkube-amd64:v1.2.2
+  net: "host"
+  privileged: true
+  command: /hyperkube proxy --master=http://192.168.1.95:8080
+```
 
 ### Submitting jobs / Deploying services
 
@@ -217,45 +227,47 @@ Is being done on the master node!
 
 Example for deploying three instances of GALAXY on the worker node. If there would be three different worker nodes, kubernetes would automatically distribute between the nodes in a round-robin way without the need to configure anything.
 
-`apiVersion: v1`
-`kind: List`
-`- kind: ReplicationController`
-  `metadata:`
-    `name: galaxy-rc`
-  `spec:`
-    `replicas: 3`
-    `template:`
-      `metadata:`
-        `labels:`
-          `app: galaxy`
-      `spec:`
-        `containers:`
-        `- name: galaxy`
-          `image: bgruening/galaxy-stable`
-          `volumeMounts:`
-            `- name: galaxy-tmp`
-              `mountPath: "/tmp"`
-              `readOnly: false`
-          `ports:`
-          `- containerPort: 80`
-        `volumes:`
-          `- name: galaxy-tmp`
-            `hostPath:`
-              `path: "/tmp"`
-`- kind: Service`
-  `metadata:`
-    `name: galaxy-service`
-    `labels:`
-      `app: galaxy`
-  `spec:`
-    `selector:`
-      `app: galaxy`
-    `type: NodePort`
-    `ports:`
-    `- port: 9080`
-      `targetPort: 80`
-      `protocol: TCP`
-    `sessionAffinity: ClientIP`
+```yaml
+apiVersion: v1
+kind: List
+- kind: ReplicationController
+  metadata:
+    name: galaxy-rc
+  spec:
+    replicas: 3
+    template:
+      metadata:
+        labels:
+          app: galaxy
+      spec:
+        containers:
+        - name: galaxy
+          image: bgruening/galaxy-stable
+          volumeMounts:
+            - name: galaxy-tmp
+              mountPath: "/tmp"
+              readOnly: false
+          ports:
+          - containerPort: 80
+        volumes:
+          - name: galaxy-tmp
+            hostPath:
+              path: "/tmp"
+- kind: Service
+  metadata:
+    name: galaxy-service
+    labels:
+      app: galaxy
+  spec:
+    selector:
+      app: galaxy
+    type: NodePort
+    ports:
+    - port: 9080
+      targetPort: 80
+      protocol: TCP
+    sessionAffinity: ClientIP
+```
 
 Testing the nodes: You are able to scale the number of pods. They are distributed evenly between the worker nodes.
 
