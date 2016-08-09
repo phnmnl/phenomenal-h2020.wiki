@@ -79,6 +79,20 @@ cp MyTool.xml $GALAXY_ROOT/tools/phenomenal/nmr/
 </destinations>
 ...
 ```
+Alternatively, if you want to rely on the docker image set at the tool level, you just need to write:
+```
+...
+<destinations default="local">
+        ...
+        <destination id="MyTool-container" runner="k8s">
+            <param id="max_pod_retrials">1</param>
+            <param id="docker_enabled">true</param>
+        </destination>
+        ...
+</destinations>
+...
+```
+
 - Add tool assignment to docker destination on same `job_conf.xml` file:
 ```xml
 ...
