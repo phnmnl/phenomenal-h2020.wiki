@@ -109,7 +109,7 @@ cp MyTool.xml $GALAXY_ROOT/tools/phenomenal/nmr/
 
 Alternatively, if you want to rely on the docker image set at the tool level, you just need to write:
 
-```
+```xml
 ...
 <destinations default="local">
         ...
