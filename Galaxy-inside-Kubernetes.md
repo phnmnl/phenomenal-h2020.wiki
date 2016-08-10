@@ -94,6 +94,11 @@ No events.
 
 This means that to access Galaxy, you need to point to your browser to port 32328 of your Kubernetes cluster IP. So for our example, Galaxy should be accessible on **http**://192.168.99.100:32328/. Please **DO NOT USE HTTPS, BUT HTTP ONLY**.
 
+## For Galaxy tool developers
+
+If you want to try Galaxy tools that you're developing within this Galaxy installation, please click to follow [this guide](Galaxy inside Kubernetes for tool developers).
+
+
 
 # TL;DR
 
