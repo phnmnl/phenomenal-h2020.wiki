@@ -14,13 +14,14 @@ metadata:
 spec:
   type: NodePort
   ports:
-   - 
+   - name: http 
      port: 8080
+     nodePort: 30700
   selector:
     app: galaxy-k8s
 ```
 
-Put this in a file named `galaxy-k8s-service.yaml` and issue `kubectl create -f galaxy-k8s-service.yaml`. Take note of the output, it will tell you on which port you can access it later as galaxy becomes available.
+Put this in a file named `galaxy-k8s-service.yaml` and issue `kubectl create -f galaxy-k8s-service.yaml`. Take note of the output, it will tell you that you can access Galaxy on port **30700** later, as Galaxy becomes available.
 
 And the Replication Controller:
 
@@ -76,23 +77,7 @@ kubernetes-dashboard is running at https://192.168.99.100:443/api/v1/proxy/names
 ```
 In this case `192.168.99.100` is the IP of the Kubernetes master. **DO NOT USE HTTPS, BUT HTTP ONLY**.
 
-If you didn't take notice on the message of the created service, you can execute `kubectl describe svc/galaxy-svc-k8s` and you should get an output like this (which shows the port that you need to access):
-
-```
-Name:			galaxy-svc-k8s
-Namespace:		default
-Labels:			app=galaxy-k8s
-Selector:		app=galaxy-k8s
-Type:			NodePort
-IP:			10.0.0.111
-Port:			<unset>	8080/TCP
-NodePort:		<unset>	32328/TCP
-Endpoints:		172.17.0.3:8080
-Session Affinity:	None
-No events.
-```
-
-This means that to access Galaxy, you need to point to your browser to port 32328 of your Kubernetes cluster IP. So for our example, Galaxy should be accessible on **http**://192.168.99.100:32328/. Please **DO NOT USE HTTPS, BUT HTTP ONLY**.
+This means that to access Galaxy, you need to point to your browser to port **30700** (as we fixed that on the svc previously) of your Kubernetes cluster IP. So for our example, Galaxy should be accessible on **http**://192.168.99.100:30700/. Please **DO NOT USE HTTPS, BUT HTTP ONLY**.
 
 ## For Galaxy tool developers
 
