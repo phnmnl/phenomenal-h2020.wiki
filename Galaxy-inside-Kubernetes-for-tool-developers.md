@@ -155,8 +155,13 @@ NAME               READY     STATUS    RESTARTS   AGE
 galaxy-k8s-8izfr   1/1       Running   0          11h
 # then delete it
 $ kubectl delete pods/galaxy-k8s-8izfr
+# This will force the replication controller to lift a new pod from the same definition, loading your files again.
+$ kubectl get pods
+NAME               READY     STATUS        RESTARTS   AGE
+galaxy-k8s-x4ed1   1/1       Running       0          41s
+galaxy-k8s-8izfr   1/1       Terminating   0          15m
+# galaxy-k8s-x4ed1 is lifted by the RC
 ```
- - This will force the replication controller to lift a new pod from the same definition, loading your files again.
 
 - Get into the running pod and restart the Galaxy daemon
 ```bash
