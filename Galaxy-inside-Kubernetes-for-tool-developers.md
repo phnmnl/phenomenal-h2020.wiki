@@ -7,6 +7,7 @@ The following setup will allow developers to run Galaxy inside Kubernetes, but i
 * Galaxy `tools/phenomenal`: folder where we will add tools (the developer can populate this as desired, but needs to be coherent with `config/job_conf.xml`).
 
 Provided that the Persistent Volume, Persistent Volume Claim and the service have been created, we can take the following `.yaml` template file for the replication controller:
+
 ```yaml
 apiVersion: v1
 kind: ReplicationController
