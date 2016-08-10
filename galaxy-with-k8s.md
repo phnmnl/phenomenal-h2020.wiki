@@ -10,8 +10,9 @@ The Kubernetes runner for Galaxy contributed by PhenoMeNal was added to main Gal
 
 Currently, there are two ways of running:
 
-- Galaxy running outside of the Kubernetes cluster: might be easier for tool wrapper development purposes, but harder to setup.
-- Galaxy running within the Kubernetes cluster: easier setup, but possibly more constrained for development of galaxy tools.
+- Galaxy running within the Kubernetes cluster: easier setup, and now also adequate for development of galaxy tools. Currently the preferred way.
+- Galaxy running outside of the Kubernetes cluster: might be easier for tool wrapper development purposes, but harder to setup. This is not the preferred way for PhenoMeNal purposes, but will be left as reference for external users.
+
 
 ## Common Requirements
 
