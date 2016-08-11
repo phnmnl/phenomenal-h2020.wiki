@@ -34,14 +34,23 @@ This command downloads the necessary files for setting up your PhenoMeNal instal
 
 ### Building a PhenoMeNal Image
 
-Navigate into the mantl folder that has been created in your home directory. We will now make use of Packer and its ability to create images from configuration files. 
+Navigate into the mantl folder that has been created in your home directory. We will now make use of Packer and its ability to create virtual images from configuration files. 
 
 packer build packer/openstack-phnmnl.json
 
-Packer then starts a machine from the CentOS 7 image from your OpenStack provider and on top of it installs all the required software. This then creates a new immutable image with all of the software installed and configured, from which new machines can boot without having to go through all of the installation processes. 
+Packer then starts a machine from the CentOS 7 image from your OpenStack provider and on top of it installs all the required software. This then creates a new immutable image with all of the software installed, from which new machines then can boot without having to go through all of the installation processes. 
 
 
 ## Preparing and launching instances
+
+First you need to make use of an ssh-key. If you already have one configured you can skip this step. This is how you generate an ssh-key:
+
+`mkdir ~/.ssh`
+
+`chmod 700 ~/.ssh`
+
+`ssh-keygen -t rsa`
+
 
 ### Creating and modifying terraform configuration file
 
@@ -51,14 +60,7 @@ Within the terraform folder there are several different templates. Copy the `ope
 
 `cp terraform/openstack-modules.sample.tf name.tf`
 
-Open the file in your favorite text editor. Now you need to make use of an ssh-key. If you already have one configured you can skip this step. This is how you generate an ssh-key:
-
-`mkdir ~/.ssh`
-
-`chmod 700 ~/.ssh`
-
-`ssh-keygen -t rsa`
-
+Open the file in your favorite text editor. 
 A lot of the information written within `name.tf` needs to be changed. 
 
 * Change the name variable to whatever you want the instance to show up as on OpenStack.
@@ -91,7 +93,7 @@ to start the instances on OpenStack. Now, you should be able to find the created
 
 `./securitysetup`
 
-It will be prompt you to create a security password, and then create a security.yml file. You will now need to open the phnmnl-packaging.yml file within the same folder and change the `traefik_marathon_domain` variable to the same name you gave your project on openstack (the name variable in the .tf-file). Then type
+It will prompt you to create a security password, and then create a security.yml file. You will now need to open the phnmnl-packaging.yml file within the same folder and change the `traefik_marathon_domain` variable to the same name you gave your project on openstack (the name variable in the .tf-file). Then type
 
 `ansible-playbook phnmnl-packaging.yml -e @security.yml -e ‘ansible_ssh_user=centos’`
 
