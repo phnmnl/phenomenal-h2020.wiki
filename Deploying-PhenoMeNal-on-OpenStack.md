@@ -26,11 +26,11 @@ Replacing “PROJECT-openrc” with your downloaded file. Using this command wil
 
 ### Cloning PhenoMeNal Mantl repository
 
-In order for your OpenStack instance to run PhenoMeNal, you will need a bunch of variables and settings. These can be found on the PhenoMeNal GitHub repository, namely within the Mantl folder. If you have the Git command line tools installed you can simply copy the repository with a simple command. Firstly, navigate to your home folder (`cd`) and then type the following:
+In order for your OpenStack instance to run PhenoMeNal, you will need to create, install and configure your virtual machines. The install and configure scripts can be found on the PhenoMeNal GitHub repository in the Mantl folder. If you have the Git command line tools installed you can simply copy the repository with a simple command. Firstly, navigate to your home folder and then type the following:
 
 `git clone https://github.com/phnmnl/mantl.git`
 
-This command downloads the necessary files for configuring your PhenoMeNal installation.
+This command downloads the necessary files for setting up your PhenoMeNal installation.
 
 ### Building a PhenoMeNal Image
 
