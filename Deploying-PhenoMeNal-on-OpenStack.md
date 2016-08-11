@@ -12,13 +12,13 @@ To be able to run OpenStack commands from your local computer, you need to creat
 
 ### Download OpenStack RC File
 
-Login to your project dashboard and go to the project page. Go to the Compute tab and then Access & Security. Within the API Access tab, click Download OpenStack RC File. When downloaded, move the file to your home folder. 
+Login to your project dashboard and go to the project page. Go to the _Compute tab_ and then _Access & Security_. Within the _API Access_ tab, click _Download OpenStack RC File_. When downloaded, move the file to your home folder. 
 
 ### Source OpenStack RC File
 
-When using the source command on the downloaded file, the specific environment variables of your project and OpenStack service are integrated into the current computers shell. This means the client is now able to user commands to communicate with the OpenStack service and send instructions to the specific project. 
+When using the _source_ command on the downloaded file, the specific environment variables of your project and OpenStack service are integrated into the current computers shell. This means the client is now able to user commands to communicate with the OpenStack service and send instructions to the specific project. 
 
-Firstly, make sure your working folder is the same as where the downloaded OpenStack RC File is placed (home?). Type 
+Firstly, make sure your working folder is the same as where the downloaded _OpenStack RC File_ is placed (_home_?). Type 
 
 `source PROJECT-openrc.sh`
 
@@ -26,13 +26,14 @@ Replacing “PROJECT-openrc” with your downloaded file. Using this command wil
 
 ### Cloning PhenoMeNal Mantl repository
 
-In order for your OpenStack instance to run PhenoMeNal, you will need a bunch of variables and settings. These can be found on the PhenoMeNal GitHub repository, namely within the Mantl folder. If you have the Git command line tools installed you can simply copy the repository with a simple command. Firstly, navigate to your home folder (cd) and then type the following:
+In order for your OpenStack instance to run PhenoMeNal, you will need a bunch of variables and settings. These can be found on the PhenoMeNal GitHub repository, namely within the Mantl folder. If you have the Git command line tools installed you can simply copy the repository with a simple command. Firstly, navigate to your home folder (`cd`) and then type the following:
 
 `git clone https://github.com/phnmnl/mantl.git`
 
 This command downloads the necessary files for configuring your PhenoMeNal installation.
 
-Building a PhenoMeNal Image
+### Building a PhenoMeNal Image
+
 Navigate into the mantl folder that has been created in your home directory. We will now make use of Packer and its ability to create images from configuration files. 
 
 packer build packer/openstack-phnmnl.json
@@ -40,19 +41,21 @@ packer build packer/openstack-phnmnl.json
 Packer then starts a machine from the CentOS 7 image from your OpenStack provider and on top of it installs all the required software. This then creates a new immutable image with all of the software installed and configured, from which new machines can boot without having to go through all of the installation processes. 
 
 
-Preparing and launcing instances
-Creating and modifying terraform configuration file
-In the next step we will use Terraform to start instances of the previously created PhenoMeNal image. But Terraform needs more information in order to tailor the infrastructure. This is supplied through configuration files ending with .tf. Variables and settings need to be changed within these .tf files, luckily there are templates so you don’t have to create them from scratch. 
+## Preparing and launching instances
 
-Within the terraform folder there are several different templates. Copy the openstack-module.sample.tf to the mantl directory and name it whatever you want, preferably something related to your cloud provider.
+### Creating and modifying terraform configuration file
 
-cp terraform/openstack-modules.sample.tf name.tf
+In the next step we will use Terraform to start instances of the previously created PhenoMeNal image. But Terraform needs more information in order to tailor the infrastructure. This is supplied through configuration files ending with `.tf`. Variables and settings need to be changed within these `.tf` files, luckily there are templates so you don’t have to create them from scratch. 
+
+Within the terraform folder there are several different templates. Copy the `openstack-module.sample.tf` to the mantl directory and name it whatever you want, preferably something related to your cloud provider.
+
+`cp terraform/openstack-modules.sample.tf name.tf`
 
 Open the file in your favorite text editor. Now you need to make use of an ssh-key. If you already have one configured you can skip this step. This is how you generate an ssh-key:
 
-mkdir ~/.ssh
-chmod 700 ~/.ssh
-ssh-keygen -t rsa
+`mkdir ~/.ssh`
+`chmod 700 ~/.ssh`
+`ssh-keygen -t rsa`
 
 A lot of the information written within name.tf needs to be changed. 
 
