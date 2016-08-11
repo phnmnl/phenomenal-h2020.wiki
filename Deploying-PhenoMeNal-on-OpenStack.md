@@ -2,13 +2,13 @@
 
 ### Prerequisites
 
-You will need these softwares in order to mount PhenoMeNal to your OpenStack installation.
+You will need these softwares in order to create a PhenoMeNal installation on your OpenStack cloud.
 * Git
 * Packer
 * Terraform
 
 ## Create the image
-To be able to run OpenStack commands from your local computer, you need to create and source an environment file containing the credentials of your specific OpenStack service and project. Most often your OpenStack service provides this from its dashboard.
+To be able to run OpenStack commands from your local computer, you need to set some environment variables on your computer. You do this by running the _source_ command on an environment file containing the credentials of your specific OpenStack service and project. Most often your OpenStack service provides this from its dashboard.
 
 ### Download OpenStack RC File
 
@@ -16,9 +16,9 @@ Login to your project dashboard and go to the project page. Go to the _Compute t
 
 ### Source OpenStack RC File
 
-When using the _source_ command on the downloaded file, the specific environment variables of your project and OpenStack service are integrated into the current computers shell. This means the client is now able to user commands to communicate with the OpenStack service and send instructions to the specific project. 
+When using the _source_ command on the downloaded file, the specific environment variables of your project and OpenStack service are integrated into the current computers shell. This means the client is now able to use commands to communicate with the OpenStack service and send instructions to the specific project. 
 
-Firstly, make sure your working folder is the same as where the downloaded _OpenStack RC File_ is placed (_home_?). Type 
+Firstly, make sure your working folder is the same as where the downloaded _OpenStack RC File_ is placed (e.g. your _home_ folder). Type 
 
 `source PROJECT-openrc.sh`
 
