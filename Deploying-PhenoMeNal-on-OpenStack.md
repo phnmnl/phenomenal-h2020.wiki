@@ -54,36 +54,46 @@ Within the terraform folder there are several different templates. Copy the `ope
 Open the file in your favorite text editor. Now you need to make use of an ssh-key. If you already have one configured you can skip this step. This is how you generate an ssh-key:
 
 `mkdir ~/.ssh`
+
 `chmod 700 ~/.ssh`
+
 `ssh-keygen -t rsa`
 
-A lot of the information written within name.tf needs to be changed. 
+A lot of the information written within `name.tf` needs to be changed. 
 
-Change the name variable to whatever you want the instance to show up as on OpenStack.
-Find the line that ways variable public_key and change the path to one that points to the .ssh folder. For MacOS this would be /Users/username/.ssh/id_rsa.pub. For Linux it should simply be /home/username/.ssh/ida_rsa.pub.
-Change the control, worker and edge counts to whatever suits your needs. For testing purposes you can set control to 1, worker to 2 and edge to 1 in order to not consume too much resources. 
-Change the external_network_uuid variable, which can be found on the dashboard.
-Change the floating_ip_pool variable, which is specific to your OpenStack installation.
-Change image_name to the name of the recently created image on OpenStack, this can be found on the dashboard.
-The control_flavor_name, worker_flavor_name and edge_flavor_name variables should be changed depending on your specific needs. These determine what resource configurations the virtual machines will have.
+* Change the name variable to whatever you want the instance to show up as on OpenStack.
 
-You will also need a DNS-server to organize your virtual machines. CloudFlare can be used for this, however it will also need some configuration. You will need to configure your CloudFlare login email and token, this can be added to the RC to automatically configure when the source command is used. You will also have to add some variables to the terraform configuration file, so the virtual machines have access to a DNS. You can find all of the information needed on the CloudFlare website.
-Launching the virtual machines
-Now everything is configured. It can be a good idea to run source PROJECT-openrc.sh again to make sure every necessary variable is configured. Then move into the mantl folder and type the following command
+* Find the line that ways variable public_key and change the path to one that points to the .ssh folder. For MacOS this would be /Users/username/.ssh/id_rsa.pub. For Linux it should simply be /home/username/.ssh/ida_rsa.pub.
 
-terraform get
+* Change the control, worker and edge counts to whatever suits your needs. For testing purposes you can set control to 1, worker to 2 and edge to 1 in order to not consume too much resources. 
+
+* Change the external_network_uuid variable, which can be found on the dashboard.
+
+* Change the floating_ip_pool variable, which is specific to your OpenStack installation.
+
+* Change image_name to the name of the recently created image on OpenStack, this can be found on the dashboard.
+
+* The control_flavor_name, worker_flavor_name and edge_flavor_name variables should be changed depending on your specific needs. These determine what resource configurations the virtual machines will have.
+
+You will also need a DNS-server to organize your virtual machines. CloudFlare can be used for this, however it will also need some configuration. You will need to configure your CloudFlare login email and token, this can be added to the RC to automatically configure when the `source` command is used. You will also have to add some variables to the terraform configuration file, so the virtual machines have access to a DNS. You can find all of the information needed on the CloudFlare website.
+
+### Launching the virtual machines
+
+Now everything is configured. It can be a good idea to run `source PROJECT-openrc.sh` again to make sure every necessary variable is configured. Then move into the mantl folder and type the following command
+
+`terraform get`
 
 This is used to download and update the required modules. It will show errors if something is wrong, they are usually self-explanatory, like typos or wrong symbols. Then use
 
-terraform apply 
+`terraform apply `
 
-to start the instances on OpenStack. Now, you should be able to find the created machines on the Instance tab on the dashboard. It might take some time to get them started, but terraform will show a Apply Complete-message when everything is done (hopefully without issues). Then, while in the mantl folder, run 
+to start the instances on OpenStack. Now, you should be able to find the created machines on the Instance tab on the dashboard. It might take some time to get them started, but terraform will show a `Apply Complete`-message when everything is done (hopefully without issues). Then, while in the mantl folder, run 
 
-./securitysetup
+`./securitysetup`
 
-It will be prompt you to create a security password, and then create a security.yml file. You will now need to open the phnmnl-packaging.yml file within the same folder and change the traefik_marathon_domain variable to the same name you gave your project on openstack (the name variable in the .tf-file). Then type
+It will be prompt you to create a security password, and then create a security.yml file. You will now need to open the phnmnl-packaging.yml file within the same folder and change the `traefik_marathon_domain` variable to the same name you gave your project on openstack (the name variable in the .tf-file). Then type
 
-ansible-playbook phnmnl-packaging.yml -e @security.yml -e ‘ansible_ssh_user=centos’
+`ansible-playbook phnmnl-packaging.yml -e @security.yml -e ‘ansible_ssh_user=centos’`
 
 This makes use of the security.yml-file created with the last command and uses ansible to upgrade all of your running instances with the software they need. This will take a while, but because we already have created a base image it is much faster than installing every machine from scratch.
 
