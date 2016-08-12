@@ -13,7 +13,7 @@ The PhenoMeNal infrastructure will be available for deployment in public and pri
 PhenoMeNal Developers maintains all the components that enable the VRE, including setting up the virtual infrastructures, continuous integration, developing and containerizing tools, and providing means and resources for extensive testing of all components.
 
 ### Documents and Guidelines
-- Overview of the PhenoMeNal architecture
+- [Overview of the PhenoMeNal architecture](Overview-PhenoMeNal-architecture)
 - [Deploying PhenoMeNal on OpenStack](Deploying-PhenoMeNal-on-OpenStack)
 - [e-infrastructure requirements for provisioning PhenoMeNal VRE on local systems](eInfra-requirements-local-systems)
 - [How to make your software tool available through PhenoMeNal](How-to-make-your-software-tool-available-through-PhenoMeNal)
