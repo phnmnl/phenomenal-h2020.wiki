@@ -63,19 +63,19 @@ Within the terraform folder there are several different templates. Copy the `ope
 Open the file in your favorite text editor. 
 A lot of the information written within `name.tf` needs to be changed. 
 
-* Change the name variable to whatever you want the instance to show up as on OpenStack.
+* Change the `name` variable to whatever you want the instance to show up as on OpenStack.
 
-* Find the line that ways variable public_key and change the path to one that points to the .ssh folder. For MacOS this would be /Users/username/.ssh/id_rsa.pub. For Linux it should simply be /home/username/.ssh/ida_rsa.pub.
+* Find the line that says `variable public_key` and change the path to one that points to the .ssh folder. For MacOS this would be /Users/username/.ssh/id_rsa.pub. For Linux it should simply be /home/username/.ssh/ida_rsa.pub.
 
-* Change the control, worker and edge counts to whatever suits your needs. For testing purposes you can set control to 1, worker to 2 and edge to 1 in order to not consume too much resources. 
+* Change the `control`, `worker` and `edge` counts to whatever suits your needs. For testing purposes you can set control to 1, worker to 2 and edge to 1 in order to not consume too much resources. 
 
-* Change the external_network_uuid variable, which can be found on the dashboard.
+* Change the `external_network_uuid` variable, which can be found on the dashboard.
 
-* Change the floating_ip_pool variable, which is specific to your OpenStack installation.
+* Change the `floating_ip_pool` variable, which is specific to your OpenStack installation.
 
-* Change image_name to the name of the recently created image on OpenStack, this can be found on the dashboard.
+* Change `image_name` to the name of the recently created image on OpenStack, this can be found on the dashboard.
 
-* The control_flavor_name, worker_flavor_name and edge_flavor_name variables should be changed depending on your specific needs. These determine what resource configurations the virtual machines will have.
+* The `control_flavor_name`, `worker_flavor_name` and `edge_flavor_name` variables should be changed depending on your specific needs. These determine what resource configurations the virtual machines will have.
 
 You will also need a DNS-server to organize your virtual machines. CloudFlare can be used for this, however it will also need some configuration. You will need to configure your CloudFlare login email and token, this can be added to the RC to automatically configure when the `source` command is used. You will also have to add some variables to the terraform configuration file, so the virtual machines have access to a DNS. You can find all of the information needed on the CloudFlare website.
 
