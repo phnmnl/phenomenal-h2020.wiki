@@ -1,4 +1,6 @@
-# Guide to PhenoMeNal on OpenStack
+# Guide to PhenoMeNal on OpenStack 
+
+# WORK IN PROGRESS
 
 ### Prerequisites
 
