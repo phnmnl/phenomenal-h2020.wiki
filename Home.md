@@ -14,7 +14,7 @@ PhenoMeNal Developers maintains all the components that enable the VRE, includin
 
 ### Documents and Guidelines
 - Overview of the PhenoMeNal architecture
-- [Starting up a PhenoMeNal VRE on OpenStack](Starting-up-a-PhenoMeNal-VRE-on-OpenStack)
+- [Deploying PhenoMeNal on OpenStack](Deploying-PhenoMeNal-on-OpenStack)
 - [e-infrastructure requirements for provisioning PhenoMeNal VRE on local systems](eInfra-requirements-local-systems)
 - [How to make your software tool available through PhenoMeNal](How-to-make-your-software-tool-available-through-PhenoMeNal)
 - [Continuous Integration of software tools in PhenoMeNal](Continuous-Integration-in-PhenoMeNal)
