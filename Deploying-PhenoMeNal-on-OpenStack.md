@@ -1,7 +1,5 @@
 # Guide to PhenoMeNal on OpenStack 
 
-# WORK IN PROGRESS
-
 ### Prerequisites
 
 You will need these softwares in order to create a PhenoMeNal installation on your OpenStack cloud.
