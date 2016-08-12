@@ -101,8 +101,8 @@ To create this PVC, the content needs to be left in a file `pvc-galaxy.yaml` and
 
 ## Setup
 
-- [Galaxy inside Kubernetes setup](Galaxy inside Kubernetes)
-- [Galaxy outside Kubernetes setup](Galaxy outside Kubernetes)
+- [Galaxy inside Kubernetes setup](Galaxy inside Kubernetes): Both Galaxy and the tools run inside Kubernetes. This is the _preferred route_ for both users and developers, and the path requiring less setup.
+- [Galaxy outside Kubernetes setup](Galaxy outside Kubernetes): This is a legacy of initial versions, where Galaxy was submitting jobs to Kubernetes but was not running inside Kubernetes as the tools deployed. Requires more setup and might be outdated.
 
 
 
