@@ -21,7 +21,7 @@ PhenoMeNal Developers maintains all the components that enable the VRE, includin
 - Notes on container streamlining, testing & statistics (Merge-Google-doc-here)
 - Configure Workflows and Microservices
 
-### Tutorials
+### Tutorials (Tutorial)
 - [Using Docker](Using-Docker)
 - [Using docker-compose](Using-docker-compose) (Work-in-progress)
 - [Using Kubernetes](Using-kubernetes) (Work-in-progress)
