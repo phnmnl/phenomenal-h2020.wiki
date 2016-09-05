@@ -1,0 +1,4 @@
+- [Overview of the PhenoMeNal landscape](Overview-PhenoMeNal-landscape)
+- Using the PhenoMeNal VRE on a public cloud provider
+- Using the PhenoMeNal VRE on a local infrastructure (e.g. private server, private cloud)
+- [Vocabulary and definitions in PhenoMeNal](Vocabulary-and-definitions-in-PhenoMeNal)
