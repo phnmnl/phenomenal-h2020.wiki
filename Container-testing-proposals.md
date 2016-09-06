@@ -1,3 +1,5 @@
+# Unit-testing like (individual container testing)
+
 ## Proposal 1: FROM tool_image
 
 Test are left in a subsequent dockerfiles that start `FROM tool_image`, which is the original image for the tool. Each subsequent dockefile contains all the necessary arrangements (additional testing dependencies, pull data, run commands, possibly compare with expected output, or simple call a defined test suite). Testing is done when you do `docker build -t tool_test1 Dockerfile.test1`, image is deleted upon test completion, CI reports success or failure per test, including build log.
@@ -34,3 +36,5 @@ Create test as a container orchestrator runs, using the ability of the container
 
 ### Cons
 - Might require additional effort to add as a job in the CI.
+
+# Integration testing (multiple containers working together)
