@@ -52,4 +52,32 @@ This would entail a combination of (proposals 1 or 2) and proposal 3. It means, 
 - Test dependency hierarchy could become complicated and require a CI plugin on its own.
 - Might require additional effort to add as a job in the CI, specially since we have now both build and run jobs chained.
 
+## Proposal 5: Separate run-tests
+
+We only have one Dockerfile without any test environment and test data. Thus, we build the docker containers as we would without testing. However, in github we create a test.sh script alongside where the Dockerfile is located. The test.sh script contains all the commands needed for running the tests from within the docker. Needed input and output files are supplied via the `-v` at the commandline when starting the docker alongside the test.sh script which is executed instead of the `CMD`. For testing, the docker is started with a custom but formalized command.
+
+### Example
+`docker run -v phnmnl-test:/test-in:ro -v /tmp/phnmnl-test:/test-out:rw -ti phnmnl/msconvert test.sh`
+
+test.sh
+```
+#!/bin/sh
+msconvert -i /test-in/raw-file.bruker -o /test-out/output.mzml --mzml
+if [[ $(cat /test-in/raw-file.check.mzml) != $(cat /test-out/output.mzml) ]]; then
+    echo "test failed"
+    exit 1
+else
+    echo "test ok"
+fi
+```
+
+### Pros
+- We only have one Dockerfile which does not need any modifications.
+- We could have separate test1.sh and test2.sh files for different types of tests.
+- We could easily have different tests for integration testing.
+
+### Cons
+- The docker is being started with a rather lengthy command which could be hard to handle with CI.
+- The volumes have to be managed somehow (where are the test-data located and how do we get them to the docker?).
+
 # Integration testing (multiple containers working together)
