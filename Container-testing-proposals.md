@@ -2,7 +2,7 @@
 
 ## Proposal 1: FROM tool_image
 
-Test are left in a subsequent dockerfiles that start `FROM tool_image`, which is the original image for the tool. Each subsequent dockefile contains all the necessary arrangements (additional testing dependencies, pull data, run commands, possibly compare with expected output, or simple call a defined test suite). Testing is done when you do `docker build -t tool_test1 Dockerfile.test1`, image is deleted upon test completion, CI reports success or failure per test, including build log.
+Test are left in subsequent dockerfiles that start `FROM tool_image`, which is the original image for the tool. Each subsequent Dockerfile contains all the necessary arrangements (additional testing dependencies, pull data, run commands, possibly compare with expected output, or simple call a defined test suite). Testing is done when you do `docker build -t tool_test1 Dockerfile.test1`, image is deleted upon test completion, CI reports success or failure per test, including build log.
 
 ### Pros
 - The `tool_image` only keeps  whatever is necessary for the tool and is not augmented in size by any testing dependencies/data.
@@ -14,12 +14,12 @@ Test are left in a subsequent dockerfiles that start `FROM tool_image`, which is
 - Test dependency hierarchy could become complicated and require a CI plugin on its own.
 - Since these are build processes and not run processes, is difficult to outsource them to a container orchestrator (as you probably want to outsource these builds to some sort of cluster, because they might entails some heavy computation in some cases)
 
-## Proposal 2: Multiple CMDs on a single dockerfile
+## Proposal 2: Multiple CMDs on a single Dockerfile
 
 I found very recently as well that you could use several `CMD` lines in the dockerfile, and then when it is built, it generates separate images at once (so the first one is the "production" one, and all the subsequents ones are tests). See details [here](http://blog.terranillius.com/post/docker_testing/). 
 
 ### Pros
-- This avoids having more than a dockerfile per tool.
+- This avoids having more than a Dockerfile per tool.
 - You could have even one separate container per unit test if wanted.
 
 ### Cons
