@@ -75,6 +75,7 @@ fi
 - We only have one Dockerfile which does not need any modifications.
 - We could have separate test1.sh and test2.sh files for different types of tests.
 - We could easily have different tests for integration testing.
+- Different test1.sh and test2.sh could be run in parallel.
 
 ### Cons
 - The docker is being started with a rather lengthy command which could be hard to handle with CI.
