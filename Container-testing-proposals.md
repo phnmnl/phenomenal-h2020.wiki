@@ -7,7 +7,7 @@ Tests are written in subsequent Dockerfiles that start `FROM tool_image`, which 
 ### Pros
 - The `tool_image` only keeps  whatever is necessary for the tool and is not augmented in size by any testing dependencies/data.
 - You could have even one separate container per unit test if wanted.
-- These tests can be naturally chained in any hierarchical way within the CI (although if this gets very complicated this becomes an issue).
+- These tests can be naturally chained in any hierarchical way within the CI (although if this hierarchy gets very complicated, this becomes an issue).
 
 ### Cons
 - You have one or more additional dockerfiles per tool.
@@ -20,6 +20,7 @@ I found very recently as well that you could use several `CMD` lines in the dock
 
 ### Pros
 - This avoids having more than a Dockerfile per tool.
+- The `tool_image` only keeps  whatever is necessary for the tool and is not augmented in size by any testing dependencies/data.
 - You could have even one separate container per unit test if wanted.
 
 ### Cons
@@ -36,5 +37,19 @@ Create test as a container orchestrator runs, using the ability of the container
 
 ### Cons
 - Might require additional effort to add as a job in the CI.
+
+### Proposal 4: Mixed build-run tests
+
+This would entail a combination of (proposals 1 or 2) and proposal 3. It means, generate a separate Docker image for the test (through its own Dockerfile, based on the proposal 1; provision data and dependencies), yet execute the test commands itself as a run in the container orchestration.
+
+### Pros
+- Can be naturally outsourced to the container orchestrator for heavy computation.
+- The `tool_image` only keeps  whatever is necessary for the tool and is not augmented in size by any testing dependencies/data.
+- You could have even one separate container per unit test if wanted.
+
+### Cons
+- You have one or more additional dockerfiles per tool.
+- Test dependency hierarchy could become complicated and require a CI plugin on its own.
+- Might require additional effort to add as a job in the CI, specially since we have now both build and run jobs chained.
 
 # Integration testing (multiple containers working together)
