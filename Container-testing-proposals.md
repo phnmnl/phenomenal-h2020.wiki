@@ -38,7 +38,7 @@ Create test as a container orchestrator runs, using the ability of the container
 ### Cons
 - Might require additional effort to add as a job in the CI.
 
-### Proposal 4: Mixed build-run tests
+## Proposal 4: Mixed build-run tests
 
 This would entail a combination of (proposals 1 or 2) and proposal 3. It means, generate a separate Docker image for the test (through its own Dockerfile, based on the proposal 1; provision data and dependencies), yet execute the test commands itself as a run in the container orchestration.
 
