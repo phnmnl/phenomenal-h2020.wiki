@@ -27,7 +27,7 @@ I found very recently as well that you could use several `CMD` lines in the dock
 
 ## Proposal 3: run based instead of build based
 
-Create test as a container orchestrator run, using the ability of the container orchestrator to treat the container as an environment (hence, you can run multiple commands).
+Create test as a container orchestrator runs, using the ability of the container orchestrator to treat the container as an environment (hence, you can run multiple commands).
 
 ### Pros
 - Can be naturally outsourced to the container orchestrator for heavy computation.
