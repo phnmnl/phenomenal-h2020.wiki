@@ -1,6 +1,6 @@
 # Unit-testing like (individual container testing)
 
-## Proposal 1: FROM tool_image
+## Proposal 1: FROM tool_image (build based)
 
 Test are left in subsequent dockerfiles that start `FROM tool_image`, which is the original image for the tool. Each subsequent Dockerfile contains all the necessary arrangements (additional testing dependencies, pull data, run commands, possibly compare with expected output, or simple call a defined test suite). Testing is done when you do `docker build -t tool_test1 Dockerfile.test1`, image is deleted upon test completion, CI reports success or failure per test, including build log.
 
@@ -14,7 +14,7 @@ Test are left in subsequent dockerfiles that start `FROM tool_image`, which is t
 - Test dependency hierarchy could become complicated and require a CI plugin on its own.
 - Since these are build processes and not run processes, is difficult to outsource them to a container orchestrator (as you probably want to outsource these builds to some sort of cluster, because they might entails some heavy computation in some cases)
 
-## Proposal 2: Multiple CMDs on a single Dockerfile
+## Proposal 2: Multiple CMDs on a single Dockerfile (build based)
 
 I found very recently as well that you could use several `CMD` lines in the dockerfile, and then when it is built, it generates separate images at once (so the first one is the "production" one, and all the subsequents ones are tests). See details [here](http://blog.terranillius.com/post/docker_testing/). 
 
@@ -27,7 +27,7 @@ I found very recently as well that you could use several `CMD` lines in the dock
 - What happens when the first test fails? probably build process stops there and no other tests are not run.
 - Lose granularity of the tests probably, as the CI will see them as a single entity.
 
-## Proposal 3: run based instead of build based
+## Proposal 3: Run tests as container orchestrator jobs (run based)
 
 Create test as a container orchestrator runs, using the ability of the container orchestrator to treat the container as an environment (hence, you can run multiple commands).
 
