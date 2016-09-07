@@ -4,6 +4,27 @@
 
 Tests are written in subsequent Dockerfiles that start `FROM tool_image`, which is the original image for the tool. Each subsequent Dockerfile contains all the necessary arrangements (additional testing dependencies, pull data, run commands, possibly compare with expected output, or simple call a defined test suite). Testing is done when you do `docker build -t tool_test1 Dockerfile.test1`, image is deleted upon test completion, CI reports success or failure per test, including build log. Tests are triggered when the docker image building & pushing is successful at the CI, on the “latest” image, as a chained job.
 
+### Example
+
+Consider a docker image built and tagged as:
+
+```bash
+docker build -t docker-registry.phenomenal-h2020.eu/phnmnl/myapp .
+docker push docker-registry.phenomenal-h2020.eu/phnmnl/myapp
+```
+
+Then we would have a second image for test 1:
+
+```docker
+FROM docker-registry.phenomenal-h2020.eu/phnmnl/myapp:latest
+MAINTAINER PhenoMeNal-H2020 Project ( phenomenal-h2020-users@googlegroups.com )
+
+# We get the data
+RUN wget http://url/to/my/data.test1.tar.gz
+# We run the test command
+RUN exec_myapp -i data.test1.tar.gz
+```
+
 ### Pros
 - The `tool_image` only keeps  whatever is necessary for the tool and is not augmented in size by any testing dependencies/data.
 - You could have even one separate container per unit test if wanted.
