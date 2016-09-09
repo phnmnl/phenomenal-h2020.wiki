@@ -4,4 +4,5 @@
 - [How to make your software tool available through PhenoMeNal](How-to-make-your-software-tool-available-through-PhenoMeNal)
 - [Continuous Integration of software tools in PhenoMeNal](Continuous-Integration-in-PhenoMeNal)
 - Notes on container streamlining, testing & statistics (Merge-Google-doc-here)
+- [Container testing proposals](Container-testing-proposals)
 - Configure Workflows and Microservices
