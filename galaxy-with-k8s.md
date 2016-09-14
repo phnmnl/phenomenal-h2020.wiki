@@ -32,7 +32,9 @@ The Kubernetes Galaxy runner makes use of Persistent Volume Claim, which is a wa
 
 ### PV for minikube on Linux/Mac
 
-On `minikube` the only accepted persistent volume supported is currently `hostPath`. As such, we can create a PV using the following `yaml` content:
+On `minikube` the only accepted persistent volume supported is currently `hostPath`, which is nothing but a directory in the hosting machine being shared to the Pods running. The directory that is shared is specified as part of the PV. We can create a PV for use deployment using the following steps:
+
+- Create a file named `pv_minikube_internal.yaml` in your own machine (where you installed kubectl) and add the following yaml content to it:
 
 ```yaml
 apiVersion: v1
@@ -50,7 +52,15 @@ spec:
     path: "/opt/mk-galaxy-data"
 ```
 
-copy-paste this content on a `pv_minikube_internal.yaml` and then execute `kubectl create -f pv_minikube_internal.yaml`. Notice that the `/opt/mk-galaxy-data` is internal to the minikube VM and is not shared with your host machine. This means that galaxy will create all its files in internal storage of the minikube VM and that this won't be exposed to your host. The reason for this is that Galaxy makes use of hard links for handling data uploads, and hard links are not supported by VirtualBox on shared folders. We have asked to get support on minikube for NFS mounts instead of shared folders on the boot2docker minikube VM.
+- Standing on the same directory where the previous file was created, execute the following command on a shell: 
+
+```bash
+$ kubectl create -f pv_minikube_internal.yaml
+``` 
+
+  - Notice that the `/opt/mk-galaxy-data` is internal to the minikube VM and is not shared with your host machine. This means that galaxy will create all its files in internal storage of the minikube VM and that this won't be exposed to your host. The reason for this is that Galaxy makes use of hard links for handling data uploads, and hard links are not supported by VirtualBox on shared folders. We have asked to get support on minikube for NFS mounts instead of shared folders on the boot2docker minikube VM.
+
+You can now skip to the "Create PVC" section below.
 
 ### PV for Kube-cluster on OS X
 
