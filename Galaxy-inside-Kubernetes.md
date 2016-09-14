@@ -74,7 +74,7 @@ spec:
 - Standing on the same directory, execute on the shell 
 
 ```bash
-$ kubectl create -f galaxy-k8s-rc.yaml`. 
+$ kubectl create -f galaxy-k8s-rc.yaml
 ```
 
 ## Accessing the Galaxy instance
