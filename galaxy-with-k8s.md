@@ -34,7 +34,7 @@ The Kubernetes Galaxy runner makes use of Persistent Volume Claim, which is a wa
 
 On `minikube` the only accepted persistent volume supported is currently `hostPath`, which is nothing but a directory in the hosting machine being shared to the Pods running. The directory that is shared is specified as part of the PV. We can create a PV for use deployment using the following steps:
 
-- Create a file named `pv_minikube_internal.yaml` in your own machine (where you installed kubectl) and add the following yaml content to it:
+- On a directory of choice, create a file named `pv_minikube_internal.yaml`. This file should be created in the machine where you installed kubectl. Add the following yaml content to that new file:
 
 ```yaml
 apiVersion: v1
