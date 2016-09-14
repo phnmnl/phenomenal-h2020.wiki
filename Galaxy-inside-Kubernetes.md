@@ -1,8 +1,12 @@
 # Running Galaxy inside Kubernetes
 
-In this installation, the Galaxy server runs as a Kubernetes Pod (controlled by a Replication Controller) inside Kubernetes, and uses the Service Account to communicate to the master nodes to send jobs to run. This simplifies greatly the installation of Galaxy as compared to the other schema, as in this case Galaxy runs inside a container and we only need to specify this the cluster.
+In this installation, the Galaxy server runs as a Kubernetes Pod (controlled by a Replication Controller) inside Kubernetes, and uses the Service Account to communicate to the master nodes to send jobs to run. This simplifies greatly the installation of Galaxy as compared to the other schema, as in this case Galaxy runs inside a container and we only need to specify this to the cluster.
 
-Given that the PVC has already been created, the only necessary thing to do is to create a Service (for access) and Replication Controller that invokes the desired Galaxy docker image previously configured to run inside Kubernetes. The service looks like this:
+Given that the PVC has already been created, the only necessary thing to do is to create a Service (for access) and a Replication Controller that invokes the desired Galaxy docker image previously configured to run inside Kubernetes. 
+
+To create the service:
+
+- Create a file named `galaxy-k8s-service.yaml` and add the following content to it:
 
 ```yaml
 apiVersion: v1
@@ -21,9 +25,17 @@ spec:
     app: galaxy-k8s
 ```
 
-Put this in a file named `galaxy-k8s-service.yaml` and issue `kubectl create -f galaxy-k8s-service.yaml`. Take note of the output, it will tell you that you can access Galaxy on port **30700** later, as Galaxy becomes available.
+- Execute, standing on the same directory where the file was created, the following command on the shell: 
 
-And the Replication Controller:
+```bash
+$ kubectl create -f galaxy-k8s-service.yaml
+```
+
+Take note of the output, it will tell you that you can access Galaxy on port **30700** later, as Galaxy becomes available.
+
+Finally, to create the Replication Controller, follow these steps:
+
+- Create a file named `galaxy-k8s-rc.yaml` and add the following yaml content:
 
 ```yaml
 apiVersion: v1
@@ -59,7 +71,11 @@ spec:
               claimName: galaxy-pvc
 ```
 
-again, save this file as `galaxy-k8s-rc.yaml` and execute `kubectl create -f galaxy-k8s-rc.yaml`. 
+- Standing on the same directory, execute on the shell 
+
+```bash
+$ kubectl create -f galaxy-k8s-rc.yaml`. 
+```
 
 ## Accessing the Galaxy instance
 
