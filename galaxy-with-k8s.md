@@ -92,7 +92,9 @@ This needs to be modified accordingly so that the `spec:nfs:path` is inside the 
 
 Once the PV is in place in Kubernetes, we can setup the Persistent Volume Claim that Galaxy and the tools will ultimately use. 
 
-To do this (applicable to any installation), the `yaml` file looks like this:
+To do this (applicable to any installation), go through the following steps:
+
+- Create a file named `pvc-galaxy.yaml` and paste the following yaml content on it:
 
 ```yaml
 kind: PersistentVolumeClaim
@@ -107,7 +109,13 @@ spec:
       storage: 20Gi
 ```
 
-To create this PVC, the content needs to be left in a file `pvc-galaxy.yaml` and then execute `kubectl create -f pvc-galaxy.yaml`. To check that the PV and PVC have been created, you can execute `kubectl get pv` and `kubectl get pvc`, and you should see the names and status of the created units. Take note of the PVC `metadata:name:` as this needs to be used in the Kubernetes runner setup in Galaxy. Please note that the storage requirement made by the PVC (`spec:resources:requests:storage`) should be smaller than the storage provided by the PV (`spec:capacity:storage`), otherwise it won't be allocated.
+- Execute on the shell the following command, standing on the same directory where the file was created:
+
+```bash
+$ kubectl create -f pvc-galaxy.yaml
+```
+
+To check that the PV and PVC have been created, you can execute on the same shell `kubectl get pv` and `kubectl get pvc`, and you should see the names and status of the created units. Take note of the PVC `metadata:name:` if you intend to run Galaxy outside of Kubernetes, as this needs to be used in the Kubernetes runner setup in Galaxy. Please note that the storage requirement made by the PVC (`spec:resources:requests:storage`) should be smaller than the storage provided by the PV (`spec:capacity:storage`), otherwise it won't be allocated.
 
 ## Setup
 
