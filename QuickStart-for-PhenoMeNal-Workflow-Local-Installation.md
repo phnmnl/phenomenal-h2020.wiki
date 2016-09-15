@@ -13,7 +13,13 @@ Try it out. Here is a link to [PhenoMeNal Workflow](http://public.phenomenal-h20
 
 # Local Installation of PhenoMeNal Workflow
 
-Please download this [bash script]() and run the following command in a local directory of your choice. 
+Please download this [bash script]()
+
+Change the permission of the bash script in the directory.
+
+    chmod 744 install-minikube.sh
+
+Run the following command in a local directory of your choice. 
 
     ./install-minikube.sh
 
