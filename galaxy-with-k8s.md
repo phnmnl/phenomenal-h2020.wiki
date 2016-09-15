@@ -1,6 +1,6 @@
 # QuickStart for PhenoMeNal local installation
 
-Please visit [here]{QuickStart-for-PhenoMeNal-Workflow-Local-Installation}.
+Please visit [here](QuickStart-for-PhenoMeNal-Workflow-Local-Installation).
 
 # Running Galaxy with Kubernetes
 
