@@ -10,4 +10,4 @@ Run the following command in the directory.
 
     ./uninstall-phenomenal.sh
 
-This script firstly remove sets up of Galaxy and then remove persistent volume for Qinikube as well as for Galaxy and other tools.
+This script firstly removes the Galaxy Replication Controller, and then removes the service and persistent volume set for Galaxy in minikube.
