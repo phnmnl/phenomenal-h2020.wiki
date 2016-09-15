@@ -8,7 +8,7 @@ The PhenoMeNal infrastructure will be available for deployment in public and pri
 - Using the PhenoMeNal VRE on a public cloud provider
 - Using the PhenoMeNal VRE on a local infrastructure (e.g. private server, private cloud)
 - [Vocabulary and definitions in PhenoMeNal](Vocabulary-and-definitions-in-PhenoMeNal)
-- [QuickStart Installaton for Local PhenoMeNal Workflow](QuickStart-for-PhenoMeNal-Workflow-Local-Installation)
+- [QuickStart Installaton for Local PhenoMeNal Workflow](QuickStart-Installation-for-Local-PhenoMeNal-Workflow)
 - [Uninstallation of Local PhenoMeNal Workflow](Uninstallation-of-Local-PhenoMeNal-Workflow)
 
 ## [PhenoMeNal Developers](Developer-Documentation)
