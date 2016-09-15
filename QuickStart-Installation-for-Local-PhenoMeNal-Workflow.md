@@ -13,7 +13,7 @@ Try it out. Here is a link to [PhenoMeNal Workflow](http://public.phenomenal-h20
 
 # Local Installation of PhenoMeNal Workflow
 
-Please download this [bash script]()
+Please download this [bash script](https://raw.githubusercontent.com/phnmnl/docker-galaxy-k8s-runtime/develop/deployment/install-phenomenal.sh)
 
 Change the permission of the bash script in the directory.
 
