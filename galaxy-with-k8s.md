@@ -1,6 +1,6 @@
 # QuickStart for PhenoMeNal local installation
 
-Please visit [here](QuickStart-for-PhenoMeNal-Workflow-Local-Installation).
+If you don't need to understand the details is what is going on, and you aim for the default recommended case of deploying Galaxy inside Kubernetes, you can go directly [here](QuickStart-for-PhenoMeNal-Workflow-Local-Installation) for a quick installation. PhenoMeNal developers are advised to go through the complete tutorial at least once.
 
 # Running Galaxy with Kubernetes
 
