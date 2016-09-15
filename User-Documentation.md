@@ -2,4 +2,4 @@
 - Using the PhenoMeNal VRE on a public cloud provider
 - Using the PhenoMeNal VRE on a local infrastructure (e.g. private server, private cloud)
 - [Vocabulary and definitions in PhenoMeNal](Vocabulary-and-definitions-in-PhenoMeNal)
-- [Quickstart for PhenoMeNal Workflow Local Installation](Quickstart-for-PhenoMeNal-Workflow-Local-Installation)
+- [QuickStart for PhenoMeNal Workflow Local Installation](QuickStart-for-PhenoMeNal-Workflow-Local-Installation)
