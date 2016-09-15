@@ -23,7 +23,7 @@ Run the following command in a local directory of your choice.
 
     ./install-phenomenal.sh
 
-This script firstly creates persistent volume for Qinikube as well as Galaxy and other tools. It sets up the Galaxy inside Kubernetes.
+This script firstly creates persistent volume for Minikube as well as for Galaxy and other tools. It sets up the Galaxy inside Kubernetes.
 
 # Uninstallation of Local PhenoMeNal Workflow
 
