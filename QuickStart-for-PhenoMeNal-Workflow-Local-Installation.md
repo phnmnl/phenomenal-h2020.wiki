@@ -13,4 +13,8 @@ Try it out. Here is a link to [PhenoMeNal Workflow](http://public.phenomenal-h20
 
 # Local Installation of PhenoMeNal Workflow
 
+Please download this [bash script]() and run the following command in a local directory of your choice. 
 
+    ./install-minikube.sh
+
+This script firstly creates persistent volume for Qinikube as well as Galaxy and other tools. It sets up the Galaxy inside Kubernetes.
