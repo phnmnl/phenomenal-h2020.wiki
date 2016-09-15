@@ -1,3 +1,7 @@
+# QuickStart for PhenoMeNal local installation
+
+Please visit [here]{QuickStart-for-PhenoMeNal-Workflow-Local-Installation}.
+
 # Running Galaxy with Kubernetes
 
 Galaxy is a workflow environment tool developed by a large Bioinformatics community, mostly by people working on the context of Next Generation Sequencing (NGS) tools. The main site for Galaxy can be found [here](https://galaxyproject.org/) and its main development point at github can be accessed [here](https://github.com/galaxyproject/galaxy). 
@@ -121,6 +125,5 @@ To check that the PV and PVC have been created, you can execute on the same shel
 
 - [Galaxy inside Kubernetes setup](Galaxy inside Kubernetes): Both Galaxy and the tools run inside Kubernetes. This is the **preferred route** for both users and developers, and the path requiring less setup.
 - [Galaxy outside Kubernetes setup](Galaxy outside Kubernetes): This is a legacy of initial versions, where Galaxy was submitting jobs to Kubernetes but was not running inside Kubernetes as the tools deployed. Requires more setup and might be outdated. If you are following this setup, take note of the PVC `metadata:name:` (in the example, it has the value `galaxy-pvc`), as this needs to be used in the Kubernetes runner setup in Galaxy.
-
 
 
