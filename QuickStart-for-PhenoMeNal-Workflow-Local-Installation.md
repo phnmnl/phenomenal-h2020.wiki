@@ -5,3 +5,7 @@ This QuickStart guide demonstrates how to set up PhenoMeNal Workflow in your loc
 This QuickStart guide can help you to set up PhenoMeNal Workflow in your local machine.
 
 Try it out. Here is a link to [PhenoMeNal Workflow](http://public.phenomenal-h2020.eu/).
+
+# Prerequisite
+ - Linux or Mac OS C: For a single machine development environment on Linux or Mac OS X, currently the official Kubernetes recommendation is to use [Mini-Kube](http://kubernetes.io/docs/getting-started-guides/minikube/). This is the current preferred way.
+ - Windows: There is now experimental support on Windows for running mini-kube. Please see these temporary [directions](Windows-mini-kube).
