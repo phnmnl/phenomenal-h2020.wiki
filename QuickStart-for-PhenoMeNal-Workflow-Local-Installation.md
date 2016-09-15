@@ -8,7 +8,7 @@ Try it out. Here is a link to [PhenoMeNal Workflow](http://public.phenomenal-h20
 
 # Prerequisite
 
- - Linux or Mac OS: For a single machine development environment on Linux or Mac OS X, currently the official Kubernetes recommendation is to use [Mini-Kube](http://kubernetes.io/docs/getting-started-guides/minikube/). This is the current preferred way.
+ - Linux or macOS: For a single machine development environment on Linux or Mac OS X, currently the official Kubernetes recommendation is to use [Mini-Kube](http://kubernetes.io/docs/getting-started-guides/minikube/). This is the current preferred way.
  - Windows: There is now experimental support on Windows for running mini-kube. Please see these temporary [directions](Windows-mini-kube).
 
 # Local Installation of PhenoMeNal Workflow
