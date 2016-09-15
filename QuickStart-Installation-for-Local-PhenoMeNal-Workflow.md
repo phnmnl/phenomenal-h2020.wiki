@@ -2,9 +2,9 @@ This QuickStart guide demonstrates how to set up PhenoMeNal Workflow in your loc
 
 # Overview
 
-This QuickStart guide can help you to set up PhenoMeNal Workflow in your local machine.
+This QuickStart guide can help you to set up PhenoMeNal Workflows, based on Galaxy running top of Kubernetes, in your local machine.
 
-Try it out. Here is a link to [PhenoMeNal Workflow](http://public.phenomenal-h2020.eu/).
+Try it out! Here is a link to an example public instance of the [PhenoMeNal Workflow](http://public.phenomenal-h2020.eu/), to get a grasp of what you would get locally.
 
 # Prerequisite
 
