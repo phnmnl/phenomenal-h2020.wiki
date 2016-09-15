@@ -1,6 +1,6 @@
 # Uninstallation of local PhenoMeNal Workflow
 
-Please download this [bash script]()
+Please download this [bash script](https://raw.githubusercontent.com/phnmnl/docker-galaxy-k8s-runtime/develop/deployment/uninstall-phenomenal.sh)
 
 Change the permission of the bash script in the directory.
 
