@@ -1,6 +1,6 @@
 # QuickStart for PhenoMeNal local installation
 
-If you don't need to understand the details is what is going on, and you aim for the default recommended case of deploying Galaxy inside Kubernetes, you can go directly [here](QuickStart-for-PhenoMeNal-Workflow-Local-Installation) for a quick installation. PhenoMeNal developers are advised to go through the complete tutorial at least once.
+If you don't need to understand the details is what is going on, and you aim for the default recommended case of deploying Galaxy inside Kubernetes, you can go directly [here](QuickStart-Installation-for-Local-PhenoMeNal-Workflow for a quick installation. PhenoMeNal developers are advised to go through the complete tutorial at least once.
 
 # Running Galaxy with Kubernetes
 
@@ -125,5 +125,4 @@ To check that the PV and PVC have been created, you can execute on the same shel
 
 - [Galaxy inside Kubernetes setup](Galaxy inside Kubernetes): Both Galaxy and the tools run inside Kubernetes. This is the **preferred route** for both users and developers, and the path requiring less setup.
 - [Galaxy outside Kubernetes setup](Galaxy outside Kubernetes): This is a legacy of initial versions, where Galaxy was submitting jobs to Kubernetes but was not running inside Kubernetes as the tools deployed. Requires more setup and might be outdated. If you are following this setup, take note of the PVC `metadata:name:` (in the example, it has the value `galaxy-pvc`), as this needs to be used in the Kubernetes runner setup in Galaxy.
-
 
