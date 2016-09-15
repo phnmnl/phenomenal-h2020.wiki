@@ -8,7 +8,7 @@ Download `kubectl`:
 wget https://storage.googleapis.com/kubernetes-release/release/v1.3.1/bin/windows/amd64/kubectl.exe -OutFile kubectl.exe
 ```
 
-Download `mini-kube` from the official [github repo](https://github.com/kubernetes/minikube/releases).
+Download `mini-kube` from the official [github repo](https://github.com/kubernetes/minikube/releases) and follow the Windows specific installations instructions there.
 
 If you have administrator rights, please install a recent version of VirtualBox for Windows. Otherwise, please ask an administrator to do this.
 
