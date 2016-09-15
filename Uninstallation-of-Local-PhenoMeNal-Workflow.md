@@ -2,11 +2,11 @@
 
 Please download this [bash script](https://raw.githubusercontent.com/phnmnl/docker-galaxy-k8s-runtime/develop/deployment/uninstall-phenomenal.sh) by right-clicking "save link as".
 
-Change the permission of the bash script in the directory.
+Change the permission of the bash script in a local directory of your choice.
 
     chmod 744 uninstall-phenomenal.sh
 
-Run the following command in a local directory of your choice. 
+Run the following command in the directory. 
 
     ./uninstall-phenomenal.sh
 
