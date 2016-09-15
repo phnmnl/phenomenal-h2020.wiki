@@ -24,3 +24,7 @@ Run the following command in a local directory of your choice.
     ./install-minikube.sh
 
 This script firstly creates persistent volume for Qinikube as well as Galaxy and other tools. It sets up the Galaxy inside Kubernetes.
+
+# Uninstallation of Local PhenoMeNal Workflow
+
+To uninstall the local PhenoMeNal Workflow, please visit [Uninstallation of Local PhenoMeNal Workflow](Uninstallation-of-Local-PhenoMeNal-Workflow).
