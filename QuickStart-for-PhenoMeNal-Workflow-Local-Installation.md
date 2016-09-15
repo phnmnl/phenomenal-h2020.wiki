@@ -17,11 +17,11 @@ Please download this [bash script]()
 
 Change the permission of the bash script in the directory.
 
-    chmod 744 install-minikube.sh
+    chmod 744 install-phenomenal.sh
 
 Run the following command in a local directory of your choice. 
 
-    ./install-minikube.sh
+    ./install-phenomenal.sh
 
 This script firstly creates persistent volume for Qinikube as well as Galaxy and other tools. It sets up the Galaxy inside Kubernetes.
 
