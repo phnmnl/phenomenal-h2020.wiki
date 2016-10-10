@@ -11,7 +11,7 @@ TOOL_VERSION=0.4.28
 CONTAINER_VERSION=0.1
 ```
 
-The numbers above are of course a simple example. The CONTAINER_VERSION should follow semantic versioning and you should only manage the major and minor version numbers (first two), the CI will manage the patch number. The TOOL_VERSION field will follow of course whatever versioning scheme your tool follows, replacing any spaces of course for a `_` or a `-`. This file is used by the CI server to set the tag of the container image once it is pushed to our docker registry. This formatting could change in the future for Dockerfile LABELs, provided that we can use these to inject this values on Jenkins.
+The numbers above are of course a simple example. The CONTAINER_VERSION should follow semantic versioning and you should only manage the major and minor version numbers (first two), the CI will manage the patch number. The TOOL_VERSION field will follow of course whatever versioning scheme your tool follows, replacing any spaces of course for a `_` or a `-`. This file is used by the CI server to set the tag of the container image once it is pushed to our docker registry. This formatting could change in the future for Dockerfile LABELs, provided that we can use these to inject these values on Jenkins.
 
 ## From and Maintainer
 
