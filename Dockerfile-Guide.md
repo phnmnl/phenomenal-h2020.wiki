@@ -1,4 +1,6 @@
-Besides reading the [Docker best practices for writing a Dockerfile](https://docs.docker.com/engine/userguide/eng-image/dockerfile_best-practices/) we recommend the following minimum:
+# Requirements
+
+We require the following minimum:
 
 ## From and Maintainer
 
@@ -10,6 +12,20 @@ MAINTAINER PhenoMeNal-H2020 Project ( phenomenal-h2020-users@googlegroups.com )
 
 - If possible, try to use ubuntu:16.04 as the base image. If this doesn't work, use what works. 
 - Set the maintainer as advised and add your email to that Google group, so that it someone contacts us regarding the container, you can answer.
+
+## Make sure that relevant scripts are executable
+
+If the main functionality of the container is based on a script (like a Pytho, Perl or R script), make sure that:
+- The script is in the path of the image.
+- The script is executable.
+- The script has the adequate shebang.
+
+This means that the script can be executed through its name, regardless of the working directory where the instruction is generated. This is necessary for execution of Jobs by Galaxy in Kubernetes.
+
+
+# Recommendations
+
+Besides reading the [Docker best practices for writing a Dockerfile](https://docs.docker.com/engine/userguide/eng-image/dockerfile_best-practices/), we recommend the following:
 
 ## Reduce image size by multiple-line runs.
 
@@ -24,6 +40,20 @@ RUN apt-get update && apt-get install -y --no-install-recommends r-base r-base-d
 ```
 
 While this reduces readability, it also reduces massively the size of the resulting image. The idea is that you only install packages that you need, but also for the time that you need them. So, if for instance you need some package to be able to compile something on installation, but then that is no longer needed afterwards on for runtime, then this approach avoids that that package adds any weight to your image. In this example, we need `git` and `r-base-dev` (and their dependencies) to install a package, but not for running later on. If the installation `apt-get install ...` and removal `apt-get purge ...` would be on separate `RUN` statements, then the image won't reclaim the space of these packages and their dependencies.
+
+## Python scripts should be pip installable
+
+Making your set of Python scripts pip-installable will increase the chances that others will use your Python code. This also allows to handle all the dependencies and simplify the package installation inside a docker container. There are plenty of guides on how to make your scripts pip-installable, [here](https://packaging.python.org/distributing/) is one. This also make your scripts executable and available in the path.
+
+It is not necessary that your package is available through the PyPip repository (if you want, better). It can still be installed from your git repo using pip, if it complies with the structure, using:
+
+```
+pip install -e git+https://github.com/<your-user>/<your-tool-repo>.git#egg=<your-tool-name>
+```
+
+## R scripts should be installable
+
+To ease the installation of your R code inside the docker container, your R objects/set of scripts, should be made available as an R package. Instructions on how to package this can be found [here](http://r-pkgs.had.co.nz/) (please note that even if the site advertises a book, it includes all the content to do what we need). This won't make your main R script executable though, so you still need to make sure that this is the case as advised above.
 
 ## Don'ts
 
