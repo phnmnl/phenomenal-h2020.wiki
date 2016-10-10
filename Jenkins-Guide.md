@@ -13,4 +13,5 @@ This guide will show a PhenoMeNal developer how to add his/her tool container to
     - Select the branch from where you want this to be built on "Branches to build" (We recommend using git-flow branching scheme).
   - Under Build: Docker build and publish:
     - Set "Repository Name" to `phnmnl/<your-tool`.
+    - Don't touch the tag part.
   - Press "Save"
