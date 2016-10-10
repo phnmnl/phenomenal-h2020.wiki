@@ -2,6 +2,17 @@
 
 We require the following minimum:
 
+## Versioning (temporary, to be confirmed)
+
+We require a file named `PhenoMeNal_Versions.txt` at the root level of the git repo where the Dockerfile is located (or at the same level of the dockerfile). This file needs to contain two lines, corresponding to the tool (being packaged) version and the container (that we are creating) version:
+
+```
+TOOL_VERSION=0.4.28
+CONTAINER_VERSION=0.1
+```
+
+This file is used by the CI server to set the tag of the container image once it is pushed to our docker registry. This formatting could change in the future for Dockerfile LABELs, provided that we can use these to inject this values on Jenkins.
+
 ## From and Maintainer
 
 ```
