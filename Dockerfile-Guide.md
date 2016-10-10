@@ -66,6 +66,33 @@ pip install -e git+https://github.com/<your-user>/<your-tool-repo>.git#egg=<your
 
 To ease the installation of your R code inside the docker container, your R objects/set of scripts, should be made available as an R package. Instructions on how to package this can be found [here](http://r-pkgs.had.co.nz/) (please note that even if the site advertises a book, it includes all the content to do what we need). This won't make your main R script executable though, so you still need to make sure that this is the case as advised above.
 
+## Try to point to a defined Git commit/release
+
+When making a container for a tool which installs this tool from a git repo, if you're happy with the development state of the tool (or it is a well established tool), try to point the Dockerfile to a defined commit or release of the tool. This can be done like this:
+
+On R:
+```bash
+R -e "library(devtools); install_github('jianlianggao/batman/batman',ref='c02ac5cf9206373d2dde1b8e12548964f8379627'); remove.packages('devtools')" && \
+```
+
+in which case we are pointing to a defined commit.
+
+Getting particular files:
+```bash
+ENV WRAPPER_REVISION aebde21cd2c21a09f138abb48bea19325b91d304
+
+RUN apt-get -y update && apt-get -y install --no-install-recommends curl zip && \
+    curl https://raw.githubusercontent.com/ISA-tools/mzml2isa-galaxy/$WRAPPER_REVISION/galaxy/mzml2isa/wrapper.py -o /usr/local/bin/wrapper.py && \
+    curl https://raw.githubusercontent.com/ISA-tools/mzml2isa-galaxy/$WRAPPER_REVISION/galaxy/mzml2isa/pub_role.loc -o /usr/local/bin/pub_role.loc && \
+    curl https://raw.githubusercontent.com/ISA-tools/mzml2isa-galaxy/$WRAPPER_REVISION/galaxy/mzml2isa/pub_role.loc -o /usr/local/bin/pub_status.loc && \
+    chmod a+x /usr/local/bin/wrapper.py && \
+    apt-get purge -y curl && \
+    apt-get autoremove -y && apt-get clean && rm -rf /var/lib/apt/lists/* /tmp/* /var/tmp/*
+```
+
+
+
+
 ## Don'ts
 
 - Do not upgrade the base image, that is to be done by the maintainer of the image: don't do `apt-get upgrade` or `apt-get dist-upgrade`. This is a docker best practice (not to do upgrades of the base image).
