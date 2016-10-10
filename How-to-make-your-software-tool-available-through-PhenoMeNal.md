@@ -2,7 +2,7 @@
 
 If you are familiar with docker and other technologies used within our project, you can simply follow the next steps:
 
-- [Create a dockerfile](Dockerfile-Guide), with a repo inside [phnmnl github organization](https://github.com/phnmnl/) named container-<your-tool>, for your tool.
+- [Create a dockerfile](Dockerfile-Guide), with a repo inside [phnmnl github organization](https://github.com/phnmnl/) named `container-<your-tool>`, for your tool.
 - Once your docker image builds locally, [add it as a job in Jenkins](Jenkins-Guide). You should have authentication details for this already.
 - Write a Galaxy tool wrapper.
 - Test your Galaxy tool wrapper plus container on a [local deployment of Kubernetes using minikube](https://github.com/phnmnl/phenomenal-h2020/wiki/galaxy-with-k8s).
