@@ -2,5 +2,5 @@ Characterization of the physiological variations of the metabolome in biofluids 
 
 Tools for the Sacurine data analysis
 * **Univariate**: Univariate hypothesis testing with multiple testing correction
-* ** Multivariate**: Principal Component Analysis (PCA) and (Orthogonal) Partial Least Squares (OPLS) regression and classification
+* **Multivariate**: Principal Component Analysis (PCA) and (Orthogonal) Partial Least Squares (OPLS) regression and classification
 * **Biosigner**: Feature selection methodology applied to the Partial Least Squares - Discriminant Analysis (PLS-DA), Random Forest, and Support Vector Machines (SVM), respectively
