@@ -5,3 +5,4 @@
 - Using Mesos
 - Using Mantl
 - [Deploy your workflow with Ansible](Deploy-your-workflow-with-Ansible) (Work-in-progress)
+- [Sacurine Statistical Workflow Tutorial](Sacurine-statistical-workflow) (Work-in-progress)
