@@ -28,3 +28,55 @@ This script firstly creates persistent volume for Minikube as well as for Galaxy
 # Uninstallation of Local PhenoMeNal Workflow
 
 To uninstall the local PhenoMeNal Workflow, please visit [Uninstallation of Local PhenoMeNal Workflow](Uninstallation-of-Local-PhenoMeNal-Workflow).
+
+# Alternative: deploy Galaxy using Helm
+
+Helm is a package manager for Kubernetes. We have created a Helm package to easily deploy Galaxy on Kubernetes, both for production and for development mode. Helm has been blessed as an official Kubernetes project (lives under the Kubernetes organization in GitHub).
+
+## Additional pre-requisite
+
+- Install the Helm binary. Can be obtained from [here](https://github.com/kubernetes/helm#install).
+- Init your Kubernetes cluster with Helm (supposes that you have a running cluster accessible through `kubectl` which is the case for minikube). This is run from your host machine, where you would run `kubectl`.
+
+```
+$ helm init
+```
+
+- Add our Helm repo:
+
+```
+$ helm repo add galaxy-helm-repo https://pcm32.github.io/galaxy-helm-charts
+```
+
+## Deploy for developers in minikube
+
+```
+$ helm install --set development_folder=/Users/jdoe/Development/where-galaxy-config-tools-are,pv_minikube="yes" galaxy-helm-repo/galaxy-simple
+```
+
+Where the `development_folder` variable needs to point to the folder where you have the Galaxy `config` and `tools` folder, for development purposes. This setup will generate as well a Persistent Volume in minikube, inside `/data/galaxy-data` folder.
+
+## Deploy for users in minikube
+
+This is an alternative to the previous, but instead we remove the `development_folder` variable:
+
+```
+$ helm install --set pv_minikube="yes" galaxy-helm-repo/galaxy-simple
+```
+
+
+## Bring down your Galaxy deployment
+
+First, check your active helm deployments:
+
+```
+$ helm list
+NAME        	REVISION	UPDATED                 	STATUS  	CHART              
+tufted-heron	1       	Mon Oct 24 15:10:21 2016	DEPLOYED	galaxy-simple-0.1.2
+```
+
+Then using the name of the deployment, for this example it would be:
+
+```
+$ helm delete tufted-heron
+```
