@@ -48,6 +48,8 @@ $ helm init
 $ helm repo add galaxy-helm-repo https://pcm32.github.io/galaxy-helm-charts
 ```
 
+If you delete your minikube VM with `minikube delete` for any reason, you will need to do the `helm init` step again. Otherwise, the above steps need to be done only once.
+
 ## Deploy for developers in minikube
 
 ```
