@@ -10,14 +10,30 @@
 
 # Specification
 
-Logo: The logo needs have the text "Logo" inside the square bracket place holder to be recognized at the App Library.
-Tool name: First single hashtag (#) will be taken as tool name.
+- Logo: The logo needs have the text "Logo" inside the square bracket place holder to be recognized at the App Library.
+
+    For example:
+```
+    ![Logo](rNMR_logo.gif)
+```
+
+- Tool name: First single hashtag (#) will be taken as tool name.
+
+    For example:
+```
+    # rNMR
+```
+
 Version: Should always go after the first hastag and before the second hastag. The line needs to respond to the regexp "^Version: (.+)" being the first group the actual version.
 
+    For example:
+```
+    Version: 1.0.0
+```
 
 Fields: for the App Library, the following fields will be parsed:
 
-
+```
 # Name of the tool
 Version: z.x-whatever
 ## Short description
@@ -74,7 +90,7 @@ Use AMA style publications as a list (you can export AMA from PubMed, on the For
 
 IMPORTANT! Publication section must be at the end and cannot be emptied.
 --> 
-
+``` 
 # Point of Contact
 - Upon the completion of your container README.md, please send the URL of your container GitHub Repository to [Sijin He] (sijin@ebi.ac.uk)
 - Please feel free to contact [Sijin He] (sijin@ebi.ac.uk) if you have any question regarding the creation of README.md.
