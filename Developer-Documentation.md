@@ -6,3 +6,4 @@
 - Notes on container streamlining, testing & statistics (Merge-Google-doc-here)
 - [Container testing proposals](Container-testing-proposals)
 - Configure Workflows and Microservices
+- [The Guideline for Container GitHub Respository README.md Creation](The-Guideline-for-Container-GitHub-Respository-README.md-Creation)
