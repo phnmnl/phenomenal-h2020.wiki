@@ -1,14 +1,15 @@
-# Objectives
+# The Guideline for Container GitHub Respository README.md Creation
+##  Objectives
 - to make sure each container Github repository has its own README.md
 - to make sure each container Github repository follows the structure and same style
 - to be able to reuse README.md for [PhenoMeNal App Library] (http://portal.phenomenal-h2020.eu/app-library) without extra inputs
 
-# Guideline
+## Guideline
 - please create README.md in your container GitHub Repository
 - strictly follow the specification in the next section
 - for quick start, you can use Example Template in the end of this document
 
-# Specification
+## Specification
 
 - Logo: The logo needs have the text "Logo" inside the square bracket place holder to be recognized at the App Library.
 
@@ -139,9 +140,9 @@ IMPORTANT! Publication section must be at the end and cannot be emptied.
 ```
 
 
-# Point of Contact
+## Point of Contact
 - Upon the completion of your container README.md, please send the URL of your container GitHub Repository to [Sijin He] (sijin@ebi.ac.uk)
 - Please feel free to contact [Sijin He] (sijin@ebi.ac.uk) if you have any question regarding the creation of README.md.
 
-# Example Template
+## Example Template
 - An example template can be found from the README.md of rNMR (https://github.com/phnmnl/container-rnmr/blob/master/README.md)
