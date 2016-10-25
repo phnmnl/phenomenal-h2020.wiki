@@ -23,7 +23,7 @@
 # rNMR
 ```
 
-Version: Should always go after the first hastag and before the second hastag. The line needs to respond to the regexp "^Version: (.+)" being the first group the actual version. This is the version of the tool being containerised. Example:
+- Version: Should always go after the first hastag and before the second hastag. The line needs to respond to the regexp "^Version: (.+)" being the first group the actual version. This is the version of the tool being containerised. Example:
 
 ```
 Version: 1.0.0
@@ -31,7 +31,6 @@ Version: 1.0.0
 
 Fields: for the App Library, the following fields will be parsed. Example:
 
-```
 ## Short Description
 This should only be 20 words or less, hopefully a single sentence.
 
