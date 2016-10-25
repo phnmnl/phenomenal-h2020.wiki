@@ -5,7 +5,8 @@
 
 # Guideline
 - please create README.md in your container GitHub Repository
-- strictly follow the specification in the next section 
+- strictly follow the specification in the next section
+- for quick start, you can use Example Template in the end of this document
 
 # Specification
 
