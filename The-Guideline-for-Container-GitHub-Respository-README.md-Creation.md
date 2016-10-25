@@ -75,6 +75,7 @@ Please add "-" at the front of each item.
 The screenshot needs have the text "screenshot" inside the square bracket place holder to be recognized at the App Library.
 
 ```
+## Screenshots
 ![screenshot](screenshots/s1.gif)
 ![screenshot](screenshots/s2.gif)
 ```
@@ -83,6 +84,7 @@ The screenshot needs have the text "screenshot" inside the square bracket place 
 Please add "-" at the front of each item. 
 
 ```
+## Tool Authors 
 - Ian A. Lewis (University of Calgary)
 - Seth C. Schommer (Wisconsin-Madison University and Sunquest Information Systems)
 - [Author 2](link_to_author_2) (affiliation)
@@ -92,6 +94,7 @@ Please add "-" at the front of each item.
 Please add "-" at the front of each item. 
 
 ```
+## Container Contributors
 - [Kristian Peters](https://github.com/korseby) (IPB Halle)
 - [Contributor 2](link_to_contributior_2) (affiliation)
 ```
@@ -99,27 +102,37 @@ Please add "-" at the front of each item.
 ## Website
 Please add "-" at the front of each item. 
 ```
+## Website
 - http://rnmr.nmrfam.wisc.edu/
 ```
 
 ## Git Repository
 Please add "-" at the front of each item. 
 ```
+## Git Repository
 - https://github.com/phnmnl/container-rnmr.git
 ```
 
 ## Installation 
 Free text with triple tick code blocks, comprising docker, ipython and galaxy usage
 
+```
+## Installation 
+```
+
 ## Usage Instructions
 Free text with triple tick code blocks, comprising docker, ipython and galaxy usage
 
+```
+## Usage Instructions
+```
 
 ## Publications
 Use AMA style publications as a list (you can export AMA from PubMed, on the Formats: Citation link when looking at the entry).
 IMPORTANT! Publication section must be at the end and cannot be emptied.
 
 ```
+## Publications
 - Lewis IA, Schommer SC, Markley JL. rNMR: open source software for identifying and quantifying metabolites in NMR spectra. Magnetic Resonance in Chemistry . 2009;47(S1):S123-S126. doi:10.1002/mrc.2526.
 ```
 
