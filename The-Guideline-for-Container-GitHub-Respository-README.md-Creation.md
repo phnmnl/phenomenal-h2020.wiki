@@ -36,8 +36,19 @@ For the App Library, the following fields will be parsed. Examples:
 - Short Description
 This should only be 20 words or less, hopefully a single sentence.
 
+```
+## Short description
+
+Super tool, produces unbelievably exact results even with noisy data.
+```
+
 - Description
 You can put the tool's paper abstract, or any other description into this section, there is no word limit.
+
+```
+### Description
+For a long time, the field of bioinformatics have longed a tool that can deal with data noise while still producing very exact results. Here we present Super tool.... a paragraph of text or so...
+```
 
 - Key features
 This section provides a list of features about this app. 
