@@ -43,6 +43,7 @@ Please add "-" at the front of each feature.
 Otherwise, README.md will not be parsed properly. Example:
 
 ```
+## Key features
 - NMR Processing
 - MS
 ```
@@ -53,6 +54,7 @@ Please add "-" at the front of each item.
 "/" is as the indication for a child node in a tree. Example:
 
 ```
+## Functionality
 - Annotation / NMR
 - Post-processing
 ```
@@ -64,6 +66,7 @@ Please add "-" at the front of each item.
 "/" is as the indication for a child node in a tree.
 
 ```
+## Approaches
 - Metabolomics / Targeted
 ```
   
@@ -73,6 +76,7 @@ Please add "-" at the front of each item.
 "/" is as the indication for a child node in a tree.
 
 ```
+## Instrument Data Types
 - NMR / 1D NMR
 - NMR / 2D NMR / 2D TOCSY
 - NMR / 1H NMR
@@ -128,9 +132,9 @@ Free text with triple tick code blocks, comprising docker, ipython and galaxy us
 ```
 ## Installation 
 
-\`\`\`
+triple`
 docker pull ...
-\`\`\`
+triple`
 ```
 
 - Usage Instruction: 
