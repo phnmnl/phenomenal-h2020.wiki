@@ -29,15 +29,17 @@
 Version: 1.0.0
 ```
 
-Fields: for the App Library, the following fields will be parsed. Example:
+## Fields
 
-## Short Description
+For the App Library, the following fields will be parsed. Examples:
+
+- Short Description
 This should only be 20 words or less, hopefully a single sentence.
 
-## Description
+- Description
 You can put the tool's paper abstract, or any other description into this section, there is no word limit.
 
-## Key features
+- Key features
 This section provides a list of features about this app. 
 Please add "-" at the front of each feature. 
 Otherwise, README.md will not be parsed properly. Example:
@@ -48,7 +50,7 @@ Otherwise, README.md will not be parsed properly. Example:
 - MS
 ```
 
-## Functionality
+- Functionality
 Please select suitable category from https://docs.google.com/document/d/1TRhBu_APl1BI1sp5fsAnwkKt39877PBsrLOUlm_UsxY
 Please add "-" at the front of each item. 
 "/" is as the indication for a child node in a tree. Example:
@@ -60,7 +62,7 @@ Please add "-" at the front of each item.
 ```
 
 
-## Approaches
+- Approaches
 Please select suitable category from https://docs.google.com/document/d/1TRhBu_APl1BI1sp5fsAnwkKt39877PBsrLOUlm_UsxY
 Please add "-" at the front of each item. 
 "/" is as the indication for a child node in a tree.
@@ -70,7 +72,7 @@ Please add "-" at the front of each item.
 - Metabolomics / Targeted
 ```
   
-## Instrument Data Types
+- Instrument Data Types
 Please select suitable category from https://docs.google.com/document/d/1TRhBu_APl1BI1sp5fsAnwkKt39877PBsrLOUlm_UsxY
 Please add "-" at the front of each item. 
 "/" is as the indication for a child node in a tree.
