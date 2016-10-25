@@ -12,21 +12,18 @@
 
 - Logo: The logo needs have the text "Logo" inside the square bracket place holder to be recognized at the App Library.
 
-    For example:
 ```
     ![Logo](rNMR_logo.gif)
 ```
 
 - Tool name: First single hashtag (#) will be taken as tool name.
 
-    For example:
 ```
     # rNMR
 ```
 
 Version: Should always go after the first hastag and before the second hastag. The line needs to respond to the regexp "^Version: (.+)" being the first group the actual version.
 
-    For example:
 ```
     Version: 1.0.0
 ```
@@ -34,35 +31,40 @@ Version: Should always go after the first hastag and before the second hastag. T
 Fields: for the App Library, the following fields will be parsed:
 
 ```
-# Name of the tool
-Version: z.x-whatever
-## Short description
-  <!-- This should only be 20 to 40 words, hopefully a single sentence. -->
-## Description
-## Key features
+## Short Description
+This should only be 20 words or less, hopefully a single sentence.
 
+## Description
+You can put paper abstract, or any other description into this section, there is no word limit.
+
+## Key features
+This section lists a list of features about this app. 
+Please add "-" at the front of each feature. 
+Otherwise, README.md will not be parsed properly.
+
+- NMR Processing
+- MS
 
 ## Functionality
-<!-- Please select suitable category from https://docs.google.com/document/d/1TRhBu_APl1BI1sp5fsAnwkKt39877PBsrLOUlm_UsxY/edit -->
-
+Please select suitable category from https://docs.google.com/document/d/1TRhBu_APl1BI1sp5fsAnwkKt39877PBsrLOUlm_UsxY
+Please add "-" at the front of each item. 
+"/" is as the indication for a child node in a tree.
 
 - Annotation / NMR
 - Post-processing
 
 
 ## Approaches
-
-
-<!-- Please select suitable category from https://docs.google.com/document/d/1TRhBu_APl1BI1sp5fsAnwkKt39877PBsrLOUlm_UsxY/edit -->
-
+Please select suitable category from https://docs.google.com/document/d/1TRhBu_APl1BI1sp5fsAnwkKt39877PBsrLOUlm_UsxY
+Please add "-" at the front of each item. 
+"/" is as the indication for a child node in a tree.
 
 - Metabolomics / Targeted
   
 ## Instrument Data Types
-
-
-<!-- Please select suitable category from https://docs.google.com/document/d/1TRhBu_APl1BI1sp5fsAnwkKt39877PBsrLOUlm_UsxY/edit -->
-
+Please select suitable category from https://docs.google.com/document/d/1TRhBu_APl1BI1sp5fsAnwkKt39877PBsrLOUlm_UsxY
+Please add "-" at the front of each item. 
+"/" is as the indication for a child node in a tree.
 
 - NMR / 1D NMR
 - NMR / 2D NMR / 2D TOCSY
