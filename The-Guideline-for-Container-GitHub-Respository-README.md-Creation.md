@@ -72,7 +72,7 @@ Please add "-" at the front of each item.
 - NMR / 1H NMR
 ```
 
-- Screenshots
+- Screenshots: 
 The screenshot needs have the text "screenshot" inside the square bracket place holder to be recognized at the App Library.
 
 ```
@@ -81,7 +81,7 @@ The screenshot needs have the text "screenshot" inside the square bracket place 
 ![screenshot](screenshots/s2.gif)
 ```
 
-- Tool Authors 
+- Tool Authors: 
 Please add "-" at the front of each item. 
 
 ```
@@ -91,7 +91,7 @@ Please add "-" at the front of each item.
 - [Author 2](link_to_author_2) (affiliation)
 ```
 
-- Container Contributors
+- Container Contributors: 
 Please add "-" at the front of each item. 
 
 ```
@@ -100,7 +100,7 @@ Please add "-" at the front of each item.
 - [Contributor 2](link_to_contributior_2) (affiliation)
 ```
 
-- Website
+- Website: 
 Please add "-" at the front of each item.
 
 ```
@@ -108,7 +108,7 @@ Please add "-" at the front of each item.
 - http://rnmr.nmrfam.wisc.edu/
 ```
 
-- Git Repository
+- Git Repository: 
 Please add "-" at the front of each item. 
 
 ```
@@ -116,21 +116,21 @@ Please add "-" at the front of each item.
 - https://github.com/phnmnl/container-rnmr.git
 ```
 
-- Installation 
+- Installation: 
 Free text with triple tick code blocks, comprising docker, ipython and galaxy usage
 
 ```
 ## Installation 
 ```
 
-- Usage Instructions
+- Usage Instruction: 
 Free text with triple tick code blocks, comprising docker, ipython and galaxy usage
 
 ```
 ## Usage Instructions
 ```
 
-- Publications
+- Publications: 
 Use AMA style publications as a list (you can export AMA from PubMed, on the Formats: Citation link when looking at the entry).
 IMPORTANT! Publication section must be at the end and cannot be emptied.
 
