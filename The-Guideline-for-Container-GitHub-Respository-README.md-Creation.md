@@ -11,7 +11,8 @@
 
 
 # Point of Contact
-Please contact [Sijin He] (sijin@ebi.ac.uk) if you have any question regarding this.
+- Upton the completion of specification, please send the URL of your container GitHub Repository to [Sijin He] (sijin@ebi.ac.uk)
+- please feel free to contact [Sijin He] (sijin@ebi.ac.uk) if you have any question regarding the creation of README.md.
 
 # Example Template
 
