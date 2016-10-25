@@ -9,6 +9,70 @@
 
 # Specification
 
+Logo: The logo needs have the text "Logo" inside the square bracket place holder to be recognized at the App Library.
+Tool name: First single hashtag (#) will be taken as tool name.
+Version: Should always go after the first hastag and before the second hastag. The line needs to respond to the regexp "^Version: (.+)" being the first group the actual version.
+
+
+Fields: for the App Library, the following fields will be parsed:
+
+
+# Name of the tool
+Version: z.x-whatever
+## Short description
+  <!-- This should only be 20 to 40 words, hopefully a single sentence. -->
+## Description
+## Key features
+
+
+## Functionality
+<!-- Please select suitable category from https://docs.google.com/document/d/1TRhBu_APl1BI1sp5fsAnwkKt39877PBsrLOUlm_UsxY/edit -->
+
+
+- Annotation / NMR
+- Post-processing
+
+
+## Approaches
+
+
+<!-- Please select suitable category from https://docs.google.com/document/d/1TRhBu_APl1BI1sp5fsAnwkKt39877PBsrLOUlm_UsxY/edit -->
+
+
+- Metabolomics / Targeted
+  
+## Instrument Data Types
+
+
+<!-- Please select suitable category from https://docs.google.com/document/d/1TRhBu_APl1BI1sp5fsAnwkKt39877PBsrLOUlm_UsxY/edit -->
+
+
+- NMR / 1D NMR
+- NMR / 2D NMR / 2D TOCSY
+- NMR / 1H NMR
+
+
+## Screenshots
+![screenshot](screenshots/s1.gif)
+![screenshot](screenshots/s2.gif)
+## Tool Authors 
+- Author 1 and affiliation
+- [Author 2](link_to_author_2) and affiliation
+## Container Contributors
+- Contributor 1
+- [Contributor 2](link_to_contributior_2) and affiliation
+## Website
+## Git Repository
+## Installation 
+## Usage Instructions
+Free text with triple tick code blocks, comprising docker, ipython and galaxy usage
+## Publications
+<!-- Guidance:
+Use AMA style publications as a list (you can export AMA from PubMed, on the Formats: Citation link when looking at the entry).
+
+
+IMPORTANT! Publication section must be at the end and cannot be emptied.
+--> 
 
 # Point of Contact
 - Upon the completion of your container README.md, please send the URL of your container GitHub Repository to [Sijin He] (sijin@ebi.ac.uk)
