@@ -10,12 +10,13 @@ Try it out! Here is a link to an example public instance of the [PhenoMeNal Work
 
  - Linux or macOS: For a single machine development environment on Linux or macOS, currently the official Kubernetes recommendation is to use [Mini-Kube](http://kubernetes.io/docs/getting-started-guides/minikube/). This is the current preferred way.
  - Windows: There is now experimental support on Windows for running mini-kube. Please see these temporary [directions](Windows-mini-kube).
+ - Full Administrator access (root / sudo on Linux, full Admin on Windows) to the computer for installing Mini-Kube. You can add your preferred user to the group docker for using Mini-Kube without root provileges.
 
 # Local Installation of PhenoMeNal Workflow
 
 Please download this [bash script](https://raw.githubusercontent.com/phnmnl/docker-galaxy-k8s-runtime/develop/deployment/install-phenomenal.sh) by right-clicking "save link as".
 
-Become root or using sudo and change the permission of the bash script in a local directory of your choice.
+Change the permission of the bash script in a local directory of your choice.
 
     chmod 755 install-phenomenal.sh
 
