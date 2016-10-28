@@ -14,7 +14,7 @@ PhenoMeNal is a comprehensive and standardised e-infrastructure that will suppor
 
 PhenoMeNal encourages bioinformaticians and software developers to submit and prepare their applications and tools to be available through our e-infrastructure. The primary place of development and contribution is the [PhenoMeNal Github Repository](https://github.com/phnmnl). Here, we compile most of our technical efforts to be included in the e-infrastructure. We encourage bioinformaticians and software developers and gladly assist with preparing applications to be available through PhenoMeNal.
 
-Within PhenoMeNal software will be packaged into containers. We use a technology called [docker](http://www.docker.com/) for packaging applications and all of their dependencies. Docker is available for several platforms including Linux, FreeBSD, Windows and Apple macOS. Installation instructions can be found at [Docker](https://www.docker.com/products/docker). The docker container images can be deployed easily throughout the e-infrastructure and are also available for anybody to be pulled from the [PhenoMeNal Docker Registry](https://docker-registry.phenomenal-h2020.eu/) (only available through the `docker pull` command). For example, to obtain our [Mass IPO container](https://github.com/phnmnl/ipo_docker) to use locally on a machine with docker installed, you would need to execute:
+Within PhenoMeNal software will be packaged into containers. We use a technology called [docker](http://www.docker.com/){:target="_blank"} for packaging applications and all of their dependencies. Docker is available for several platforms including Linux, FreeBSD, Windows and Apple macOS. Installation instructions can be found at [Docker](https://www.docker.com/products/docker){:target="_blank"}. The docker container images can be deployed easily throughout the e-infrastructure and are also available for anybody to be pulled from the [PhenoMeNal Docker Registry](https://docker-registry.phenomenal-h2020.eu/) (only available through the `docker pull` command). For example, to obtain our [Mass IPO container](https://github.com/phnmnl/ipo_docker) to use locally on a machine with docker installed, you would need to execute:
 
 `docker pull docker-registry.phenomenal-h2020.eu/phnmnl/ipo`
 
@@ -22,7 +22,7 @@ which would download for you the container.
 
 Further read on docker can be [obtained here](http://wiki.zenoss.org/download/core/drich_slides/DockerSlides.pdf).
 
-Installation of docker is easy. Unexperienced users just need to follow the instructions of the graphical installer supplied with the [Docker Toolbox](https://www.docker.com/toolbox). While recent Linux distributions come with Docker packages, some older Debian-based Linux distributions require manual intervention to properly install Docker. On Ubuntu Trusty (14.05), Docker can be installed with the following commands:
+Installation of docker is easy. Unexperienced users just need to follow the instructions of the graphical installer supplied by [Docker](https://www.docker.com/products/docker){:target="_blank"}. While recent Linux distributions come with Docker packages, some older Debian-based Linux distributions require manual intervention to properly install Docker. On Ubuntu Trusty (14.05), Docker can be installed with the following commands:
 
 ```bash    
 sudo apt-key adv --keyserver hkp://p80.pool.sks-keyservers.net:80 --recv-keys 58118E89F3A912897C070ADBF76221572C52609D
