@@ -168,8 +168,8 @@ IMPORTANT! Publication section must be at the end and cannot be empty.
 
 
 ## Point of Contact
-- Upon the completion of your container README.md, please send the URL of your container GitHub Repository to [Sijin He] (sijin@ebi.ac.uk)
-- Please feel free to contact [Sijin He] (sijin@ebi.ac.uk) if you have any question regarding the creation of README.md.
+- Upon the completion of your container README.md, please send the URL of your container GitHub Repository to [Sijin He](sijin@ebi.ac.uk)
+- Please feel free to contact [Sijin He](sijin@ebi.ac.uk) if you have any question regarding the creation of README.md.
 
 ## Example Template
 - An example template can be found from the README.md of rNMR (https://github.com/phnmnl/container-rnmr/blob/master/README.md)
