@@ -21,7 +21,6 @@ Currently, there are two ways of running:
 ## Common Requirements
 
 - An installation of Kubernetes. See "Creating a cluster" [here](http://kubernetes.io/docs/) for alternatives.
- - Currently this is necessary as the PhenoMeNal MANTL immutable images do not have yet support for Kubernetes. This is expected to change soon.
  - For a single machine development environment on Linux or Mac OS X, currently the official Kubernetes recommendation is to use [Mini-Kube](http://kubernetes.io/docs/getting-started-guides/minikube/). This is the current preferred way.
  - There is now experimental support on Windows for running mini-kube. Please see these temporary [directions](Windows-mini-kube).
  - For a single machine development environment on a Mac OS X machine, we have also succesfully worked with [Kube-Cluster](https://github.com/TheNewNormal/kube-cluster-osx).
