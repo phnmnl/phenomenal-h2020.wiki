@@ -27,9 +27,17 @@ Now, run the following command in the directory.
 
 This script firstly creates persistent volume for Minikube as well as for Galaxy and other tools. It sets up the Galaxy inside Kubernetes.
 
-# Uninstallation of Local PhenoMeNal Workflow
+## Accessing the Galaxy instance
 
-To uninstall the local PhenoMeNal Workflow, please visit [Uninstallation of Local PhenoMeNal Workflow](Uninstallation-of-Local-PhenoMeNal-Workflow).
+Galaxy is now running on the computer-node you have installed PhenoMeNal and deployed Galaxy. You can test the running Galaxy instance with doing the following:
+
+```
+$ curl $(minikube ip):30700
+```
+
+Or just enter the IP address which the command `minikube ip` returns + Port 30700 in your webbrowser, usually it is: `http://192.168.99.100:30700`.
+
+
 
 # Alternative: deploy Galaxy using Helm
 
@@ -69,7 +77,11 @@ $ helm install --set pv_minikube="yes" galaxy-helm-repo/galaxy-simple
 ```
 
 
-## Bring down your Galaxy deployment
+# Uninstallation of Local PhenoMeNal Workflow
+
+To uninstall the local PhenoMeNal Workflow, please visit [Uninstallation of Local PhenoMeNal Workflow](Uninstallation-of-Local-PhenoMeNal-Workflow).
+
+## Alternative: Bring down your Galaxy deployment with helm
 
 First, check your active helm deployments:
 
