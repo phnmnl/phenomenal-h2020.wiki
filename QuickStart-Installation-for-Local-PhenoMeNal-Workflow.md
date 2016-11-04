@@ -6,11 +6,12 @@ This QuickStart guide can help you to set up PhenoMeNal Workflows, based on Gala
 
 Try it out! Here is a link to an example public instance of the [PhenoMeNal Workflow](http://public.phenomenal-h2020.eu/), to get a grasp of what you would get locally.
 
-# Prerequisite
+# Prerequisites
 
  - Linux or macOS: For a single machine development environment on Linux or macOS, currently the official Kubernetes recommendation is to use [Mini-Kube](http://kubernetes.io/docs/getting-started-guides/minikube/). This is the current preferred way.
  - Windows: There is now experimental support on Windows for running mini-kube. Please see these temporary [directions](Windows-mini-kube).
  - Full Administrator access (root / sudo on Linux, full Admin on Windows) to the computer for installing Mini-Kube. You can add your preferred user to the group docker for using Mini-Kube without root provileges.
+ - Before installing the PhenoMeNal Workflow, make sure that minikube is running and the command `minikube start` gives something like `Kubernetes is available at https://192.168.99.100:8443` as output.
 
 # Local Installation of PhenoMeNal Workflow
 
