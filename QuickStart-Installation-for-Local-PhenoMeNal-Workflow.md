@@ -13,33 +13,7 @@ Try it out! Here is a link to an example public instance of the [PhenoMeNal Work
  - Full Administrator access (root / sudo on Linux, full Admin on Windows) to the computer for installing Mini-Kube. You can add your preferred user to the group docker for using Mini-Kube without root provileges.
  - Before installing the PhenoMeNal Workflow, make sure that minikube is running and the command `minikube start` gives something like `Kubernetes is available at https://192.168.99.100:8443` as output.
 
-# Local Installation of PhenoMeNal Workflow
-
-Please download this [bash script](https://raw.githubusercontent.com/phnmnl/docker-galaxy-k8s-runtime/develop/deployment/install-phenomenal.sh) by right-clicking "save link as".
-
-Change the permission of the bash script in a local directory of your choice.
-
-    chmod 755 install-phenomenal.sh
-
-Now, run the following command in the directory. 
-
-    ./install-phenomenal.sh
-
-This script firstly creates persistent volume for Minikube as well as for Galaxy and other tools. It sets up the Galaxy inside Kubernetes.
-
-## Accessing the Galaxy instance
-
-Galaxy is now running on the computer-node you have installed PhenoMeNal and deployed Galaxy. You can test the running Galaxy instance with doing the following:
-
-```
-$ curl $(minikube ip):30700
-```
-
-Or just enter the IP address which the command `minikube ip` returns + Port 30700 in your webbrowser, usually it is: `http://192.168.99.100:30700`.
-
-
-
-# Alternative: deploy Galaxy using Helm
+# Deploy Galaxy using Helm
 
 Helm is a package manager for Kubernetes. We have created a Helm package to easily deploy Galaxy on Kubernetes, both for production and for development mode. Helm has been blessed as an official Kubernetes project (lives under the Kubernetes organization in GitHub).
 
@@ -76,12 +50,17 @@ This is an alternative to the previous, but instead we remove the `development_f
 $ helm install --set pv_minikube="yes" galaxy-helm-repo/galaxy-simple
 ```
 
+## Accessing the Galaxy instance
 
-# Uninstallation of Local PhenoMeNal Workflow
+Galaxy is now running on the computer-node you have installed PhenoMeNal and deployed Galaxy. You can test the running Galaxy instance with doing the following:
 
-To uninstall the local PhenoMeNal Workflow, please visit [Uninstallation of Local PhenoMeNal Workflow](Uninstallation-of-Local-PhenoMeNal-Workflow).
+```
+$ curl $(minikube ip):30700
+```
 
-## Alternative: Bring down your Galaxy deployment with helm
+Or just enter the IP address which the command `minikube ip` returns + Port 30700 in your webbrowser, usually it is: `http://192.168.99.100:30700` (please note, it is http and not https).
+
+## Bring down your Galaxy deployment with helm
 
 First, check your active helm deployments:
 
@@ -96,3 +75,25 @@ Then using the name of the deployment, for this example it would be:
 ```
 $ helm delete tufted-heron
 ```
+
+# Deprecated: Local Installation of PhenoMeNal Workflow
+
+This installation is deprecated, you should be using instead the helm based installation. Only use this if helm based installation does not work.
+
+Please download this [bash script](https://raw.githubusercontent.com/phnmnl/docker-galaxy-k8s-runtime/develop/deployment/install-phenomenal.sh) by right-clicking "save link as".
+
+Change the permission of the bash script in a local directory of your choice.
+
+    chmod 755 install-phenomenal.sh
+
+Now, run the following command in the directory. 
+
+    ./install-phenomenal.sh
+
+This script firstly creates persistent volume for Minikube as well as for Galaxy and other tools. It sets up the Galaxy inside Kubernetes.
+
+
+# Uninstallation of Local PhenoMeNal Workflow
+
+To uninstall the local PhenoMeNal Workflow, please visit [Uninstallation of Local PhenoMeNal Workflow](Uninstallation-of-Local-PhenoMeNal-Workflow).
+
