@@ -25,6 +25,8 @@ RUN wget http://url/to/my/data.test1.tar.gz
 RUN exec_myapp -i data.test1.tar.gz
 ```
 
+A real example of this is available at the [midcor testing job](http://phenomenal-h2020.eu/jenkins/view/Tests/job/test-midcor-t1t1/) on the PhenoMeNal Jenkins.
+
 ### Pros
 - The `tool_image` only keeps  whatever is necessary for the tool and is not augmented in size by any testing dependencies/data.
 - You could have even one separate container per unit test if wanted.
