@@ -170,3 +170,25 @@ $ kubect exec -i -t galaxy-k8s-8izfr bash
 root@galaxy-k8s-8izfr:/galaxy# ./run.sh --restart
 ```
 
+# Bring your tool to the public PhenoMeNal Galaxy instance
+
+Once you have tested your tool intensively, it is ready to be used in the running public PhenoMeNal Galaxy instance.
+
+For that, you should clone the `container-galaxy-k8s-runtime` repo and make sure that you work on the development branch in our github!
+
+```
+git clone -b develop https://github.com/phnmnl/container-galaxy-k8s-runtime
+```
+
+Next. You make the following changes:
+- First, add your tool xml to [the appropriate Galaxy tool folder](https://github.com/phnmnl/container-galaxy-k8s-runtime/tree/develop/tools/phenomenal).
+- Add your tool to the [config/job_conf.xml](https://github.com/phnmnl/container-galaxy-k8s-runtime/tree/develop/config/job_conf.xml), including its destination.
+- Add your tool to the [config/tool_conf.xml](https://github.com/phnmnl/container-galaxy-k8s-runtime/tree/develop/config/tool_conf.xml).
+
+Finally, publish your changes as usual to the devel branch of our Galaxy repo:
+
+```
+git add .
+git commit
+git push
+```
