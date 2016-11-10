@@ -22,7 +22,7 @@ spec:
     spec:
       containers:
       - name: galaxy-k8s
-        image: docker-registry.phenomenal-h2020.eu/phnmnl/galaxy-k8s-runtime
+        image: container-registry.phenomenal-h2020.eu/phnmnl/galaxy-k8s-runtime
         command: ["/bin/bash","-c","mkdir -p /opt/galaxy_data/database-sqlite && ./run.sh --daemon && tail -f paster.log"]
         lifecycle: 
           preStop:
@@ -96,7 +96,7 @@ cp MyTool.xml $GALAXY_ROOT/tools/phenomenal/nmr/
 <destinations default="local">
         ...
         <destination id="MyTool-container" runner="k8s">
-            <param id="docker_repo_override">docker-registry.phenomenal-h2020.eu</param>
+            <param id="docker_repo_override">container-registry.phenomenal-h2020.eu</param>
             <param id="docker_owner_override">phnmnl</param>
             <param id="docker_image_override">mytool-container</param>
             <param id="docker_tag_override">latest</param>

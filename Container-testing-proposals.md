@@ -9,14 +9,14 @@ Tests are written in subsequent Dockerfiles that start `FROM tool_image`, which 
 Consider a docker image built and tagged as:
 
 ```bash
-docker build -t docker-registry.phenomenal-h2020.eu/phnmnl/myapp .
-docker push docker-registry.phenomenal-h2020.eu/phnmnl/myapp
+docker build -t container-registry.phenomenal-h2020.eu/phnmnl/myapp .
+docker push container-registry.phenomenal-h2020.eu/phnmnl/myapp
 ```
 
 Then we would have a second image for test 1:
 
 ```docker
-FROM docker-registry.phenomenal-h2020.eu/phnmnl/myapp:latest
+FROM container-registry.phenomenal-h2020.eu/phnmnl/myapp:latest
 MAINTAINER PhenoMeNal-H2020 Project ( phenomenal-h2020-users@googlegroups.com )
 
 # We get the data
