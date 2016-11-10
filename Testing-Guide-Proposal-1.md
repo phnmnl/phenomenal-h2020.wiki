@@ -18,7 +18,7 @@ RUN runMidcor.R -i midcor_outin_input.csv -o output.csv
 # we are currently not testing for the correctness of the run, but at least we know that is running without issues.
 ```
 
-This would give us the chance as well to, for instance, `apt-get install -y wget` if that wasn't available in the original container. This first approach is available at the container-test-midcor repo, on this [Dockerfile](https://github.com/phnmnl/container-test-midcor/blob/develop/type1/test1/Dockerfile). 
+This would give us the chance as well to obtain the `wget` tool through `apt-get install -y wget` if it wasn't available in the original container. This first approach is available at the container-test-midcor repo, on this [Dockerfile](https://github.com/phnmnl/container-test-midcor/blob/develop/type1/test1/Dockerfile). 
 
 Please note the directory structure where that Dockerfile is present: 
 
