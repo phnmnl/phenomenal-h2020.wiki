@@ -32,7 +32,7 @@ A better approach, however, would be to include all this logic in the first cont
 
 ## Add testing logic to first container
 
-Originally, the midcor container looked like this:
+Originally, the midcor container Dockerfile looked like this:
 
 ```
 FROM r-base:3.3.1
@@ -56,14 +56,14 @@ RUN chmod +x /usr/bin/runMidcor.R
 ENTRYPOINT ["runMidcor.R"]
 ``` 
 
-Well, I made some simplifications for brevity. However, the point is to be able to use a second container to run tests. After starting a new feature through git-flow, named `feature/createTest1`, we could add the previously shown logic:
+However, the point is to be able to use a second container to run tests. After starting a new feature in the original `container-midcor` git repo through git-flow, named `feature/createTest1`, we could add the previously shown logic:
 
 ```
 wget "https://drive.google.com/uc?export=download&id=0B2e3YmwhK4fkeW1ORld3ZVZ2ZDQ" -O midcor_outin_input.csv
 runMidcor.R -i midcor_outin_input.csv -o output.csv
 ```
 
-to a bash script `runTest1.sh`, as it has been done on this [commit](https://github.com/phnmnl/container-midcor/commit/1307038499acb8a825afd8ba5efa5bd2381edea1), and then add this file to the original container (see [commit](https://github.com/phnmnl/container-midcor/commit/98ff9aa48c665d56c16c7508fee0bf9f196746ad)), modifying the original container like this:
+to a bash script `runTest1.sh`, which we add to the `container-midcor` git repo (the repo of the original tool container) on the scripts folder, as it has been done on this [commit](https://github.com/phnmnl/container-midcor/commit/1307038499acb8a825afd8ba5efa5bd2381edea1), and then add this file to the Dockerfile on that same original container repo (see [commit](https://github.com/phnmnl/container-midcor/commit/98ff9aa48c665d56c16c7508fee0bf9f196746ad)), modifying the original Dockerfile like this:
 
 ``` 
 # Add scripts folder to container
@@ -78,7 +78,7 @@ Having added the runTest1.sh to the repo and to the Dockefile, and making sure i
 
 Please note that the mere addition of the `runTest1.sh` bash script doesn't imply its execution on the original container, hence none of the data or additionally required packages will be added to the container. Only the text file containing the script will be added, which is negible in terms of size.
 
-From here, our secondary container would be simpler:
+From here, our secondary container, stored at the `container-test-midcor` repo would be simpler:
 
 ```
 FROM container-registry.phenomenal-h2020.eu/phnmnl/midcor:latest
