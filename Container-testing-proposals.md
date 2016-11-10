@@ -1,5 +1,9 @@
 # Unit-testing like (individual container testing)
 
+## Quickstart
+
+For the different proposals, keep reading this document. Implementation guides for some of these proposals are [here](Container-testing-guides). 
+
 ## Proposal 1: FROM tool_image (build based)
 
 Tests are written in subsequent Dockerfiles that start `FROM tool_image`, which is the original image for the tool. Each subsequent Dockerfile contains all the necessary arrangements (additional testing dependencies, pull data, run commands, possibly compare with expected output, or simple call a defined test suite). Testing is done when you do `docker build -t tool_test1 Dockerfile.test1`, image is deleted upon test completion, CI reports success or failure per test, including build log. Tests are triggered when the docker image building & pushing is successful at the CI, on the “latest” image, as a chained job.
