@@ -4,7 +4,7 @@ On a type 1 test, docker-build based, we will create a seconday container which 
 
 ## Create secondary container
 
-To store this, we create a new repo under [PhenoMeNal GitHub organization](https://github.com/phnmnl), named container-test-midcor. Name the container-test repo accordingly for your tool.
+To store this, we create a new repo under [PhenoMeNal GitHub organization](https://github.com/phnmnl), named container-test-midcor for the sake of the example followed here. Name the container-test repo accordingly for your tool.
 
 A natural thing to do here would be to create a secondary container with all the required logic:
 
