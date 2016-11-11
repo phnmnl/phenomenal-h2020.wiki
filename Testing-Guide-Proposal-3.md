@@ -16,7 +16,7 @@ git checkout develop
 git pull
 ```
 
-- **Optional Git-flow** (if you do these, then you need to stick to git flow for the rest of the tutorial, unless that you understand git enough to get out of it): 
+- **Optional Git-flow** (if you do these, then you need to stick to git flow [cheatsheet](http://danielkummer.github.io/git-flow-cheatsheet/) for the rest of the tutorial, unless that you understand git enough to get out of it): 
   - Init the repository for git flow if it hasn't been initialized
   - Start a new feature for adding the test logic.
 ```
