@@ -1,0 +1,77 @@
+# Guide for adding tests (type 3)
+
+Here we will add a test for which the logic is embedded in the original container that we are testing, but where the test is run on the container orchestrator through Jenkins.
+
+## Add testing logic to original container
+
+If you haven't done yet so, add all the logic of the test to the original container, this will be shown through an example with container-mzml2isa:
+
+- Go to the local version of the container git repository that you intend to test
+  - Clone it if you don't have it locally, for this example, that would be `git clone https://github.com/phnmnl/container-mzml2isa` or through your favourite git client.
+  - If you had it previously, make sure that you're in the correct branch and up-to-date, which for this example would be:
+
+```
+cd container-mzml2isa
+git checkout develop
+git pull
+```
+
+- Optional Git-flow: start a new feature for adding the test logic.
+
+```
+git flow feature start addTest1
+```
+
+- Create a `runTest1.sh` file with your testing logic, for this example, I wrote:
+
+```bash
+#!/bin/bash
+
+apt-get update && apt-get install -y --no-install-recommends wget
+wget --no-check-certificate https://github.com/ISA-tools/mzml2isa-galaxy/raw/master/galaxy/mzml2isa/test-data/metabolomics_study.zip
+mkdir /tmp/study-dir
+wrapper.py -html_file /tmp/study-dir/index.html -inputzip metabolomics_study.zip -out_dir /tmp/study-dir -study_title "test-study"
+
+# check that files were created
+if ! [ -e "/tmp/study-dir/index.html" ]; then
+	echo "HTML file doesn't exist"
+	exit 1
+fi
+
+if ! [ -e "/tmp/study-dir/test-study/i_Investigation.txt" ]; then
+	echo "ISA investigation file not found"
+	exit 1
+fi
+
+echo "All files created successfully"
+```
+
+- Add file to the git repo: `git add runTest1.sh`
+- Add file to the Dockerfile in the path and make it executable. For this example, I added the following to the Dockerfile:
+
+```
+ADD runTest1.sh /usr/local/bin/runTest1.sh
+RUN chmod +x /usr/local/bin/runTest1.sh
+```
+
+- Make sure that you can build the Dockerfile locally. For this example `docker build -t pcm32/mzml2isa .`
+- Check that your test script works in the container. For this example `docker run -it --entrypoint=runTest1.sh pcm32/mzml2isa`
+- Add changes done to the Dockerfile for the commit: `git add Dockerfile`
+- Commit changes through the cli `git commit -m "Adds testing logic to container"` or other git client. 
+- Optional Git-flow: close feature `git flow feature finish addTest1`
+- The image should be rebuilt in Jenkins on its own, and pushed to the registry, check that the job is succesful.
+
+## Create testing job in Jenkins
+
+Now that we have embedded the testing logic on the original container, we will add this as a job in Jenkins to be executed on the Kubernetes container orchestrator. Although you don't need to replicate this, we have previously set up for this:
+
+- Jenkins slave nodes with the ability to execute `kubectl`.
+- Added the Kubernetes cluster config file containing all necessary keys/certificates as a secret file on Jenkins.
+- Added the helm client to slaves, and initialised helm on slaves to talk to the cluster.
+- Created a helm template repo on []().
+- Created a pod template for our test jobs.
+- Created a bash script to execute everything, which uses environment variables that you will set up in Jenkins.
+
+As an explanation, what will happen now is that Jenkins, through its slaves, will run helm to deploy the test job based on environment variables that you will setup in the Jenkins job for testing your container.
+
+
