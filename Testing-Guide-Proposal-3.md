@@ -1,6 +1,8 @@
 # Guide for adding tests (type 3)
 
-Here we will add a test for which the logic is embedded in the original container that we are testing, but where the test is run on the container orchestrator through Jenkins.
+In this type of implementation for testing containers, we aim at executing the test by running the container to be tested on the Kubernetes container orchestrator. Running on the container orchestrator means that we replicate as much as possible a production environment, while allowing at the same time for more CPU/IO intensive testing that what we could achieve on the Jenkins slaves. We propose to store the logic of the test (ie. the code to retrieve test data and execute the test) in a bash script inside the original container, avoiding a secondary container and associated git repo. The following figure illustrates the complete cycle.
+![testing-containers-in-the-orchestrator](images/testing-guide/testing-in-k8s.png)
+
 
 ## Add testing logic to original container
 
