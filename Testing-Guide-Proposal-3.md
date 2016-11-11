@@ -71,7 +71,7 @@ RUN chmod +x /usr/local/bin/runTest1.sh
 Now that we have embedded the testing logic on the original container, we will add this as a job in Jenkins to be executed on the Kubernetes container orchestrator, everytime after the original container is built. 
 As an explanation, what will happen now is that Jenkins, through its slaves, will run helm to deploy the test job based on environment variables that you will setup in the Jenkins job for testing your container.
 
-### Step for Jenkins job
+### Steps for Jenkins job
 
 - Create a new item, with name `test-your-tool-t3t1` (for this example `test-mzml2isa-t3t1`), copying existing item `test-template-type3`, as shown below. Press "Ok".
 ![create-test-type3-s1](images/testing-guide/config-job-t3-1.png)
