@@ -16,7 +16,7 @@ git checkout develop
 git pull
 ```
 
-- Optional Git-flow (if you do these, then you need to stick to git flow for the rest of the tutorial, unless that you understand git enough to get out of it): 
+- **Optional Git-flow** (if you do these, then you need to stick to git flow for the rest of the tutorial, unless that you understand git enough to get out of it): 
   - Init the repository for git flow if it hasn't been initialized
   - Start a new feature for adding the test logic.
 ```
@@ -62,7 +62,7 @@ RUN chmod +x /usr/local/bin/runTest1.sh
 - Check that your test script works in the container. For this example `docker run -it --entrypoint=runTest1.sh pcm32/mzml2isa`
 - Add changes done to the Dockerfile for the commit: `git add Dockerfile`
 - Commit changes through the cli `git commit -m "Adds testing logic to container"` or other git client. 
-- Optional Git-flow: close feature `git flow feature finish addTest1`
+- **Optional Git-flow:** close feature `git flow feature finish addTest1`
 - Push changes to the remote repository `git push`, or through your favourite git client.
 - The image should be rebuilt in Jenkins on its own, and pushed to the registry. Check that the job is successful.
 
