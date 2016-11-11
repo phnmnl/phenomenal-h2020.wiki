@@ -56,7 +56,7 @@ RUN chmod +x /usr/bin/runMidcor.R
 ENTRYPOINT ["runMidcor.R"]
 ``` 
 
-However, the point is to be able to use a second container to run tests. After starting a new feature in the original `container-midcor` git repo through git-flow, named `feature/createTest1`, we could add the previously shown logic:
+After starting a new feature in the original `container-midcor` git repo through git-flow, named `feature/createTest2`, we could add the previously shown logic:
 
 ```
 wget "https://drive.google.com/uc?export=download&id=0B2e3YmwhK4fkeW1ORld3ZVZ2ZDQ" -O midcor_outin_input.csv
@@ -74,7 +74,14 @@ ADD scripts/runTest1.sh /usr/bin/runTest1.sh
 RUN chmod +x /usr/bin/runTest1.sh
 ```
 
-Having added the runTest1.sh to the repo and to the Dockefile, and making sure it works (through a `docker run -i -t --entrypoint=bash... `), we can close the git-flow feature and merge back to develop.
+Having added the runTest1.sh to the repo and to the Dockefile, and making sure it works
+
+```
+docker build -t midcor-provisional .
+docker run -it --entrypoint=runTest1.sh midcor-provisional
+```
+
+we can close the git-flow feature and merge back to develop.
 
 Please note that the mere addition of the `runTest1.sh` bash script doesn't imply its execution on the original container, hence none of the data or additionally required packages will be added to the container. Only the text file containing the script will be added, which is negible in terms of size.
 
