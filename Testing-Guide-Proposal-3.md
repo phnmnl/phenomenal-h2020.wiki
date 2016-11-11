@@ -78,14 +78,14 @@ As an explanation, what will happen now is that Jenkins, through its slaves, wil
 ### Step for Jenkins job
 
 - Create a new item, with name `test-your-tool-t3t1` (for this example `test-mzml2isa-t3t1`), copying existing item `test-template-type3`, as shown below. Press "Ok".
-![create-test-type3-s1](images/testing/create-test-type3-s1.png)
+![create-test-type3-s1](images/testing-guide/config-job-t3-1.png)
 - On the following page, go to `Build triggers` check `Build after other projects are built` and add the name of the project that normally builds the container that you want to test.
-![create-test-type3-s2](images/testing/create-test-type3-s2.png)
+![create-test-type3-s2](images/testing-guide/config-job-t3-2.png)
 - Go to `Build -> Inject environment variables` and set the following environment variables on the text field accordingly (values for this example shown):
   - `POD_PREFIX=mzml2isa` in your case it should match your tool name
   - `CONTAINER=container-registry.phenomenal-h2020.eu/phnmnl/mzml2isa:latest` in you case it should match your container.
   - `TEST_CMD=runTest1.sh` This one needs to match the test script that you added to the container and that you want to execute.
-![create-test-type3-s3](images/testing/create-test-type3-s3.png)
+![create-test-type3-s3](images/testing-guide/config-job-t3-3.png)
 - Press "Apply" and then "Save"
 
 
