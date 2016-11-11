@@ -92,4 +92,4 @@ As an explanation, what will happen now is that Jenkins, through its slaves, wil
 ![create-test-type3-s3](images/testing-guide/config-job-t3-3.png)
 - Press "Apply" and then "Save"
 
-
+Finally, if you either make a commit to your container, or just build it manually, this test should be triggered after it.
