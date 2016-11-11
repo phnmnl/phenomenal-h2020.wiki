@@ -3,6 +3,7 @@
 In this type of implementation for testing containers, we execute the test by running the container to be tested on the Kubernetes container orchestrator. Running on the container orchestrator means that we replicate as much as possible a production environment, while allowing at the same time for more CPU/IO intensive testing that what we could achieve on the Jenkins slaves. We propose to store the logic of the test (ie. the code to retrieve test data and execute the test) in a bash script inside the original container, avoiding a secondary container and associated git repo. The following figure illustrates the complete cycle.
 ![testing-containers-in-the-orchestrator](images/testing-guide/testing-in-k8s.png)
 
+Following steps assume some level of understanding of bash scripting, usage of git and Docker to build a container.
 
 ## Add testing logic to original container
 
@@ -73,6 +74,8 @@ RUN chmod +x /usr/local/bin/runTest1.sh
 Now that we have embedded the testing logic on the original container, we will add this as a job in Jenkins to be executed on the Kubernetes container orchestrator, everytime after the original container is built. 
 As an explanation, what will happen now is that Jenkins, through its slaves, will run helm to deploy the test job based on environment variables that you will setup in the Jenkins job for testing your container.
 
+The following steps are meant to work on the [PhenoMeNal Jenkins instance](http://phenomenal-h2020.eu/jenkins), which has been configured for this.
+
 ### Steps for Jenkins job
 
 - Create a new item, with name `test-your-tool-t3t1` (for this example `test-mzml2isa-t3t1`), copying existing item `test-template-type3`, as shown below. Press "Ok".
@@ -94,7 +97,7 @@ Just for reference, as you don't need to replicate any of the following points, 
 
 - Jenkins slave nodes with the ability to execute `kubectl`, to be able to trigger executions on Kubernetes clusters.
 - Added the Kubernetes cluster config file containing all necessary keys/certificates as a secret file on Jenkins.
-- Added the helm client to slaves, and initialised helm on slaves to talk to the cluster.
+- Added the [helm](https://github.com/kubernetes/helm) client to slaves, and initialised helm on slaves to talk to the cluster. Helm is a package manager for Kubernetes.
 - Created a helm template repo on https://phnmnl.github.io/helm-charts (not human viewable).
 - Created a [pod template](https://github.com/phnmnl/helm-charts/blob/master/container-test/templates/pod_for_tests.yaml) for our test jobs.
 - Created a [bash script](https://github.com/phnmnl/jenkins-scripts/blob/develop/helm-k8s-test-runner/runWithHelm.sh) to execute everything, which uses environment variables that you will set up in Jenkins. This is downloaded by Jenkins for you to the slaves.
