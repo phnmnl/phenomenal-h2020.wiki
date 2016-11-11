@@ -18,15 +18,11 @@ git pull
 
 - Optional Git-flow (if you do these, then you need to stick to git flow for the rest of the tutorial, unless that you understand git enough to get out of it): 
   - Init the repository for git flow if it hasn't been initialized
-
+  - Start a new feature for adding the test logic.
 ```
 git flow init
 # and answer with the defaults
-```
-
-  - Start a new feature for adding the test logic.
-
-```
+# then, start the new feature
 git flow feature start addTest1
 ```
 
