@@ -64,19 +64,11 @@ RUN chmod +x /usr/local/bin/runTest1.sh
 - Commit changes through the cli `git commit -m "Adds testing logic to container"` or other git client. 
 - **Optional Git-flow:** close feature `git flow feature finish addTest1`
 - Push changes to the remote repository `git push`, or through your favourite git client.
-- The image should be rebuilt in Jenkins on its own, and pushed to the registry. Check that the job is successful.
+- The image should be rebuilt in the [PhenoMeNal Jenkins](http://phenomenal-h2020.eu/jenkins) instance on its own, and pushed to the registry. Check that the job is successful in Jenkins.
 
 ## Create testing job in Jenkins
 
-Now that we have embedded the testing logic on the original container, we will add this as a job in Jenkins to be executed on the Kubernetes container orchestrator. Although you don't need to replicate this, we have previously set up for this:
-
-- Jenkins slave nodes with the ability to execute `kubectl`.
-- Added the Kubernetes cluster config file containing all necessary keys/certificates as a secret file on Jenkins.
-- Added the helm client to slaves, and initialised helm on slaves to talk to the cluster.
-- Created a helm template repo on []().
-- Created a pod template for our test jobs.
-- Created a bash script to execute everything, which uses environment variables that you will set up in Jenkins.
-
+Now that we have embedded the testing logic on the original container, we will add this as a job in Jenkins to be executed on the Kubernetes container orchestrator, everytime after the original container is built. 
 As an explanation, what will happen now is that Jenkins, through its slaves, will run helm to deploy the test job based on environment variables that you will setup in the Jenkins job for testing your container.
 
 ### Step for Jenkins job
@@ -93,3 +85,15 @@ As an explanation, what will happen now is that Jenkins, through its slaves, wil
 - Press "Apply" and then "Save"
 
 Finally, if you either make a commit to your container, or just build it manually, this test should be triggered after it.
+
+## For reference, how does it work
+
+Just for reference, as you don't need to replicate any of the following points, for this to work, we have previously set up on our Jenkins instance:
+
+- Jenkins slave nodes with the ability to execute `kubectl`, to be able to trigger executions on Kubernetes clusters.
+- Added the Kubernetes cluster config file containing all necessary keys/certificates as a secret file on Jenkins.
+- Added the helm client to slaves, and initialised helm on slaves to talk to the cluster.
+- Created a helm template repo on https://phnmnl.github.io/helm-charts (not human viewable).
+- Created a [pod template](https://github.com/phnmnl/helm-charts/blob/master/container-test/templates/pod_for_tests.yaml) for our test jobs.
+- Created a [bash script](https://github.com/phnmnl/jenkins-scripts/blob/develop/helm-k8s-test-runner/runWithHelm.sh) to execute everything, which uses environment variables that you will set up in Jenkins. This is downloaded by Jenkins for you to the slaves.
+
