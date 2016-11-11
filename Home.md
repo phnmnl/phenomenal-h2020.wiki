@@ -35,4 +35,4 @@ PhenoMeNal Developers maintains all the components that enable the VRE, includin
 - [Deploy your workflow with Ansible](Deploy-your-workflow-with-Ansible) (Work-in-progress)
 
 ### [Tools/Workflow Tutorials](Tool-tutorials)
-- [Sacurine Statistical Workflow Tutorial](Sacurine-statistical-workflow) (Work-in-progress)
+- [Sacurine Statistical Workflow Tutorial](Sacurine-statistical-workflow)
