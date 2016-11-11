@@ -59,7 +59,8 @@ RUN chmod +x /usr/local/bin/runTest1.sh
 - Add changes done to the Dockerfile for the commit: `git add Dockerfile`
 - Commit changes through the cli `git commit -m "Adds testing logic to container"` or other git client. 
 - Optional Git-flow: close feature `git flow feature finish addTest1`
-- The image should be rebuilt in Jenkins on its own, and pushed to the registry, check that the job is succesful.
+- Push changes to the remote repository `git push`, or through your favourite git client.
+- The image should be rebuilt in Jenkins on its own, and pushed to the registry. Check that the job is successful.
 
 ## Create testing job in Jenkins
 
