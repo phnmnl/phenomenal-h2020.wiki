@@ -1,6 +1,6 @@
 # Tutorial for adding tests (type 1)
 
-On a type 1 test, docker-build based, we will create a seconday container which is based on the container that we want to test. The tests will be executed in the build phase of this secondary container. The main advantage of this is that adding it to a Continous integration server is easy, and since you have already built containers in the past, there are is nothing new in terms of complexity. For the sake of this tutorial, we will follow a defined example, the tests required for the [midcor container](https://github.com/phnmnl/container-midcor/tree/develop).
+On a type 1 test, docker-build based, we will create a secondary container which is based on the container that we want to test. The tests will be executed in the build phase of this secondary container. The main advantage of this is that adding it to a Continous integration server is easy, and since you have already built containers in the past, there is nothing new in terms of complexity. For the sake of this tutorial, we will follow a defined example, the tests required for the [midcor container](https://github.com/phnmnl/container-midcor/tree/develop).
 
 ## Create secondary container
 
