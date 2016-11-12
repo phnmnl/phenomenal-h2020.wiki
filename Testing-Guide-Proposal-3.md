@@ -7,7 +7,9 @@ Following steps assume some level of understanding of bash scripting, usage of g
 
 ## Add testing logic to original container
 
-If you haven't done yet so, add all the logic of the test to the original container, this will be shown through an example with container-mzml2isa:
+Here we will add the testing steps, including data download, to a bash script. We will then add this bash script with the test steps to the original container that we want to test. Please note that the mere addition of the test bash script doesn't imply its execution on the original container, hence none of the data or additionally required packages will be added to the container. Only the text file containing the script will be added, which is negible in terms of size.
+
+Now we will add all the logic of the test to the original container, this will be shown through an example with container-mzml2isa:
 
 - Go to the local version of the container git repository that you intend to test
   - Clone it if you don't have it locally, for this example, that would be `git clone https://github.com/phnmnl/container-mzml2isa` or through your favourite git client.
