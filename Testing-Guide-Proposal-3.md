@@ -36,12 +36,19 @@ git flow feature start addTest1
 ```bash
 #!/bin/bash
 
+# Get any dependencies needed for the testing part
 apt-get update && apt-get install -y --no-install-recommends wget
+
+# Get the data needed for testing
 wget --no-check-certificate https://github.com/ISA-tools/mzml2isa-galaxy/raw/master/galaxy/mzml2isa/test-data/metabolomics_study.zip
+
+# Prepare the environment (create necessary folders, uncompress files if needed, etc.)
 mkdir /tmp/study-dir
+
+# Run the tool with the test data
 wrapper.py -html_file /tmp/study-dir/index.html -inputzip metabolomics_study.zip -out_dir /tmp/study-dir -study_title "test-study"
 
-# check that files were created
+# Check that files were created/correctness
 if ! [ -e "/tmp/study-dir/index.html" ]; then
 	echo "HTML file doesn't exist"
 	exit 1
