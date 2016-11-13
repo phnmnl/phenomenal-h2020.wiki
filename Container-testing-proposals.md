@@ -35,6 +35,7 @@ A real example of this is available at the [midcor testing job](http://phenomena
 - The `tool_image` only keeps  whatever is necessary for the tool and is not augmented in size by any testing dependencies/data.
 - You could have even one separate container per unit test if wanted.
 - These tests can be naturally chained in any hierarchical way within the CI (although if this hierarchy gets very complicated, this becomes an issue).
+- One Test, one Jenkins jobs (so you can make it very granular).
 
 ### Cons
 - You have one or more additional dockerfiles per tool.
@@ -43,7 +44,38 @@ A real example of this is available at the [midcor testing job](http://phenomena
 
 ## Proposal 2: Multiple CMDs on a single Dockerfile (build based)
 
-I found very recently as well that you could use several `CMD` lines in the dockerfile, and then when it is built, it generates separate images at once (so the first one is the "production" one, and all the subsequents ones are tests). See details [here](http://blog.terranillius.com/post/docker_testing/). 
+I found very recently as well that you could use several `CMD` lines in the dockerfile, and then when it is built, it generates separate images at once (so the first one is the "production" one, and all the subsequents ones are tests). See details [here](http://blog.terranillius.com/post/docker_testing/), on the comment by Dimitri Toubelis from Alkeron Multimedia. He proposes something like:
+
+```
+FROM ubuntu:16.04
+MAINTAINER PhenoMeNal-H2020 Project ( phenomenal-h2020-users@googlegroups.com )
+
+# install packages required to run app
+RUN apt-get update && apt-get install -y \
+    "<app runtime=""> and <dependencies>" \  # add app runtime and required packages
+    && rm -rf /var/lib/apt/lists/*
+
+# copy app files
+COPY app app
+COPY run.sh run.sh
+
+# main app command
+CMD ["run.sh", "<app arguments="">"]
+
+#--- add tests after this line ---
+
+# install packages required to run tests   
+RUN apt-get update && apt-get install -y \
+           "<test tools=""> and <dependencies>"    \     # add testing tools and required packages
+           && rm -rf /var/lib/apt/lists/*
+
+COPY tests tests
+COPY test.sh test.sh
+VOLUME "/var/tests/results"
+
+# main test command
+CMD ["test.sh", "<test arguments="">"]
+``` 
 
 ### Pros
 - This avoids having more than a Dockerfile per tool.
@@ -57,10 +89,38 @@ I found very recently as well that you could use several `CMD` lines in the dock
 
 ## Proposal 3: Run tests as container orchestrator jobs (run based)
 
-Create test as a container orchestrator runs, using the ability of the container orchestrator to treat the container as an environment (hence, you can run multiple commands).
+Create tests as container orchestrator runs, using the ability of the container orchestrator to treat the container as an environment (hence, you can run multiple commands). Based on the idea of proposal 5, we inject the testing logic into the original container (but this is not executed when building, hence doesn't increase the size of the container) as bash scripts.
+
+```
+FROM ubuntu:16.04
+MAINTAINER PhenoMeNal-H2020 Project ( phenomenal-h2020-users@googlegroups.com )
+
+# install packages required to run app
+RUN apt-get update && apt-get install -y \
+    "<app runtime=""> and <dependencies>" \  # add app runtime and required packages
+    && rm -rf /var/lib/apt/lists/*
+
+# copy app files
+COPY app app
+COPY run.sh run.sh
+
+# copy test logic
+ADD runTest1.sh /usr/local/bin/runTest1.sh
+RUN chmod +x /usr/local/bin/runTest1.sh
+ADD runTest1.sh /usr/local/bin/runTest2.sh
+RUN chmod +x /usr/local/bin/runTest2.sh
+
+# main app entrypoint
+...
+```
+
+Then after this has been built and pushed to the docker registry, it can be run in the container orchestrator executing the `runTest1.sh` and `runTest2.sh`, possibly through separate Jenkins jobs for granularity.
+![testing-containers-in-the-orchestrator](images/testing-guide/testing-in-k8s.png)
 
 ### Pros
 - Can be naturally outsourced to the container orchestrator for heavy computation.
+- It tests the container very much in the same context that it should see on a production environment (being pulled from a registry, run inside the container orchestration, receiving a command and possibly mounting volumes if needed).
+- Doesn't require extra Dockefile (as in the build based cases) nor repos.
 
 ### Cons
 - Might require additional effort to add as a job in the CI.
@@ -81,7 +141,7 @@ This would entail a combination of (proposals 1 or 2) and proposal 3. It means, 
 
 ## Proposal 5: Separate run-tests
 
-We only have one Dockerfile without any test environment and test data. Thus, we build the docker containers as we would without testing. However, in github we create a test.sh script alongside where the Dockerfile is located. The test.sh script contains all the commands needed for running the tests from within the docker. Needed input and output files are supplied via the `-v` at the commandline when starting the docker alongside the test.sh script which is executed instead of the `CMD`. For testing, the docker is started with a custom but formalized command.
+We only have one Dockerfile without any test environment and test data. Thus, we build the docker containers as we would without testing. **However, in github we create a test.sh script alongside where the Dockerfile is located.** The test.sh script contains all the commands needed for running the tests from within the docker. Needed input and output files are supplied via the `-v` at the commandline when starting the docker alongside the test.sh script which is executed instead of the `CMD`. For testing, the docker is started with a custom but formalized command.
 
 ### Example
 `docker run -v phnmnl-test:/test-in:ro -v /tmp/phnmnl-test:/test-out:rw -ti phnmnl/msconvert test.sh`
