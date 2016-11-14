@@ -70,8 +70,18 @@ ADD runTest1.sh /usr/local/bin/runTest1.sh
 RUN chmod +x /usr/local/bin/runTest1.sh
 ```
 
-- Make sure that you can build the Dockerfile locally. For this example `docker build -t pcm32/mzml2isa .`
-- Check that your test script works in the container. For this example `docker run -it --entrypoint=runTest1.sh pcm32/mzml2isa`
+- Make sure that you can build the Dockerfile locally. For this example 
+
+```
+docker build -t pcm32/mzml2isa .
+```
+
+- Check that your test script works in the container. For this example 
+
+```
+docker run -it --entrypoint=runTest1.sh pcm32/mzml2isa
+```
+
 - Add changes done to the Dockerfile for the commit: `git add Dockerfile`
 - Commit changes through the cli `git commit -m "Adds testing logic to container"` or other git client. 
 - **Optional Git-flow:** close feature `git flow feature finish addTest1`
