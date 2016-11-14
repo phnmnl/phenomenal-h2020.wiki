@@ -168,4 +168,8 @@ fi
 - The docker is being started with a rather lengthy command which could be hard to handle with CI.
 - The volumes have to be managed somehow (where are the test-data located and how do we get them to the docker?).
 
+# Deprecated proposals
+
+Here are the [deprecated proposals](deprecated-proposals).
+
 # Integration testing (multiple containers working together)
