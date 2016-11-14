@@ -1,11 +1,9 @@
-# Unit-testing like (individual container testing)
-
 ## Quickstart
 
 For the different proposals, keep reading this document. Implementation guides for some of these proposals are [here](Container-testing-guides). 
 
 
-## Proposal 3: Run tests as container orchestrator jobs (run based)
+## Run tests as container orchestrator jobs (run based)
 
 Create tests as container orchestrator runs, using the ability of the container orchestrator to treat the container as an environment (hence, you can run multiple commands). Based on the idea of proposal 5, we inject the testing logic into the original container (but this is not executed when building, hence doesn't increase the size of the container) as bash scripts.
 
