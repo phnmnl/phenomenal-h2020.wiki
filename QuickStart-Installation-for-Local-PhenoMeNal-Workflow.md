@@ -19,8 +19,8 @@ Helm is a package manager for Kubernetes. We have created a Helm package to easi
 
 ## Additional pre-requisite
 
-- Install the Helm binary. Can be obtained from [here](https://github.com/kubernetes/helm#install).
-- Init your Kubernetes cluster with Helm (supposes that you have a running cluster accessible through `kubectl` which is the case for minikube). This is run from your host machine, where you would run `kubectl`.
+- Install the Helm binary. Can be obtained from [here](https://github.com/kubernetes/helm#install) of macOS and linux. For Windows it can be downloaded [here](https://github.com/kubernetes/helm/releases/download/v2.0.0-alpha.4/helm-v2.0.0-alpha.4-windows-amd64.zip).
+- Once helm is on the path and made executable, init your Kubernetes cluster with Helm (supposes that you have a running cluster accessible through `kubectl` which is the case for minikube). This is run from your host machine, where you would run `kubectl`.
 
 ```
 $ helm init
