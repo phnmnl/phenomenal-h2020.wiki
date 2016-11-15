@@ -1,7 +1,20 @@
+# Testing Hackathon
+
+During 15 and 16 of November 2016, the PhenoMeNal consortium held the first container testing hackathon at EMBL-EBI in Cambridge. During this meeting we discussed how to test our container and how to implement that testing. Here we document the final agreement reached within the consortium for testing.
+
 ## Quickstart
 
 For the different proposals, keep reading this document. Implementation guides for some of these proposals are [here](Testing-Guide-Proposal-3). 
 
+# Testing specification
+
+We recommend to have to levels of testing; a first lightweight test that happens after the container being built and before is being pushed to the docker registry, and a second set of more CPU/IO intensive tests that run on the container orchestrator (or wherever other infrastructures would consider relevant) after the image has been pushed to the registry.
+
+## Lightweight tests before container push
+
+Right after building the container, we propose to execute simple tests, like for instance check that the binary is available, can be executed, and/or that running it without arguments doesn't produce an error code. All the binaries required for testing should be specified on a yaml file, which the jenkins jobs will aim to execute using the container. An example of this can be see on the [lcmsmatching job](http://phenomenal-h2020.eu/jenkins/job/container-lcmsmatching/) in the PhenoMeNal Jenkins.
+
+Once this test is successful, we push the image to the docker registry, and proceed with the second test on the container orchestrator.
 
 ## Run tests as container orchestrator jobs (run based)
 
