@@ -5,7 +5,7 @@ This guide will show a PhenoMeNal developer how to add his/her tool container to
   - On the top left of the screen, below the Jenkins icon, press "New Item"
 ![New job](images/jenkins/create_new_job_light.png)
   - Name your job `docker-<your-tool>` (without the `<>` characters) on the Item Name field.
-  - Choose "Copy existing item" and start typing "docker-template..." you should see an option named "docker-template-project-with-versioning", select it.
+  - Choose "Copy existing item" and start typing "container-template..." you should see an option named "container-template-project-with-versioning", select it.
   - Press OK.
 - Configure the build job (new screen that appeared after pressing Ok):
   - Change project URL to your Git repo (of your dockerfile).
