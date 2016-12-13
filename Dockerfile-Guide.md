@@ -4,14 +4,14 @@ We require the following minimum:
 
 ## Versioning (temporary, to be confirmed)
 
-We require a file named `PhenoMeNal_Versions.txt` at the root level of the git repo where the Dockerfile is located (or at the same level of the dockerfile). This file needs to contain two lines, corresponding to the tool (being packaged) version and the container (that we are creating) version:
+We require that the Dockerfile contains the following labels which set the tool and container version (which is used to tag the image):
 
 ```
-TOOL_VERSION=0.4.28
-CONTAINER_VERSION=0.1
+LABEL software.version="0.4.28"
+LABEL version="0.1"
 ```
 
-The numbers above are of course a simple example. The CONTAINER_VERSION should follow semantic versioning and you should only manage the major and minor version numbers (first two), the CI will manage the patch number. The TOOL_VERSION field will follow of course whatever versioning scheme your tool follows, replacing any spaces of course for a `_` or a `-`. This file is used by the CI server to set the tag of the container image once it is pushed to our docker registry. This formatting could change in the future for Dockerfile LABELs, provided that we can use these to inject these values on Jenkins.
+The numbers above are of course a simple example. The `version` refers to the container version and should follow semantic versioning and you should only manage the major and minor version numbers (first two), the CI will manage the patch number. The `software.version` field, refers to the tool's version, will follow of course whatever versioning scheme your tool follows, replacing any spaces of course for a `_` or a `-`. This file is used by the CI server to set the tag of the container image once it is pushed to our docker registry. 
 
 ## From and Maintainer
 
