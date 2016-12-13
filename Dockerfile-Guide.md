@@ -2,7 +2,7 @@
 
 We require the following minimum:
 
-## Versioning (temporary, to be confirmed)
+## Versioning
 
 We require that the Dockerfile contains the following labels which set the tool and container version (which is used to tag the image):
 
