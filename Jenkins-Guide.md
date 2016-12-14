@@ -18,11 +18,11 @@ This guide will show a PhenoMeNal developer how to add his/her tool container to
 ![Inject env var](images/jenkins/configure_job_inject_env_var.png)
   - The "Build" section should be let unchanged.
 	- Inside this section, a test will be run on your built container. `test-built-container` is the script responsible for this task. By default it will try to run your container using the default entry point that you've defined and passing the "-h" argument, which should trigger the printing of a help page. The application called inside the container should return the status code of zero, otherwise `test-built-container` will fail. If for this test, you need to run a specific application or use a specific set of arguments, then create a file `test-cmds.txt` at the root of your container repository, and write inside the commands you want to run:
-        ```
-        /my/application/to/call --my-arg
-        /my/second/application/to/call --my-other-arg
-        /my/third/application/to/call/without/arg
-        ```
-Press "Save"
+```
+/my/application/to/call --my-arg
+/my/second/application/to/call --my-other-arg
+/my/third/application/to/call/without/arg
+```
+Press "Save".
 
 You can now trigger a build manually, in order to check that your build job is working correctly.
