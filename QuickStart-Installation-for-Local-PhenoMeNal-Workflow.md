@@ -12,10 +12,10 @@ Try it out! Here is a link to an example public instance of the [PhenoMeNal Work
  - Windows: There is now experimental support on Windows for running mini-kube. Please see these temporary [directions](Windows-mini-kube).
  - Full Administrator access (root / sudo on Linux, full Admin on Windows) to the computer for installing Mini-Kube. You can add your preferred user to the group docker for using Mini-Kube without root provileges.
  - Before installing the PhenoMeNal Workflow, make sure that minikube is running and the command `minikube start` gives something like `Kubernetes is available at https://192.168.99.100:8443` as output.
-   - On Linux, use the following command to start minikube: 
+   - **On Linux**, use the following command to start minikube: 
 
 ```
-minikube start --iso-url=http://storage.googleapis.com/minikube/iso/buildroot/minikube-v1.0.1.iso
+minikube start --iso-url=http://storage.googleapis.com/minikube/iso/minikube-v1.0.1.iso
 ```
 
 # Deploy Galaxy using Helm
@@ -45,7 +45,11 @@ If you delete your minikube VM with `minikube delete` for any reason, you will n
 $ helm install --set development_folder=/Users/jdoe/Development/where-galaxy-config-tools-are,pv_minikube="yes" galaxy-helm-repo/galaxy-simple
 ```
 
-Where the `development_folder` variable needs to point to the folder where you have the Galaxy `config` and `tools` folder, for development purposes. This setup will generate as well a Persistent Volume in minikube, inside `/data/galaxy-data` folder. Please note that when running on linux, the mount point inside the minikube VM changes from `/home` to `/hosthome` (so files on `/home/your-user/your-dev-files` would be visible on minikube and Kubernetes on `/hosthome/your-user/your-dev-files`) so the `development_folder` variable needs to be set accordingly on linux.
+Where the `development_folder` variable needs to point to the folder where you have the Galaxy `config` and `tools` folder, for development purposes. This setup will generate as well a Persistent Volume in minikube, inside `/data/galaxy-data` folder. Please note that when running on linux, the mount point inside the minikube VM changes from `/home` to `/hosthome` (so files on `/home/your-user/your-dev-files` would be visible on minikube and Kubernetes on `/hosthome/your-user/your-dev-files`) so the `development_folder` variable needs to be set accordingly on linux. For the same example as above, this time **for linux** (please note that jdoe is the account for John Doe, a fictional character, you need to replace that accordingly):
+
+```
+$ helm install --set development_folder=/hosthome/jdoe/Development/where-galaxy-config-tools-are,pv_minikube="yes" galaxy-helm-repo/galaxy-simple
+```
 
 ## Deploy for users in minikube
 
