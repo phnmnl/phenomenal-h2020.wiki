@@ -41,7 +41,7 @@ If you delete your minikube VM with `minikube delete` for any reason, you will n
 
 ## Deploy for developers in minikube
 
-Here we deploy Galaxy using helm injecting a path where your Galaxy development files (config and tools) are sitting, through the `development_folder` variable. The `development_folder` variable needs to point to the folder where you have the Galaxy `config` and `tools` folder, for development purposes. This could be for instance the directory resulting from `git clone https://github.com/phnmnl/container-galaxy-k8s-runtime`, which will contain a `config` and a `tools` folder populated with the adequate files.
+Here we deploy Galaxy using helm injecting a path where your Galaxy development files (config and tools) are sitting, through the `development_folder` variable. The `development_folder` variable needs to point to the folder where you have the Galaxy `config` and `tools` folders, for development purposes. This could be, for instance, the directory resulting from `git clone https://github.com/phnmnl/container-galaxy-k8s-runtime`, which will contain a `config` and a `tools` folder populated with the adequate files. **The deployment will fail if you use a directory that doesn't contain the expected files.**
 This setup will generate as well a Persistent Volume in minikube, inside `/data/galaxy-data` folder.
 
 Please note below that `jdoe` is the account for "John Doe", a fictional character, you need to replace that accordingly.
