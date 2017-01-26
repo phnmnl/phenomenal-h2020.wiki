@@ -49,7 +49,7 @@ Please note below that `jdoe` is the account for "John Doe", a fictional charact
 ### On macOS, user John Doe
 
 ```
-$ helm install --set development_folder="/Users/jdoe/Development/where-galaxy-config-tools-are",pv_minikube="yes" galaxy-helm-repo/galaxy-simple
+$ helm install --set development_folder=/Users/jdoe/Development/where-galaxy-config-tools-are,pv_minikube="yes" galaxy-helm-repo/galaxy-simple
 ```
 
 ### On linux, user John Doe
