@@ -1,12 +1,14 @@
 # Galaxy inside Kubernetes for tool developers
 
-The following setup will allow developers to run Galaxy inside Kubernetes, but injecting into it key files/folders that a developer might want to change:
+Here we explain the rationale happening behind the curtains when using the helm deployment for testing/developing Galaxy tool wrappers that call containerised software. You are not expected to follow this steps manually anymore, but they explain what in essence is happening when using the [Helm deployment](https://github.com/phnmnl/phenomenal-h2020/wiki/QuickStart-Installation-for-Local-PhenoMeNal-Workflow) with the `development_folder` variable set.
+
+The following setup allows developers to run Galaxy inside Kubernetes, but injecting into it key files/folders that a developer might want to change:
 * Galaxy `config/config.ini`: general Galaxy settings configurations.
 * Galaxy `config/job_conf.xml`: where tools need to be associated to the Kubernetes runner. 
 * Galaxy `config/tool_conf.xml`: where tools order in the sidebar of galaxy is decided. Paths need to be coherent what what is used in the following option.
 * Galaxy `tools/phenomenal`: folder where we will add tools (the developer can populate this as desired, but needs to be coherent with `config/job_conf.xml`).
 
-Provided that the Persistent Volume, Persistent Volume Claim and the service have been created, we can take the following `.yaml` template file for the replication controller:
+Provided that the Persistent Volume, Persistent Volume Claim and the service have been created (this is done by the Helm deployment for you), consider the following `.yaml` template file for the replication controller, where the key section is what happens under `volumeMounts` and `volumes`:
 
 ```yaml
 apiVersion: v1
@@ -61,19 +63,7 @@ spec:
             path: [PATHTODEVFILES]/tools/phenomenal
 ```
 
-and replace all the `[PATHTODEVFILES]` with the path which would allow us to reach the `config/galaxy.ini`, `config/job_conf.xml`, `config/tool_conf.xml` and the `tools/phenomenal` folder. As starting point, you can use the `config/job_conf.xml`, `config/tool_comf.xml` and `tools` folder available in this [repo](https://github.com/phnmnl/docker-galaxy-k8s-runtime/tree/develop).
-
-If you followed the previous part of the guide, you might have already created the non-developer replication controller. To avoid clashes, please remove it by issuing:
-
-```bash
-kubectl delete rc/galaxy-k8s
-```
-
-Supposing that you created and edited the above file with name `galaxy_rc_dev.yaml`, and that you have no other replication controller running with the same name (`galaxy-k8s`), then execute:
-
-```bash
-kubectl create -f galaxy_rc_dev.yaml
-```
+on deployment with the `development_folder` variable set, Helm with replace `[PATHTODEVFILES]` with the path which would allow us to reach the `config/galaxy.ini`, `config/job_conf.xml`, `config/tool_conf.xml` and the `tools/phenomenal` folder. As starting point, you can use the `config/job_conf.xml`, `config/tool_comf.xml` and `tools` folder available in this [repo](https://github.com/phnmnl/docker-galaxy-k8s-runtime/tree/develop).
 
 ## Adding a tool
 
@@ -89,7 +79,7 @@ mkdir -p $GALAXY_ROOT/tools/phenomenal/nmr
 cp MyTool.xml $GALAXY_ROOT/tools/phenomenal/nmr/
 ```
 
-- Add tool appropiate docker destination on the `job_conf.xml` file on `$GALAXY_ROOT/config/job_conf.xml`:
+- Add a container destination for the tool on the `job_conf.xml` file on `$GALAXY_ROOT/config/job_conf.xml`:
 
 ```xml
 ...
@@ -123,7 +113,7 @@ Alternatively, if you want to rely on the docker image set at the tool level, yo
 ...
 ```
 
-- Add tool assignment to docker destination on same `job_conf.xml` file:
+- Assign the tool to the container destination just created on the same `job_conf.xml` file, inside the existing `<tools>` section:
 
 ```xml
 ...
@@ -172,23 +162,21 @@ root@galaxy-k8s-8izfr:/galaxy# ./run.sh --restart
 
 # Bring your tool to the public PhenoMeNal Galaxy instance
 
-Once you have tested your tool intensively, it is ready to be used in the running public PhenoMeNal Galaxy instance.
+Once you have tested your tool intensively, it is ready to be used in the running public PhenoMeNal Galaxy instance and other PhenoMeNal deployments.
 
-For that, you should clone the `container-galaxy-k8s-runtime` repo and make sure that you work on the development branch in our github!
+For that, you should clone the `container-galaxy-k8s-runtime` repo, checkout the development branch, and either open a new feature through git flow or create a new branch (and switch to it).
 
 ```
-git clone -b develop https://github.com/phnmnl/container-galaxy-k8s-runtime
+$ git clone -b develop https://github.com/phnmnl/container-galaxy-k8s-runtime
+$ # create a new feature through git flow.
+$ git flow feature start myToolPhenoNMR
+$ # alternatively, simple create a new branch
+$ git checkout -b myToolPhenoNMRBranch
 ```
 
 Next. You make the following changes:
 - First, add your tool xml to [the appropriate Galaxy tool folder](https://github.com/phnmnl/container-galaxy-k8s-runtime/tree/develop/tools/phenomenal).
-- Add your tool to the [config/job_conf.xml](https://github.com/phnmnl/container-galaxy-k8s-runtime/tree/develop/config/job_conf.xml), including its destination.
+- Add your tool to the [config/job_conf.xml](https://github.com/phnmnl/container-galaxy-k8s-runtime/tree/develop/config/job_conf.xml), including setting destination container as explained.
 - Add your tool to the [config/tool_conf.xml](https://github.com/phnmnl/container-galaxy-k8s-runtime/tree/develop/config/tool_conf.xml).
 
-Finally, publish your changes as usual to the devel branch of our Galaxy repo:
-
-```
-git add .
-git commit
-git push
-```
+Finally, publish your changes by commiting and pushing to our Galaxy repo, or by pushing to your own fork. Once these changed are pushed, open a pull request to merge these changes into the development branch of our Galaxy repo.
