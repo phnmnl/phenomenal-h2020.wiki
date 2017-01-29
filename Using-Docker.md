@@ -18,7 +18,7 @@ docker search galaxy
 List all docker images in PhenoMeNal docker registry:
 
 ```bash
-docker search container-registry.phenomenal-h2020.eu/
+docker search container-registry.phenomenal-h2020.eu
 ```
     
 ### Pull images
