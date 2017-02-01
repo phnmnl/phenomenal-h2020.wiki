@@ -60,6 +60,16 @@ Please note that when running on linux, the mount point inside the minikube VM c
 $ helm install --set development_folder=/hosthome/jdoe/Development/where-galaxy-config-tools-are,pv_minikube="yes" galaxy-helm-repo/galaxy-simple
 ```
 
+Please not the difference on the **development_folder** setting, unique to Linux.
+
+### On Windows, user John Doe
+
+```
+$ helm install --set development_folder=/c/Users/jdoe/Development/where-galaxy-config-tools-are,pv_minikube="yes" galaxy-helm-repo/galaxy-simple
+```
+
+Please not the difference on the **development_folder** setting, unique to Windows.
+
 ## Deploy for users in minikube
 
 This is an alternative to the previous, but instead we remove the `development_folder` variable:
