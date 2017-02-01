@@ -29,7 +29,7 @@ MAINTAINER PhenoMeNal-H2020 Project ( phenomenal-h2020-users@googlegroups.com )
 If the main functionality of the container is based on a script (like a Pytho, Perl or R script), make sure that:
 - The script is in the path of the image.
 - The script is executable.
-- The script has the adequate shebang.
+- The script has the adequate [shebang](https://en.wikipedia.org/wiki/Shebang_(Unix)).
 
 This means that the script can be executed through its name, regardless of the working directory where the instruction is generated. This is necessary for execution of Jobs by Galaxy in Kubernetes.
 
