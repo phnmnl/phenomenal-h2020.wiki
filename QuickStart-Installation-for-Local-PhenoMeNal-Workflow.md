@@ -64,6 +64,8 @@ Please not the difference on the **development_folder** setting, unique to Linux
 
 ### On Windows, user John Doe
 
+Please note that when running on Windows, the mount point inside the minikube VM changes from C:\Users to /c/Users (so files on C:\Users\your-user\your-dev-files would be visible on minikube and Kubernetes on /c/Users/your-user/your-dev-files) so the development_folder variable needs to be set accordingly on Windows:
+
 ```
 $ helm install --set development_folder=/c/Users/jdoe/Development/where-galaxy-config-tools-are,pv_minikube="yes" galaxy-helm-repo/galaxy-simple
 ```
