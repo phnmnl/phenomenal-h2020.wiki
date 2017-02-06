@@ -156,8 +156,8 @@ galaxy-k8s-8izfr   1/1       Terminating   0          15m
 
 - Get into the running pod and restart the Galaxy daemon
 ```bash
-$ kubect exec -i -t galaxy-k8s-8izfr bash
-root@galaxy-k8s-8izfr:/galaxy# ./run.sh --restart
+$ kubect exec -i -t galaxy-k8s-x4ed1 bash
+root@galaxy-k8s-x4ed1:/galaxy# ./run.sh --restart
 ```
 
 # Bring your tool to the public PhenoMeNal Galaxy instance
