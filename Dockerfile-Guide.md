@@ -66,7 +66,19 @@ pip install -e git+https://github.com/<your-user>/<your-tool-repo>.git#egg=<your
 
 To ease the installation of your R code inside the docker container, your R objects/set of scripts, should be made available as an R package. Instructions on how to package this can be found [here](http://r-pkgs.had.co.nz/) (please note that even if the site advertises a book, it includes all the content to do what we need). This won't make your main R script executable though, so you still need to make sure that this is the case as advised above.
 
-## Try to point to a defined Git commit/release
+## Installing tools from Git repositories
+
+### Use shallow clones
+
+To reduce image size, clone the repository without its history (you're not going to need it since you won't be developing on that checkout).  To do this, specify these options to `git clone`:  `--depth 1 --single-branch --branch <name of the branch you need>`.
+
+Here's a full example for our current Galaxy runtime:
+
+    RUN git clone --depth 1 --single-branch --branch feature/allfeats https://github.com/phnmnl/galaxy.git
+    WORKDIR galaxy
+    RUN git checkout feature/allfeats
+
+### Try to point to a defined Git commit/release
 
 When making a container for a tool which installs this tool from a git repo, if you're happy with the development state of the tool (or it is a well established tool), try to point the Dockerfile to a defined commit or release of the tool. This can be done like this:
 
