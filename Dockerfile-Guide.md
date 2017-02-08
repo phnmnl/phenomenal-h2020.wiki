@@ -1,6 +1,6 @@
 # Requirements
 
-We require the following minimum:
+We require the following minimum for a PhenoMeNal container image:
 - From and Maintainer
 - Versioning
 - Relevant scripts are executable
