@@ -9,9 +9,30 @@ We require that the Dockerfile contains the following labels which set the tool 
 ```
 LABEL software.version="0.4.28"
 LABEL version="0.1"
+LABEL software="your-tool-name"
 ```
 
 The numbers above are of course a simple example. The `version` refers to the container version and should follow semantic versioning and you should only manage the major and minor version numbers (first two), the CI will manage the patch number. The `software.version` field, refers to the tool's version, will follow of course whatever versioning scheme your tool follows, replacing any spaces of course for a `_` or a `-`. This file is used by the CI server to set the tag of the container image once it is pushed to our docker registry. 
+
+### How do I decide on version numbers
+
+The million dollar question. The `software.version` one is easy, as the minute that you point to a new version of the software that you're making a container for, you change that one to reflect that change. For the `version` of the container itself, the guideline follows a short definition of what we understand here by API change:
+
+An API change would be any modification which alters the way that a wrapper (like the one from Galaxy) needs to call the tool or process its outputs. So, if you are changing any of these:
+- command name
+- the number of arguments
+- output file format(s)
+- input file format(s)
+- conditionality between arguments (one argument requires this or another argument)
+Or anything else that changes the way you invoke the tool, then that is an API change and will produce a backward incompatibility with whatever wrappers are using the tool. Think twice before introducing any of these, and if you can avoid them at reasonable cost, then do so.
+
+Having said that:
+
+1. For very minor changes that don't change the API contract, you don't need to do anything. The CI will on its own update the patch number (which you don't control as a developer).
+2. If you are making a change in the container that is not small, but doesn't change the API still, like changing the base image or changing needed libraries, making the image smaller (that is so cool to do!), change the minor version number, as this changes are backwards compatible with the wrappers.
+3. If you are making changes that break the API, move the major version to the next number and set the minor version to 0, so if you are on `version="0.3"` you would go to `version="1.0"`. Again, avoid API changes if possible.
+
+Be mindful that changing the version of the tool being containerised might introduce API changes, please do test those things before committing to your development branch. 
 
 ## From and Maintainer
 
@@ -21,7 +42,7 @@ FROM ubuntu:16.04
 MAINTAINER PhenoMeNal-H2020 Project ( phenomenal-h2020-users@googlegroups.com )
 ```
 
-- If possible, try to use ubuntu:16.04 as the base image. If this doesn't work, use what works. 
+- If possible, try to use ubuntu:16.04 as the base image. If this doesn't work, use what works. Alpine images are interesting to try!
 - Set the maintainer as advised and add your email to that Google group, so that it someone contacts us regarding the container, you can answer.
 
 ## Make sure that relevant scripts are executable
@@ -32,6 +53,13 @@ If the main functionality of the container is based on a script (like a Pytho, P
 - The script has the adequate [shebang](https://en.wikipedia.org/wiki/Shebang_(Unix)).
 
 This means that the script can be executed through its name, regardless of the working directory where the instruction is generated. This is necessary for execution of Jobs by Galaxy in Kubernetes.
+
+## Testing features
+
+For the proper testing of the container in the CI before being pushed to the registry, you need to provide at least the following two files in the base directory of the repo:
+
+- `test_cmds.txt` for lightweight testing, where you make sure that executables are in place or other simple checks. Each line is executed independently while on the CI, so don't include here complete bash scripts. This is not added to the docker image, remains outside.
+- `runTest1.sh` for heavyweight testing using real data sets. An example file can be found [here](https://github.com/phnmnl/container-iso2flux/blob/24b8c18e0608261c0e2163cae76a7a5b21cb701f/runTest1.sh). Basically in this file you will install whatever software is needed to fetch data (such as wget), whatever is needed to run a test (if at all), run the main tool with the downloaded data, and then check that, either files are exactly what you expect, they contain something that you expect, or they at least where created. This file needs to be added to the image's path, be executable and have an appropriate shebang. It should aim to call the tool as any wrapper would do it, but considering that it is invoked "inside" the container by the container orchestrator during tests.
 
 
 # Recommendations
