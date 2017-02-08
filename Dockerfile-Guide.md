@@ -1,6 +1,23 @@
 # Requirements
 
 We require the following minimum:
+- From and Maintainer
+- Versioning
+- Relevant scripts are executable
+- Testing features
+These are all explained in detail below.
+
+## From and Maintainer
+
+```
+FROM ubuntu:16.04
+
+MAINTAINER PhenoMeNal-H2020 Project ( phenomenal-h2020-users@googlegroups.com )
+```
+
+- If possible, try to use ubuntu:16.04 as the base image. If this doesn't work, use what works. Alpine images are interesting to try!
+- Set the maintainer as advised and add your email to that Google group, so that it someone contacts us regarding the container, you can answer.
+
 
 ## Versioning
 
@@ -33,17 +50,6 @@ Having said that:
 3. If you are making changes that break the API, move the major version to the next number and set the minor version to 0, so if you are on `version="0.3"` you would go to `version="1.0"`. Again, avoid API changes if possible.
 
 Be mindful that changing the version of the tool being containerised might introduce API changes, please do test those things before committing to your development branch. 
-
-## From and Maintainer
-
-```
-FROM ubuntu:16.04
-
-MAINTAINER PhenoMeNal-H2020 Project ( phenomenal-h2020-users@googlegroups.com )
-```
-
-- If possible, try to use ubuntu:16.04 as the base image. If this doesn't work, use what works. Alpine images are interesting to try!
-- Set the maintainer as advised and add your email to that Google group, so that it someone contacts us regarding the container, you can answer.
 
 ## Make sure that relevant scripts are executable
 
