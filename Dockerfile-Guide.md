@@ -5,6 +5,7 @@ We require the following minimum for a PhenoMeNal container image:
 - Versioning
 - Relevant scripts must be executable
 - Testing features
+- Development done in the develop branch, and releases on master branch. Only these two branches are being built, on push (so push only when you have locally tested the container to build and work). 
 
 These are all explained in detail below.
 
@@ -67,6 +68,10 @@ For the proper testing of the container in the CI before being pushed to the reg
 
 - `test_cmds.txt` for lightweight testing, where you make sure that executables are in place or other simple checks. Each line is executed independently while on the CI, so don't write complete bash scripts here. This file is not added to the docker image -- it remains outside.
 - `runTest1.sh` for heavyweight testing using real data sets. An example file can be found [here](https://github.com/phnmnl/container-iso2flux/blob/24b8c18e0608261c0e2163cae76a7a5b21cb701f/runTest1.sh). Basically in this file you will install whatever software is needed to fetch data (such as wget), whatever is needed to run a test (if anything), run the main tool with the downloaded data, and then check that, either files are exactly what you expect, they contain something that you expect, or they at least where created. This file needs to be added to the image's path, be executable and have an appropriate shebang. It should aim to call the tool as any wrapper would do it, but considering that it is invoked "inside" the container by the container orchestrator during tests.
+
+## Develop and Master branches on git
+
+You should have development done on a branch called `develop` on Github. When we are close to a release, or it is clear to the developer that the container is ripe for being released, only then a merge to `master` should be done (or even better, a git flow release). One way to deal with this is to use the [git flow branching pattern](http://nvie.com/posts/a-successful-git-branching-model/), and even easier, through a client that supports git flow (like [gitkraken](https://www.gitkraken.com/), [Atlassian SourceTree](https://www.atlassian.com/software/sourcetree), or the command line [gitflow](https://github.com/nvie/gitflow/wiki/Installation) among others). For a comparison on how git flow makes your life easier, see [this link](https://gist.github.com/JamesMGreene/cdd0ac49f90c987e45ac).
 
 
 # Recommendations
