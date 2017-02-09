@@ -4,7 +4,7 @@ This guide will show a PhenoMeNal developer how to add his/her tool container to
 2. Create a new job copying the master template named `container-template-project`:
   - On the top left of the screen, below the Jenkins icon, press "New Item"
 ![New job](images/jenkins/create_new_job_light.png)
-  - Name your job `docker-<your-tool>` (without the `<>` characters) on the Item Name field.
+  - Name your job `container-<your-tool>` (without the `<>` characters) on the Item Name field.
   - Choose "Copy existing item" and start typing "container-template..." you should see an option named "container-template-project", select it.
   - Press OK.
 3. Configure the build job (new screen that appeared after pressing Ok):
