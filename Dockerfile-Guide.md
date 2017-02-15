@@ -42,8 +42,9 @@ An API change would be any modification which alters the way that a wrapper (lik
 - the number of arguments
 - output file format(s)
 - input file format(s)
-- conditionality between arguments (one argument requires this or another argument)
-Or anything else that changes the way you invoke the tool, then that is an API change and will produce a backward incompatibility with whatever wrappers are using the tool. Think twice before introducing any of these, and if you can avoid them at reasonable cost, then do so.
+- conditionality between arguments (one argument requires this or another argument).
+
+Or anything else that changes the way you invoke the tool is an API change and will produce a backward incompatibility with whatever wrappers are using the tool. Think twice before introducing any of these, and if you can avoid them at reasonable cost, then do so.
 
 Having said that:
 
