@@ -1,6 +1,6 @@
 # QuickStart for PhenoMeNal local installation
 
-If you don't need to understand the details is what is going on, and you aim for the default recommended case of deploying Galaxy inside Kubernetes using mini-kube for local testing, you can go directly [here](QuickStart-Installation-for-Local-PhenoMeNal-Workflow) for a quick installation. PhenoMeNal developers are advised to go through the complete tutorial at least once.
+If you don't need to understand the details of what is going on, and you aim for the default recommended case of deploying Galaxy inside Kubernetes using mini-kube for local testing, you can go directly to the [quick start installation](QuickStart-Installation-for-Local-PhenoMeNal-Workflow). PhenoMeNal developers are advised to read the complete tutorial at least once to understand what is going on, although the actual operation for day to day testing should be done using the steps in the [above link](QuickStart-Installation-for-Local-PhenoMeNal-Workflow). So you shouldn't need to deal directly with YAML files as below, **following parts of this page are just for illustration purposes, do not actually follow them**. 
 
 # Running Galaxy with Kubernetes
 
