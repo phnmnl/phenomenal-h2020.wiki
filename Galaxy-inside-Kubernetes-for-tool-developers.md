@@ -71,7 +71,7 @@ We would suggest having a single folder where you leave your config and tools fo
 
 Supposing that you are developing a Galaxy wrapper for a tool called `MyTool`, these are the steps that you need to execute to make it visible inside Galaxy in Kubernetes:
 
-- Copy the wrapper to the tools/phenomenal folder. You can as well create a subsequent folder if your tools can be grouped somehow (for instance, NMR). Lets suppose for this example that `MyTool` is used for NMR data analysis:
+- Copy (don't symlink) the wrapper to the tools/phenomenal folder. You can as well create a subsequent folder if your tools can be grouped somehow (for instance, NMR). Lets suppose for this example that `MyTool` is used for NMR data analysis:
 
 ```bash
 GALAXY_ROOT=/Users/jdoe/galaxy_central_dev
