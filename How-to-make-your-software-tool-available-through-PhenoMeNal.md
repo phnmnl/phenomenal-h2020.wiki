@@ -7,6 +7,8 @@ If you are familiar with docker and other technologies used within our project, 
 - Write a Galaxy tool wrapper. An example and explanation on how to write a wrapper can be found on the [Galaxy Wiki](https://wiki.galaxyproject.org/Admin/Tools/AddToolTutorial).
 - Test your Galaxy tool wrapper plus container on a [local deployment of Kubernetes using minikube](https://github.com/phnmnl/phenomenal-h2020/wiki/galaxy-with-k8s).
 - Once everything works on your own local Kubernetes, make a pull request on the [galaxy-k8s-runner](https://github.com/phnmnl/docker-galaxy-k8s-runtime) git repo for adding it to the main instance.
+  - This PR should include the actual XML galaxy wrapper (including any accompanying files for its operation/documentation), the changes needed on `config/job_conf.xml` and on `config/tool_conf.xml`.
+
 
 # How to make your software tool available through PhenoMeNal
 
