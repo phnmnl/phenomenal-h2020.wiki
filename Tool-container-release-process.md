@@ -5,7 +5,7 @@ To begin, you'll need to set specific container labels with the tool and the con
 Once you've set the various container labels and your code is organized in the recognized branches, make a new release of your container is simply a matter of 
 merging the current `develop` branch to the `master` branch -- but don't do this yet! Our CI will then build the new head of the `master` branch and will tag the new docker image with a release tag that uses the current version. This strategy allows us to discriminate between development builds (stemming from the `develop` branch, with a `dev_` prefix on the docker image tag) and release/production builds (stemming from the `master` branch, with no `dev_` prefix). In PhenoMeNal we use `develop` branch for everyday work/coding (and hopefully feature branches that merge to `develop`) and `master` for release versions of the containers.
 
-After this overview, we'll now dive into the details.
+We'll describe this procedure in detail in the text below.
 
 ## Pre-requisites for making a release
 
