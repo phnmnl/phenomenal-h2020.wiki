@@ -18,7 +18,7 @@ We'll describe this procedure in detail in the text below.
 
 ## Making the release
 
-Start by **choosing a release name**, which should be the current version tag for your container.  As as an example, the tag should look something like `c0.4.3_cv1.2`; note that we omit the patch number for the container version (the third number after `_cv`) as this varies when we commit.
+Start by **choosing a release name**, which should be the current version tag for your container, without the branch prefix and build number.  For instance, if [this](http://phenomenal-h2020.eu/jenkins/view/container-tools/job/container-iso2flux/27/) would the latest development build of my tool which complies with all pre-requisites, then release name should be `v0.2_cv1.0`; note that we omit the `dev_` prefix and patch number for the container version (the third number after `_cv`) as this varies when we commit.
 
 Then, There are basically two ways of making a release — namely, merging the `develop` branch into `master`:
 
