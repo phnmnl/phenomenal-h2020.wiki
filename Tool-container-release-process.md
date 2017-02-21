@@ -2,14 +2,14 @@ Within PhenoMeNal we have adopted a versioning strategy for containers and tools
 
 To begin, you'll need to set specific container labels with the tool and the container versions; you'll also have to use specific branch names in the container's PhenoMeNal GitHub repository. These are explained in the [Dockerfile creation guide](Dockerfile-Guide). 
 
-Once you've set the various container labels and your code is organized in the recognized branches, make a new release of your container is simply a matter of 
-merging the current `develop` branch to the `master` branch -- but don't do this yet! Our CI will then build the new head of the `master` branch and will tag the new docker image with a release tag that uses the current version. This strategy allows us to discriminate between development builds (stemming from the `develop` branch, with a `dev_` prefix on the docker image tag) and release/production builds (stemming from the `master` branch, with no `dev_` prefix). In PhenoMeNal we use `develop` branch for everyday work/coding (and hopefully feature branches that merge to `develop`) and `master` for release versions of the containers.
+Once you've set the various container labels and your code is organized in the recognized branches, making a new release of your container is simply a matter of 
+merging the current `develop` branch to the `master` branch — but don't do this yet! Our CI will then build the new head of the `master` branch and will tag the new docker image with a release tag that uses the current version. This strategy allows us to discriminate between development builds (stemming from the `develop` branch, with a `dev_` prefix on the docker image tag) and release/production builds (stemming from the `master` branch, with no `dev_` prefix). In PhenoMeNal we use `develop` branch for everyday work/coding (and hopefully feature branches that merge to `develop`) and `master` for release versions of the containers.
 
 We'll describe this procedure in detail in the text below.
 
 ## Pre-requisites for making a release
 
-* The container is adequately versioned and is compliant with the (Dockerfile creation guide)[Dockerfile-Guide].
+* The container is adequately versioned and is compliant with the [Dockerfile creation guide](Dockerfile-Guide).
   * Among other things, this compliancy means that the git repo has both `master` and `develop` branches.
 * The container has been tested and verified to work correctly (test it with data!). Generally this means that you have configured a test job [here](http://phenomenal-h2020.eu/jenkins/view/Container%20data%20tests/) to run the `runTest1.sh` (or equivalent) script that you provisioned in your container. The relevant Jenkins jobs shouldn't be failing.
 * The container works with Galaxy or another workflow runtime environment that we support.
