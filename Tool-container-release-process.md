@@ -20,7 +20,7 @@ We'll describe this procedure in detail in the text below.
 
 Start by **choosing a release name**, which should be the current version tag for your container, without the branch prefix and build number.  For instance, if [this](http://phenomenal-h2020.eu/jenkins/view/container-tools/job/container-iso2flux/27/) would the latest development build of my tool which complies with all pre-requisites, then release name should be `v0.2_cv1.0`; note that we omit the `dev_` prefix and patch number for the container version (the third number after `_cv`) as this varies when we commit.
 
-Then, There are basically two ways of making a release — namely, merging the `develop` branch into `master`:
+Then, there are basically two ways of making a release — namely, merging the `develop` branch into `master`:
 
 * Make a `git flow` release: this is the recommended way, as it will handle the branching pattern for you and create useful tags for later reference.
 * Manually merge to `master`: alternative if you don't want to use git flow, but it might require more manual steps and making sure that `develop` is completely ready for merging.
