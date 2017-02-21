@@ -20,7 +20,7 @@ We'll describe this procedure in detail in the text below.
 
 Start by **choosing a release name**, which should be the current version tag for your container.  As as an example, the tag should look something like `c0.4.3_cv1.2`; note that we omit the patch number for the container version (the third number after `_cv`) as this varies when we commit.
 
-Then, There are basically two ways of making a release -- namely, merging the `develop` branch into `master`:
+Then, There are basically two ways of making a release — namely, merging the `develop` branch into `master`:
 
 * Make a `git flow` release: this is the recommended way, as it will handle the branching pattern for you and create useful tags for later reference.
 * Manually merge to `master`: alternative if you don't want to use git flow, but it might require more manual steps and making sure that `develop` is completely ready for merging.
@@ -29,13 +29,13 @@ Either way, make sure that your local git repository is up-to-date with the remo
 
 ### Git flow based release
 
-The git flow release process is nicely explained diagrammatically [in the git flow cheatsheet](http://danielkummer.github.io/git-flow-cheatsheet/#release). It can be done both through command line calls to `git flow` or through the many git GUI clients -- such as Atlassian SourceTree, Git Kraken and many others. Basically, the idea is that you (1) start a release 
+The git flow release process is nicely explained diagrammatically [in the git flow cheatsheet](http://danielkummer.github.io/git-flow-cheatsheet/#release). It can be done both through command line calls to `git flow` or through the many git GUI clients — such as Atlassian SourceTree, Git Kraken and many others. Basically, the idea is that you (1) start a release 
 
 ```
 git flow release start <release-name>
 ```
 
-creating a new `release/<release-name>` branch.  You then make then any necessary adjustments on this new branch (e.g., make sure that README.md and container version labels are in sync with the version numbers, make sure that the galaxy wrapper has the correct version on it, etc), commit the changes, and finally finish the release with:
+creating a new `release/<release-name>` branch.  You then make any necessary adjustments on this new branch (e.g., make sure that README.md and container version labels are in sync with the version numbers, make sure that the galaxy wrapper has the correct version on it, etc.), although it might be perfectly normal that you don't need to do any changes. If any, commit the changes. Finally, regardless of whether you made changes or not, finish the release with:
 
 ```
 git flow release finish <release-name>
@@ -54,7 +54,7 @@ The CI server will see the changes and build a new version from the `master` bra
 
 On Atlassian SourceTree, this process can be triggered by using the menus on the GUI:
 * Repository -> Git flow / Hg flow -> Start release
-* Make any changes, commit, and then to finish
+* Make any changes if needed, commit, and then to finish
 * Repository -> Git flow / Hg flow -> Finish release
   * GUI might ask if you want to delete the the release branch (say no) and if you want to push straight away (choose no as well). This is to simplify matters if something goes wrong in the process (for instance, merge conflicts with `master`).
 * Push both `master` and `develop` branches.
