@@ -11,8 +11,8 @@ The PhenoMeNal infrastructure will be available for deployment in public and pri
 - [QuickStart Installaton for Local PhenoMeNal Workflow](QuickStart-Installation-for-Local-PhenoMeNal-Workflow)
 - [Uninstallation of Local PhenoMeNal Workflow](Uninstallation-of-Local-PhenoMeNal-Workflow)
 
-## [PhenoMeNal Developers](Developer-Documentation)
-PhenoMeNal Developers maintains all the components that enable the VRE, including setting up the virtual infrastructures, continuous integration, developing and containerizing tools, and providing means and resources for extensive testing of all components.
+## [Developer resources](Developer-Documentation)
+This section contains technical documentation for developers in the project and for those interested in learning more about the PhenoMeNal architecture, frameworks, and evaluations.
 
 ### Documents and Guidelines
 - [Overview of the PhenoMeNal architecture](Overview-PhenoMeNal-architecture)
