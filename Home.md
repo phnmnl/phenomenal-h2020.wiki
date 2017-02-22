@@ -24,9 +24,8 @@ This section contains technical documentation for developers in the project and 
 - [Guidelines for the container release process](Tool-container-release-process)
 - [e-infrastructure requirements for PhenoMeNal VRE on local systems](eInfra-requirements-local-systems)
 - [Using Galaxy with Kubernetes to run containerized tools](galaxy-with-k8s)
-
-### [Tutorials](Tutorials)
 - [Using Docker](Using-Docker)
+- [Dockerfile Guide](Dockerfile-Guide)
 - [Using docker-compose](Using-docker-compose) (Work-in-progress)
 - [Using Kubernetes](Using-kubernetes) (Deprecated)
 
