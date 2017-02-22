@@ -19,18 +19,15 @@ This section contains technical documentation for developers in the project and 
 - [How to make your software tool available through PhenoMeNal](How-to-make-your-software-tool-available-through-PhenoMeNal)
 - [Continuous Integration of software tools in PhenoMeNal](Continuous-Integration-in-PhenoMeNal)
 - [Notes on container streamlining, testing & statistics](Notes-on-container-streamlining-testing-and-statistics) (Merge-Google-doc-here)
-- [Container testing proposals](Container-testing-proposals)
-- Configure Workflows and Microservices
 - [The Guideline for Container GitHub Respository README.md Creation](The-Guideline-for-Container-GitHub-Respository-README.md-Creation)
 - [Guidelines for the container release process](Tool-container-release-process)
 - [e-infrastructure requirements for PhenoMeNal VRE on local systems](eInfra-requirements-local-systems)
+- [Using Galaxy with Kubernetes to run containerized tools](galaxy-with-k8s)
 
 ### [Tutorials](Tutorials)
 - [Using Docker](Using-Docker)
 - [Using docker-compose](Using-docker-compose) (Work-in-progress)
-- [Using Kubernetes](Using-kubernetes) (Work-in-progress)
-- [Using Galaxy with Kubernetes to run containerized tools](galaxy-with-k8s)
-- [Deploy your workflow with Ansible](Deploy-your-workflow-with-Ansible) (Work-in-progress)
+- [Using Kubernetes](Using-kubernetes) (Deprecated)
 
 ### [Tools/Workflow Tutorials](Tool-tutorials)
 - [Sacurine Statistical Workflow Tutorial](Sacurine-statistical-workflow)
