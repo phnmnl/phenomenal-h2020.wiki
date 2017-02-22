@@ -24,6 +24,7 @@ PhenoMeNal Developers maintains all the components that enable the VRE, includin
 - [Container testing proposals](Container-testing-proposals)
 - Configure Workflows and Microservices
 - [The Guideline for Container GitHub Respository README.md Creation](The-Guideline-for-Container-GitHub-Respository-README.md-Creation)
+- [Guidelines for the container release process](Tool-container-release-process)
 
 ### [Tutorials](Tutorials)
 - [Using Docker](Using-Docker)
