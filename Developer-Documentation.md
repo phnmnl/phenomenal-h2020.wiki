@@ -1,9 +1,0 @@
-- [Overview of the PhenoMeNal architecture](Overview-PhenoMeNal-architecture)
-- [Deploying PhenoMeNal on OpenStack](Deploying-PhenoMeNal-on-OpenStack)
-- [e-infrastructure requirements for provisioning PhenoMeNal VRE on local systems](eInfra-requirements-local-systems)
-- [How to make your software tool available through PhenoMeNal](How-to-make-your-software-tool-available-through-PhenoMeNal)
-- [Continuous Integration of software tools in PhenoMeNal](Continuous-Integration-in-PhenoMeNal)
-- Notes on container streamlining, testing & statistics (Merge-Google-doc-here)
-- [Container testing proposals](Container-testing-proposals)
-- Configure Workflows and Microservices
-- [The Guideline for Container GitHub Respository README.md Creation](The-Guideline-for-Container-GitHub-Respository-README.md-Creation)
