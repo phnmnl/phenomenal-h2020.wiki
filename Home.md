@@ -14,10 +14,8 @@ This section contains technical documentation for developers in the project and 
 
 ### Documents and Guidelines
 - [Overview of the PhenoMeNal architecture](Overview-PhenoMeNal-architecture)
-- [Deploying PhenoMeNal on OpenStack](Deploying-PhenoMeNal-on-OpenStack)
 - [QuickStart Installation for Local PhenoMeNal Workflow using Galaxy on MiniKube](QuickStart-Installation-for-Local-PhenoMeNal-Workflow)
 - [Uninstallation of Local PhenoMeNal Workflow using Galaxy on MiniKube](Uninstallation-of-Local-PhenoMeNal-Workflow)
-- [e-infrastructure requirements for provisioning PhenoMeNal VRE on local systems](eInfra-requirements-local-systems)
 - [How to make your software tool available through PhenoMeNal](How-to-make-your-software-tool-available-through-PhenoMeNal)
 - [Continuous Integration of software tools in PhenoMeNal](Continuous-Integration-in-PhenoMeNal)
 - [Notes on container streamlining, testing & statistics](Notes-on-container-streamlining-testing-and-statistics) (Merge-Google-doc-here)
@@ -25,6 +23,7 @@ This section contains technical documentation for developers in the project and 
 - Configure Workflows and Microservices
 - [The Guideline for Container GitHub Respository README.md Creation](The-Guideline-for-Container-GitHub-Respository-README.md-Creation)
 - [Guidelines for the container release process](Tool-container-release-process)
+- [e-infrastructure requirements for PhenoMeNal VRE on local systems](eInfra-requirements-local-systems)
 
 ### [Tutorials](Tutorials)
 - [Using Docker](Using-Docker)
