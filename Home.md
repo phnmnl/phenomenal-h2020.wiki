@@ -5,11 +5,9 @@ PhenoMeNal provides Virtual Research Environments (VRE) for interoperable and sc
 The PhenoMeNal infrastructure will be available for deployment in public and private clouds, as well as local hardware. The main access for users will be through our Virtual Research Environment (VRE).
 
 - Overview of the PhenoMeNal landscape (Overview-PhenoMeNal-landscape)
-- Using the PhenoMeNal VRE on a public cloud provider
-- Using the PhenoMeNal VRE on a local infrastructure (e.g. private server, private cloud)
+- Starting a PhenoMeNal CRE on a public or private cloud provider
+- Starting a PhenoMeNal CRE on a local server (bare-metal)
 - [Vocabulary and definitions in PhenoMeNal](Vocabulary-and-definitions-in-PhenoMeNal)
-- [QuickStart Installaton for Local PhenoMeNal Workflow](QuickStart-Installation-for-Local-PhenoMeNal-Workflow)
-- [Uninstallation of Local PhenoMeNal Workflow](Uninstallation-of-Local-PhenoMeNal-Workflow)
 
 ## [Developer resources](Developer-Documentation)
 This section contains technical documentation for developers in the project and for those interested in learning more about the PhenoMeNal architecture, frameworks, and evaluations.
@@ -17,6 +15,8 @@ This section contains technical documentation for developers in the project and 
 ### Documents and Guidelines
 - [Overview of the PhenoMeNal architecture](Overview-PhenoMeNal-architecture)
 - [Deploying PhenoMeNal on OpenStack](Deploying-PhenoMeNal-on-OpenStack)
+- [QuickStart Installation for Local PhenoMeNal Workflow using Galaxy on MiniKube](QuickStart-Installation-for-Local-PhenoMeNal-Workflow)
+- [Uninstallation of Local PhenoMeNal Workflow using Galaxy on MiniKube](Uninstallation-of-Local-PhenoMeNal-Workflow)
 - [e-infrastructure requirements for provisioning PhenoMeNal VRE on local systems](eInfra-requirements-local-systems)
 - [How to make your software tool available through PhenoMeNal](How-to-make-your-software-tool-available-through-PhenoMeNal)
 - [Continuous Integration of software tools in PhenoMeNal](Continuous-Integration-in-PhenoMeNal)
