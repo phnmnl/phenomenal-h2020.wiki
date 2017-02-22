@@ -70,7 +70,7 @@ Supposing that you're standing on the `develop` branch:
 git checkout master
 git merge --no-ff develop
 git tag -a <release-name>
-git push
+git push --tags
 git checkout develop
 git push
 ```
