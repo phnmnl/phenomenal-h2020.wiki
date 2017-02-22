@@ -29,5 +29,5 @@ This section contains technical documentation for developers in the project and 
 - [Using docker-compose](Using-docker-compose) (Work-in-progress)
 - [Using Kubernetes](Using-kubernetes) (Deprecated)
 
-### [Tools/Workflow Tutorials](Tool-tutorials)
+### Tools/Workflow Tutorials
 - [Sacurine Statistical Workflow Tutorial](Sacurine-statistical-workflow)
