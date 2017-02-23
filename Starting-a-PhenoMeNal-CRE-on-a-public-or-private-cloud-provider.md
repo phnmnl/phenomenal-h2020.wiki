@@ -16,3 +16,10 @@ Special Prerequisites depending on cloud provider
 
 Amazon
  - Nothing
+Google
+ - pip (apache cloud)
+Openstack
+ - glance
+
+Edit settings...
+=============================
