@@ -38,3 +38,8 @@ PhenoMeNal has developed and uses **KubeNow** allowing to rapidly deploy, scale,
 ![PhenoMeNal components](images/architecture/kubenow-comps.png)
 Figure X: KubeNow delivers kubernetes clusters with dynamic DNS integration, networks, load balancing, and a distributed file system. KubeNow wraps around existing industry-standard tools and is used to deploy PhenoMeNal CREs.
 
+
+##Workflow orchestration
+
+Apart from lifting a complete virtual infrastructure and setting up a kubernetes cluster, users of the PhenoMeNal VRE need interfaces and tools to work with the containerized software applications developed in WP9. PhenoMeNal uses the workflow environment Galaxy to support scheduling jobs as Docker containers on a Kubernetes cluster (a contribution that was merged upstream to the galaxy project). Galaxy is integrated into the main deployment process of the PhenoMeNal CRE, which means that users deploying a private PhenoMeNal immediately get a working instance of Galaxy that is secured for their own private usage only. The Luigi workflow engine (developed by Spotify Inc) has also extended to support scheduling jobs on Kubernetes clusters consisting of containers, and is also available on the PhenoMeNal CRE. Also this contribution was pushed upstream to Spotify. For examples of workflows, see the corresponding section in the PhenoMeNal Wiki main page.
+
