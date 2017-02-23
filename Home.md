@@ -5,6 +5,7 @@ PhenoMeNal provides Virtual Research Environments (VRE) for interoperable and sc
 The PhenoMeNal infrastructure will be available for deployment in public and private clouds, as well as local hardware. The main access for users will be through our Virtual Research Environment (VRE).
 
 ### Documents and Tutorials
+- [PhenoMeNal and the e-infrastructure landscape](Phenomenal-eInfrastructure-Landscape)
 - [Introduction to PhenoMeNal architecture and components](Overview-of-PhenoMeNal-Architecture-and-Components)
 - [Starting a PhenoMeNal CRE via PhenoMeNal Portal](Starting-PhenoMeNal-CRE-via-PhenoMeNal-Portal)
 - [Starting a PhenoMeNal CRE on a public or private cloud provider](Starting-a-PhenoMeNal-CRE-on-a-public-or-private-cloud-provider)
