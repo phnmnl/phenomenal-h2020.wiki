@@ -3,9 +3,6 @@ This page will guide you to set up a PhenoNeNal CRE on Amazon, Google Cloud or i
 Prerequisites
 =============
 
-Provisioning tools
---------------------------
-
 There are 3 tools that you need to install on your local machine, in order to provision Kubernetes with KubeNow:
 - `Git <https://git-scm.com//>`_ to clone/download the install scripts from github repo
 - `Terraform <http://terraform.io/>`_ (0.7.8 or higher) to fire-up the virtual infrastructure on the host cloud
