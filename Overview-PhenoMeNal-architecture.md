@@ -1,9 +1,12 @@
+
 The PhenoMeNal VRE consists of the following main components:  
 * Software tools which are standardised and wrapped as software containers
 * Standardised and interoperable data formats
-* VRE contextualisation scripts to launch it on an **Infrastructure-as-a-Service** (IaaS) resources from public providers such as Google Cloud Platform, Amazon Web services; private OpenStack installations, or standalone computers.
+* The PhenoMeNal Cloud Research Environment (CRE) which is a complete environment launched on e.g. cloud resources or in-house servers to carry out integrated data analysis
 
-PhenoMeNal implements a microservices architecture, where data analysis consists of connecting tools together to form an analysis pipeline. Data formats are all agreed-upon and following open standards like **mzML** (Mass Spectrometry Markup Language), **nmrML** (NMR markup language) and **ISA-Tab**, enabling simplification of communication and data sent between tools. These tools are available as containers that can be easily deployed without manual installation and dependency management. These containers, in an elastic IT-environment, scale out to run analysis in parallel on multiple compute nodes. All technical details are transparent for the metabolomics researcher.
+##Architecture and stack##
+
+The PhenoMeNal Cloud Research Environment (CRE) is designed as a microservice architecture, with services being implemented as VMIs and software containers (we use Docker in PhenoMeNal for containers). Most tools are available as containers, and they can be easily deployed without manual installation and dependency management, and containers can, in an elastic IT-environment, scale out to run analysis in parallel on multiple compute nodes. All technical details are transparent for the researcher. For the container orchestrator layer we use Kubernetes. For an overview of the architecture, see Figure X.
 
 The stack-based diagram below explains the PhenoMeNal architecture and chosen implementations:
 
