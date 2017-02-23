@@ -5,7 +5,7 @@ The PhenoMeNal CRE consists of the following main components:
 * Standardised and interoperable data formats
 * Interfaces such as the Galaxy workflow engine and Jupyter Notebooks that can be used to consume and link tools in an analysis.
 
-##Architecture and stack##
+##Architecture and components##
 
 The PhenoMeNal Cloud Research Environment (CRE) is designed as a microservice architecture, with services being implemented as VMIs and software containers (we use Docker in PhenoMeNal for containers). Most tools are available as containers, and they can be easily deployed without manual installation and dependency management, and containers can, in an elastic IT-environment, scale out to run analysis in parallel on multiple compute nodes. All technical details are transparent for the researcher. For the container orchestrator layer we use Kubernetes. For an overview of the architecture, see Figure X.
 
@@ -24,8 +24,17 @@ With the operating system in place the desired services can be installed. In ord
 The microservices run within these containers are all independent functions, usually from existing software packages. Containerizing these functions comes with several benefits, where their quick launch is one of the most important. This results in fast and simple scalability as required, since additional virtual nodes can be added to the virtual cluster, provisioned with all the software needed and then supplied with the necessary container. In a fraction of the time it would take to build, configure and install additional physical machines, a virtual cluster can accommodate for heavier workloads.
 
 ##The PhenoMeNal stack
-PhenoMeNal is built to run on private machine as well as with any Infrastructure-as-a-Service-provider. It uses the **MANTL** suite of tools for most of its functions with Terraform as the infrastructure builder of choice. It gives the user simple script-based control over the launch and management of their infrastructure. **Ansible** is used as provisioning software, installing both kernel, operating system and engines. **Mesos** and/or **Kubernetes** gathers the cluster of nodes to a single workspace and functions as its kernel and OS. **Docker** is the container-environment of choice and Ansible supplies its engine along with the dependencies. Kubernetes and Mesos functions overlap but within PhenoMeNal the main function of Kubernetes is container orchestration. The desired analysis functions are downloaded as small independent Docker containers and mounted through Kubernetes’ orchestration tools. The Figure below shows an overview of the interacting components inside a running VRE.
+PhenoMeNal is built to run on private machine as well as with any Infrastructure-as-a-Service-provider. **Kubernetes** gathers the cluster of nodes to a single workspace and functions as its kernel and OS. **Docker** is the container-environment of choice and Ansible supplies its engine along with the dependencies. The desired analysis functions are downloaded as small independent Docker containers and mounted through Kubernetes’ orchestration tools. The Figure below shows an overview of the interacting components inside a running VRE.
 
-![PhenoMeNal Architecture](images/architecture/PhenoMeNal_architecture_1.png)
+##Deployment
+PhenoMeNal has developed and uses **KubeNow** allowing to rapidly deploy, scale, and tear down your Kubernetes clusters on public and private cloud systems (e.g., AWS, GCE and OpenStack) as well as local clusters (Vagrant/Virtualbox). KubeNow is a thin layer on top of existing established software (Terraform, Packer, Ansible and kubeadm), see Figure X below. By deploying a KubeNow cluster the user will get:
+* A Kubernetes cluster up and running in less than 10 minutes (provisioned with kubeadm);
+* Weave networking;
+* Traefik HTTP reverse proxy and load balancer;
+* Cloudflare dynamic DNS integration;
+* GlusterFS distributed file system.
 
-Figure: Overview of the interacting components inside a running PhenoMeNal VRE deployed using Mesos. The control nodes are redundant services enabling the functions of the systems in a fault-tolerant way. The Edge nodes manage the network connection with the user. PhenoMeNal currently uses Jupyter and Galaxy as graphical web front-ends with traffic routed through these Edge nodes. Workflow engines such as Galaxy, manage dependency graphs and communicates with Kubernetes that handles the orchestration of containers using the docker engine.
+
+![PhenoMeNal components](images/architecture/kubenow-comps.png)
+Figure X: KubeNow delivers kubernetes clusters with dynamic DNS integration, networks, load balancing, and a distributed file system. KubeNow wraps around existing industry-standard tools and is used to deploy PhenoMeNal CREs.
+
