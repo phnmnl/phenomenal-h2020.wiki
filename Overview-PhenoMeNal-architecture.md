@@ -27,19 +27,20 @@ The microservices run within these containers are all independent functions, usu
 PhenoMeNal is built to run on private machine as well as with any Infrastructure-as-a-Service-provider. [Kubernetes](https://kubernetes.io) gathers the cluster of nodes to a single workspace and functions as its kernel and OS, and [Docker](https://www.docker.com/) has been chosen as the container-environment of choice. The desired analysis functions are downloaded as small independent Docker containers and mounted through Kubernetes’ orchestration tools.
 
 ##Deployment
-PhenoMeNal has developed and uses [KubeNow](https://github.com/phnmnl/kubenow) allowing to rapidly deploy, scale, and tear down your Kubernetes clusters on public and private cloud systems (e.g., AWS, GCE and OpenStack) as well as local clusters (Vagrant/Virtualbox). KubeNow is a thin layer on top of existing established software (Terraform, Packer, Ansible and kubeadm), see Figure X below. By deploying a KubeNow cluster the user will get:
+PhenoMeNal has developed and uses [KubeNow](https://github.com/phnmnl/kubenow) allowing to rapidly deploy, scale, and tear down your Kubernetes clusters on public and private cloud systems (e.g., AWS, GCE and OpenStack) as well as local clusters ([Vagrant](https://www.vagrantup.com/)). KubeNow is a thin layer on top of existing established software ([Terraform](https://www.terraform.io/), [Packer](https://www.packer.io/), [Ansible](https://www.ansible.com/) and [kubeadm](https://kubernetes.io/docs/admin/kubeadm/)), see Figure below. By deploying a KubeNow cluster the user will get:
+
 * A Kubernetes cluster up and running in less than 10 minutes (provisioned with kubeadm);
-* Weave networking;
-* Traefik HTTP reverse proxy and load balancer;
-* Cloudflare dynamic DNS integration;
-* GlusterFS distributed file system.
+* [Weave networking](https://www.weave.works/);
+* [Traefik](https://traefik.io/) HTTP reverse proxy and load balancer;
+* [Cloudflare](https://www.cloudflare.com) dynamic DNS integration;
+* [GlusterFS](https://www.gluster.org/) distributed file system.
 
 
 ![PhenoMeNal components](images/architecture/kubenow-comps.png)
-Figure X: KubeNow delivers kubernetes clusters with dynamic DNS integration, networks, load balancing, and a distributed file system. KubeNow wraps around existing industry-standard tools and is used to deploy PhenoMeNal CREs.
+**Figure:** KubeNow delivers kubernetes clusters with dynamic DNS integration, networks, load balancing, and a distributed file system. KubeNow wraps around existing industry-standard tools and is used to deploy PhenoMeNal CREs.
 
 
 ##Workflow orchestration
 
-Apart from lifting a complete virtual infrastructure and setting up a kubernetes cluster, users of the PhenoMeNal VRE need interfaces and tools to work with the containerized software applications developed in WP9. PhenoMeNal uses the workflow environment Galaxy to support scheduling jobs as Docker containers on a Kubernetes cluster (a contribution that was merged upstream to the galaxy project). Galaxy is integrated into the main deployment process of the PhenoMeNal CRE, which means that users deploying a private PhenoMeNal immediately get a working instance of Galaxy that is secured for their own private usage only. The Luigi workflow engine (developed by Spotify Inc) has also extended to support scheduling jobs on Kubernetes clusters consisting of containers, and is also available on the PhenoMeNal CRE. Also this contribution was pushed upstream to Spotify. For examples of workflows, see the corresponding section in the PhenoMeNal Wiki main page.
+Apart from lifting a complete virtual infrastructure and setting up a kubernetes cluster, users of the PhenoMeNal VRE need interfaces and tools to work with the containerized software applications developed in WP9. PhenoMeNal uses the workflow environment [Galaxy](https://galaxyproject.org) to support scheduling jobs as Docker containers on a Kubernetes cluster (a contribution that was merged upstream to the galaxy project). Galaxy is integrated into the main deployment process of the PhenoMeNal CRE, which means that users deploying a private PhenoMeNal immediately get a working instance of Galaxy that is secured for their own private usage only. The [Luigi](https://github.com/spotify/luigi) workflow engine (developed by Spotify Inc) has also extended to support scheduling jobs on Kubernetes clusters consisting of containers, and is also available on the PhenoMeNal CRE. Also this contribution was pushed upstream to Spotify. For examples of workflows, see the corresponding section in the PhenoMeNal Wiki main page.
 
