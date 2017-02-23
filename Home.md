@@ -10,6 +10,11 @@ The PhenoMeNal infrastructure will be available for deployment in public and pri
 - [Starting a PhenoMeNal CRE on a local server (bare-metal)](Starting-a-PhenoMeNal-CRE-on-a-local-server-(bare-metal))
 - [Vocabulary and definitions in PhenoMeNal](Vocabulary-and-definitions-in-PhenoMeNal)
 
+### Tools/Workflow Tutorials
+- [Sacurine Statistical Workflow Tutorial](Sacurine-statistical-workflow)
+- [MTBLS-233 Workflow Tutorial](mtbls233-workflow)
+- [Fluxomics Workflow Tutorial](fluxomics-workflow)
+
 ## [Developer resources](Developer-Documentation)
 This section contains technical documentation for developers in the project and for those interested in learning more about the PhenoMeNal architecture, frameworks, and evaluations.
 
@@ -29,8 +34,3 @@ This section contains technical documentation for developers in the project and 
 - [Dockerfile Guide](Dockerfile-Guide)
 - [Using docker-compose](Using-docker-compose) (Work-in-progress)
 - [Using Kubernetes](Using-kubernetes) (Deprecated)
-
-### Tools/Workflow Tutorials
-- [Sacurine Statistical Workflow Tutorial](Sacurine-statistical-workflow)
-- [MTBLS-233 Workflow Tutorial](mtbls233-workflow)
-- [Fluxomics Workflow Tutorial](fluxomics-workflow)
