@@ -3,7 +3,7 @@ This page will guide you to set up a PhenoNeNal CRE on Amazon, Google Cloud or i
 Prerequisites
 =============
 
-Install provisioning tools
+Provisioning tools
 --------------------------
 
 There are 3 tools that you need to install on your local machine, in order to provision Kubernetes with KubeNow:
