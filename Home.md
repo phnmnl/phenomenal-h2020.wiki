@@ -6,7 +6,7 @@ The PhenoMeNal infrastructure will be available for deployment in public and pri
 
 - [Overview of the PhenoMeNal landscape](Overview-PhenoMeNal-landscape)
 - [Starting a PhenoMeNal CRE via PhenoMeNal Portal](Starting-PhenoMeNal-CRE-via-PhenoMeNal-Portal)
-- Starting a PhenoMeNal CRE on a public or private cloud provider
+- [Starting a PhenoMeNal CRE on a public or private cloud provider](Starting-a-PhenoMeNal-CRE-on-a-public-or-private-cloud-provider)
 - Starting a PhenoMeNal CRE on a local server (bare-metal)
 - [Vocabulary and definitions in PhenoMeNal](Vocabulary-and-definitions-in-PhenoMeNal)
 
