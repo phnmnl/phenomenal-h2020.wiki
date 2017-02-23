@@ -5,7 +5,7 @@ PhenoMeNal provides Virtual Research Environments (VRE) for interoperable and sc
 The PhenoMeNal infrastructure will be available for deployment in public and private clouds, as well as local hardware. The main access for users will be through our Virtual Research Environment (VRE).
 
 ### Documents and Guidelines
-- [Overview of the PhenoMeNal landscape](Overview-PhenoMeNal-landscape)
+- [Introduction to PhenoMeNal architecture and landscape](Overview-PhenoMeNal-architecture)
 - [Starting a PhenoMeNal CRE via PhenoMeNal Portal](Starting-PhenoMeNal-CRE-via-PhenoMeNal-Portal)
 - [Starting a PhenoMeNal CRE on a public or private cloud provider](Starting-a-PhenoMeNal-CRE-on-a-public-or-private-cloud-provider)
 - [Starting a PhenoMeNal CRE on a local server (bare-metal)](Starting-a-PhenoMeNal-CRE-on-a-local-server-(bare-metal))
@@ -20,7 +20,6 @@ The PhenoMeNal infrastructure will be available for deployment in public and pri
 This section contains technical documentation for developers in the project and for those interested in learning more about the PhenoMeNal architecture, frameworks, and evaluations.
 
 ### Documents and Guidelines
-- [Overview of the PhenoMeNal architecture](Overview-PhenoMeNal-architecture)
 - [QuickStart Installation for Local PhenoMeNal Workflow using Galaxy on MiniKube](QuickStart-Installation-for-Local-PhenoMeNal-Workflow)
 - [Uninstallation of Local PhenoMeNal Workflow using Galaxy on MiniKube](Uninstallation-of-Local-PhenoMeNal-Workflow)
 - [How to make your software tool available through PhenoMeNal](How-to-make-your-software-tool-available-through-PhenoMeNal)
