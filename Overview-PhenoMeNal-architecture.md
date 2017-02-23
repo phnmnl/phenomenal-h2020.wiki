@@ -23,11 +23,11 @@ With the operating system in place the desired services can be installed. In ord
 
 The microservices run within these containers are all independent functions, usually from existing software packages. Containerizing these functions comes with several benefits, where their quick launch is one of the most important. This results in fast and simple scalability as required, since additional virtual nodes can be added to the virtual cluster, provisioned with all the software needed and then supplied with the necessary container. In a fraction of the time it would take to build, configure and install additional physical machines, a virtual cluster can accommodate for heavier workloads.
 
-##The PhenoMeNal stack
-PhenoMeNal is built to run on private machine as well as with any Infrastructure-as-a-Service-provider. **Kubernetes** gathers the cluster of nodes to a single workspace and functions as its kernel and OS. **Docker** is the container-environment of choice and Ansible supplies its engine along with the dependencies. The desired analysis functions are downloaded as small independent Docker containers and mounted through Kubernetes’ orchestration tools. The Figure below shows an overview of the interacting components inside a running VRE.
+###The PhenoMeNal stack
+PhenoMeNal is built to run on private machine as well as with any Infrastructure-as-a-Service-provider. [Kubernetes](https://kubernetes.io) gathers the cluster of nodes to a single workspace and functions as its kernel and OS, and [Docker](https://www.docker.com/) has been chosen as the container-environment of choice. The desired analysis functions are downloaded as small independent Docker containers and mounted through Kubernetes’ orchestration tools.
 
 ##Deployment
-PhenoMeNal has developed and uses **KubeNow** allowing to rapidly deploy, scale, and tear down your Kubernetes clusters on public and private cloud systems (e.g., AWS, GCE and OpenStack) as well as local clusters (Vagrant/Virtualbox). KubeNow is a thin layer on top of existing established software (Terraform, Packer, Ansible and kubeadm), see Figure X below. By deploying a KubeNow cluster the user will get:
+PhenoMeNal has developed and uses [KubeNow](https://github.com/phnmnl/kubenow) allowing to rapidly deploy, scale, and tear down your Kubernetes clusters on public and private cloud systems (e.g., AWS, GCE and OpenStack) as well as local clusters (Vagrant/Virtualbox). KubeNow is a thin layer on top of existing established software (Terraform, Packer, Ansible and kubeadm), see Figure X below. By deploying a KubeNow cluster the user will get:
 * A Kubernetes cluster up and running in less than 10 minutes (provisioned with kubeadm);
 * Weave networking;
 * Traefik HTTP reverse proxy and load balancer;
