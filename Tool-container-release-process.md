@@ -27,6 +27,23 @@ Then, there are basically two ways of making a release — namely, merging the `
 
 Either way, make sure that your local git repository is up-to-date with the remote repository at GitHub, both at the `master` and `develop` branches. You can verify this with `git remote -v show <origin>`.
 
+Output should look like this.
+```
+remote origin
+  Fetch URL: https://github.com/phnmnl/container-abcd.git
+  Push  URL: https://github.com/phnmnl/container-abcd.git
+  HEAD branch: master
+  Remote branches:
+    develop tracked
+    master  tracked
+  Local branches configured for 'git pull':
+    develop merges with remote develop
+    master  merges with remote master
+  Local refs configured for 'git push':
+    develop pushes to develop (up to date)
+    master  pushes to master  (up to date)
+```
+
 ### Git flow based release
 
 The git flow release process is nicely explained diagrammatically [in the git flow cheatsheet](http://danielkummer.github.io/git-flow-cheatsheet/#release). It can be done both through command line calls to `git flow` or through the many git GUI clients — such as Atlassian SourceTree, Git Kraken and many others. Basically, the idea is that you (1) start a release 
