@@ -1,1 +1,1 @@
-Release information
+Release notes
