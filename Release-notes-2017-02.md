@@ -8,12 +8,12 @@ Release 2017-02 is the first public release of the PhenoMeNal services. It is th
 
 # Tools included
 | Tool | Container | Maintainer | Affiliation | Docs |
-| :-------- | :-------- | :-------- | :-------- |
+| :-------- | :-------- | :-------- | :-------- | :-------- |
 | [ms-vfetc](https://github.com/leidenuniv-lacdr-abs/ms-vfetc/tree/v0.4) | [container-ms-vfetc](https://github.com/phnmnl/container-ms-vfetc/commit/cd04be499d7a2de79e0e5f93075d6d2e65902323) | Michael van Vliet | Leiden University | [docs](https://github.com/leidenuniv-lacdr-abs/ms-vfetc/blob/v0.4/README.md) |
 
 # Supported workflows
 | Workflow | Maintainer | Affiliation | Docs |
-| :-------- | :-------- | :-------- |
+| :-------- | :-------- | :-------- | :-------- |
 | Sacurine workflow | [Etienne Thévenot](https://github.com/ethevenot) | [W4M](http://workflow4metabolomics.org/) | [docs](https://github.com/phnmnl/phenomenal-h2020/wiki/Sacurine-statistical-workflow) |
 
 # Supported cloud providers
