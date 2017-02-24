@@ -2,11 +2,14 @@ Release 2017-02 is the first public release of the PhenoMeNal services. It is th
 
 # Service included
 
-## Galaxy
-## Jupyter
-## Luigi
+## Galaxy (v16.07)
+## Jupyter (v?.?)
+## Luigi (v?.?)
 
 # Tools included
+| Tool | Container | Maintainer | Docs |
+| :-------- | :-------- | --------: | :-------- |
+| [ms-vfetc](https://github.com/leidenuniv-lacdr-abs/ms-vfetc/tree/v0.4) | [container-ms-vfetc](https://github.com/phnmnl/container-ms-vfetc/commit/cd04be499d7a2de79e0e5f93075d6d2e65902323) | Michael van Vliet | [docs](https://github.com/leidenuniv-lacdr-abs/ms-vfetc/blob/v0.4/README.md) |
 
 # Supported workflows
 
