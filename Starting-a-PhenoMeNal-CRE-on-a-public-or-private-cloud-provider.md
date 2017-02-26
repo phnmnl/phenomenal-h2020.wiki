@@ -14,7 +14,7 @@ Deploy on Amazon Web Services
 
 Start by creating a ``config.ostack.sh`` file. There is a template that you can use for your convenience: ``mv config.ostack.sh-template config.ostack.sh``. In this configuration file you will need to set:
 
-**Cluster**
+*Cluster*
 
 - **TF_VAR_cluster_prefix**: every resource in your tenancy will be named with this prefix
 
@@ -31,12 +31,21 @@ Start by creating a ``config.ostack.sh`` file. There is a template that you can 
 - **TF_VAR_node_count**: number of Kubernetes nodes to be created (no floating IP is needed for these nodes)
 - **TF_VAR_edge_count**: number of egde nodes to be created
 
-**Galaxy**
+*Galaxy*
 - **TF_VAR_galaxy_admin_email**:
 - **TF_VAR_galaxy_admin_password**:
 
-**Jupyter**
+*Jupyter*
 - **TF_VAR_jupyter_password**:
+
+**Deploy**
+
+  ./phenomenal.sh deploy aws
+
+**Destroy**
+
+  ./phenomenal.sh destroy aws
+
 
 Deploy on Google Cloud
 =============
