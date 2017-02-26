@@ -4,10 +4,12 @@ This page will guide you to set up a PhenoNeNal CRE on Amazon, Google Cloud or i
 Prerequisites
 -----------
 
-There are some tools that you need installed on your local machine, in order to provision Kubernetes with KubeNow:
+There are some tools that you need installed on your local machine, in order to provision Phenomenal-KubeNow:
 - [Git](https:git-scm.com/) to clone/download the install scripts from github repo
 - [Terraform](http://terraform.io) (0.7.8 or higher) to fire-up the virtual infrastructure on the host cloud
 - [Ansible](http://ansible.com/) (2.2.0.0 or higher) to provision the VMs (e.g. install and configure networking, reverse proxy etc.)
+
+- You will also need a Cloudflare account, see KubeNow documentation: [http://kubenow.readthedocs.io/en/latest/getting_started/install-core.html#cloudflare-account-configuration](http://kubenow.readthedocs.io/en/latest/getting_started/install-core.html#cloudflare-account-configuration)
 
 Get Phenomenal-KubeNow
 -----------
