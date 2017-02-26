@@ -29,28 +29,28 @@ Openstack
 
 Start by creating a ``config.ostack.sh`` file. There is a template that you can use for your convenience: ``mv config.ostack.sh-template config.ostack.sh``. In this configuration file you will need to set:
 
-*Cluster*
+**Cluster**
 
-- **cluster_prefix**: every resource in your tenancy will be named with this prefix
+- **TF_VAR_cluster_prefix**: every resource in your tenancy will be named with this prefix
 
-- **os_credentials_file**: your openstack credentials file: https://docs.openstack.org/user-guide/common/cli-set-environment-variables-using-openstack-rc.html#download-and-source-the-openstack-rc-file
+- **TF_VAR_os_credentials_file**: your openstack credentials file: https://docs.openstack.org/user-guide/common/cli-set-environment-variables-using-openstack-rc.html#download-and-source-the-openstack-rc-file
 
-- **floating_ip_pool**: a floating IP pool name
-- **external_network_uuid**: the uuid of the external network in the OpenStack tenancy
-- **dns_nameservers**: (optional, only needed if you want to use other dns-servers than default 8.8.8.8 and 8.8.4.4)
+- **TF_VAR_floating_ip_pool**: a floating IP pool name
+- **TF_VAR_external_network_uuid**: the uuid of the external network in the OpenStack tenancy
+- **TF_VAR_dns_nameservers**: (optional, only needed if you want to use other dns-servers than default 8.8.8.8 and 8.8.4.4)
 
-- **master_flavor**: an instance flavor for the master
-- **node_flavor**: an instance flavor name for the Kubernetes nodes
-- **edge_flavor**: an instance flavor for the edge nodes
+- **TF_VAR_master_flavor**: an instance flavor for the master
+- **TF_VAR_node_flavor**: an instance flavor name for the Kubernetes nodes
+- **TF_VAR_edge_flavor**: an instance flavor for the edge nodes
 
-- **node_count**: number of Kubernetes nodes to be created (no floating IP is needed for these nodes)
-- **edge_count**: number of egde nodes to be created
+- **TF_VAR_node_count**: number of Kubernetes nodes to be created (no floating IP is needed for these nodes)
+- **TF_VAR_edge_count**: number of egde nodes to be created
 
-*Galaxy*
-- **galaxy_admin_email**:
-- **galaxy_admin_password**:
+**Galaxy**
+- **TF_VAR_galaxy_admin_email**:
+- **TF_VAR_galaxy_admin_password**:
 
-*Jupyter*
+**Jupyter**
 - **TF_VAR_jupyter_password**:
 
 
