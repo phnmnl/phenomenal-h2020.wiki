@@ -10,6 +10,11 @@ There are some tools that you need installed on your local machine, in order to 
 - [VirtualBox](http://terraform.io) (5.0 or higher) virtual machines provider
 - [Ansible](http://ansible.com/) (2.2.0.0 or higher) to provision the VMs (e.g. install and configure networking, reverse proxy etc.)
 
+Hardware requirements
+-----------
+
+- You need at least a Intel Core i7 processor with 16GB of memory for a local deployment to be successful.
+
 Get Phenomenal-KubeNow
 -----------
 
@@ -28,51 +33,60 @@ Deploy
 -----------
 **Configuration** 
 
-Start by creating your configuration file: ``config.aws.sh`` There is a template that you can use for your convenience: ``mv config.aws.sh-template config.aws.sh`` In this configuration file you will need to set:
-
 *Cluster*
-- **`TF_VAR_cluster_prefix`**: every resource in your tenancy will be named with this prefix
 
-- **`TF_VAR_aws_access_key_id`**: your access key id
-- **`TF_VAR_aws_secret_access_key`**: your secret access key id
-- **`TF_VAR_aws_region`**: the region where your cluster will be bootstrapped (e.g. ``eu-west-1``)
-- **`TF_VAR_availability_zone`**: an availability zone for your cluster (e.g. ``eu-west-1a``)
+In the Vagrantfile please configure the following:
 
-- **`TF_VAR_master_instance_type`**: an instance flavor for the master
-- **`TF_VAR_node_instance_type`**: an instance flavor name for the Kubernetes nodes
-- **`TF_VAR_edge_instance_type`**: an instance flavor for the edge nodes
+- **`cluster_prefix`**: all your cluster resources will be named with this prefix
+- **`first_ssh_port`**: first port number on localhost that will be used for host-machine ssh communication
 
-- **`TF_VAR_node_count`**: number of Kubernetes nodes to be created (no floating IP is needed for these nodes)
-- **`TF_VAR_edge_count`**: number of egde nodes to be created
+- **`master_cpus`**: number of virtual cpu's for the master ( need to be at least 2)
+- **`master_memory`**: memory for master node ( need to be at least 2000MB )
 
-*Cloudflare* - See: KubeNow [Cloudflare documentation.](http://kubenow.readthedocs.io/en/latest/getting_started/install-core.html#cloudflare-account-configuration)
-- **`TF_VAR_cf_mail`**: the mail that you used to register your Cloudflare account
-- **`TF_VAR_cf_token`**: an authentication token that you can generate from the Cloudflare web interface
-- **`TF_VAR_cf_zone`**: a zone that you created in your Cloudflare account. This typically matches your domain name (e.g. somedomain.com)
-- **`TF_VAR_cf_subdomain`**: (optional): you can set a subdomain name for this cluster, if you don't want to use the whole domain for this purpose
+- **`node_count`**: number of Kubernetes worker nodes to be created
+- **`node_cpus`**: number of virtual cpu's for the Kubernetes worker nodes ( need to be at least 3)
+- **`node_memory`**: memory for Kubernetes worker nodes ( need to be at least 2000MB )
+
+- **`node_count`**: number of edge nodes to be created
+- **`node_cpus`**: number of virtual cpu's for the edge nodes ( need to be at least 2)
+- **`node_memory`**: memory for edge nodes ( need to be at least 2000MB )
+
+- **`guest_port_80_forward`**: cluster http port (80) is forwarded to this port on the local host
+
 
 *Galaxy*
-- **`TF_VAR_galaxy_admin_email`**: the local galaxy admin (you?)
-- **`TF_VAR_galaxy_admin_password`**: min 6 characters admin password
+- **`galaxy_admin_email`**: the local galaxy admin (you?)
+- **`galaxy_admin_password`**: min 6 characters admin password
 
 *Jupyter*
-- **`TF_VAR_jupyter_password`**: password for your notebook
+- **`jupyter_password`**: password for your notebook
 
+*/etc/hosts* 
+You need to add the following lines to your `/etc/hosts`-file
 
+    127.0.0.1   notebook.<your-prefix>.local
+    127.0.0.1   galaxy.kubenow.local
+    127.0.0.1   luigi.kubenow.local
 
 
 **Once you are done with your settings you are ready to deploy the cluster:**
 
-    ./phenomenal.sh deploy aws
+    # first create the virtual machines
+    vagrant up
+    
+    # then install and configure phenomenal software on the machines
+    ./deploy_vagrantversion.sh
+    
+  Or if you want to do it in one go:
+  
+    vagrant up && ./deploy_vagrantversion.sh
 
   when deployment is finished then you should be able to reach the services with following url:
     
-    Galaxy  = http://galaxy.<your-prefix>.<yourdomain>
-    Jupyter = http://notebook.<your-prefix>.<yourdomain>
-    Luigi   = http://luigi.<your-prefix>.<yourdomain>
+    Galaxy  = http://galaxy.<your-prefix>.local:8080
+    Jupyter = http://notebook.<your-prefix>.local:8080
+    Luigi   = http://luigi.<your-prefix>.local:8080
 
   and to destroy use:
 
-    ./phenomenal.sh destroy aws
-
-
+    vagrant destroy --force
