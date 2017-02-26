@@ -82,7 +82,7 @@ Deploy on Google Cloud Platform
  
  - You have created and downloaded a service account file for your GCE project: Api manager > Credentials > Create credentials > Service account key
  
- - You installed python package apache-libcloud (e.g. `sudo pip install apache-libcloud`)
+ - You installed python package apache-libcloud and jmespath (e.g. `sudo pip install apache-libcloud jmespath`)
 
 **Configuration** 
 
