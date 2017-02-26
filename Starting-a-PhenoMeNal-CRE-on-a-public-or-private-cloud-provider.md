@@ -20,7 +20,7 @@ Start by creating your configuration file: ``config.aws.sh`` There is a template
 
 *Cluster*
 
-- **TF_VAR_cluster_prefix**: every resource in your tenancy will be named with this prefix
+- `TF_VAR_cluster_prefix` - every resource in your tenancy will be named with this prefix
 
 - **TF_VAR_aws_access_key_id**: your access key id
 - **TF_VAR_aws_secret_access_key**: your secret access key id
@@ -41,11 +41,12 @@ Start by creating your configuration file: ``config.aws.sh`` There is a template
 *Jupyter*
 - **TF_VAR_jupyter_password**:
 
-**Deploy the cluster**
+
+Once you are done with your settings you are ready to deploy the cluster:
 
     ./phenomenal.sh deploy aws
 
-**Destroy the cluster**
+  And to destroy use:
 
     ./phenomenal.sh destroy aws
 
