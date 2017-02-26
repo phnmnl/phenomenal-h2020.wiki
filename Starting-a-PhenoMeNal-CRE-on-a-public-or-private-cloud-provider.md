@@ -69,7 +69,7 @@ Start by creating your configuration file: ``config.aws.sh`` There is a template
 
     ./phenomenal.sh deploy aws
 
-  when deployment is finished then you should be able to reach the services with following url:
+  when deployment is finished then you should be able to reach the services at:
     
     Galaxy  = http://galaxy.<your-prefix>.<yourdomain>
     Jupyter = http://notebook.<your-prefix>.<yourdomain>
@@ -129,7 +129,7 @@ Start by creating your configuration file: ``config.gcp.sh`` There is a template
 
     ./phenomenal.sh deploy gcp
     
-  when deployment is finished then you should be able to reach the services with following url:
+  when deployment is finished then you should be able to reach the services at:
     
     Galaxy  = http://galaxy.<your-prefix>.<yourdomain>
     Jupyter = http://notebook.<your-prefix>.<yourdomain>
@@ -188,7 +188,7 @@ Start by creating your configuration file: ``config.ostack.sh`` There is a templ
 
     ./phenomenal.sh deploy ostack
 
-  when deployment is finished then you should be able to reach the services with following url:
+  when deployment is finished then you should be able to reach the services at:
     
     Galaxy  = http://galaxy.<your-prefix>.<yourdomain>
     Jupyter = http://notebook.<your-prefix>.<yourdomain>
