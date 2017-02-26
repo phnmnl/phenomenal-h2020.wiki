@@ -38,13 +38,13 @@ Start by creating a ``config.ostack.sh`` file. There is a template that you can 
 *Jupyter*
 - **TF_VAR_jupyter_password**:
 
-**Deploy**
+**Deploy the cluster**
 
-  ./phenomenal.sh deploy aws
+    ./phenomenal.sh deploy aws
 
-**Destroy**
+**Destroy the cluster**
 
-  ./phenomenal.sh destroy aws
+    ./phenomenal.sh destroy aws
 
 
 Deploy on Google Cloud
