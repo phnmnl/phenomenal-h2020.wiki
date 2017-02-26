@@ -9,10 +9,10 @@ There are some tools that you need installed on your local machine, in order to 
 - `Terraform <http://terraform.io/>`_ (0.7.8 or higher) to fire-up the virtual infrastructure on the host cloud
 - `Ansible <http://ansible.com/>`_ (2.2.0.0 or higher) to provision the VMs (e.g. install and configure networking, reverse proxy etc.)
 
-Get Phenomenal-KubeNow installation scripts
+Get Phenomenal-KubeNow
 -----------
 
-Deployment scripts are distributed via `GitHub <http://github.com>`_:
+Phenomenal-KubeNow are distributed via `GitHub <http://github.com>`_:
      
     # This repository contains submodules so use the `--recursive` parameter when cloning
     git clone --recursive https://github.com/phnmnl/cloud-deploy-kubenow.git
@@ -162,3 +162,4 @@ Start by creating your configuration file: ``config.ostack.sh`` There is a templ
   and to destroy use:
 
     ./phenomenal.sh destroy ostack
+
