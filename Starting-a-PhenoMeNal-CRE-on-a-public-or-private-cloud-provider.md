@@ -27,7 +27,7 @@ Openstack
 
 Start by creating a ``config.ostack.sh`` file. There is a template that you can use for your convenience: ``mv config.ostack.sh-template config.ostack.sh``. In this configuration file you will need to set:
 
-**Cluster**
+ *Cluster*
 
 - **cluster_prefix**: every resource in your tenancy will be named with this prefix
 
