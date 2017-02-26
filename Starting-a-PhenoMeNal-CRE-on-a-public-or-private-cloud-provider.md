@@ -13,7 +13,7 @@ There are some tools that you need installed on your local machine, in order to 
 Get Phenomenal-KubeNow
 -----------
 
-Phenomenal-KubeNow are distributed via `GitHub <http://github.com>`_:
+Phenomenal-KubeNow are distributed via [GitHub](http://github.com):
      
     # This repository contains submodules so use the `--recursive` parameter when cloning
     git clone --recursive https://github.com/phnmnl/cloud-deploy-kubenow.git
