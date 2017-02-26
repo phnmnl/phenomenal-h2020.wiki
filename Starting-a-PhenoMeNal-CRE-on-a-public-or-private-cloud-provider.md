@@ -69,6 +69,12 @@ Start by creating your configuration file: ``config.aws.sh`` There is a template
 
     ./phenomenal.sh deploy aws
 
+  when deployment is finished then you should be able to reach the services with following url:
+    
+    Galaxy  = http://galaxy.<your-prefix>.<yourdomain>
+    Jupyter = http://notebook.<your-prefix>.<yourdomain>
+    Luigi   = http://luigi.<your-prefix>.<yourdomain>
+
   and to destroy use:
 
     ./phenomenal.sh destroy aws
@@ -122,6 +128,12 @@ Start by creating your configuration file: ``config.gcp.sh`` There is a template
 **Once you are done with your settings you are ready to deploy the cluster:**
 
     ./phenomenal.sh deploy gcp
+    
+  when deployment is finished then you should be able to reach the services with following url:
+    
+    Galaxy  = http://galaxy.<your-prefix>.<yourdomain>
+    Jupyter = http://notebook.<your-prefix>.<yourdomain>
+    Luigi   = http://luigi.<your-prefix>.<yourdomain>
 
   and to destroy use:
 
@@ -175,6 +187,12 @@ Start by creating your configuration file: ``config.ostack.sh`` There is a templ
 **Once you are done with your settings you are ready to deploy the cluster:**
 
     ./phenomenal.sh deploy ostack
+
+  when deployment is finished then you should be able to reach the services with following url:
+    
+    Galaxy  = http://galaxy.<your-prefix>.<yourdomain>
+    Jupyter = http://notebook.<your-prefix>.<yourdomain>
+    Luigi   = http://luigi.<your-prefix>.<yourdomain>
 
   and to destroy use:
 
