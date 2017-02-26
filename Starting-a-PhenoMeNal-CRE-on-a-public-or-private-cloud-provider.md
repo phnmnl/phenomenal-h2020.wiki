@@ -43,6 +43,7 @@ Start by creating your configuration file: ``config.aws.sh`` There is a template
 
 
 
+
 **Once you are done with your settings you are ready to deploy the cluster:**
 
     ./phenomenal.sh deploy aws
@@ -87,6 +88,7 @@ Start by creating your configuration file: ``config.gcp.sh`` There is a template
 
 *Jupyter*
 - **`TF_VAR_jupyter_password`**:
+
 
 
 
@@ -137,6 +139,7 @@ Start by creating your configuration file: ``config.ostack.sh`` There is a templ
 
 
 
+
 **Once you are done with your settings you are ready to deploy the cluster:**
 
     ./phenomenal.sh deploy ostack
@@ -144,3 +147,5 @@ Start by creating your configuration file: ``config.ostack.sh`` There is a templ
   and to destroy use:
 
     ./phenomenal.sh destroy ostack
+
+
