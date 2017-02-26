@@ -82,7 +82,7 @@ Deploy on Google Cloud Platform
  
  - You have created and downloaded a service account file for your GCE project: Api manager > Credentials > Create credentials > Service account key
  
- - You installed python package apache-libcloud (e.g. `pip install apache-libcloud`)
+ - You installed python package apache-libcloud (e.g. `sudo pip install apache-libcloud`)
 
 **Configuration** 
 
@@ -134,7 +134,7 @@ Deploy on Openstack
   
 - You have downloaded the OpenStack RC file (credentials) for your tenancy: https://docs.openstack.org/user-guide/common/cli-set-environment-variables-using-openstack-rc.html#download-and-source-the-openstack-rc-file
 
-- You installed the python-glanceclient client on your local machine (e.g. `pip install python-glanceclient`)
+- You installed the python-glanceclient client on your local machine (e.g. `sudo pip install python-glanceclient`)
 
 **Configuration** 
 
