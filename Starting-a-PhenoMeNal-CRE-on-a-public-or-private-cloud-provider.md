@@ -32,7 +32,7 @@ Deploy on Amazon Web Services
 
 **Configuration** 
 
-Start by creating your configuration file: ``config.aws.sh`` There is a template that you can use for your convenience: ``mv config.aws.sh-template config.aws.sh``. In this configuration file you will need to set:
+Start by creating your configuration file: ``config.aws.sh`` There is a template that you can use for your convenience: ``mv config.aws.sh-template config.aws.sh`` In this configuration file you will need to set:
 
 *Cluster*
 - **`TF_VAR_cluster_prefix`**: every resource in your tenancy will be named with this prefix
@@ -86,7 +86,7 @@ Deploy on Google Cloud Platform
 
 **Configuration** 
 
-Start by creating your configuration file: ``config.gcp.sh`` There is a template that you can use for your convenience: ``mv config.gcp.sh-template config.gcp.sh``. In this configuration file you will need to set:
+Start by creating your configuration file: ``config.gcp.sh`` There is a template that you can use for your convenience: ``mv config.gcp.sh-template config.gcp.sh`` In this configuration file you will need to set:
 
 *Cluster*
 
@@ -138,7 +138,7 @@ Deploy on Openstack
 
 **Configuration** 
 
-Start by creating your configuration file: ``config.ostack.sh`` There is a template that you can use for your convenience: ``mv config.ostach.sh-template config.ostack.sh``. In this configuration file you will need to set:
+Start by creating your configuration file: ``config.ostack.sh`` There is a template that you can use for your convenience: ``mv config.ostach.sh-template config.ostack.sh`` In this configuration file you will need to set:
 
 *Cluster*
 
