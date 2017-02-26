@@ -1,5 +1,6 @@
 This page will guide you to set up a PhenoNeNal CRE on Amazon, Google Cloud or in a public or private OpenStack environment.
 
+
 Prerequisites
 =============
 
@@ -7,6 +8,20 @@ There are some tools that you need installed on your local machine, in order to 
 - `Git <https://git-scm.com//>`_ to clone/download the install scripts from github repo
 - `Terraform <http://terraform.io/>`_ (0.7.8 or higher) to fire-up the virtual infrastructure on the host cloud
 - `Ansible <http://ansible.com/>`_ (2.2.0.0 or higher) to provision the VMs (e.g. install and configure networking, reverse proxy etc.)
+
+Get Phenomenal-KubeNow installation scripts
+-----------
+
+Deployment scripts are distributed via `GitHub <http://github.com>`_:
+     
+    # This repository contains submodules so use the `--recursive` parameter when cloning
+    git clone --recursive https://github.com/phnmnl/cloud-deploy-kubenow.git
+    
+    cd cloud-deploy-kubenow
+    
+**Note:** You might get an error message: `fatal: clone of 'git@github.com:EMBL-EBI-TSI/phenomenal-cloudflare.git' into submodule path 'phenomenal-cloudflare' failed`. This is because you don't have the access rights to read the private repository containing secret api keys (this is an error you should ignore if you are deploying your own instance of the research environment)
+
+All of the commands in this documentation are meant to be run in the cloud-deploy-kubenow directory.
 
 Deploy on Amazon Web Services
 =============
@@ -147,5 +162,3 @@ Start by creating your configuration file: ``config.ostack.sh`` There is a templ
   and to destroy use:
 
     ./phenomenal.sh destroy ostack
-
-
