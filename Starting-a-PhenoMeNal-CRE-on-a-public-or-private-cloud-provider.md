@@ -42,6 +42,7 @@ Start by creating your configuration file: ``config.aws.sh`` There is a template
 - **`TF_VAR_jupyter_password`**:
 
 
+
 **Once you are done with your settings you are ready to deploy the cluster:**
 
     ./phenomenal.sh deploy aws
@@ -81,11 +82,12 @@ Start by creating your configuration file: ``config.gcp.sh`` There is a template
 - **`TF_VAR_edge_count`**: number of egde nodes to be created
 
 *Galaxy*
-- **TF_VAR_galaxy_admin_email`**:
-- **TF_VAR_galaxy_admin_password`**:
+- **`TF_VAR_galaxy_admin_email`**:
+- **`TF_VAR_galaxy_admin_password`**:
 
 *Jupyter*
-- **TF_VAR_jupyter_password`**:
+- **`TF_VAR_jupyter_password`**:
+
 
 
 **Once you are done with your settings you are ready to deploy the cluster:**
@@ -132,6 +134,7 @@ Start by creating your configuration file: ``config.ostack.sh`` There is a templ
 
 *Jupyter*
 - **`TF_VAR_jupyter_password`**:
+
 
 
 **Once you are done with your settings you are ready to deploy the cluster:**
