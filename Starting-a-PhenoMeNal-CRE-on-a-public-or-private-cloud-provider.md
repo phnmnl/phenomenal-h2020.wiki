@@ -27,9 +27,11 @@ Openstack
 
 Start by creating a ``config.ostack.sh`` file. There is a template that you can use for your convenience: ``mv config.ostack.sh-template config.ostack.sh``. In this configuration file you will need to set:
 
+**Cluster**
+
 - **cluster_prefix**: every resource in your tenancy will be named with this prefix
 
-- **OS_CREDENTIALS_FILE**: your openstack credentials file: https://docs.openstack.org/user-guide/common/cli-set-environment-variables-using-openstack-rc.html#download-and-source-the-openstack-rc-file
+- **os_credentials_file**: your openstack credentials file: https://docs.openstack.org/user-guide/common/cli-set-environment-variables-using-openstack-rc.html#download-and-source-the-openstack-rc-file
 
 - **floating_ip_pool**: a floating IP pool name
 - **external_network_uuid**: the uuid of the external network in the OpenStack tenancy
@@ -48,5 +50,7 @@ Start by creating a ``config.ostack.sh`` file. There is a template that you can 
 
 **Jupyter**
 - **TF_VAR_jupyter_password**:
+
+
 
 
