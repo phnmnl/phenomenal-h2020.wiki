@@ -8,8 +8,8 @@ There are some tools that you need installed on your local machine, in order to 
 - `Terraform <http://terraform.io/>`_ (0.7.8 or higher) to fire-up the virtual infrastructure on the host cloud
 - `Ansible <http://ansible.com/>`_ (2.2.0.0 or higher) to provision the VMs (e.g. install and configure networking, reverse proxy etc.)
 
-Deploy on Amazon web services
---------------------------
+Deploy on Amazon Web Services
+=============
 **Configuration** 
 
 Start by creating a ``config.ostack.sh`` file. There is a template that you can use for your convenience: ``mv config.ostack.sh-template config.ostack.sh``. In this configuration file you will need to set:
@@ -38,8 +38,8 @@ Start by creating a ``config.ostack.sh`` file. There is a template that you can 
 **Jupyter**
 - **TF_VAR_jupyter_password**:
 
-Deploy on Google cloud
---------------------------
+Deploy on Google Cloud
+=============
 **Google cou specific prerequisites** 
  - You installed apache-libcloud (python package)
 
@@ -73,7 +73,7 @@ Start by creating a ``config.ostack.sh`` file. There is a template that you can 
 
 
 Deploy on Openstack
---------------------------
+=============
 **Openstack specific prerequisites** 
   
 - You have downloaded the OpenStack RC file (credentials) for your tenancy: https://docs.openstack.org/user-guide/common/cli-set-environment-variables-using-openstack-rc.html#download-and-source-the-openstack-rc-file
