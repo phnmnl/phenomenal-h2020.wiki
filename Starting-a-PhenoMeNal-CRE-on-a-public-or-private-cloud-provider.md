@@ -74,7 +74,7 @@ Start by creating your configuration file: ``config.aws.sh`` There is a template
     ./phenomenal.sh destroy aws
 
 
-Deploy on Google Cloud
+Deploy on Google Cloud Platform
 -----------
 **Google cloud specific prerequisites** 
 
