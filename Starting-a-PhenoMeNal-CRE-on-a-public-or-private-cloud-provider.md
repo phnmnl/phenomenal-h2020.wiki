@@ -10,9 +10,102 @@ There are some tools that you need installed on your local machine, in order to 
 
 Deploy on Amazon Web Services
 =============
+**Amazon specific prerequisites** 
+
+- You have an IAM user along with its *access key* and *security credentials* (http://docs.aws.amazon.com/IAM/latest/UserGuide/id_users_create.html)
+
 **Configuration** 
 
 Start by creating your configuration file: ``config.aws.sh`` There is a template that you can use for your convenience: ``mv config.aws.sh-template config.aws.sh``. In this configuration file you will need to set:
+
+*Cluster*
+
+- **TF_VAR_cluster_prefix**: every resource in your tenancy will be named with this prefix
+
+- **TF_VAR_aws_access_key_id**: your access key id
+- **TF_VAR_aws_secret_access_key**: your secret access key id
+- **TF_VAR_aws_region**: the region where your cluster will be bootstrapped (e.g. ``eu-west-1``)
+- **TF_VAR_availability_zone**: an availability zone for your cluster (e.g. ``eu-west-1a``)
+
+- **TF_VAR_master_instance_type**: an instance flavor for the master
+- **TF_VAR_node_instance_type**: an instance flavor name for the Kubernetes nodes
+- **TF_VAR_edge_instance_type**: an instance flavor for the edge nodes
+
+- **TF_VAR_node_count**: number of Kubernetes nodes to be created (no floating IP is needed for these nodes)
+- **TF_VAR_edge_count**: number of egde nodes to be created
+
+*Galaxy*
+- **TF_VAR_galaxy_admin_email**:
+- **TF_VAR_galaxy_admin_password**:
+
+*Jupyter*
+- **TF_VAR_jupyter_password**:
+
+**Deploy the cluster**
+
+    ./phenomenal.sh deploy aws
+
+**Destroy the cluster**
+
+    ./phenomenal.sh destroy aws
+
+
+Deploy on Google Cloud
+=============
+**Google cloud specific prerequisites** 
+
+ - You have enabled the Google Compute Engine API: API Manager > Library > Compute Engine API > Enable
+ 
+ - You have created and downloaded a service account file for your GCE project: Api manager > Credentials > Create credentials > Service account key
+ 
+ - You installed apache-libcloud (python package)
+
+**Configuration** 
+
+Start by creating your configuration file: ``config.gcp.sh`` There is a template that you can use for your convenience: ``mv config.gcp.sh-template config.gcp.sh``. In this configuration file you will need to set:
+
+*Cluster*
+
+- **TF_VAR_cluster_prefix**: every resource in your tenancy will be named with this prefix
+
+- **TF_VAR_gce_credentials_file**: path to your service account file
+- **TF_VAR_gce_region**: the zone for your project (e.g. ``europe-west1-b``)
+- **TF_VAR_gce_project**: your project id
+
+- **TF_VAR_master_flavor**: an instance flavor for the master
+- **TF_VAR_node_flavor**: an instance flavor name for the Kubernetes nodes
+- **TF_VAR_edge_flavor**: an instance flavor for the edge nodes
+
+- **TF_VAR_node_count**: number of Kubernetes nodes to be created (no floating IP is needed for these nodes)
+- **TF_VAR_edge_count**: number of egde nodes to be created
+
+*Galaxy*
+- **TF_VAR_galaxy_admin_email**:
+- **TF_VAR_galaxy_admin_password**:
+
+*Jupyter*
+- **TF_VAR_jupyter_password**:
+
+**Deploy the cluster**
+
+    ./phenomenal.sh deploy gcp
+
+**Destroy the cluster**
+
+    ./phenomenal.sh destroy gcp
+
+
+Deploy on Openstack
+=============
+**Openstack specific prerequisites** 
+  
+- You have downloaded the OpenStack RC file (credentials) for your tenancy: https://docs.openstack.org/user-guide/common/cli-set-environment-variables-using-openstack-rc.html#download-and-source-the-openstack-rc-file
+
+- You installed the glance command-line client on your local machine: http://docs.openstack.org/user-guide/common/cli-install-openstack-command-line-clients.html
+
+**Configuration** 
+
+Start by creating your configuration file: ``config.ostack.sh`` There is a template that you can use for your convenience: ``mv config.ostach.sh-template config.ostack.sh``. In this configuration file you will need to set:
 
 *Cluster*
 
@@ -40,83 +133,8 @@ Start by creating your configuration file: ``config.aws.sh`` There is a template
 
 **Deploy the cluster**
 
-    ./phenomenal.sh deploy aws
+    ./phenomenal.sh deploy ostack
 
 **Destroy the cluster**
 
-    ./phenomenal.sh destroy aws
-
-
-Deploy on Google Cloud
-=============
-**Google cou specific prerequisites** 
- - You installed apache-libcloud (python package)
-
-**Configuration** 
-
-Start by creating your configuration file: ``config.gcp.sh`` There is a template that you can use for your convenience: ``mv config.gcp.sh-template config.gcp.sh``. In this configuration file you will need to set:
-
-**Cluster**
-
-- **TF_VAR_cluster_prefix**: every resource in your tenancy will be named with this prefix
-
-- **TF_VAR_os_credentials_file**: your openstack credentials file: https://docs.openstack.org/user-guide/common/cli-set-environment-variables-using-openstack-rc.html#download-and-source-the-openstack-rc-file
-
-- **TF_VAR_floating_ip_pool**: a floating IP pool name
-- **TF_VAR_external_network_uuid**: the uuid of the external network in the OpenStack tenancy
-- **TF_VAR_dns_nameservers**: (optional, only needed if you want to use other dns-servers than default 8.8.8.8 and 8.8.4.4)
-
-- **TF_VAR_master_flavor**: an instance flavor for the master
-- **TF_VAR_node_flavor**: an instance flavor name for the Kubernetes nodes
-- **TF_VAR_edge_flavor**: an instance flavor for the edge nodes
-
-- **TF_VAR_node_count**: number of Kubernetes nodes to be created (no floating IP is needed for these nodes)
-- **TF_VAR_edge_count**: number of egde nodes to be created
-
-**Galaxy**
-- **TF_VAR_galaxy_admin_email**:
-- **TF_VAR_galaxy_admin_password**:
-
-**Jupyter**
-- **TF_VAR_jupyter_password**:
-
-
-Deploy on Openstack
-=============
-**Openstack specific prerequisites** 
-  
-- You have downloaded the OpenStack RC file (credentials) for your tenancy: https://docs.openstack.org/user-guide/common/cli-set-environment-variables-using-openstack-rc.html#download-and-source-the-openstack-rc-file
-
-- You installed the glance command-line client on your local machine: http://docs.openstack.org/user-guide/common/cli-install-openstack-command-line-clients.html
-
-**Configuration** 
-
-Start by creating your configuration file: ``config.ostack.sh`` There is a template that you can use for your convenience: ``mv config.ostach.sh-template config.ostack.sh``. In this configuration file you will need to set:
-
-**Cluster**
-
-- **TF_VAR_cluster_prefix**: every resource in your tenancy will be named with this prefix
-
-- **TF_VAR_os_credentials_file**: your openstack credentials file: https://docs.openstack.org/user-guide/common/cli-set-environment-variables-using-openstack-rc.html#download-and-source-the-openstack-rc-file
-
-- **TF_VAR_floating_ip_pool**: a floating IP pool name
-- **TF_VAR_external_network_uuid**: the uuid of the external network in the OpenStack tenancy
-- **TF_VAR_dns_nameservers**: (optional, only needed if you want to use other dns-servers than default 8.8.8.8 and 8.8.4.4)
-
-- **TF_VAR_master_flavor**: an instance flavor for the master
-- **TF_VAR_node_flavor**: an instance flavor name for the Kubernetes nodes
-- **TF_VAR_edge_flavor**: an instance flavor for the edge nodes
-
-- **TF_VAR_node_count**: number of Kubernetes nodes to be created (no floating IP is needed for these nodes)
-- **TF_VAR_edge_count**: number of egde nodes to be created
-
-**Galaxy**
-- **TF_VAR_galaxy_admin_email**:
-- **TF_VAR_galaxy_admin_password**:
-
-**Jupyter**
-- **TF_VAR_jupyter_password**:
-
-
-
-
+    ./phenomenal.sh destroy ostack
