@@ -5,7 +5,7 @@ Prerequisites
 -----------
 
 There are some tools that you need installed on your local machine, in order to provision Kubernetes with KubeNow:
-- `[Git]: https://git-scm.com/` to clone/download the install scripts from github repo
+- [Git](https:git-scm.com/) to clone/download the install scripts from github repo
 - `[Terraform](http://terraform.io)` (0.7.8 or higher) to fire-up the virtual infrastructure on the host cloud
 - `[Ansible](http://ansible.com/)` (2.2.0.0 or higher) to provision the VMs (e.g. install and configure networking, reverse proxy etc.)
 
