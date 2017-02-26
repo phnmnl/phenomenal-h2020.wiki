@@ -54,19 +54,21 @@ In the Vagrantfile please configure the following:
 - **`guest_port_80_forward`**: cluster http port (80) is forwarded to this port on the local host
 
 
-*Galaxy*
+*Galaxy & Jupyter*
+
+In the file deploy_vagrantversion.sh please configure the following:
+
 - **`galaxy_admin_email`**: the local galaxy admin (you?)
 - **`galaxy_admin_password`**: min 6 characters admin password
-
-*Jupyter*
 - **`jupyter_password`**: password for your notebook
 
 */etc/hosts* 
+
 You need to add the following lines to your `/etc/hosts`-file
 
     127.0.0.1   notebook.<your-prefix>.local
-    127.0.0.1   galaxy.kubenow.local
-    127.0.0.1   luigi.kubenow.local
+    127.0.0.1   galaxy.<your-prefix>.local
+    127.0.0.1   luigi.<your-prefix>.local
 
 
 **Once you are done with your settings you are ready to deploy the cluster:**
