@@ -2,7 +2,7 @@ This page will guide you to set up a PhenoNeNal CRE on Amazon, Google Cloud or i
 
 
 Prerequisites
-=============
+-----------
 
 There are some tools that you need installed on your local machine, in order to provision Kubernetes with KubeNow:
 - `Git <https://git-scm.com//>`_ to clone/download the install scripts from github repo
@@ -24,7 +24,7 @@ Deployment scripts are distributed via `GitHub <http://github.com>`_:
 All of the commands in this documentation are meant to be run in the cloud-deploy-kubenow directory.
 
 Deploy on Amazon Web Services
-=============
+-----------
 **Amazon specific prerequisites** 
 
 - You have an IAM user along with its *access key* and *security credentials* (http://docs.aws.amazon.com/IAM/latest/UserGuide/id_users_create.html)
@@ -69,7 +69,7 @@ Start by creating your configuration file: ``config.aws.sh`` There is a template
 
 
 Deploy on Google Cloud
-=============
+-----------
 **Google cloud specific prerequisites** 
 
  - You have enabled the Google Compute Engine API: API Manager > Library > Compute Engine API > Enable
@@ -117,7 +117,7 @@ Start by creating your configuration file: ``config.gcp.sh`` There is a template
 
 
 Deploy on Openstack
-=============
+-----------
 **Openstack specific prerequisites** 
   
 - You have downloaded the OpenStack RC file (credentials) for your tenancy: https://docs.openstack.org/user-guide/common/cli-set-environment-variables-using-openstack-rc.html#download-and-source-the-openstack-rc-file
