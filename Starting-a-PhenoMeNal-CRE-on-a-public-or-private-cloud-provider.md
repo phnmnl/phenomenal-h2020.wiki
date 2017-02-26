@@ -27,7 +27,7 @@ Openstack
 
 Start by creating a ``config.ostack.sh`` file. There is a template that you can use for your convenience: ``mv config.ostack.sh-template config.ostack.sh``. In this configuration file you will need to set:
 
- *Cluster*
+*Cluster*
 
 - **cluster_prefix**: every resource in your tenancy will be named with this prefix
 
@@ -44,11 +44,11 @@ Start by creating a ``config.ostack.sh`` file. There is a template that you can 
 - **node_count**: number of Kubernetes nodes to be created (no floating IP is needed for these nodes)
 - **edge_count**: number of egde nodes to be created
 
-**Galaxy**
+*Galaxy*
 - **galaxy_admin_email**:
 - **galaxy_admin_password**:
 
-**Jupyter**
+*Jupyter*
 - **TF_VAR_jupyter_password**:
 
 
