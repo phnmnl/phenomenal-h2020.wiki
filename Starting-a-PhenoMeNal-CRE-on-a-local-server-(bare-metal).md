@@ -64,7 +64,7 @@ In the file deploy_vagrantversion.sh please configure the following:
 
 */etc/hosts* 
 
-You need to add the following lines to your `/etc/hosts`-file
+You need to add the following lines to your `/etc/hosts` file:
 
     127.0.0.1   notebook.<your-prefix>.local
     127.0.0.1   galaxy.<your-prefix>.local
@@ -83,7 +83,7 @@ You need to add the following lines to your `/etc/hosts`-file
   
     vagrant up && ./deploy_vagrantversion.sh
 
-  when deployment is finished then you should be able to reach the services with following url:
+  when deployment is finished then you should be able to reach the services at:
     
     Galaxy  = http://galaxy.<your-prefix>.local:8080
     Jupyter = http://notebook.<your-prefix>.local:8080
