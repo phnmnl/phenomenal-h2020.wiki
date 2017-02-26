@@ -5,9 +5,9 @@ Prerequisites
 -----------
 
 There are some tools that you need installed on your local machine, in order to provision Kubernetes with KubeNow:
-- `Git <https://git-scm.com//>`_ to clone/download the install scripts from github repo
-- `Terraform <http://terraform.io/>`_ (0.7.8 or higher) to fire-up the virtual infrastructure on the host cloud
-- `Ansible <http://ansible.com/>`_ (2.2.0.0 or higher) to provision the VMs (e.g. install and configure networking, reverse proxy etc.)
+- `[Git](https://git-scm.com/)`_ to clone/download the install scripts from github repo
+- `[Terraform](http://terraform.io)`_ (0.7.8 or higher) to fire-up the virtual infrastructure on the host cloud
+- `[Ansible](http://ansible.com/)`_ (2.2.0.0 or higher) to provision the VMs (e.g. install and configure networking, reverse proxy etc.)
 
 Get Phenomenal-KubeNow
 -----------
@@ -162,4 +162,3 @@ Start by creating your configuration file: ``config.ostack.sh`` There is a templ
   and to destroy use:
 
     ./phenomenal.sh destroy ostack
-
