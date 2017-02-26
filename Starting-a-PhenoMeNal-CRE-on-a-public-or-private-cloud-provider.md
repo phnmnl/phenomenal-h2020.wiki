@@ -18,6 +18,8 @@ Google
  - apache-libcloud (python package)
  
 Openstack
+--------------------------
+**Openstack speciffic prerequisites** 
   
 - You have downloaded the OpenStack RC file (credentials) for your tenancy: https://docs.openstack.org/user-guide/common/cli-set-environment-variables-using-openstack-rc.html#download-and-source-the-openstack-rc-file
 
