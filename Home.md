@@ -20,6 +20,9 @@ The PhenoMeNal infrastructure will be available for deployment in public and pri
 ## [Resources for Developers](Developer-Documentation)
 This section contains technical documentation for developers in the project and for those interested in learning more about the PhenoMeNal architecture, frameworks, and evaluations.
 
+### Release information
+- [Schedule](Release-information)
+
 ### Documents and Guidelines
 - [Installation for Local PhenoMeNal Workflow using Galaxy on MiniKube](QuickStart-Installation-for-Local-PhenoMeNal-Workflow)
 - [Uninstallation of Local PhenoMeNal Workflow using Galaxy on MiniKube](Uninstallation-of-Local-PhenoMeNal-Workflow)
