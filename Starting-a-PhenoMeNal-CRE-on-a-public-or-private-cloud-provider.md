@@ -15,7 +15,7 @@ Get Phenomenal-KubeNow
 
 Phenomenal-KubeNow are distributed via [GitHub](http://github.com):
      
-    # This repository contains submodules so use the `--recursive` parameter when cloning
+    # the repository contains submodules therefore `--recursive` parameter when cloning e.g.
     git clone --recursive https://github.com/phnmnl/cloud-deploy-kubenow.git
     
     cd cloud-deploy-kubenow
