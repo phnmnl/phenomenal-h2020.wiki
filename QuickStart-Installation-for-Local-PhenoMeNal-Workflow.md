@@ -108,21 +108,6 @@ Then using the name of the deployment, for this example it would be:
 $ helm delete tufted-heron
 ```
 
-# Deprecated: Local Installation of PhenoMeNal Workflow
-
-This installation is deprecated, you should be using instead the helm based installation. Only use this if helm based installation does not work.
-
-Please download this [bash script](https://raw.githubusercontent.com/phnmnl/docker-galaxy-k8s-runtime/develop/deployment/install-phenomenal.sh) by right-clicking "save link as".
-
-Change the permission of the bash script in a local directory of your choice.
-
-    chmod 755 install-phenomenal.sh
-
-Now, run the following command in the directory. 
-
-    ./install-phenomenal.sh
-
-This script firstly creates persistent volume for Minikube as well as for Galaxy and other tools. It sets up the Galaxy inside Kubernetes.
 
 
 # Uninstallation of Local PhenoMeNal Workflow
