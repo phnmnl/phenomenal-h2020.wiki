@@ -32,7 +32,9 @@ Deploy on Amazon Web Services
 
 **Configuration** 
 
-Start by creating your configuration file: ``config.aws.sh`` There is a template that you can use for your convenience: ``mv config.aws.sh-template config.aws.sh`` In this configuration file you will need to set:
+Start by creating your configuration file: ``config.aws.sh`` There is a template that you can use for your convenience:
+    mv config.aws.sh-template config.aws.sh
+In this configuration file you will need to set:
 
 *Cluster*
 - **`TF_VAR_cluster_prefix`**: every resource in your tenancy will be named with this prefix
