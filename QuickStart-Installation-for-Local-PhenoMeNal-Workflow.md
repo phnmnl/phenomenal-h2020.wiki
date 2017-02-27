@@ -108,9 +108,3 @@ Then using the name of the deployment, for this example it would be:
 $ helm delete tufted-heron
 ```
 
-
-
-# Uninstallation of Local PhenoMeNal Workflow
-
-To uninstall the local PhenoMeNal Workflow, please visit [Uninstallation of Local PhenoMeNal Workflow](Uninstallation-of-Local-PhenoMeNal-Workflow).
-
