@@ -151,4 +151,9 @@ For more variations available, check the output of:
 $ helm inspect phenomenal-helm/jupyter
 ```
 
+## Accessing Jupyter
+
+Unless that you're using an ingress with a DNS strategy, you should be able to reach Jupyter on `echo http://$(minikube ip):30712`.
+
+
 
