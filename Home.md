@@ -26,7 +26,7 @@ This section contains technical documentation for developers in the project and 
 ### Documents and Guidelines
 - [Installation for Local PhenoMeNal Workflow using Galaxy on MiniKube](QuickStart-Installation-for-Local-PhenoMeNal-Workflow)
 - [Uninstallation of Local PhenoMeNal Workflow using Galaxy on MiniKube](Uninstallation-of-Local-PhenoMeNal-Workflow)
-- [How to make your software tool available through PhenoMeNal](How-to-make-your-software-tool-available-through-PhenoMeNal), including among others:
+- [How to make your software tool available through PhenoMeNal](How-to-make-your-software-tool-available-through-PhenoMeNal), including:
   - [Dockerfile creation](Dockerfile-Guide)
   - [Addition of container to Jenkins](Jenkins-Guide)
   - [Container release procedure](Tool-container-release-process)
