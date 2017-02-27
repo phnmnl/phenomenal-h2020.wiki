@@ -127,7 +127,7 @@ if you previously had this, please update the repo with:
 $ helm repo update
 ```
 
-## Deploy independently of Galaxy
+## Deploy Jupyter independently of Galaxy
 
 You will need to set the password for Jupyter (through `passwd_jupyter`), the requirements in terms of CPU (`jupyter_resource_req_cpu`, keep it under 1 if deploying to minikube) and the requirements in terms of memory (`jupyter_resource_req_memory`, a few hundred MBs if deploying to minikube). If deploying on minikube, you can use `pv_minikube` variable to yes to activate a PersistenVolume based on host path.
 
@@ -137,7 +137,7 @@ helm install --set passwd_jupyter="your-pass",jupyter_resource_req_cpu=0.1,jupyt
 
 Resource requirement variables have defaults.
 
-## Deploy after Galaxy, sharing PVC
+## Deploy Jupyter after Galaxy, sharing PVC
 
 If you have previously deployed Galaxy, you might want to re-use its Persistent Volume Claim for Jupyter. You can do so by adding the following variables:
 
