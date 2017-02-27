@@ -108,3 +108,47 @@ Then using the name of the deployment, for this example it would be:
 $ helm delete tufted-heron
 ```
 
+# Deploy Jupyter using Helm
+
+Within PhenoMeNal, we also provide the ability to do some interactive data analysis through Jupyter in Python (2 or 3) and R. To lift Jupyter using Helm, you can use one of these alternatives:
+
+- Deploy independently of Galaxy
+- Deploy after Galaxy, sharing the PVC
+
+Make sure that you have the needed repo for Jupyter:
+
+```
+$ helm repo add phenomenal-helm https://phnmnl.github.io/helm-charts
+```
+
+if you previously had this, please update the repo with:
+
+```
+$ helm repo update
+```
+
+## Deploy independently of Galaxy
+
+You will need to set the password for Jupyter (through `passwd_jupyter`), the requirements in terms of CPU (`jupyter_resource_req_cpu`, keep it under 1 if deploying to minikube) and the requirements in terms of memory (`jupyter_resource_req_memory`, a few hundred MBs if deploying to minikube). If deploying on minikube, you can use `pv_minikube` variable to yes to activate a PersistenVolume based on host path.
+
+```
+helm install --set passwd_jupyter="your-pass",jupyter_resource_req_cpu=0.1,jupyter_resource_req_memory="100M",pv_minikube="yes" phenomenal-helm/jupyter
+```
+
+Resource requirement variables have defaults.
+
+## Deploy after Galaxy, sharing PVC
+
+If you have previously deployed Galaxy, you might want to re-use its Persistent Volume Claim for Jupyter. You can do so by adding the following variables:
+
+```
+$ helm install -set ...,jupyter_pvc="galaxy-pvc",pvc_exists="yes",.... phenomenal-helm/jupyter
+```
+
+For more variations available, check the output of:
+
+```
+$ helm inspect phenomenal-helm/jupyter
+```
+
+
