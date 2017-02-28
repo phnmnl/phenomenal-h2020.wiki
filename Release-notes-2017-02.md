@@ -9,7 +9,7 @@ Release 2017-02 is the first public release of the PhenoMeNal services. It is th
 # Container Tools added
 | Tool | Container | Tag | Maintainer | Affiliation | Docs |
 |------|-----------|-----|------------|-------------|------|
-| [ms-vfetc](https://github.com/leidenuniv-lacdr-abs/ms-vfetc/tree/v0.4) | [container-ms-vfetc](https://github.com/phnmnl/container-ms-vfetc/commit/cd04be499d7a2de79e0e5f93075d6d2e65902323) | add tag | Michael van Vliet | Leiden University | [docs](https://github.com/leidenuniv-lacdr-abs/ms-vfetc/blob/v0.4/README.md) |
+| [ms-vfetc](https://github.com/leidenuniv-lacdr-abs/ms-vfetc/tree/v0.4) | [container-ms-vfetc](https://github.com/phnmnl/container-ms-vfetc/commit/cd04be499d7a2de79e0e5f93075d6d2e65902323) | [v0.4_cv1.3](http://phenomenal-h2020.eu/jenkins/view/UL%20team/job/container-ms-vfetc/10/) | Michael van Vliet | Leiden University | [docs](https://github.com/leidenuniv-lacdr-abs/ms-vfetc/blob/v0.4/README.md) |
 | [iso2flux]() | [container-iso2flux](https://github.com/phnmnl/container-iso2flux/releases/tag/v0.2_cv1.0) | [v0.2_cv1.0](http://phenomenal-h2020.eu/jenkins/job/container-iso2flux/28/) | Pablo Moreno | EMBL-EBI | |
 | [ramid]() | [container-ramid](https://github.com/phnmnl/container-ramid/releases/tag/v1.0_cv0.1) | [v1.0_cv0.1](http://phenomenal-h2020.eu/jenkins/job/container-ramid/7) | Pablo Moreno | EMBL-EBI | |
 | [midcor]() | [container-midcor](https://github.com/phnmnl/container-midcor/releases/tag/v1.0_cv0.2) | [v1.0_cv0.2](http://phenomenal-h2020.eu/jenkins/job/container-midcor/32/) | Pablo Moreno | EMBL-EBI | |
