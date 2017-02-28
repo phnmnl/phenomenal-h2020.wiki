@@ -2,19 +2,24 @@ Release 2017-02 is the first public release of the PhenoMeNal services. It is th
 
 # Service added
 
-## Galaxy (v16.07)
-## Jupyter (v?.?)
+## Galaxy (v16.07-pheno)
+## Jupyter (v4.3)
 ## Luigi (v?.?)
 
-# Tools added
-| Tool | Container | Maintainer | Affiliation | Docs |
+# Container Tools added
+| Tool | Container | Tag | Maintainer | Affiliation | Docs |
 | :-------- | :-------- | :-------- | :-------- | :-------- |
-| [ms-vfetc](https://github.com/leidenuniv-lacdr-abs/ms-vfetc/tree/v0.4) | [container-ms-vfetc](https://github.com/phnmnl/container-ms-vfetc/commit/cd04be499d7a2de79e0e5f93075d6d2e65902323) | Michael van Vliet | Leiden University | [docs](https://github.com/leidenuniv-lacdr-abs/ms-vfetc/blob/v0.4/README.md) |
+| [ms-vfetc](https://github.com/leidenuniv-lacdr-abs/ms-vfetc/tree/v0.4) | [container-ms-vfetc](https://github.com/phnmnl/container-ms-vfetc/commit/cd04be499d7a2de79e0e5f93075d6d2e65902323) | add tag | Michael van Vliet | Leiden University | [docs](https://github.com/leidenuniv-lacdr-abs/ms-vfetc/blob/v0.4/README.md) |
+| [iso2flux]() | [container-iso2flux]() | [v0.2_cv1.0]() | Pablo Moreno | EMBL-EBI | |
+| [ramid]() | [container-ramid]() | [v1.0_cv0.1]() | Pablo Moreno | EMBL-EBI | |
+| [midcor]() | [container-midcor]() | [v1.0_cv0.2]() | Pablo Moreno | EMBL-EBI | |
+Note: maintainers are for containers, not necessarily tool authors.
 
 # Additional supported workflows
 | Workflow | Maintainer | Affiliation | Docs |
 | :-------- | :-------- | :-------- | :-------- |
 | Sacurine workflow | [Etienne Thévenot](https://github.com/ethevenot) | [W4M](http://workflow4metabolomics.org/) | [docs](https://github.com/phnmnl/phenomenal-h2020/wiki/Sacurine-statistical-workflow) |
+| C13 Stationary Fluxomics | | | |
 
 # Additional supported cloud providers
 | Provider | Docs |
