@@ -4,7 +4,7 @@ Release 2017-02 (beta) is the first public release of the PhenoMeNal services. I
 | Service | Container | Tag | Maintainer | Affiliation | Docs |
 |------|-----------|-----|------------|-------------|------|
 |Galaxy||v16.07-pheno||||
-|Jupyter||v4.3||||
+|Jupyter||[v387f29b6ca83_cv0.4](http://phenomenal-h2020.eu/jenkins/job/container-jupyter/7/)||||
 |Luigi||v?.?||||
 
 # Container Tools added
