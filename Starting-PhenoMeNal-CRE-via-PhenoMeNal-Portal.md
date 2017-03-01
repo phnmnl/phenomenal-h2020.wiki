@@ -59,3 +59,17 @@ You can use PhenoMeNal:
 - For reproducible research.
 
 ![note1](./images/cre/4.png)
+
+#When not to use PhenoMeNal
+##PhenoMeNal cannot help you if you:
+
+- Want to use any kind of cloud services for purposes other than metabolomics data analysis. For this, you need to visit some cloud providers for further information.
+
+##Limitations:
+
+- Size of the data uploaded in the sponsored PhenoMeNal instance; You can upload more data on an instance created with your credit on a cloud provider, or within your institutions OpenStack installation (a private cloud provider).
+
+- If an app is not in the App Library, then you won’t find it in the PhenoMeNal Galaxy installation. With some joint effort, we can make those tools available and we provide extensive documentation for external developers for migrate new tools to the PhenoMeNal architecture.
+
+- If you’re data uses non-standard formats, it might require some additional data transformation steps that depend on other tools which probably are not available in PhenoMeNal. 
+
