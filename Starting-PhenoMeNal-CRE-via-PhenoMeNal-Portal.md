@@ -6,3 +6,4 @@ A [Phenotype](https://en.wikipedia.org/wiki/Phenotype) is a set of observable ch
 PhenoMeNal provides access to popular analysis tools such as XCMS, rNMR, IPO, Workflow4Metabolomics and MetFrag among many others tools in [metabolomics](https://en.wikipedia.org/wiki/Metabolomics), and combines them with the computing power of the [cloud environment](https://en.wikipedia.org/wiki/Cloud_computing). All of these is exposed to the end user through the ease of use of graphical [workflow environment](https://en.wikipedia.org/wiki/Bioinformatics_workflow_management_system) tools.
 
 ![The PhenoMeNalGateway homepage is easily accessible by clicking on the Portal tab of the menu panel on the PhenoMeNal website.](./images/architecture/ph-landscape.png)
+Figure 1 The PhenoMeNalGateway homepage is easily accessible by clicking on the Portal tab of the menu panel on the PhenoMeNal website.
