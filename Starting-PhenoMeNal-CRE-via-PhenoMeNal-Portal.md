@@ -149,3 +149,12 @@ Please note at this point that a Galaxy instance running on the PhenoMeNal spons
 Although many things work differently in the backstage of a PhenoMeNal Galaxy instance compared to other Galaxy instances, the usability and user experience is the same. As such, to familiarise yourself on how to make best use of the PhenoMeNal Galaxy CRE we can recommend the following guided Galaxy Tours:
 [https://usegalaxy.org/tours](https://usegalaxy.org/tours)
 These will give you a walkthrough the Galaxy user interface, the same used by the PhenoMeNal Galaxy CRE. After you go through those tours, you should feel comfortable to start trying the PhenoMeNal Galaxy CRE with our tools.
+
+#PhenoMeNal App Library
+##Browsing the  PhenoMeNal App Library
+The PhenoMeNal application library referred to as the “App Library” is a service catalogue providing a list of tools contained within the PhenoMeNal CRE. These tools are available via Galaxy workflows and Jupyter libraries.
+
+To search for a metabolomics analysis tool, type the name of the tool in the search box. You can also filter your results on the basis of functionality, approach, and Instrument data type by checking the boxes of the search tree on the left
+ 
+![figure19](./images/cre/19.png)
+**Figure 9** App Library listing the available tools
