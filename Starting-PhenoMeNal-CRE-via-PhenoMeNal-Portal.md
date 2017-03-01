@@ -41,3 +41,9 @@ Vendor lock-in
 
 ###PhenoMeNal solution:
 When going through a public cloud provider, like Amazon AWS or Google GCE, PhenoMeNal provides the  ability to run data analysis in as few or as many machines you require to be able to timely analyze your data.
+
+#Source of data in PhenoMeNal
+PhenoMeNal is an e-infrastructure for managing, preserving and computing with metabolomic and other ‘omics data. All research data will essentially be the data deposited by the users or the data providers. 
+
+![fig2](./images/cre/3.png)
+**Figure 2**  PhenoMeNal uses and provides help to pre-package data from the user. 
