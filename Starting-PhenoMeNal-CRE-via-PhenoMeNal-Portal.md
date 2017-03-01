@@ -76,17 +76,52 @@ You can use PhenoMeNal:
 #How to deploy PhenoMeNal CRE 
 1. You can create your CRE instance on a cloud provider of your choice by clicking the ‘Create Cloud Research Environment’ at the index page, or click on “Galaxy workflow” to create your workflow in a cloud environment.
 
-![figure5](./images/cre/5.png)
-**Figure 5** PhenoMeNal Gateway homepage
+    ![figure5](./images/cre/5.png)
+    **Figure 5** PhenoMeNal Gateway homepage
 
-![note2](./images/cre/6.png)
+    ![note2](./images/cre/6.png)
 
 2. Sign to deploy the CRE via Elixir Single Sign-On (SSO) using your existing ORCID, LinkedIn or Google account credentials to login. Alternately sign in using your institutional account. 
 
-![figure7](./images/cre/7.png)
-**Figure 7** Elixir Single Sign-On Page
+    ![figure7](./images/cre/7.png)
+    **Figure 7** Elixir Single Sign-On Page
 
-![figure8](./images/cre/8.png)
+    ![figure8](./images/cre/8.png)
 
 3. Select your Cloud provider
-Select your cloud provider  for the CRE deployment. You can chose to use PhenoMeNal Cloud, the free cloud service, to create your own CRE. 
+    
+    Select your cloud provider  for the CRE deployment. You can chose to use PhenoMeNal Cloud, the free cloud service, to create your own CRE. 
+
+## Deployment Alternative 1: PhenoMeNal sponsored CRE$
+1. Click on the “Select” button to deploy your CRE on the free PhenoMeNal cloud
+
+    ![figure9](./images/cre/9.png)
+    **Figure 8** Setup CRE using the free PhenoMeNal Cloud.
+
+2. Click “Register”
+
+    ![figure10](./images/cre/10.png)
+
+3. Create a user and password for your new user at the PhenoMeNal deployed CRE (at one of the partners installations).
+
+    ![figure11](./images/cre/11.png)
+
+4. Login to enter the PhenoMeNal deployed Galaxy instance.
+
+    ![figure12](./images/cre/12.png)
+
+## Deployment Alternative 2: Amazon AWS
+This alternative requires that you have an Amazon AWS account with credit. Please make sure to switch off the deployment once you are done using it, otherwise this will continue to use your Amazon AWS credit. Follow the directions in the available in the Figures ahead to deploy a PhenoMeNal VRE to Amazon AWS. You will first select the AWS as your desired provider, then enter your AWS credentials, define an Admin user for your Galaxy instance, and finally launch the deployment process.
+
+1. Click on Amazon Web services to deploy using your credentials .
+
+    ![figure13](./images/cre/13.png)
+    Press select below the Amazon Web Services box.
+
+2. Enter your Amazon AWS Access Key ID and Secret Access Key
+
+    ![figure14](./images/cre/14.png)
+     Enter your Amazon AWS Access Key ID and Secret Access Key. If you have an account with Amazon AWS, but you don’t know how to get these access tokens, please see the following link: (http://docs.aws.amazon.com/IAM/latest/UserGuide/id_credentials_access-keys.html#Using_CreateAccessKey)[http://docs.aws.amazon.com/IAM/latest/UserGuide/id_credentials_access-keys.html#Using_CreateAccessKey]. After that, select the region where you want to deploy.
+
+    ![figure15](./images/cre/15.png)
+    In order to secure the Galaxy instance that will be deployed within your CRE in Amazon AWS, you need to provide an email to create the account of the Galaxy administrator user, and setup the password for this user. You need to keep track of these details, as you will need them to log-in into the Galaxy instance deployed for you. With this user you will be able to administer the instance and create more users if needed.
