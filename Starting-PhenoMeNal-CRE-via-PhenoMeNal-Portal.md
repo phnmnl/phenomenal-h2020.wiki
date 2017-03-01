@@ -73,3 +73,20 @@ You can use PhenoMeNal:
 
 - If you’re data uses non-standard formats, it might require some additional data transformation steps that depend on other tools which probably are not available in PhenoMeNal. 
 
+#How to deploy PhenoMeNal CRE 
+1. You can create your CRE instance on a cloud provider of your choice by clicking the ‘Create Cloud Research Environment’ at the index page, or click on “Galaxy workflow” to create your workflow in a cloud environment.
+
+![figure5](./images/cre/5.png)
+**Figure 5** PhenoMeNal Gateway homepage
+
+![note2](./images/cre/6.png)
+
+2. Sign to deploy the CRE via Elixir Single Sign-On (SSO) using your existing ORCID, LinkedIn or Google account credentials to login. Alternately sign in using your institutional account. 
+
+![figure7](./images/cre/7.png)
+**Figure 7** Elixir Single Sign-On Page
+
+![figure8](./images/cre/8.png)
+
+3. Select your Cloud provider
+Select your cloud provider  for the CRE deployment. You can chose to use PhenoMeNal Cloud, the free cloud service, to create your own CRE. 
