@@ -47,3 +47,15 @@ PhenoMeNal is an e-infrastructure for managing, preserving and computing with me
 
 ![fig2](./images/cre/3.png)
 **Figure 2**  PhenoMeNal uses and provides help to pre-package data from the user. 
+
+#How can PhenoMeNal help with your research
+##When to use PhenoMeNal
+You can use PhenoMeNal:
+
+- As an easy to use, cloud based scalable software infrastructure for metabolomic research.
+
+- To Analyse your metabolomic data using tools from the PhenoMeNal App Library within a workflow environment such as Galaxy.
+
+- For reproducible research.
+
+![note1](./images/cre/4.png)
