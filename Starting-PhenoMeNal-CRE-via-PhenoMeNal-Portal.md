@@ -7,3 +7,37 @@ PhenoMeNal provides access to popular analysis tools such as XCMS, rNMR, IPO, Wo
 
 ![The PhenoMeNalGateway homepage is easily accessible by clicking on the Portal tab of the menu panel on the PhenoMeNal website.](./images/cre/1.png)
 **Figure 1** The PhenoMeNalGateway homepage is easily accessible by clicking on the Portal tab of the menu panel on the [PhenoMeNal website](http://phenomenal-h2020.eu/home/).
+
+#Why do we need PhenoMeNal?
+When trying to do computational data analysis, researchers will often confront the difficult reality of having to install complex pieces of scientific software and their dependencies, and setup intricate methods of connecting those tools together, having to deal with data standards handling and data transformations. This normally requires a high level of expertise in bioinformatics that most data producers don’t have access to. PhenoMeNal aims to bridge that technical gap by providing an automatic way of setting up a plethora of metabolomics software. 
+
+![Note](./images/cre/2.png)
+
+##Examples of why we need PhenoMeNal
+###Programming expertise
+
+####Problem:
+No programming experience
+
+####PhenoMeNal solution: 
+It allows user with no programming experience to put many of these tools together in pipelines, through a proven workflow environment (Galaxy) that has been used successfully in other fields of life sciences for more than 10 years now.
+
+###Computational complexities  and associated costs
+
+####Problem: 
+Complex installations
+
+####PhenoMeNal solution: 
+PhenoMeNal provides a scalable infrastructure which helps the user to abstract the complexity of setting up a computer cluster, networks, security, etc. In essence, you get your own cluster with the software you need preinstalled to do metabolomics data analysis.
+
+###Problem:
+Extreme data volumes and data transfers
+
+###PhenoMeNal solution:
+Bring the compute to the data: often people take their data to a collaborator’s computer cluster for data analysis, where all tools have been previously installed. In a world of growing a growing cohorts, where data grows larger and larger, moving data around becomes more and more complex. PhenoMeNal reverts this paradigm, by allowing users to put the compute infrastructure next to where the data is.
+
+###Problem:
+Vendor lock-in
+
+###PhenoMeNal solution:
+When going through a public cloud provider, like Amazon AWS or Google GCE, PhenoMeNal provides the  ability to run data analysis in as few or as many machines you require to be able to timely analyze your data.
