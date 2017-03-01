@@ -161,3 +161,6 @@ To search for a metabolomics analysis tool, type the name of the tool in the sea
 
 #When to use Galaxy VRE: guided examples
 1. This section shows you how to use Galaxy VRE. First, open the Galaxy VRE. If this is your first time in the Galaxy VRE,  you need to register your account. Otherwise, please login with your registered account (Figure 12).
+
+![figure20](./images/cre/20.png)
+**Figure 12** Galaxy Walkthrough - Login and Register
