@@ -18,6 +18,7 @@ Release 2017-02 (beta) is the first public release of the PhenoMeNal services. I
 | [nmrml2isa]() | [container-nmrml2isa](https://github.com/phnmnl/container-nmrml2isa/releases/tag/v0.3.0_cv0.1) | [v0.3.0_cv0.1](http://phenomenal-h2020.eu/jenkins/job/container-nmrml2isa/10/) | P. Moreno, T. Lawson | EMBL-EBI, U. of Birmingham | |
 | [mzml2isa]() | [container-mzml2isa]() | [v0.4.28_cv0.2]() | P. Moreno, K. Peters | EMBL-EBI, IPB Halle | |
 | [Batman]() | [container-batman](https://github.com/phnmnl/container-batman/releases/tag/v1.2.1.0.7_cv1.0) | [v1.2.1.0.7_cv1.0](http://phenomenal-h2020.eu/jenkins/job/container-batman/34/) | P. Moreno, J. Gao | EMBL-EBI, Imperial College London | |
+| [metfrag-cli]() | [container-metfrag-cli](https://github.com/phnmnl/container-metfrag-cli/releases/tag/v2.4.2_cv0.2) | [v2.4.2_cv0.2](http://phenomenal-h2020.eu/jenkins/job/container-metfrag-cli/17/) | Kristian Peters | IPB Halle | |
 Note: maintainers are for containers, not necessarily tool authors.
 
 # Additional supported workflows
