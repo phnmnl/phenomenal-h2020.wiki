@@ -20,10 +20,10 @@ Release 2017-02 (beta) is the first public release of the PhenoMeNal services. I
 | [Batman]() | [container-batman](https://github.com/phnmnl/container-batman/releases/tag/v1.2.1.0.7_cv1.0) | [v1.2.1.0.7_cv1.0](http://phenomenal-h2020.eu/jenkins/job/container-batman/34/) | P. Moreno, J. Gao | EMBL-EBI, Imperial College London | |
 | [metfrag-cli]() | [container-metfrag-cli](https://github.com/phnmnl/container-metfrag-cli/releases/tag/v2.4.2_cv0.2) | [v2.4.2_cv0.2](http://phenomenal-h2020.eu/jenkins/job/container-metfrag-cli/17/) | Kristian Peters | IPB Halle | |
 | w4m - metabolights downloader ||||||
-| w4m - univariate | [container-univariate] | [v2.2.3_cv1.2](http://phenomenal-h2020.eu/jenkins/job/container-univariate/28/) | Pierrick Roger Mele | CEA ||
-| w4m - multivariate | [container-multivariate] | [v2.3.10_cv1.1](http://phenomenal-h2020.eu/jenkins/job/container-multivariate/18/) | Pierrick Roger Mele | CEA ||
-| w4m - biosigner ||||||
-| w4m - LC/MS matching ||||||
+| [w4m - univariate]() | [container-univariate] | [v2.2.3_cv1.2](http://phenomenal-h2020.eu/jenkins/job/container-univariate/28/) | Pierrick Roger Mele | CEA ||
+| [w4m - multivariate]() | [container-multivariate] | [v2.3.10_cv1.1](http://phenomenal-h2020.eu/jenkins/job/container-multivariate/18/) | Pierrick Roger Mele | CEA ||
+| [w4m - biosigner]() |[container-biosigner]|[v2.2.7_cv1.1](http://phenomenal-h2020.eu/jenkins/job/container-biosigner/12/) | Pierrick Roger Mele | CEA ||
+| [w4m - LC/MS matching]() |[container-lcmsmatching]|[v3.1.6_cv1.3](http://phenomenal-h2020.eu/jenkins/job/container-lcmsmatching/61/)|Pierrick Roger Mele | CEA ||
 Note: maintainers are for containers, not necessarily tool authors.
 
 # Additional supported workflows
