@@ -20,8 +20,8 @@ Release 2017-02 (beta) is the first public release of the PhenoMeNal services. I
 | [Batman]() | [container-batman](https://github.com/phnmnl/container-batman/releases/tag/v1.2.1.0.7_cv1.0) | [v1.2.1.0.7_cv1.0](http://phenomenal-h2020.eu/jenkins/job/container-batman/34/) | P. Moreno, J. Gao | EMBL-EBI, Imperial College London | |
 | [metfrag-cli]() | [container-metfrag-cli](https://github.com/phnmnl/container-metfrag-cli/releases/tag/v2.4.2_cv0.2) | [v2.4.2_cv0.2](http://phenomenal-h2020.eu/jenkins/job/container-metfrag-cli/17/) | Kristian Peters | IPB Halle | |
 | w4m - metabolights downloader ||||||
-| w4m - univariate ||||||
-| w4m - multivariate ||||||
+| w4m - univariate | [container-univariate] | [v2.2.3_cv1.2](http://phenomenal-h2020.eu/jenkins/job/container-univariate/28/) | Pierrick Roger Mele | CEA ||
+| w4m - multivariate | [container-multivariate] | [v2.3.10_cv1.1](http://phenomenal-h2020.eu/jenkins/job/container-multivariate/18/) | Pierrick Roger Mele | CEA ||
 | w4m - biosigner ||||||
 | w4m - LC/MS matching ||||||
 Note: maintainers are for containers, not necessarily tool authors.
