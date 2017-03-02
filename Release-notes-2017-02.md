@@ -24,6 +24,7 @@ Release 2017-02 (beta) is the first public release of the PhenoMeNal services. I
 | [w4m - multivariate]() | [container-multivariate] | [v2.3.10_cv1.1](http://phenomenal-h2020.eu/jenkins/job/container-multivariate/18/) | Pierrick Roger Mele | CEA ||
 | [w4m - biosigner]() |[container-biosigner]|[v2.2.7_cv1.1](http://phenomenal-h2020.eu/jenkins/job/container-biosigner/12/) | Pierrick Roger Mele | CEA ||
 | [w4m - LC/MS matching]() |[container-lcmsmatching]|[v3.1.6_cv1.3](http://phenomenal-h2020.eu/jenkins/job/container-lcmsmatching/61/)|Pierrick Roger Mele | CEA ||
+| [metabolite ID converter]() | [container-MetaboliteIDConverter](https://github.com/phnmnl/container-MetaboliteIDConverter/releases/tag/v0.5.1_cv1.0) | [v0.5.1_cv1.0]() | Benjamin Merlet | INRA | |
 Note: maintainers are for containers, not necessarily tool authors.
 
 # Additional supported workflows
