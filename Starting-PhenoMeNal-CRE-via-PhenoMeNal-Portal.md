@@ -162,5 +162,39 @@ To search for a metabolomics analysis tool, type the name of the tool in the sea
 #When to use Galaxy VRE: guided examples
 1. This section shows you how to use Galaxy VRE. First, open the Galaxy VRE. If this is your first time in the Galaxy VRE,  you need to register your account. Otherwise, please login with your registered account (Figure 12).
 
-![figure20](./images/cre/20.png)
-**Figure 12** Galaxy Walkthrough - Login and Register
+    ![figure20](./images/cre/20.png)
+    **Figure 12** Galaxy Walkthrough - Login and Register
+
+2. The Galaxy Homepage page is divided into three columns (Figure 13). On the right hand side, you will see the history of the system. On the left hand side, you will see a various tools available. On the top, you will find the action bar that allows you to do various activities within Galaxy VRE using your own data. 
+
+    ![figure21](./images/cre/21.png)
+    **Figure 13** Galaxy Walkthrough - main page
+
+3. Create a workflow using Galaxy
+
+    a. On the top menu, select ‘Shared data’, from the dropdown menu, select ‘HIstories’.
+    ![figure22](./images/cre/22.png)
+
+    b. From available data set, click on ‘w4m-sacurine-statistics’ (Figure 14). It might take a while to load, please be patient.
+
+    ![figure23](./images/cre/23.png)
+    **Figure 14** Galaxy Walkthrough - data loading
+
+    The page displayed shows the public history of the data set (Figure 15). 
+        - To view each section, click on the eye symbol. 
+        - To download the data, click on hyperlink of each data set. 
+        ![figure24](./images/cre/24.png)
+        **Figure 15** Galaxy Walkthrough - data loading
+        ![figure25](./images/cre/25.png)
+        **Figure 16** Results page for data display      
+
+4. In order to analyse this data, you will need to make a copy of your data set in your own Galaxy VRE account. To this, click on the ‘Import history’ link. Click the title of the pop-up dialogue, change the title, then click on ‘Import’.
+
+You will notice you will a list of history on the right hand side to be edited if you wish to. You can click on one of the history items and click on the visualisation button (Figure 17). You will be able to see visualisation of the data set.
+
+![figure26](./images/cre/26.png)
+**Figure 17** Galaxy Walkthrough - data download
+
+  
+
+
