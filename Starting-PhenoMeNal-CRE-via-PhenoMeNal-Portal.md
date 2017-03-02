@@ -215,4 +215,9 @@ You can download PhenoMeNal data through MetaboLights Labs Downloader from Galax
 ##How can I upload PhenoMeNal data?
 You can upload PhenoMeNal data through MetaboLights Labs Uploader from Galaxy VRE. The user can select data from files available in their Galaxy history for upload. When uploading, the user can either create a new Project within the MetaboLights Labs Workspace or provide the Project ID for an existing Labs Project to add more data. 
 
-
+#References
+- Rocca-Serra, P., Salek, R.M., Arita, M., Correa, E., Dayalan, S., Gonzalez-Beltran A., Ebbels T. et al. (2016) Data standards can boost metabolomics research, and if there is a will, there is a way. Metabolomics, 12(1):14. DOI: 10.1007/s11306-015-0879-3
+- Merlet, B., Paulhe N., Vinson, F., Frainay, C., Chazalvie,l M., Poupin, N., Gloaguen, Y. et al. (2016) A Computational Solution to Automatically Map Metabolite Libraries in the Context of Genome Scale MetabolicNetworks. Front Mol Biosci., Feb 16; 3:2. DOI:  10.3389/fmolb.2016.00002
+- Blaise, B.J., Correia, G., Tin, A., Young, J.H., Vergnaud, A.C., Lewis, M., Pearce, J.T.  et al. (2016) Power Analysis and Sample Size Determination in Metabolic Phenotyping. Anal Chem. May 17; 88(10): 5179-88. DOI:10.1021/acs.analchem.6b00188
+- Saccenti, E., Menichetti, G., Ghini, V., Remondini, D., Tenori, L., and Luchinat, C. (2016) Entropy–Based Network Representation of the Individual Metabolic Phenotype. J Proteome Res. Sep 2; 15(9): 3298-307. DOI:10.1021/acs.jproteome.6b00454
+- Karaman, I., Ferreira, D.L., Boulange, C.L., Kaluarachchi, M.R., Herrington, D., Dona, A.C, Castagné, R. et al. (2016) A Workflow For Integrated Processing of Multi-Cohort Untargeted 1H NMR Metabolomics Data In Large ScaleMetabolic Epidemiology. J Proteome Res. 2016 Sep 15. DOI: 10.1021/acs.jproteome.6b00125
