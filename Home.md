@@ -24,6 +24,7 @@ If you aim to contribute to this wiki, please read the [wiki contribution guidel
 
 ### Release information
 - [Schedule](Release-information)
+- [Galaxy release procedure](Galaxy-Release-Procedure)
 
 ### Documents and Guidelines
 - [Installation for Local PhenoMeNal Workflow using Galaxy on MiniKube](QuickStart-Installation-for-Local-PhenoMeNal-Workflow)
