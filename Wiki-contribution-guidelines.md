@@ -9,6 +9,6 @@ The [PhenoMeNal CRE Portal](http://portal.phenomenal-h2020.eu/home) exposes a se
 Please do not delete or change those files, unless that you have been tasked with changing the contents to be shown on the portal. The portal expects on these files a list of labels and links like this:
 
 ```
-- [label](link-to-file-in-wiki)
-- [label2](link-to-file2-in-wiki)
+- [Topic 1](link-to-file-topic1-in-wiki)
+- [Topic 2](link-to-file-topic2-in-wiki)
 ```
