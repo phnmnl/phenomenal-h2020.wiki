@@ -5,7 +5,7 @@ The Galaxy release procedure aims to fix all versions of tools used by Galaxy, a
     1.2. The version of the container should be generating successful test runs, available [here](http://phenomenal-h2020.eu/jenkins/view/%20B.-%20Container%20data%20tests/).
     1.3. If the tool participates in a Galaxy workflow, it should have a successful integration test for all workflows it participates [here](http://phenomenal-h2020.eu/jenkins/view/%20C.-%20Integration%20tests/).
 2. If not open already, a git flow release process should be opened for this Galaxy container release.
-3. Within the release branch of the Galaxy container, make sure that the correct version of the container in process of being added to the release is used in `config/job_conf.xml` file of the Galaxy container, in the appropiate destination entry for the container. Following the Iso2flux example, this looks like:
+3. Within the release branch of the Galaxy container, make sure that the correct version of the container in process of being added to the release is used in `config/job_conf.xml` file of the Galaxy container, in the appropiate destination entry for the container, in the `docker_tag_override` entry. Following the Iso2flux example, this looks like:
 
 ```
     <destinations default="local">
