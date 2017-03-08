@@ -12,3 +12,5 @@ Please do not delete or change those files, unless that you have been tasked wit
 - [Topic 1](link-to-file-topic1-in-wiki)
 - [Topic 2](link-to-file-topic2-in-wiki)
 ```
+
+Anything different might not be displayed or outright break the portal integration (in which case the latest working snapshot taken by the portal is used until this is fixed).
