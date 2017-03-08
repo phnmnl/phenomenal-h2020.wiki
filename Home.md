@@ -17,8 +17,10 @@ The PhenoMeNal infrastructure will be available for deployment in public and pri
 - [MTBLS-233 Workflow Tutorial](mtbls233-workflow)
 - [Fluxomics Workflow Tutorial](fluxomics-workflow)
 
-## [Resources for Developers](Developer-Documentation)
+## Resources for Developers
 This section contains technical documentation for developers in the project and for those interested in learning more about the PhenoMeNal architecture, frameworks, and evaluations.
+
+If you aim to contribute to this wiki, please read the [wiki contribution guidelines](Wiki-contribution-guidelines) before making changes.
 
 ### Release information
 - [Schedule](Release-information)
