@@ -1,6 +1,6 @@
-- Overview of the PhenoMeNal landscape (Overview-PhenoMeNal-landscape)
-- Using the PhenoMeNal VRE on a public cloud provider
-- Using the PhenoMeNal VRE on a local infrastructure (e.g. private server, private cloud)
+- [Overview of the PhenoMeNal landscape](Phenomenal-eInfrastructure-Landscape)
+- [Introduction to PhenoMeNal architecture and components](Overview-of-PhenoMeNal-Architecture-and-Components)
+- [Starting a PhenoMeNal CRE via PhenoMeNal Portal](Starting-PhenoMeNal-CRE-via-PhenoMeNal-Portal)
+- [Starting a PhenoMeNal CRE on a public or private cloud provider](Starting-a-PhenoMeNal-CRE-on-a-public-or-private-cloud-provider)
+- [Starting a PhenoMeNal CRE on a local server (bare-metal)](Starting-a-PhenoMeNal-CRE-on-a-local-server-(bare-metal))
 - [Vocabulary and definitions in PhenoMeNal](Vocabulary-and-definitions-in-PhenoMeNal)
-- [QuickStart Installation for Local PhenoMeNal Workflow](QuickStart-Installation-for-Local-PhenoMeNal-Workflow)
-- [Uninstallation of Local PhenoMeNal Workflow](Uninstallation-of-Local-PhenoMeNal-Workflow)
