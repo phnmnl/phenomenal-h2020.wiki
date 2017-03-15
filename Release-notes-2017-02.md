@@ -1,13 +1,13 @@
 Release 2017-02 (beta) is the first public release of the PhenoMeNal services. It is the output of 1.5 years of the work conducted in the H2020 project [PhenoMeNal](http://phenomenal-h2020.eu/) which stands for **Pheno**me and **Me**tabolome a**Nal**ysis. Although properly tested and monitored using our [continuous integration pipeline](http://phenomenal-h2020.eu/jenkins/) it should be used with caution.
 
-# Services added
+# Services
 | Service | Container | Tag | Maintainer | Affiliation | Docs |
 |------|-----------|-----|------------|-------------|------|
 |Galaxy|[container-galaxy-k8s-runtime](https://github.com/phnmnl/container-galaxy-k8s-runtime/tree/release/16.07-pheno)|[v16.07-pheno_cv0.1](http://phenomenal-h2020.eu/jenkins/view/%20A.-%20Container%20tools/job/container-galaxy-k8s-runtime/59/)|P. Moreno, L. Pireddu, P. Roger Mele|EMBL-EBI, CRS4, CEA||
 |Jupyter|[container-jupyter](https://github.com/phnmnl/container-jupyter/releases/tag/v387f29b6ca83_cv0.4)|[v387f29b6ca83_cv0.4](http://phenomenal-h2020.eu/jenkins/job/container-jupyter/7/)|P. Moreno, M. Capuccini|EMBL-EBI, Uppsala University||
 |Luigi|[container-luigi](https://github.com/phnmnl/container-luigi/releases/tag/v2.6.0_cv0.1)|[v2.6.0_cv0.1](http://phenomenal-h2020.eu/jenkins/job/container-luigi/5/)|Marco Capuccini|Uppsala University||
 
-# Container Tools added
+# Container Tools
 | Tool | Container | Tag | Maintainer | Affiliation | Docs |
 |------|-----------|-----|------------|-------------|------|
 | [ms-vfetc](https://github.com/leidenuniv-lacdr-abs/ms-vfetc/tree/v0.4) | [container-ms-vfetc](https://github.com/phnmnl/container-ms-vfetc/commit/cd04be499d7a2de79e0e5f93075d6d2e65902323) | [v0.4_cv1.3](http://phenomenal-h2020.eu/jenkins/view/UL%20team/job/container-ms-vfetc/10/) | Michael van Vliet | Leiden University | [docs](https://github.com/leidenuniv-lacdr-abs/ms-vfetc/blob/v0.4/README.md) |
