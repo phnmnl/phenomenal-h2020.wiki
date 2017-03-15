@@ -3,9 +3,9 @@ Release 2017-02 (beta) is the first public release of the PhenoMeNal services. I
 # Services added
 | Service | Container | Tag | Maintainer | Affiliation | Docs |
 |------|-----------|-----|------------|-------------|------|
-|Galaxy||v16.07-pheno|P. Moreno, L. Pireddu, P. Roger Mele|EMBL-EBI, CRS4, CEA||
-|Jupyter||[v387f29b6ca83_cv0.4](http://phenomenal-h2020.eu/jenkins/job/container-jupyter/7/)||||
-|Luigi||[v2.6.0_cv0.1](http://phenomenal-h2020.eu/jenkins/job/container-luigi/5/)|Marco Capuccini|Uppsala University||
+|Galaxy|[container-galaxy-k8s-runtime](https://github.com/phnmnl/container-galaxy-k8s-runtime/tree/release/16.07-pheno)|[v16.07-pheno_cv0.1](http://phenomenal-h2020.eu/jenkins/view/%20A.-%20Container%20tools/job/container-galaxy-k8s-runtime/59/)|P. Moreno, L. Pireddu, P. Roger Mele|EMBL-EBI, CRS4, CEA||
+|Jupyter|[container-jupyter](https://github.com/phnmnl/container-jupyter/releases/tag/v387f29b6ca83_cv0.4)|[v387f29b6ca83_cv0.4](http://phenomenal-h2020.eu/jenkins/job/container-jupyter/7/)|P. Moreno, M. Capuccini|EMBL-EBI, Uppsala University||
+|Luigi|[container-luigi](https://github.com/phnmnl/container-luigi/releases/tag/v2.6.0_cv0.1)|[v2.6.0_cv0.1](http://phenomenal-h2020.eu/jenkins/job/container-luigi/5/)|Marco Capuccini|Uppsala University||
 
 # Container Tools added
 | Tool | Container | Tag | Maintainer | Affiliation | Docs |
