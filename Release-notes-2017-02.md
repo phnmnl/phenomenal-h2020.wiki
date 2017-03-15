@@ -33,13 +33,13 @@ Release 2017-02 (beta) is the first public release of the PhenoMeNal services. I
 
 Note: maintainers are for containers, not necessarily tool authors.
 
-# Additional supported workflows
+# Workflows
 | Workflow | PI | Maintainer | Affiliation | Docs |
 | :-------- | :-------- | :-------- | :-------- | :-------- |
 | Sacurine workflow | [Etienne Thévenot](https://github.com/ethevenot) | Pierrick Roger-Mele | [CEA](http://www.cea.fr/) | [docs](https://github.com/phnmnl/phenomenal-h2020/wiki/Sacurine-statistical-workflow) |
 | C13 Stationary Fluxomics | [Prof. Marta Cascante]()| Pedro de Atauri, Pablo Moreno | [Universitat de Barcelona](http://www.ub.edu/web/ub/en/), [EMBL-EBI](http://www.ebi.ac.uk/) |
 
-# Additional supported cloud providers
+# Supported cloud providers
 | Provider | Docs |
 | :-------- | :-------- |
 | [Google Cloud Platform](https://cloud.google.com/) | [portal](https://github.com/phnmnl/phenomenal-h2020/wiki/Starting-PhenoMeNal-CRE-via-PhenoMeNal-Portal)/[direct](https://github.com/phnmnl/phenomenal-h2020/wiki/Starting-a-PhenoMeNal-CRE-on-a-public-or-private-cloud-provider) deployment  |
