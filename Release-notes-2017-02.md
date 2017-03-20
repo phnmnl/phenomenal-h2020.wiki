@@ -39,6 +39,15 @@ Note: maintainers are for containers, not necessarily tool authors.
 | Sacurine workflow | [Etienne Thévenot](https://github.com/ethevenot) | Pierrick Roger-Mele | [CEA](http://www.cea.fr/) | [docs](https://github.com/phnmnl/phenomenal-h2020/wiki/Sacurine-statistical-workflow) |
 | C13 Stationary Fluxomics | [Prof. Marta Cascante]()| Pedro de Atauri, Pablo Moreno | [Universitat de Barcelona](http://www.ub.edu/web/ub/en/), [EMBL-EBI](http://www.ebi.ac.uk/) |
 
+# Deployment systems
+| Name | Version | Use case | Maintainer | Affiliation |
+| :--- | :------ | :------- | :--------- | :---------- | 
+| KubeNow | | Manual deployment on OpenStack, AWS, GCE | Marco Capuccini, Anders Larsson | Uppsala University |
+| EBI Portal | | Automates deployment of KubeNow on cloud providers | Jose Dianes, Amelie Cornelis, Dario Vianello, Gianni Dalla Torre  | EMBL-EBI |
+| PhenoMeNal VRE Gateway | | Automated deployment of KubeNow on cloud providers | Sijin He, Pablo Moreno, Kenneth Haug | EMBL-EBI |
+
+
+
 # Supported cloud providers
 | Provider | Docs |
 | :-------- | :-------- |
