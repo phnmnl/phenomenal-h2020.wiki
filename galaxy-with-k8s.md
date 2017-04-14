@@ -122,6 +122,6 @@ To check that the PV and PVC have been created, you can execute on the same shel
 
 ## Setup
 
-- [Galaxy-inside-Kubernetes](Galaxy inside Kubernetes): Both Galaxy and the tools run inside Kubernetes. This is the **preferred route** for both users and developers, and the path requiring less setup.
-- [Galaxy outside Kubernetes setup](Galaxy outside Kubernetes): This is a legacy of initial versions, where Galaxy was submitting jobs to Kubernetes but was not running inside Kubernetes as the tools deployed. Requires more setup and might be outdated. If you are following this setup, take note of the PVC `metadata:name:` (in the example, it has the value `galaxy-pvc`), as this needs to be used in the Kubernetes runner setup in Galaxy.
+- [Galaxy inside Kubernetes](Galaxy-inside-Kubernetes): Both Galaxy and the tools run inside Kubernetes. This is the **preferred route** for both users and developers, and the path requiring less setup. This is a legacy explanations of what would be needed to be done manually if not using Helm. Yaml files might be outdated.
+- [Galaxy outside Kubernetes setup](Galaxy-outside-Kubernetes): This is a legacy of initial versions, where Galaxy was submitting jobs to Kubernetes but was not running inside Kubernetes as the tools deployed. Requires more setup and might be outdated. If you are following this setup, take note of the PVC `metadata:name:` (in the example, it has the value `galaxy-pvc`), as this needs to be used in the Kubernetes runner setup in Galaxy.
 
