@@ -1,3 +1,2 @@
 - [Sacurine Statistical Workflow Tutorial](Sacurine-statistical-workflow)
-- [MTBLS-233 Workflow Tutorial](mtbls233-workflow)
 - [Fluxomics Workflow Tutorial](fluxomics-workflow)
