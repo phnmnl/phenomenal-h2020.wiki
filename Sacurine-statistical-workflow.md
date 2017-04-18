@@ -5,3 +5,7 @@ The **physiological variations** of the identified metabolites with **age**, **b
 The **history** (workflow and input/output data) is **publicly available** on the [**Workflow4Metabolomics**](http://workflow4metabolomics.org/) e-infrastructure ([**Giacomoni et al, 2015**](http://bioinformatics.oxfordjournals.org/content/31/9/1493.abstract)) with reference [**W4M00001_Sacurine-statistics**](http://galaxy.workflow4metabolomics.org/history/list_published) (credentials can be obtained by [**requesting an account**](http://workflow4metabolomics.org/account)).
 
 **Raw files** (in both Thermo proprietary and **mzML** open formats) are **publicly available** on the [**MetaboLights**](http://www.ebi.ac.uk/metabolights/index) repository ([MTBLS404](http://www.ebi.ac.uk/metabolights/MTBLS404)).
+
+# How to run the workflow on the PhenoMeNal public instance
+
+You can run this workflow on the [PhenoMeNal public instance](http://public.phenomenal-h2020.eu/) by following the directions shown on the video tutorial ["How to find and use Galaxy application via the PhenoMeNal portal"](https://youtu.be/6aqcO7PeSdE), which explains how to register and import the necessary data to Galaxy, and then following the indications on the second video tutorial ["Sacurine workflow demo"](https://youtu.be/80bj57FO5HI), which details the procedure to load the workflow and match the loaded data to the inputs of the workflow.
