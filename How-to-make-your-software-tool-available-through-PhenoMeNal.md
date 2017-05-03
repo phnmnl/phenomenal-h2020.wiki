@@ -9,7 +9,7 @@ If you are familiar with docker and other technologies used within our project, 
 - Once everything works on your own local Kubernetes, make a pull request on the [galaxy-k8s-runner](https://github.com/phnmnl/docker-galaxy-k8s-runtime) git repo for adding it to the main instance.
   - This PR should include the actual XML galaxy wrapper (including any accompanying files for its operation/documentation), the changes needed on `config/job_conf.xml` and on `config/tool_conf.xml`.
 - If you also have a Galaxy fancy workflow around your tool(s): 
-  - create a workflow test and [add it as a job in Jenkins](Jenkins-Guide)
+  - create a workflow test with [wft4galaxy](https://github.com/phnmnl/wft4galaxy) and [add it as a job in Jenkins](Jenkins-Guide)
   - make a pull request adding the `fancyworkflow.ga` file to the [container-galaxy-k8s-runtime workflow](https://github.com/phnmnl/container-galaxy-k8s-runtime/tree/develop/workflows) directory.
 - As we approach release dates, due to changing functionality or other reasons, you will need to make a release of your container. The individual tool/container release process is explained [here](Tool-container-release-process).
 
