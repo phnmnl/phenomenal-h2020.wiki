@@ -15,6 +15,7 @@ Try it out! Here is a link to an example public instance of the [PhenoMeNal Work
    - **On Linux**, use the following command to start minikube: 
 
 ```
+# For linux only (this might be outdated)
 minikube start --iso-url=http://storage.googleapis.com/minikube/iso/minikube-v1.0.1.iso
 ```
 
@@ -49,7 +50,7 @@ Please note below that `jdoe` is the account for "John Doe", a fictional charact
 ### On macOS, user John Doe
 
 ```
-$ helm install --set development_folder=/Users/jdoe/Development/where-galaxy-config-tools-are,pv_minikube="yes" galaxy-helm-repo/galaxy-simple
+$ helm install --set development_folder=/Users/jdoe/Development/where-galaxy-config-tools-are,pv_minikube="yes" galaxy-helm-repo/galaxy
 ```
 
 ### On linux, user John Doe
@@ -57,7 +58,7 @@ $ helm install --set development_folder=/Users/jdoe/Development/where-galaxy-con
 Please note that when running on linux, the mount point inside the minikube VM changes from `/home` to `/hosthome` (so files on `/home/your-user/your-dev-files` would be visible on minikube and Kubernetes on `/hosthome/your-user/your-dev-files`) so the `development_folder` variable needs to be set accordingly on linux:
 
 ```
-$ helm install --set development_folder=/hosthome/jdoe/Development/where-galaxy-config-tools-are,pv_minikube="yes" galaxy-helm-repo/galaxy-simple
+$ helm install --set development_folder=/hosthome/jdoe/Development/where-galaxy-config-tools-are,pv_minikube="yes" galaxy-helm-repo/galaxy
 ```
 
 Please not the difference on the **development_folder** setting, unique to Linux.
@@ -67,7 +68,7 @@ Please not the difference on the **development_folder** setting, unique to Linux
 Please note that when running on Windows, the mount point inside the minikube VM changes from C:\Users to /c/Users (so files on C:\Users\your-user\your-dev-files would be visible on minikube and Kubernetes on /c/Users/your-user/your-dev-files) so the development_folder variable needs to be set accordingly on Windows:
 
 ```
-$ helm install --set development_folder=/c/Users/jdoe/Development/where-galaxy-config-tools-are,pv_minikube="yes" galaxy-helm-repo/galaxy-simple
+$ helm install --set development_folder=/c/Users/jdoe/Development/where-galaxy-config-tools-are,pv_minikube="yes" galaxy-helm-repo/galaxy
 ```
 
 Please not the difference on the **development_folder** setting, unique to Windows.
@@ -77,10 +78,18 @@ Please not the difference on the **development_folder** setting, unique to Windo
 This is an alternative to the previous, but instead we remove the `development_folder` variable:
 
 ```
-$ helm install --set pv_minikube="yes" galaxy-helm-repo/galaxy-simple
+$ helm install --set pv_minikube="yes" galaxy-helm-repo/galaxy
 ```
 
 This is useful for demonstrations for instance.
+
+## Other options
+
+To see other available options, see directly the Galaxy Helm chart documentation by invoking:
+
+```
+$ helm inspect galaxy-helm-repo/galaxy
+```
 
 ## Accessing the Galaxy instance
 
