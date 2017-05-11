@@ -77,21 +77,80 @@ You should have development done on a branch called `develop` on Github. When we
 
 # Recommendations
 
-Besides reading the [Docker best practices for writing a Dockerfile](https://docs.docker.com/engine/userguide/eng-image/dockerfile_best-practices/), we recommend the following:
+Besides reading the [Docker best practices for writing a Dockerfile](https://docs.docker.com/engine/userguide/eng-image/dockerfile_best-practices/), we recommend the following practices:
 
-## Reduce image size by multiple-line runs.
+* Combine multiple RUNs
+* Don't install "recommended" packages
+* Clean apt-get caches and temporary files
+* Don't keep build tools in the image
+* Python scripts should be installable with `pip`
+* R scripts should be installable
+* Don't upgrade the base image
+
+And, when installing from a `git` repository:
+* Use shallow `git` clones
+* Point to a specific `git` commit/release
+
+Read the following subsections for more details on these points.
+
+## Reduce image size by combining multiple-line RUNs
+
+Each `RUN` statement in a Dockerfile creates and commits a new layer to the image, and once the layer is committed, you can no longer delete its files from the image; deletions in subsequent `RUN`s will only *hide* the files.  Files and packages that are required only when building the image (i.e., *build-time dependencies*) should be removed in the same RUN statement that created them. This approach avoids having those files and packages add useless weight to your image.
+
 
 ```
-RUN apt-get update && apt-get install -y --no-install-recommends r-base r-base-dev \
-                              libcurl4-openssl-dev libssl-dev git && \
+RUN apt-get update && \ 
+    apt-get install -y --no-install-recommends \
+           git && \
+           libcurl4-openssl-dev \
+           libssl-dev \
+           r-base \
+           r-base-dev \
     echo 'options("repos"="http://cran.rstudio.com", download.file.method = "libcurl")' >> /etc/R/Rprofile.site && \
     R -e "install.packages(c('doSNOW','plotrix','devtools','getopt','optparse'))" && \
     R -e "library(devtools); install_github('jianlianggao/batman/batman',ref='c02ac5cf9206373d2dde1b8e12548964f8379627'); remove.packages('devtools')" && \
-    apt-get purge -y r-base-dev git libcurl4-openssl-dev libssl-dev && \
-    apt-get -y clean && apt-get -y autoremove && rm -rf /var/lib/{cache,log}/ /tmp/* /var/tmp/*
+    apt-get purge -y \
+          git \
+          libcurl4-openssl-dev \
+          libssl-dev && \
+          r-base-dev \
+    apt-get -y clean && apt-get -y autoremove && \
+    rm -rf  /var/lib/apt/lists/* /var/lib/{cache,log}/ /tmp/* /var/tmp/*
 ```
 
-While this reduces readability, it also reduces massively the size of the resulting image. The idea is that you only install packages that you need, but also for the time that you need them. So, if for instance you need some package to be able to compile something on installation, but then that is no longer needed afterwards on for runtime, then this approach avoids that that package adds any weight to your image. In this example, we need `git` and `r-base-dev` (and their dependencies) to install a package, but not for running later on. If the installation `apt-get install ...` and removal `apt-get purge ...` would be on separate `RUN` statements, then the image won't reclaim the space of these packages and their dependencies.
+While this reduces readability, it also reduces massively the size of the resulting image.  In this example, we need `git` and `r-base-dev` (and their dependencies) to install a package, but not for running later on. By installing (`apt-get install ...`) and removing (`apt-get purge ...`) in the same `RUN` statement the image won't waste space with these packages and their dependencies.
+
+
+##  Don't install "recommended" packages
+
+`apt-get` by default pulls in a lot of "recommended" packages that are not strictly necessary.  Avoid installing them by passing the command-line option
+
+    --no-install-recommends
+
+to `apt-get`, as in the example above.
+
+## Clean apt-get caches and temporary files
+
+The installation process for packages and other software often leaves behind plenty of temporary files.  Append these lines to your installation `RUN` statement to remove them:
+
+    && apt-get autoremove -y && apt-get clean \
+    && rm -rf /var/lib/apt/lists/* /tmp/* /var/tmp/*
+
+## Don't keep build tools in the image
+
+If the installation of your package requires built tools and packages that are not required at run time, make sure you delete them!  Some examples packages: `curl`, `wget`, `gcc`, `make`, `build-essentials`, `python-pip`, and the list could go on.
+
+Here is an example where we use `curl` to install a script and then remove it with `apt-get purge -y curl`, before concluding the `RUN` statement and committing the layer:
+
+    RUN apt-get -y update \
+      && apt-get -y install --no-install-recommends curl \
+      && curl https://raw.githubusercontent.com/.../wrapper.py -o /usr/local/bin/wrapper.py && \
+      && chmod a+x /usr/local/bin/wrapper.py \
+      && apt-get purge -y curl \
+      && apt-get autoremove -y && apt-get clean \
+      && rm -rf /var/lib/apt/lists/* /tmp/* /var/tmp/*
+
+By removing `curl`, which is a small package, we save **15 MB** in the final image.  Packages such as `gcc` have very large footprints!
 
 ## Python scripts should be pip installable
 
