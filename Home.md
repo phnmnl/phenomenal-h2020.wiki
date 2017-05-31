@@ -35,6 +35,7 @@ If you aim to contribute to this wiki, please read the [wiki contribution guidel
   - [Dockerfile creation](Dockerfile-Guide)
   - [Addition of container to Jenkins](Jenkins-Guide)
   - [Container release procedure](Tool-container-release-process)
+- [Testing container with real datasets inside Kubernetes](Testing-Guide-Proposal-3)
 - [Continuous Integration of software tools in PhenoMeNal](Continuous-Integration-in-PhenoMeNal)
 - [Notes on container streamlining, testing & statistics](Notes-on-container-streamlining-testing-and-statistics) (Merge-Google-doc-here)
 - [Guideline for Container GitHub Respository README.md Creation](The-Guideline-for-Container-GitHub-Respository-README.md-Creation)
