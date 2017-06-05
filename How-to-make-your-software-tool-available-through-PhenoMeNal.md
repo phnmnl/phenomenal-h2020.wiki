@@ -5,6 +5,7 @@ If you are familiar with docker and other technologies used within our project, 
 - [Create a dockerfile](Dockerfile-Guide), with a repo inside [phnmnl github organization](https://github.com/phnmnl/) named `container-<your-tool>`, for your tool.
 - Once your docker image builds locally, [add it as a job in Jenkins](Jenkins-Guide). You should have authentication details for this already.
 - Write a Galaxy tool wrapper. An example and explanation on how to write a wrapper can be found on the [Galaxy Wiki](https://wiki.galaxyproject.org/Admin/Tools/AddToolTutorial).
+  - In particular for PhenoMeNal, we need to add entries on the `config/job_conf.xml` and on `config/tool_conf.xml`, as explained [here](Setting-up-Galaxy-wrappers-on-PhenoMeNal-Galaxy-Container)
 - Test your Galaxy tool wrapper plus container on a [local deployment of Kubernetes using minikube](https://github.com/phnmnl/phenomenal-h2020/wiki/galaxy-with-k8s).
 - Once everything works on your own local Kubernetes, make a pull request on the [galaxy-k8s-runner](https://github.com/phnmnl/docker-galaxy-k8s-runtime) git repo for adding it to the main instance.
   - This PR should include the actual XML galaxy wrapper (including any accompanying files for its operation/documentation), the changes needed on `config/job_conf.xml` and on `config/tool_conf.xml`.
