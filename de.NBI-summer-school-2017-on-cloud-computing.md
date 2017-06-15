@@ -3,8 +3,8 @@ from 25th June - 1st July 2017 in Giessen (see also http://www.denbi.de/22-train
 PhenoMeNalist Christoph Ruttkies (IPB Halle) shows how to lift 
 a PhenoMeNal CRE on the local de.NBI cloud (see also th earlier blog post http://phenomenal-h2020.eu/home/2017/01/13/phenomenal-meets-denbi/).
 
-# OpenStack PhenoMeNalTutortial
-
+# OpenStack PhenoMeNal Installation Tutortial
+## Part I
 
 ```
 #!/usr/bin/env bash
