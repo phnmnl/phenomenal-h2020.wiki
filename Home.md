@@ -44,5 +44,4 @@ If you aim to contribute to this wiki, please read the [wiki contribution guidel
 - [Using Docker](Using-Docker)
 
 ### Documents and Tutorials
-- [de.NBI Summer school cloud computing 2017](de.NBI-summer-school-2017-on-cloud-computing
-Phenomenal-denbi-summerschool-2017)
+- [de.NBI Summer school cloud computing 2017](de.NBI-summer-school-2017-on-cloud-computing)
