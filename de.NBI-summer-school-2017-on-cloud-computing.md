@@ -14,6 +14,8 @@ git submodule update
 ```
 
 ## Part II: Create the KubeNow configuration for your OpenStack
+* Download and source the “Download OpenStack RC File v3” (Compute -> Access & Security), which is a small shell script setting a number of environment variables required for access to the OpenStack API. 
+
 
 ```
 #!/usr/bin/env bash
