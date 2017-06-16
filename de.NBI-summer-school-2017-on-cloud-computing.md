@@ -59,5 +59,13 @@ export TF_VAR_jupyter_password="yournewpassword"
 
 ## Part III: Lifting up PhenoMeNal
 ```
-./phenomenal.sh deploy ostack -c config.ostack.sh
+./phenomenal.sh deploy ostack -c CONFIG_FILE
+```
+* Terraform talks to openstack
+* Ansible talks to virtual hosts
+* Launching kubernetes / helm -> packaging for kubernetes    
+
+## (Optional) Part IV: Uninstalling PhenoMeNal
+```
+./phenomenal.sh destroy ostack -c CONFIG_FILE
 ```
