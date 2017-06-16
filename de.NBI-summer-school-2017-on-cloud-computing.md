@@ -22,7 +22,7 @@ git submodule update
 # Cloud Prefix Name
 export TF_VAR_cluster_prefix="your_unique_prefix"
 # Path to "Download OpenStack RC File v3" from https://cloud.computational.bio.uni-giessen.de/horizon/project/access_and_security/?tab=access_security_tabs__api_access_tab
-_export OS_CREDENTIALS_FILE="/path/to/phenomenal-giessen-openrcv3.sh"_
+export OS_CREDENTIALS_FILE="/path/to/phenomenal-giessen-openrcv3.sh"
 
 # Specific for de.NBI Giessen openstack
 export TF_VAR_floating_ip_pool="external_network"
