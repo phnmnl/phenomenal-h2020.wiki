@@ -4,7 +4,16 @@ PhenoMeNalist Christoph Ruttkies (IPB Halle) shows how to lift
 a PhenoMeNal CRE on the local de.NBI cloud (see also th earlier blog post http://phenomenal-h2020.eu/home/2017/01/13/phenomenal-meets-denbi/).
 
 # OpenStack PhenoMeNal Installation Tutortial
-## Part I
+## Part I: Install prerequisites for cloud deployment
+Checkout the cloud deployment from GitHub.
+```
+git clone --recursive https://github.com/phnmnl/cloud-deploy-kubenow.git
+cd cloud-deploy-kubenow
+git checkout experimental/kube-1.6
+git submodule update
+```
+
+## Part II: Create the KubeNow configuration for your OpenStack
 
 ```
 #!/usr/bin/env bash
@@ -45,4 +54,9 @@ export TF_VAR_galaxy_admin_password="yournewpassword"
 # Jupyter 
 # create password with e.g. head /dev/urandom | sha256sum | head -c 16 ; echo
 export TF_VAR_jupyter_password="yournewpassword"
+```
+
+## Part III: Lifting up PhenoMeNal
+```
+./phenomenal.sh deploy ostack -c config.ostack.sh
 ```
