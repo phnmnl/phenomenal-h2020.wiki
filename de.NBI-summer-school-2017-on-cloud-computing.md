@@ -63,6 +63,7 @@ export TF_VAR_jupyter_password="yournewpassword"
 ```
 source /path/to/phenomenal-giessen-openrcv3.sh
 ```
+* deploy the cluster to OpenStack
 ```
 ./phenomenal.sh deploy ostack -c CONFIG_FILE
 ```
