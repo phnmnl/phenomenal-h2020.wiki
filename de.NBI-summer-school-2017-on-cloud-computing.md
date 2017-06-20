@@ -26,8 +26,8 @@ export TF_VAR_cluster_prefix="your_unique_prefix"
 export OS_CREDENTIALS_FILE="/path/to/phenomenal-giessen-openrcv3.sh"
 
 # Specific for de.NBI Giessen openstack
-export TF_VAR_floating_ip_pool="external_network"
-export TF_VAR_external_network_uuid="c0ac8288-c1c7-4458-8d86-71eca7008fab"
+export TF_VAR_floating_ip_pool="NETWORK_NAME"
+export TF_VAR_external_network_uuid="NETWORK_ID"
 
 # If your cloud provider is not allowing external nameservers, please specify here or
 # uncomment and leave empty for provider automatic configuration
