@@ -67,6 +67,7 @@ source /path/to/phenomenal-giessen-openrcv3.sh
 ```
 ./phenomenal.sh deploy ostack -c CONFIG_FILE
 ```
+* At this stage you should see the progress in the "Network -> Network Topology" of your OpenStack project
 * Terraform talks to openstack
 * Ansible talks to virtual hosts
 * Launching kubernetes / helm -> packaging for kubernetes    
