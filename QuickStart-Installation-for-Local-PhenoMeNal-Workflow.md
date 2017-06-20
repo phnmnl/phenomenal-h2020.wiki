@@ -83,6 +83,10 @@ $ helm install --set pv_minikube="yes" galaxy-helm-repo/galaxy
 
 This is useful for demonstrations for instance.
 
+## A note on updating the chart
+
+If you haven't added the helm repo recently but some time has gone past, and you want to deploy using the newest available deployment in terms of helm functionality, you can run `helm repo update` to update your local repos.
+
 ## Other options
 
 To see other available options, see directly the Galaxy Helm chart documentation by invoking:
