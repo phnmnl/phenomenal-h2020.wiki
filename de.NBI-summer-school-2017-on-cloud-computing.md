@@ -59,7 +59,7 @@ export TF_VAR_jupyter_password="yournewpassword"
 ```
 
 ## Part III: Lifting up PhenoMeNal
-* source the downloaded OpenStack RC File v3
+* source the downloaded OpenStack RC File v3 (you are asked for your password)
 ```
 source /path/to/phenomenal-giessen-openrcv3.sh
 ```
