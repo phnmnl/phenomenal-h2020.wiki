@@ -59,7 +59,7 @@ Be mindful that changing the version of the tool being containerised might intro
 If the main functionality of the container is based on a script (like a Python, Perl or R script), make sure that:
 - The script is in the PATH defined in the image.
 - The script is executable.
-- The script has the adequate [shebang](https://en.wikipedia.org/wiki/Shebang_(Unix)).
+- The script has the adequate [shebang](https://en.wikipedia.org/wiki/Shebang_(Unix)) (e.g. `#!/bin/bash`).
 
 This means that the script can be executed through its name, regardless of the working directory where the instruction is generated. This is necessary for the correct execution of jobs by Galaxy in Kubernetes.
 
