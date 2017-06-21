@@ -112,7 +112,11 @@ ssh -i ~/css2017/cloud-deploy-kubenow/deployments/id-phnmnl-config.ostack/vre.ke
 * some useful commands (just for your information)
 ```
 # show all pods
+kubectl get all
 kubectl get all --all-namespaces
+
+# get more detailed information about pods
+kubectl describe $pod
 
 # restart galaxy (try not to use this for the moment ;))
 con=$(kubectl get pods | grep Running | cut -d" " -f1 | grep galaxy)
