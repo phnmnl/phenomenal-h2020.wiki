@@ -4,7 +4,11 @@ PhenoMeNalist Christoph Ruttkies (IPB Halle) shows how to lift
 a PhenoMeNal CRE on the local de.NBI cloud (see also the earlier blog post http://phenomenal-h2020.eu/home/2017/01/13/phenomenal-meets-denbi/).
 
 # OpenStack PhenoMeNal Installation Tutorial
-## Part I: Install prerequisites for cloud deployment
+## Part I: Set up Deploy Instance in OpenStack
+
+
+
+## Part II: Install prerequisites for cloud deployment
 * Checkout the cloud deployment from GitHub
 ```
 git clone --recursive https://github.com/phnmnl/cloud-deploy-kubenow.git
@@ -13,7 +17,7 @@ git checkout development/bucetin
 git submodule update
 ```
 
-## Part II: Create the KubeNow configuration for your OpenStack
+## Part III: Create the KubeNow configuration for your OpenStack
 * Download and source the “Download OpenStack RC File v3” (Compute -> Access & Security), which is a small shell script setting a number of environment variables required for access to the OpenStack API
 * Copy cloud-deploy-kubenow/config.ostack.sh-template to cloud-deploy-kubenow/config.ostack.sh
 * Next, we need to modify the cloud-deploy-kubenow/config.ostack.sh to match our OpenStack installation. The required information is spread across several OpenStack horizon pages, or available through the OpenStack command line client
@@ -58,7 +62,7 @@ export TF_VAR_galaxy_admin_password="yournewpassword"
 export TF_VAR_jupyter_password="yournewpassword"
 ```
 
-## Part III: Lifting up PhenoMeNal
+## Part IV: Lifting up PhenoMeNal
 * source the downloaded OpenStack RC File v3 (you are asked for your password)
 ```
 source /path/to/phenomenal-giessen-openrcv3.sh
@@ -72,7 +76,7 @@ source /path/to/phenomenal-giessen-openrcv3.sh
 * Ansible talks to virtual hosts
 * Launching kubernetes / helm -> packaging for kubernetes    
 
-## (Optional) Part IV: Uninstalling PhenoMeNal
+## (Optional) Part V: Uninstalling PhenoMeNal
 ```
 ./phenomenal.sh destroy ostack -c CONFIG_FILE
 ```
