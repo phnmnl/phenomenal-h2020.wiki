@@ -31,7 +31,7 @@ git submodule update
 
 ## Part III: Create the KubeNow configuration for your OpenStack
 * Download and source the “Download OpenStack RC File v3” (Compute -> Access & Security), which is a small shell script setting a number of environment variables required for access to the OpenStack API
-* Copy cloud-deploy-kubenow/config.ostack.sh-template to cloud-deploy-kubenow/config.ostack.sh
+* Copy cloud-deploy-kubenow/config.ostack.sh-template to cloud-deploy-kubenow/config.ostack.sh which contains settings for the cloud deployment
 * Next, we need to modify the cloud-deploy-kubenow/config.ostack.sh to match our OpenStack installation. The required information is spread across several OpenStack horizon pages, or available through the OpenStack command line client
 ```
 #!/usr/bin/env bash
@@ -138,5 +138,24 @@ http://galaxy.FLOATING_IP_ADDRESS_OF_MASTER.nip.io/
 ## Part I: Use Case - Statistical (Sacurine) Workflow
 
 * Access the workflow file and input files for the [Statistical Workflow](http://msbi.ipb-halle.de/~cruttkie/summerschool2017/statistical_workflow) and download them to your local machine
+* Upload all input files to your Galaxy history (Analyze Data -> Get Data -> Upload File)
+```
+DataMatrix-Input.tsv
+SampleMetadataInput-Input.tsv
+VariableMetadataInput-Input.tsv
+```
+* Upload the workflow file (Workflow -> Upload or import workflow -> Browse -> Import)
+```
+w4m-sacurine-statistics.ga
+```
+* Visualize the uploaded workflow by clicking "edit"
+* Check the different settings of each tool (node) on the right side by clicking on the specific node
+```
+Univariate
+Multivariate
+Biosigner
+```
+* Click run, set the proper input file and finally run the workflow
+* You should see the progress of the workflow on the right side
 
 ## Part II: Use Case - MetFrag Workflow
