@@ -58,11 +58,12 @@ export TF_VAR_galaxy_admin_password="yournewpassword"
 export TF_VAR_jupyter_password="yournewpassword"
 ```
 * Adapt the variables in the config.ostack.sh
- - TF_VAR_cluster_prefix
- - TF_VAR_galaxy_admin_password
- - TF_VAR_galaxy_admin_email
- - PORTAL_*
-
+```
+TF_VAR_cluster_prefix
+TF_VAR_galaxy_admin_password
+TF_VAR_galaxy_admin_email
+PORTAL_*
+```
 
 
 ## Part III: Lifting up PhenoMeNal
