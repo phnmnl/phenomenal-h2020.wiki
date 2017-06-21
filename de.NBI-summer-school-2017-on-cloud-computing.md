@@ -97,8 +97,6 @@ source /path/to/phenomenal-giessen-openrcv3.sh
 ```
 http://dashboard.FLOATING_IP_ADDRESS_OF_MASTER.nip.io/
 ```
-
-
 * Login on the master node using the private key file vre.key in deployments
 ```
 ssh -i ~/css2017/cloud-deploy-kubenow/deployments/id-phnmnl-config.ostack/vre.key ubuntu@FLOATING_IP_ADDRESS_OF_MASTER
@@ -117,4 +115,10 @@ kubectl exec -i -t $con -- /galaxy/run.sh --restart
 
 # delete a whole pod (try not to use this for the moment ;))
 kubectl delete $pod --all
+```
+
+# Usage of PhenoMeNal Cloud e-Infrastructure via Galaxy
+All Phenomenal tools are accessible by the Galaxy environment shipped by the cloud installation. You can access Galaxy by the provided URL:
+```
+http://galaxy.FLOATING_IP_ADDRESS_OF_MASTER.nip.io/
 ```
