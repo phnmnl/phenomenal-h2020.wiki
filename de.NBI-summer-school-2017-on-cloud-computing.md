@@ -93,10 +93,18 @@ source /path/to/phenomenal-giessen-openrcv3.sh
 ./phenomenal.sh destroy ostack -c CONFIG_FILE
 ```
 # PhenoMeNal Cloud Administration
+You can manage the Kubernetes (Phenomenal) cluster via command line or by using the Kubernetes Dashboard. 
+
+## Dashboard Administration
+
 * Access the Kubernetes Dashboard in your browser
 ```
 http://dashboard.FLOATING_IP_ADDRESS_OF_MASTER.nip.io/
 ```
+* Check available settings e.g. Nodes
+
+## (Optional) Command line Administration 
+
 * Login on the master node using the private key file vre.key in deployments
 ```
 ssh -i ~/css2017/cloud-deploy-kubenow/deployments/id-phnmnl-config.ostack/vre.key ubuntu@FLOATING_IP_ADDRESS_OF_MASTER
