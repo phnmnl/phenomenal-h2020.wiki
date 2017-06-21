@@ -93,10 +93,17 @@ source /path/to/phenomenal-giessen-openrcv3.sh
 ./phenomenal.sh destroy ostack -c CONFIG_FILE
 ```
 # PhenoMeNal Cloud Administration
+* Access the Kubernetes Dashboard in your browser
+```
+http://dashboard.FLOATING_IP_ADDRESS_OF_MASTER.nip.io/
+```
+
+
 * Login on the master node using the private key file vre.key in deployments
 ```
 ssh -i ~/css2017/cloud-deploy-kubenow/deployments/id-phnmnl-config.ostack/vre.key ubuntu@FLOATING_IP_ADDRESS_OF_MASTER
 ```
+* some useful commands (just for your information)
 ```
 # show all pods
 kubectl get all --all-namespaces
