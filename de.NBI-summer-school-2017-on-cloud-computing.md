@@ -57,6 +57,13 @@ export TF_VAR_galaxy_admin_password="yournewpassword"
 # create password with e.g. head /dev/urandom | sha256sum | head -c 16 ; echo
 export TF_VAR_jupyter_password="yournewpassword"
 ```
+* Adapt the variables in the config.ostack.sh
+** TF_VAR_cluster_prefix
+** TF_VAR_galaxy_admin_password
+** TF_VAR_galaxy_admin_email
+** PORTAL_*
+
+
 
 ## Part III: Lifting up PhenoMeNal
 * source the downloaded OpenStack RC File v3 (you are asked for your password)
@@ -76,3 +83,5 @@ source /path/to/phenomenal-giessen-openrcv3.sh
 ```
 ./phenomenal.sh destroy ostack -c CONFIG_FILE
 ```
+# PhenoMeNal Cloud Administration
+* Login 
