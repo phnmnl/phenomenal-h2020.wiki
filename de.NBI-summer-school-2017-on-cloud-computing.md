@@ -16,7 +16,7 @@ After the creation of the Deploy node:
 ssh ubuntu@FLOATING_IP_OF_DEPLOY_NODE
 # root permissions are required as we need to use docker
 sudo su -
-# you can create a new folder in which you will put all necessary files in the next steps
+# create a new folder in which you will put all necessary files in the next steps
 mkdir css2017 && cd css2017
 ```
 
@@ -95,7 +95,7 @@ source /path/to/phenomenal-giessen-openrcv3.sh
 # PhenoMeNal Cloud Administration
 * Login on the master node using the private key file vre.key in deployments
 ```
-ssh -i /home/ubuntu/css2017/cloud-deploy-kubenow/deployments/id-phnmnl-config.ostack/vre.key ubuntu@IP_ADDRESS_MASTER
+ssh -i ~/css2017/cloud-deploy-kubenow/deployments/id-phnmnl-config.ostack/vre.key ubuntu@FLOATING_IP_ADDRESS_OF_MASTER
 ```
 ```
 # show all pods
