@@ -134,6 +134,7 @@ All Phenomenal tools are accessible by the Galaxy environment shipped by the clo
 ```
 http://galaxy.FLOATING_IP_ADDRESS_OF_MASTER.nip.io/
 ```
+* login with the provided Galaxy email address and password (cloud-deploy-kubenow/config.ostack.sh)
 ## Part I: Use Case - Statistical (Sacurine) Workflow
 
 
