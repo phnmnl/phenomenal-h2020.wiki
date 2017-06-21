@@ -5,7 +5,10 @@ a PhenoMeNal CRE on the local de.NBI cloud (see also the earlier blog post http:
 
 # OpenStack PhenoMeNal Installation Tutorial
 ## Part I: Set up Deploy Instance in OpenStack
-
+The Deploy Instance Node will be used to deploy PhenoMeNal in OpenStack as it provides all prerequisites needed (docker, git). 
+* set up an instance in OpenStack with the provided "css_ubuntu_git_docker" 
+* assign a floating IP for external access
+* assign a SSH key pair of your local machine
 
 
 ## Part II: Install prerequisites for cloud deployment
