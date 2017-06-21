@@ -10,6 +10,15 @@ The Deploy Instance Node will be used to deploy PhenoMeNal in OpenStack as it pr
 * assign a floating IP for external access
 * assign a SSH key pair of your local machine
 
+After the creation of the Deploy node:
+* login to the running instance via
+```
+ssh ubuntu@FLOATING_IP_OF_DEPLOY_NODE
+# root permissions are required as we need to use docker
+sudo su -
+# you can create a new folder in which you will put all necessary files in the next steps
+mkdir css2017 && cd css2017
+```
 
 ## Part II: Install prerequisites for cloud deployment
 * Checkout the cloud deployment from GitHub
