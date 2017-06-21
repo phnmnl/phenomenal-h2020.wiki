@@ -137,6 +137,6 @@ http://galaxy.FLOATING_IP_ADDRESS_OF_MASTER.nip.io/
 * login with the provided Galaxy email address and password (cloud-deploy-kubenow/config.ostack.sh)
 ## Part I: Use Case - Statistical (Sacurine) Workflow
 
-
+* Access the workflow file and input files for the [Statistical Workflow](http://msbi.ipb-halle.de/~cruttkie/summerschool2017/statistical_workflow) and download them to your local machine
 
 ## Part II: Use Case - MetFrag Workflow
