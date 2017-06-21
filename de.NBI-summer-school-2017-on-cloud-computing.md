@@ -4,7 +4,7 @@ PhenoMeNalist Christoph Ruttkies (IPB Halle) shows how to lift
 a PhenoMeNal CRE on the local de.NBI cloud (see also the earlier blog post http://phenomenal-h2020.eu/home/2017/01/13/phenomenal-meets-denbi/).
 
 # OpenStack PhenoMeNal Installation Tutorial
-## Part I: Set up Deploy Instance in OpenStack
+## Part I: Set up Deploy Node in OpenStack
 The Deploy Instance Node will be used to deploy PhenoMeNal in OpenStack as it provides all prerequisites needed (docker, git). 
 * set up an instance in OpenStack with the provided "css_ubuntu_git_docker" 
 * assign a floating IP for external access
