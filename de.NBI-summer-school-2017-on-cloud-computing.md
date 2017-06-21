@@ -79,6 +79,9 @@ source /path/to/phenomenal-giessen-openrcv3.sh
 # PhenoMeNal Cloud Administration
 * Login on the master node using the private key file vre.key in deployments
 ```
+ssh -i /home/ubuntu/css2017/cloud-deploy-kubenow/deployments/id-phnmnl-config.ostack/vre.key ubuntu@IP_ADDRESS_MASTER
+```
+```
 # show all pods
 kubectl get all --all-namespaces
 
