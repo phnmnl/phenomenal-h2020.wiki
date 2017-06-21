@@ -9,7 +9,7 @@ a PhenoMeNal CRE on the local de.NBI cloud (see also th earlier blog post http:/
 ```
 git clone --recursive https://github.com/phnmnl/cloud-deploy-kubenow.git
 cd cloud-deploy-kubenow
-git checkout experimental/kube-1.6
+git checkout development/bucetin
 git submodule update
 ```
 
