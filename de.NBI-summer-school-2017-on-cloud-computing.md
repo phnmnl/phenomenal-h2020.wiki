@@ -79,5 +79,16 @@ source /path/to/phenomenal-giessen-openrcv3.sh
 # PhenoMeNal Cloud Administration
 * Login on the master node using the private key file vre.key in deployments
 ```
- kubectl get all --all-namespaces
+# show all pods
+kubectl get all --all-namespaces
+
+# restart galaxy
+con=$(kubectl get pods | grep Running | cut -d" " -f1 | grep galaxy)
+kubectl delete pods/$con
+sleep 4
+con=$(kubectl get pods | grep Running | cut -d" " -f1 | grep galaxy)
+kubectl exec -i -t $con -- /galaxy/run.sh --restart
+
+# delete a whole pod (try not to use this for the moment ;))
+kubectl delete $pod --all
 ```
