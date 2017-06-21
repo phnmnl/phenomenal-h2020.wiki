@@ -89,6 +89,7 @@ source /path/to/phenomenal-giessen-openrcv3.sh
 * Launching kubernetes / helm -> packaging for kubernetes    
 
 ## (Optional) Part V: Uninstalling PhenoMeNal
+The Phenomenal deployment can be uninstalled by a single command (please don't use this now :)).
 ```
 ./phenomenal.sh destroy ostack -c CONFIG_FILE
 ```
