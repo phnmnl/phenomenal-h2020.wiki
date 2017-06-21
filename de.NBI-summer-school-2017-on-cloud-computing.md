@@ -108,7 +108,7 @@ ssh -i ~/css2017/cloud-deploy-kubenow/deployments/id-phnmnl-config.ostack/vre.ke
 # show all pods
 kubectl get all --all-namespaces
 
-# restart galaxy
+# restart galaxy (try not to use this for the moment ;))
 con=$(kubectl get pods | grep Running | cut -d" " -f1 | grep galaxy)
 kubectl delete pods/$con
 sleep 4
