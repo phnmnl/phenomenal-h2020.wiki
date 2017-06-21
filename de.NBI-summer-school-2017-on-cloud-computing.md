@@ -122,3 +122,4 @@ All Phenomenal tools are accessible by the Galaxy environment shipped by the clo
 ```
 http://galaxy.FLOATING_IP_ADDRESS_OF_MASTER.nip.io/
 ```
+## Part I: Use Case - Statistical (Sacurine) Workflow
