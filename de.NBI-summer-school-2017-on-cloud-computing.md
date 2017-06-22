@@ -169,11 +169,7 @@ VariableMetadataInput-Input.tsv # contains metabolite annotations
 w4m-sacurine-statistics.ga
 ```
 * Visualize the uploaded workflow by clicking "edit"
-* Check the different settings of each tool (node) on the right side by clicking on the specific node
-```
-Univariate
-Multivariate
-Biosigner [https://github.com/phnmnl/container-biosigner](https://github.com/phnmnl/container-biosigner)
+* Check the different settings of each tool (node) on the right side by clicking on the specific node ([https://github.com/phnmnl/container-univariate](Univariate), [https://github.com/phnmnl/container-multivariate](Multivariate), [https://github.com/phnmnl/container-biosigner](Biosigner)
 ```
 * Click run, set the proper input file and finally run the workflow
 * You should see the progress of the workflow on the right side
