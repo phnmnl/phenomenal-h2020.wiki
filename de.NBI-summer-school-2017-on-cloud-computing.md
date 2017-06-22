@@ -72,6 +72,10 @@ export TF_VAR_galaxy_admin_password="yournewpassword"
 # Jupyter 
 # create password with e.g. head /dev/urandom | sha256sum | head -c 16 ; echo
 export TF_VAR_jupyter_password="yournewpassword"
+
+# Kubernetes dashboard
+export TF_VAR_dashboard_username="admin"
+export TF_VAR_dashboard_password="password"
 ```
 
 ## Part IV: Lifting up PhenoMeNal
