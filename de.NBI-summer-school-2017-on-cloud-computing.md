@@ -150,14 +150,18 @@ The **history** (workflow and input/output data) is **publicly available** on th
 
 **Raw files** (in both Thermo proprietary and **mzML** open formats) are **publicly available** on the [**MetaboLights**](http://www.ebi.ac.uk/metabolights/index) repository ([MTBLS404](http://www.ebi.ac.uk/metabolights/MTBLS404)).
 
+Source: [https://github.com/phnmnl/phenomenal-h2020/wiki/Sacurine-statistical-workflow](https://github.com/phnmnl/phenomenal-h2020/wiki/Sacurine-statistical-workflow)
+
 ### Steps
+In the following, we
+
 
 * Access the workflow file and input files for the [Statistical Workflow](http://msbi.ipb-halle.de/~cruttkie/summerschool2017/statistical_workflow) and download them to your local machine
 * Upload all input files to your Galaxy history (Analyze Data -> Get Data -> Upload File)
 ```
-DataMatrix-Input.tsv
-SampleMetadataInput-Input.tsv
-VariableMetadataInput-Input.tsv
+DataMatrix-Input.tsv # contains metabolite intensities for each patient
+SampleMetadataInput-Input.tsv # contains meta data for each patient
+VariableMetadataInput-Input.tsv # contains metabolite annotations
 ```
 * Upload the workflow file (Workflow -> Upload or import workflow -> Browse -> Import)
 ```
