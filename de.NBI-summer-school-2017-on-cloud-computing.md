@@ -199,3 +199,10 @@ Galaxy-Workflow-MetFragWorkflow.ga
 * Check the different settings of each tool (node) on the right side by clicking on the specific node
 * Click run, set the proper input file and finally run the workflow 
 * You should see the progress of the workflow on the right side
+
+After the workflow is finished we have an output CSV file for each metabolite spectrum. 
+
+* Visualize the results by using the Galaxy tool 'metfrag-vis' which you can find in the 'Tools' section of Galaxy
+* Use the parameter and result collection as input and tun the tool
+
+As output a PDF summary file will be created containing information about the Top1 candidates of the MS/MS spectra.
