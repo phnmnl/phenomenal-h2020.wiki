@@ -179,3 +179,22 @@ Biosigner
 * You should see the progress of the workflow on the right side
 
 ## Part II: Use Case - MetFrag Workflow
+A next step following the Statistical Workflow, where we found "interesting" metabolite features, would be the annotation/identification of the undelying metabolite. A powerful technique is mass spectrometry (i.e Tandem Mass Spectrometry -> MS/MS) where molecules can be fragmented. The acquired masses of these fragments can give hints of the underlying molecule (metabolite) structure. 
+One tool that makes use of this information is [http://c-ruttkies.github.io/MetFrag/](MetFrag) which performs a database search to retrieve candidate molecules. These candidates are fragmented _in silico_ and matched to the MS/MS data and scored accordingly. The output will be a ranked list of candidate molecules where the top ranked positions give hints for the correct molecular structure.
+
+With running the next workflow we process sevaral MS/MS spectra from different metabolites. The data is stored in mzML format. The data will be pre-processed using XMCS which includes peak-picking to extract informative data peaks. Then, data will annotated using the R-package CAMERA that tries to find isotopes and adducts. Finally, the information is used to create MetFrag parameter files which are passed to the MetFrag tool.
+
+### Steps
+* Access the workflow file and input file for the [MetFrag Workflow](http://msbi.ipb-halle.de/~cruttkie/summerschool2017/metfrag_workflow) and download them to your local machine
+* Upload all input files to your Galaxy history (Analyze Data -> Get Data -> Upload File)
+```
+example_data_ms2.mzml # contains MS and MS/MS data
+```
+* Upload the workflow file (Workflow -> Upload or import workflow -> Browse -> Import)
+```
+Galaxy-Workflow-MetFragWorkflow.ga
+```
+* Visualize the uploaded workflow by clicking "edit"
+* Check the different settings of each tool (node) on the right side by clicking on the specific node
+* Click run, set the proper input file and finally run the workflow 
+* You should see the progress of the workflow on the right side
