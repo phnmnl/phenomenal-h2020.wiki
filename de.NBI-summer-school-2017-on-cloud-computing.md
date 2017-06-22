@@ -141,7 +141,7 @@ http://galaxy.FLOATING_IP_ADDRESS_OF_MASTER.nip.io/
 ```
 * login with the provided Galaxy email address and password (cloud-deploy-kubenow/config.ostack.sh)
 ## Part I: Use Case - Statistical (Sacurine) Workflow
-
+### Introduction
 Characterization of the **physiological variations of the metabolome in biofluids** is critical to **understand human physiology** and to **avoid confounding effects** in **cohort studies** aiming at **biomarker discovery**. In this study, conducted by the [**MetaboHUB**](http://www.metabohub.fr/index.php?lang=en&Itemid=473) French Infrastructure for Metabolomics, **urine samples from 183 adults** were analyzed by reversed phase (C18) ultra-high performance liquid chromatography (UPLC) coupled to high-resolution mass spectrometry (LTQ-Orbitrap). After preprocessing of the raw files, a total of **109 metabolites were identified** in the **negative ionization** mode at confidence levels provided by the metabolomics standards initiative (**MSI**) **levels 1 or 2** ([**Roux et al, 2012**](http://dx.doi.org/10.1021/ac300829f)).
 
 The **physiological variations** of the identified metabolites with **age**, **body mass index**, and **gender**, were analyzed by **univariate hypothesis testing** (with control of the False Discovery Rate; **univariate** module) and **multivariate OPLS modeling** ([**Thevenot et al, 2015**](http://dx.doi.org/10.1021/acs.jproteome.5b00354); **multivariate** module), and a **metabolite signature for significant gender classification** by OPLS-DA, Random Forest or SVM was further identified ([**Rinaudo et al, 2016**](http://dx.doi.org/10.3389/fmolb.2016.00026); **biosigner** module).
@@ -149,6 +149,8 @@ The **physiological variations** of the identified metabolites with **age**, **b
 The **history** (workflow and input/output data) is **publicly available** on the [**Workflow4Metabolomics**](http://workflow4metabolomics.org/) e-infrastructure ([**Giacomoni et al, 2015**](http://bioinformatics.oxfordjournals.org/content/31/9/1493.abstract)) with reference [**W4M00001_Sacurine-statistics**](http://galaxy.workflow4metabolomics.org/history/list_published) (credentials can be obtained by [**requesting an account**](http://workflow4metabolomics.org/account)).
 
 **Raw files** (in both Thermo proprietary and **mzML** open formats) are **publicly available** on the [**MetaboLights**](http://www.ebi.ac.uk/metabolights/index) repository ([MTBLS404](http://www.ebi.ac.uk/metabolights/MTBLS404)).
+
+### Steps
 
 * Access the workflow file and input files for the [Statistical Workflow](http://msbi.ipb-halle.de/~cruttkie/summerschool2017/statistical_workflow) and download them to your local machine
 * Upload all input files to your Galaxy history (Analyze Data -> Get Data -> Upload File)
