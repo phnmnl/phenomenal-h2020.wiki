@@ -153,7 +153,8 @@ The **history** (workflow and input/output data) is **publicly available** on th
 Source: [https://github.com/phnmnl/phenomenal-h2020/wiki/Sacurine-statistical-workflow](https://github.com/phnmnl/phenomenal-h2020/wiki/Sacurine-statistical-workflow)
 
 ### Steps
-In the following, we
+In the following, we will run the statistical workflow in Galaxy on the original [Metabolights](www.ebi.ac.uk/metabolights/MTBLS404) study (MTBLS404). With the workflow we try to find differences 
+amang two patient groups on the metabolomic level. The two groups will be marked by their gender (male, female).
 
 
 * Access the workflow file and input files for the [Statistical Workflow](http://msbi.ipb-halle.de/~cruttkie/summerschool2017/statistical_workflow) and download them to your local machine
