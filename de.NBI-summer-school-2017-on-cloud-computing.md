@@ -181,7 +181,7 @@ Biosigner
 ## Part II: Use Case - MetFrag Workflow
 A next step following the Statistical Workflow, where we found "interesting" metabolite features, would be the annotation/identification of the undelying metabolite. A powerful technique is mass spectrometry (i.e Tandem Mass Spectrometry -> MS/MS) where molecules can be fragmented. The acquired masses of these fragments can give hints of the underlying molecule (metabolite) structure. 
 
-One tool that makes use of this information is [MetFrag](http://c-ruttkies.github.io/MetFrag/) which performs a database search to retrieve candidate molecules. These candidates are fragmented _in silico_ and matched to the MS/MS data and scored accordingly. The output will be a ranked list of candidate molecules where the top ranked positions give hints for the correct molecular structure.
+One tool that makes use of this information is [MetFrag](http://c-ruttkies.github.io/MetFrag/) which performs a database search to retrieve candidate molecules. These candidates are fragmented _in silico_, matched to the MS/MS data and scored accordingly. The output will be a ranked list of candidate molecules where the top ranked positions give hints for the correct molecular structure.
 
 With running the next workflow we process sevaral MS/MS spectra from different metabolites. The data is stored in mzML format. The data will be pre-processed using XMCS which includes peak-picking to extract informative data peaks. Then, data will annotated using the R-package CAMERA that tries to find isotopes and adducts. Finally, the information is used to create MetFrag parameter files which are passed to the MetFrag tool.
 
