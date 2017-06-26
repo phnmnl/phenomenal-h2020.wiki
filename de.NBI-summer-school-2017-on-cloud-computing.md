@@ -175,7 +175,7 @@ w4m-sacurine-statistics.ga
 * You should see the progress of the workflow on the right side
 
 ## Part II: Use Case - MetFrag Workflow
-A next step following the Statistical Workflow, where we found "interesting" metabolite features, would be the annotation/identification of the undelying metabolite. A powerful technique is mass spectrometry (i.e Tandem Mass Spectrometry -> MS/MS) where molecules can be fragmented. The acquired masses of these fragments can give hints of the underlying molecule (metabolite) structure. 
+A next step following the Statistical Workflow, where we found "interesting" metabolite features, would be the annotation/identification of the underlying metabolite. A powerful technique is mass spectrometry (i.e Tandem Mass Spectrometry -> MS/MS) where molecules can be fragmented. The acquired masses of these fragments can give hints of the underlying molecule (metabolite) structure. 
 
 One tool that makes use of this information is [MetFrag](http://c-ruttkies.github.io/MetFrag/) which performs a database search to retrieve candidate molecules. These candidates are fragmented _in silico_, matched to the MS/MS data and scored accordingly. The output will be a ranked list of candidate molecules where the top ranked positions give hints for the correct molecular structure.
 
