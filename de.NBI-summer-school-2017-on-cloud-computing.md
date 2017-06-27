@@ -191,6 +191,7 @@ example_data_ms2.mzml # contains MS and MS/MS data
 ```
 Galaxy-Workflow-MetFragWorkflow.ga
 ```
+* Create a new history in Galaxy
 * Visualize the uploaded workflow by clicking "edit"
 * Check the different settings of each tool (node) on the right side by clicking on the specific node
 * Check that the database for the tool 'msms2metfrag' is set to PubChem
