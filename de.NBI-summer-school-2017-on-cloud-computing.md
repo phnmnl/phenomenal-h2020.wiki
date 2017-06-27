@@ -193,6 +193,7 @@ Galaxy-Workflow-MetFragWorkflow.ga
 ```
 * Visualize the uploaded workflow by clicking "edit"
 * Check the different settings of each tool (node) on the right side by clicking on the specific node
+* Check that the database for the tool 'msms2metfrag' is set to PubChem
 * Click run, set the proper input file and finally run the workflow 
 * You should see the progress of the workflow on the right side
 
