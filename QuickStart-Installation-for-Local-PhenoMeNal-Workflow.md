@@ -103,7 +103,25 @@ Galaxy is now running on the computer-node you have installed PhenoMeNal and dep
 $ curl $(minikube ip):30700
 ```
 
-Or just enter the IP address which the command `minikube ip` returns + Port 30700 in your webbrowser, usually it is: `http://192.168.99.100:30700` (please note, it is http and not https).
+Or just enter the IP address which the command `minikube ip` returns + Port 30700 in your webbrowser, usually it is: `http://192.168.99.100:30700` (please note, it is http and not https). Please note that the first time that you run this, it will take a while to load as Galaxy is creating its database. You can check progress by asking for the logs of the pod running Galaxy:
+
+```
+$ kubectl get pods
+NAME               READY     STATUS    RESTARTS   AGE
+galaxy-k8s-z2sqp   1/1       Running   0          4m
+$ kubectl logs -f galaxy-k8s-z2sqp
+```
+
+Once logs show something like
+
+```
+Starting server in PID 306.
+serving on 0.0.0.0:8080 view at http://127.0.0.1:8080
+```
+
+it means it is ready for use. Alternatively, just reload your browser on the specified URL after a few minutes.
+
+Note that the name of the pod used in the `logs -f` command will be different on each deployment, and needs to be queried as per the first command `get pods`.
 
 ## Bring down your Galaxy deployment with helm
 
