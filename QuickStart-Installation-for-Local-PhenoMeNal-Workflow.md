@@ -83,6 +83,14 @@ $ helm install --set pv_minikube="yes" galaxy-helm-repo/galaxy
 
 This is useful for demonstrations for instance.
 
+## Deploy a specific version of a release
+
+If you want a local Helm deployment or using Helm on top of a Kubernetes cluster, you need to use the following line:
+
+helm install --set galaxy_admin_email=“youremail@yourdomain",galaxy_admin_password=“yourpassword",galaxy_api_key="qwertyuio",galaxy_backend_postgres=true,galaxy_image_tag=":rc_v17.05-pheno_cv1.1.84" galaxy-helm-repo/galaxy
+
+The most relevant part is “…,galaxy_image_tag=":rc_v17.05-pheno_cv1.1.84” " which fixes the Galaxy release candidate.
+
 ## Updating the local version of your helm repository
 
 If you haven't added the helm repo recently but some time has gone past, and you want to deploy using the newest available deployment in terms of helm functionality, you can run `helm repo update` to update your local repos.
