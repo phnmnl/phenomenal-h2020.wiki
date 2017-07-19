@@ -87,9 +87,11 @@ This is useful for demonstrations for instance.
 
 If you want a local Helm deployment or using Helm on top of a Kubernetes cluster, you need to use the following line:
 
+```
 helm install --set galaxy_admin_email=“youremail@yourdomain",galaxy_admin_password=“yourpassword",galaxy_api_key="qwertyuio",galaxy_backend_postgres=true,galaxy_image_tag=":rc_v17.05-pheno_cv1.1.84" galaxy-helm-repo/galaxy
+```
 
-The most relevant part is “…,galaxy_image_tag=":rc_v17.05-pheno_cv1.1.84” " which fixes the Galaxy release candidate.
+The most relevant part is `“…,galaxy_image_tag=":rc_v17.05-pheno_cv1.1.84” "` which fixes the Galaxy release candidate.
 
 ## Updating the local version of your helm repository
 
