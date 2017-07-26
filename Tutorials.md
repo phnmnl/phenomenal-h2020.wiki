@@ -1,2 +1,4 @@
 - [Sacurine Statistical Workflow Tutorial](Sacurine-statistical-workflow)
 - [Fluxomics Workflow Tutorial](fluxomics-workflow)
+- [MS MetFrag XCMS Workflow Tutorial](ms-metfrag-xcms-workflow)
+- [1D NMR Workflow Tutorial](nmr1d-workflow)
