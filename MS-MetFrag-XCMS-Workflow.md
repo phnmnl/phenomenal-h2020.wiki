@@ -31,4 +31,10 @@ The default workflow, as presented here, packs all generated CSV files into a ZI
 
 ![MetFrag Galaxy Workflow](images/workflows/metfrag_example_result.png)
 
-The PDF includes URLs for each entry pointing to the MetFragWeb tool which enables to re-run interesting queries for further analysation. 
+The PDF includes URLs for each entry pointing to the MetFragWeb tool which enables to re-run interesting queries for further analysation.
+
+## Outlook ##
+The MetFrag workflow will be enhanced by the usage of file databases that can be uploaded as CSV files to Galaxy. This feature is already available in the developmental release. Furthermore, new modules will be added to perform additional post-processing steps. This includes the generation of Metabolite Annotation Files (MAF) as part of the ISA-Tab format, which also enables the opportunity to perform further statistical analysis. 
+
+The processing of multiple mzML files originating from several samples will also be part of the workflow in one of the future releases. Although, the modules are already included in the current PhenoMeNal to enable the workflow to process multiple mzML files, we decided to keep it as simple as possible. However, more complex MS/MS workflows will be made available in the next releases. This also includes the integration of [OpenMS](https://www.openms.de/) and teaming it with XCMS and CAMERA to be more flexible in the functionality and usage of different tools available.
+ 
