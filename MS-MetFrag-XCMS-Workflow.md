@@ -25,3 +25,6 @@ Prior to creating parameter sets data from MS and MS/MS need to be joined togeth
 
 ## MetFrag Processing ##
 Each parameter set is processed individually by the **metfrag-cli-batch** module launching a single container instance in background for each input so that the MS/MS peak lists will be processed in parallel. This also means that for each parameter set a single result file is generated containing matching molecular candidates ranked by their MetFrag score. The candidates are queried given the database parameters previously set using the **msms2metfrag** module. Currently, PubChem, KEGG and [MetChem](https://github.com/c-ruttkies/container-metchemdata) (a local database).
+
+## Post-Processing ##
+The default workflow, as presented here, packs all generated CSV files into a ZIP archive to be ready for download. The module **metfrag-vis** performs a visualization as it generates summary displaying the top candidate hits for each MS/MS peak list processed by MetFrag. It uses the generated MetFrag parameter and result files to create a PDF file that can be directly displayed in the Galaxy browser.
