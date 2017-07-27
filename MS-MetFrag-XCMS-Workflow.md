@@ -30,3 +30,5 @@ Each parameter set is processed individually by the **metfrag-cli-batch** module
 The default workflow, as presented here, packs all generated CSV files into a ZIP archive to be ready for download. The module **metfrag-vis** performs a visualization as it generates a result summary displaying the top candidate hits for each MS/MS peak list processed by MetFrag. It uses the generated MetFrag parameter and result files to create a PDF file that can be directly displayed in the Galaxy browser.
 
 ![MetFrag Galaxy Workflow](images/workflows/metfrag_example_result.png)
+
+The PDF includes URLs for each entry pointing to the MetFragWeb tool which enables to re-run interesting queries for further analysation. 
