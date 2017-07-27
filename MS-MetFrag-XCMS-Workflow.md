@@ -7,8 +7,7 @@ The workflow consists of different steps that include the pre-processing of the 
 
 ## Pre-Processing ##
 ### XCMS/MSnbase ###
-The pre-processing starts with reading the peak information from a mzML file uploaded to the Galaxy history. This step on the one hand is performed by the module **xcms-find-peaks** and generates a rdata file storing a XCMS-Set object with the peak data consisting usually of retention time, mass-to-charge (m/z) ratio and intensity. On the other hand, the module """
-
+The pre-processing starts with reading the peak information from a mzML file uploaded to the Galaxy history. This step on the one hand is performed by the module **xcms-find-peaks** and generates a rdata file storing a XCMS-Set object with the peak data consisting usually of retention time, mass-to-charge (m/z) ratio and intensity. On the other hand, the module ""msnbase-read-msms"" is used to retrieve the MS/MS spectra from a given mzML file. This can be a second mzML file apart from that used for the XCMS node or the same in case it contains both MS and MS/MS information.
 Further steps could be applied e.g. peak grouping and retention time correction over serveral mzML files from different samples. As this workflow only aims in processing one mzML file from a single experiment these steps are not needed for the moment, whereas the modules are already available (**xcms-group-peaks**, **xcms-correct-rt**).
 
 ## CAMERA ##
