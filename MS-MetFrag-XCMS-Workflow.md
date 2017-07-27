@@ -17,6 +17,9 @@ A second pre-processing step is performed by using CAMERA that groups peaks with
 For the further MetFrag processing the adduct annotation step using **camera-find-adducts** is important as it is used to determine the monoisotopic masses of the precursor m/z features used to query molecules from compound databases. 
 
 ### MetFrag Parameters ###
-As a last step of the pre-processing of the data MetFrag parameter sets are generated from the given data. This includes the MS/MS peak list, information about the precursor (m/z, adduct type, charge) and database information (source, mass deviations). 
+As a last step of the pre-processing of the data, MetFrag parameter sets are generated from the given data by the module **msms2metfrag**. This includes the MS/MS peak list, information about the precursor (m/z, adduct type, charge) and database information (source, mass deviations). 
 
-Prior to creating parameter sets data from MS and MS/MS need to be joined together which is performed by **map-msms2camera** which aligns a given MS feature with its corresponding MS/MS peak list based on the retention time and m/z value.
+Prior to creating parameter sets data from MS and MS/MS need to be joined together which is performed by **map-msms2camera** which aligns a given MS feature with its corresponding MS/MS peak list based on the retention time and m/z value. For each MS - MS/MS feature pair a parameter set is generated.
+
+## MetFrag Processing ##
+Each parameter set is processed individually by the **metfrag-cli-batch** module launching a single container instance in background for each input so that the MS/MS peak lists will be processed in parallel. This also means that for each parameter set a result file is generated containing matching molecular candidates ranked by their MetFrag score. 
