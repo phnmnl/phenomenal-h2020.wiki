@@ -1,6 +1,6 @@
 To try the workflow, please download and unzip first this [data set](https://msbi.ipb-halle.de/~cruttkie/data/PE_PG_AutoMS_2-B_3_03_18583.mzML.zip) to your own machine (click on the download button to the upper right of your browser window). Once you have that data unzipped, please follow the video tutorial [MetFrag MS Workflow](https://www.youtube.com/watch?v=V5M-dcE3qz8) from a fresh VRE deployment, which will explain how to use the different pieces of data on the workflow.
 
-## General ##
+## Introduction ##
 Metabolite identification in clinical studies is a crucial step when trying to understand e.g. the courses of a disease on the metabolomic level. The MetFrag workflow goes a first step into this direction as it annotates molecules from compound (metabolite) databases to MS/MS (tandem mass spectrometry) spectra. This annotation is based on the mapping of _in silico_ generated fragments to the experimental spectra and scoring of these mappings based on different criteria.
 
 ![MetFrag Galaxy Workflow](images/workflows/metfrag_workflow.png)
