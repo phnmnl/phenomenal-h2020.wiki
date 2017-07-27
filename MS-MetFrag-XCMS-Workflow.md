@@ -11,12 +11,12 @@ The pre-processing starts with reading the peak information from a mzML file upl
 
 Further steps could be applied e.g. peak grouping and retention time correction over serveral mzML files from different samples. As this workflow only aims in processing one mzML file from a single experiment these steps are not needed for the moment, whereas the modules are already available (**xcms-group-peaks**, **xcms-correct-rt**).
 
-## CAMERA ##
+### CAMERA ###
 A second pre-processing step is performed by using CAMERA that groups peaks within a sample based on their retention time and intensity profile. Furthermore, the grouping regards information isotopologues and adducts, information that is usually acquired via mass spectrometry. The CAMERA annotation results in so called pseudo spectra where in the ideal each spectrum contains peaks from one single metabolite.
 
 For the further MetFrag processing the adduct annotation step using **camera-find-adducts** is important as it is used to determine the monoisotopic masses of the precursor m/z features used to query molecules from compound databases. 
 
-## MetFrag Parameters ##
+### MetFrag Parameters ###
 As a last step of the pre-processing of the data MetFrag parameter sets are generated from the given data. This includes the MS/MS peak list, information about the precursor (m/z, adduct type, charge) and database information (source, mass deviations). 
 
 Prior to creating parameter sets data from MS and MS/MS need to be joined together which is performed by **map-msms2camera** which aligns a given MS feature with its corresponding MS/MS peak list based on the retention time and m/z value.
