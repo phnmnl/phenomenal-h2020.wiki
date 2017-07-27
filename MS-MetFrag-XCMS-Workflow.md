@@ -3,6 +3,8 @@ To try the workflow, please download and unzip first this [data set](https://msb
 ## General ##
 Metabolite identification in clinical studies is a crucial step when trying to understand e.g. the courses of a disease on the metabolomic level. The MetFrag workflow goes a first step into this direction as it annotates molecules from compound (metabolite) databases to MS/MS (tandem mass spectrometry) spectra. This annotation is based on the mapping of _in silico_ generated fragments to the experimental spectra and scoring of these mappings based on different criteria.
 
+![MetFrag Galaxy Workflow](images/workflows/metfrag_workflow.png)
+
 The workflow consists of different steps that include the pre-processing of the data using [XCMS](https://bioconductor.org/packages/release/bioc/html/xcms.html), [MSnbase](https://bioconductor.org/packages/release/bioc/html/MSnbase.html) and [CAMERA](https://bioconductor.org/packages/release/bioc/html/CAMERA.html) used to read the data from a given mzML file and to detect and annotate features. Given this annotation MetFrag parameter sets are generated that are passed to the [MetFrag CLI](http://c-ruttkies.github.io/MetFrag/) Batch tool performing the actual processing that includes the annotation of molecular structures to the data. In the following the single steps will be described in detail.
 
 ## Pre-Processing ##
@@ -22,4 +24,4 @@ As a last step of the pre-processing of the data, MetFrag parameter sets are gen
 Prior to creating parameter sets data from MS and MS/MS need to be joined together which is performed by **map-msms2camera** which aligns a given MS feature with its corresponding MS/MS peak list based on the retention time and m/z value. For each MS - MS/MS feature pair a parameter set is generated.
 
 ## MetFrag Processing ##
-Each parameter set is processed individually by the **metfrag-cli-batch** module launching a single container instance in background for each input so that the MS/MS peak lists will be processed in parallel. This also means that for each parameter set a result file is generated containing matching molecular candidates ranked by their MetFrag score. 
+Each parameter set is processed individually by the **metfrag-cli-batch** module launching a single container instance in background for each input so that the MS/MS peak lists will be processed in parallel. This also means that for each parameter set a result file is generated containing matching molecular candidates ranked by their MetFrag score. The candidates are queried given the database parameters previously set using the **msms2metfrag** module. 
