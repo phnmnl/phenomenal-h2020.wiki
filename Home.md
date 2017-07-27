@@ -15,6 +15,7 @@ The PhenoMeNal infrastructure will be available for deployment in public and pri
 ### Tools/Workflow Tutorials
 - [Sacurine Statistical Workflow Tutorial](Sacurine-statistical-workflow)
 - [Fluxomics Workflow Tutorial](fluxomics-workflow)
+- [MS MetFrag XCMS Workflow Tutorial](MS-MetFrag-XCMS-Workflow)
 <!--
 - [MTBLS-233 Workflow Tutorial](mtbls233-workflow)
 -->
