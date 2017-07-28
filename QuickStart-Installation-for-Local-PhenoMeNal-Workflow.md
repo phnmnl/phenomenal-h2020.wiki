@@ -85,7 +85,7 @@ $ helm install --set pv_minikube="yes" galaxy-helm-repo/galaxy
 
 This is useful for demonstrations for instance.
 
-## Deploy a specific version of a release
+## Deploy a specific version of the Galaxy container
 
 If you want a local Helm deployment or using Helm on top of a Kubernetes cluster, you need to use the following line:
 
@@ -93,7 +93,7 @@ If you want a local Helm deployment or using Helm on top of a Kubernetes cluster
 helm install --set galaxy_admin_email="youremail@yourdomain",galaxy_admin_password="yourpassword",galaxy_api_key="qwertyuio",galaxy_image_tag=":rc_v17.05-pheno_cv1.1.86" galaxy-helm-repo/galaxy
 ```
 
-The most relevant part is `“…,galaxy_image_tag=":rc_v17.05-pheno_cv1.1.86” "` which fixes the Galaxy release candidate.
+The most relevant part is `…,galaxy_image_tag=":rc_v17.05-pheno_cv1.1.86"` which in this case fixes the version to PhenoMeNal Galaxy release candidate `rc_v17.05-pheno_cv1.1.86`. We have tree types of images for Galaxy: development (image has tag `dev` prefix), release candidate (image tag has`rc` prefix), and release (no prefix on tag). You can find existing tags at the CI server entry http://phenomenal-h2020.eu/jenkins/job/container-galaxy-k8s-runtime/.
 
 ## Updating the local version of your helm repository
 
