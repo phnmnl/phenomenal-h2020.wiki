@@ -50,28 +50,30 @@ Please note below that `jdoe` is the account for "John Doe", a fictional charact
 ### On macOS, user John Doe
 
 ```
-$ helm install --set development_folder=/Users/jdoe/Development/where-galaxy-config-tools-are,pv_minikube="yes" galaxy-helm-repo/galaxy
+$ helm install --set galaxy_admin_email="youremail@yourdomain",galaxy_admin_password="yourpassword",galaxy_api_key="qwertyuio",development_folder=/Users/jdoe/Development/where-galaxy-config-tools-are,pv_minikube="yes" galaxy-helm-repo/galaxy
 ```
+
+Please note fields `galaxy_admin_email` and `galaxy_admin_password` require your attention.
 
 ### On linux, user John Doe
 
 Please note that when running on linux, the mount point inside the minikube VM changes from `/home` to `/hosthome` (so files on `/home/your-user/your-dev-files` would be visible on minikube and Kubernetes on `/hosthome/your-user/your-dev-files`) so the `development_folder` variable needs to be set accordingly on linux:
 
 ```
-$ helm install --set development_folder=/hosthome/jdoe/Development/where-galaxy-config-tools-are,pv_minikube="yes" galaxy-helm-repo/galaxy
+$ helm install --set galaxy_admin_email="youremail@yourdomain",galaxy_admin_password="yourpassword",galaxy_api_key="qwertyuio",development_folder=/hosthome/jdoe/Development/where-galaxy-config-tools-are,pv_minikube="yes" galaxy-helm-repo/galaxy
 ```
 
-Please not the difference on the **development_folder** setting, unique to Linux.
+Please note the difference on the **development_folder** setting, unique to Linux. Fields `galaxy_admin_email` and `galaxy_admin_password` require your attention.
 
 ### On Windows, user John Doe
 
 Please note that when running on Windows, the mount point inside the minikube VM changes from C:\Users to /c/Users (so files on C:\Users\your-user\your-dev-files would be visible on minikube and Kubernetes on /c/Users/your-user/your-dev-files) so the development_folder variable needs to be set accordingly on Windows:
 
 ```
-$ helm install --set development_folder=/c/Users/jdoe/Development/where-galaxy-config-tools-are,pv_minikube="yes" galaxy-helm-repo/galaxy
+$ helm install --set galaxy_admin_email="youremail@yourdomain",galaxy_admin_password="yourpassword",galaxy_api_key="qwertyuio",development_folder=/c/Users/jdoe/Development/where-galaxy-config-tools-are,pv_minikube="yes" galaxy-helm-repo/galaxy
 ```
 
-Please not the difference on the **development_folder** setting, unique to Windows.
+Please not the difference on the **development_folder** setting, unique to Windows. Fields `galaxy_admin_email` and `galaxy_admin_password` require your attention.
 
 ## Deploy for users in minikube
 
@@ -88,7 +90,7 @@ This is useful for demonstrations for instance.
 If you want a local Helm deployment or using Helm on top of a Kubernetes cluster, you need to use the following line:
 
 ```
-helm install --set galaxy_admin_email=“youremail@yourdomain",galaxy_admin_password=“yourpassword",galaxy_api_key="qwertyuio",galaxy_backend_postgres=true,galaxy_image_tag=":rc_v17.05-pheno_cv1.1.86" galaxy-helm-repo/galaxy
+helm install --set galaxy_admin_email="youremail@yourdomain",galaxy_admin_password="yourpassword",galaxy_api_key="qwertyuio",galaxy_image_tag=":rc_v17.05-pheno_cv1.1.86" galaxy-helm-repo/galaxy
 ```
 
 The most relevant part is `“…,galaxy_image_tag=":rc_v17.05-pheno_cv1.1.86” "` which fixes the Galaxy release candidate.
