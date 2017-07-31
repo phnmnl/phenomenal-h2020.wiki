@@ -1,5 +1,7 @@
 To follow the demonstration for this workflow, please download the macro settings file for MTBLS1 used in this example, available [here](https://raw.githubusercontent.com/phnmnl/container-rnmr1d/develop/NP_macro_cmd_ADG19007_nmrML.txt) (right-click and choose "save this link as...", or equivalent, and name it `NP_macro_cmd_ADG19007_nmrML.txt`.
 
+![NMR 1D Galaxy Workflow](images/workflows/nmr1d_workflow.png)
+
 1.- Welcome to the 1D NMR Workflow demonstration on Galaxy, brought to you by the PhenoMeNal project, funded by the European Commission's Horizon 2020 programme.
 
 2.- We will first login to a Galaxy instance deployed through PhenoMeNal. In this video we are using our development instance, but the same steps can be repeated in a newly deployed PhenoMeNal Cloud Research Environment on Amazon, Google or OpenStack.
