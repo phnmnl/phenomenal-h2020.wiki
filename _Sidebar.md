@@ -1,4 +1,4 @@
-![MetFrag Galaxy Workflow](images/logo400x400.png)
+![PhenoMeNal Logo](images/logo400x400.png)
 
 ## Popular pages
 
