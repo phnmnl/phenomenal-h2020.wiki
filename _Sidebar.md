@@ -4,3 +4,4 @@
 
 - [User-friendly installation](PhenoMeNal-Accessing-Metabolomics-Workflows-in-Galaxy)
 - [Terms and definitions](Vocabulary-and-definitions-in-PhenoMeNal)
+- [MS MetFrag XCMS workflow](MS-MetFrag-XCMS-Workflow)

@@ -12,10 +12,11 @@ The PhenoMeNal infrastructure will be available for deployment in public and pri
 - [Starting a PhenoMeNal CRE on a local server (bare-metal)](Starting-a-PhenoMeNal-CRE-on-a-local-server-(bare-metal))
 - [Vocabulary and definitions in PhenoMeNal](Vocabulary-and-definitions-in-PhenoMeNal)
 
-### Tools/Workflow Tutorials
-- [Sacurine Statistical Workflow Tutorial](Sacurine-statistical-workflow)
-- [Fluxomics Workflow Tutorial](fluxomics-workflow)
-- [MS MetFrag XCMS Workflow Tutorial](MS-MetFrag-XCMS-Workflow)
+### Workflow Tutorials
+- [Fluxomics](fluxomics-workflow)
+- [MS MetFrag XCMS](MS-MetFrag-XCMS-Workflow)
+- [NMR1d](NMR1d-Workflow)
+- [Sacurine Statistical](Sacurine-statistical-workflow)
 <!--
 - [MTBLS-233 Workflow Tutorial](mtbls233-workflow)
 -->
