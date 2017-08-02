@@ -20,14 +20,14 @@ If you are new to Galaxy we strongly advise you to first read the **"Galaxy 101 
 ## Video
 The complete workflow can be viewed in action by watching the following two video tutorials:
 
-###STEP 1: How to find and use the Galaxy application
+### STEP 1: How to find and use the Galaxy application
 
-[![find and use Galaxy](http://img.youtube.com/vi/6aqcO7PeSdE/0.jpg)](http://www.youtube.com/watch?v= 6aqcO7PeSdE)
+[![find and use Galaxy](http://img.youtube.com/vi/6aqcO7PeSdE/0.jpg)](http://www.youtube.com/watch?v=6aqcO7PeSdE)
 
-###STEP 2: Sacurine workflow tutorial
+### STEP 2: Sacurine workflow tutorial
 This video tutorial explains the procedure to load the workflow and match the loaded data to the inputs of the workflow.
 
-[![load and run the workflow](http://img.youtube.com/vi/ABW9982s5gY/0.jpg)](http://www.youtube.com/watch?v= ABW9982s5gY)
+[![load and run the workflow](http://img.youtube.com/vi/ABW9982s5gY/0.jpg)](http://www.youtube.com/watch?v=ABW9982s5gY)
 
 
 ## Tutorial
