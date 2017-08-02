@@ -1,5 +1,16 @@
 
 
+# Sacurine statistical workflow
+The workflow is available at our public instance: [http://public.phenomenal-h2020.eu/](http://public.phenomenal-h2020.eu/). You will be able to:
+
+- import the history into your own account, 
+- extract the workflow, 
+- modify the workflow input parameters (optionally), 
+- and run it with either the example data or your own.
+
+If you are new to Galaxy we strongly advise you to first read the **"Galaxy 101 - What is Galaxy?"** tutorial which can be found at [galaxyproject.org/tutorials/g101/](https://galaxyproject.org/tutorials/g101/). This will help you get a better understanding about the basic concepts when running workflows in Galaxy.
+
+
 # Background
 
 Characterization of the **physiological variations of the metabolome in biofluids** is critical to **understand human physiology** and to **avoid confounding effects** in **cohort studies** aiming at **biomarker discovery**. In this study, conducted by the [**MetaboHUB**](http://www.metabohub.fr/index.php?lang=en&Itemid=473) French Infrastructure for Metabolomics, **urine samples from 183 adults** were analyzed by reversed phase (C18) ultra-high performance liquid chromatography (UPLC) coupled to high-resolution mass spectrometry (LTQ-Orbitrap). After preprocessing of the raw files, a total of **109 metabolites were identified** in the **negative ionization** mode at confidence levels provided by the metabolomics standards initiative (**MSI**) **levels 1 or 2** ([**Roux et al, 2012**](http://dx.doi.org/10.1021/ac300829f)).
@@ -9,16 +20,6 @@ The **physiological variations** of the identified metabolites with **age**, **b
 The **history** (workflow and input/output data) is **publicly available** on the [**Workflow4Metabolomics**](http://workflow4metabolomics.org/) e-infrastructure ([**Giacomoni et al, 2015**](http://bioinformatics.oxfordjournals.org/content/31/9/1493.abstract)) with reference [**W4M00001_Sacurine-statistics**](http://galaxy.workflow4metabolomics.org/history/list_published) (credentials can be obtained by [**requesting an account**](http://workflow4metabolomics.org/account)).
 
 **Raw files** (in both Thermo proprietary and **mzML** open formats) are **publicly available** on the [**MetaboLights**](http://www.ebi.ac.uk/metabolights/index) repository ([MTBLS404](http://www.ebi.ac.uk/metabolights/MTBLS404)).
-
-# How to run the workflow
-The workflow is available at our public instance: [http://public.phenomenal-h2020.eu/](http://public.phenomenal-h2020.eu/). Here you will be able to:
-
-- import the history into your own account, 
-- extract the workflow, 
-- modify the workflow input parameters (optionally), 
-- and run it with either the example data or your own.
-
-If you are new to Galaxy we strongly advise you to first read the **"Galaxy 101 - What is Galaxy?"** tutorial which can be found at [galaxyproject.org/tutorials/g101/](https://galaxyproject.org/tutorials/g101/). This will help you get a better understanding about the basic concepts when running workflows in Galaxy.
 
 ## Video
 The complete workflow can be viewed in action by watching the following two video tutorials:
