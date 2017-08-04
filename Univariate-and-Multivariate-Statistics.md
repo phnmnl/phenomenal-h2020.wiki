@@ -1,4 +1,10 @@
+# Background
 
+Statistics are a critical step in metabolomics data analysis to:
+- explore the dataset (visualize the data, detect outlier samples or variables
+- identify cluster of samples), identify which variables have intensities signficantly distinct between levels of qualitative factor (or are signficantly correlated with a quantitative response)
+- build predictive models of these responses
+- select variables which significantly contribute to the performance of these models. 
 
 # "Univariate and Multivariate Statistics" workflow
 The workflow is available at our public instance: [http://public.phenomenal-h2020.eu/](http://public.phenomenal-h2020.eu/). You will be able to:
