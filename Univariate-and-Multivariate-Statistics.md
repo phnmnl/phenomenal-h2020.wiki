@@ -60,48 +60,48 @@ This video tutorial explains the procedure to load the workflow and match the lo
 
 [![load and run the workflow](http://img.youtube.com/vi/ABW9982s5gY/0.jpg)](http://www.youtube.com/watch?v=ABW9982s5gY)
 
-## Accompanying text
+## Text with snapshots
 
 ### Step 1: Register and login
-On the welcome page of Galaxy you will find a menu item "Login or register". Please make sure you are logged in before proceeding to step two. If you don't have an account yet, you can use the registration form to request access. If you proceed without an account you will not be able to extract the workflows and re-run it, you will only be able to view the results of the shared history.
+On the welcome page of Galaxy you will find a **menu item "Login or register"**. Please make sure you are logged in before proceeding to step two. If you don't have an account yet, you can use the registration form to request access. If you proceed without an account you will not be able to extract the workflows and re-run it, you will only be able to view the results of the shared history.
 
 ![Galaxy login menu](images/workflows/sacurine/galaxy_login_menu.png)
 
 ### Step 2: Import the workflow
-In the same menu at the top of the page you will find an option "Shared Data". Here you are able to load the history of this tutorial by going to the "Histories" option of the drop-down menu. This will bring you to an overview of histories shared by others. 
+In the same menu at the top of the page you will find an option **"Shared Data"**. Here you are able to load the history of this tutorial by going to the "Histories" option of the drop-down menu. This will bring you to an overview of histories shared by others. 
 
 ![Galaxy history menu](images/workflows/sacurine/galaxy_shared_data_history_menu.png)
 
-For this tutorial you have to select the "Univariate and Multivariate Statistics" history. After you click on the link it will give an overview of the dataset. 
+For this tutorial you have to select the **"Univariate and Multivariate Statistics"** history. After you click on the link it will give an **overview of the dataset**. 
 
 ![Galaxy published histories](images/workflows/sacurine/galaxy_published_histories.png)
 
-If all went well, you should see a list of intermediate datasets, all shown on a green background. The last thing we have to do here is click on the "import history" link it the upper right part of the page. This will give you the option to rename the history into something else, or leave it as "imported: ...". Finally click on "Import" to save the history in your own account. 
+If all went well, you should see a list of intermediate datasets, all shown on a green background. The last thing we have to do here is click on the **"import history"** link it the upper right part of the page. This will give you the option to rename the history into something else, or leave it as "imported: ...". Finally click on **"Import"** to save the history in your own account. 
 
 ![Galaxy import history](images/workflows/sacurine/galaxy_imported_history.png)
 
 When done correctly, you should see the history appear in the right part of the screen. If so, you can proceed to the next step.
 
 ### Step 3: Extract the workflow
-By now you can view the history, but to run the actual workflow you have to extract it first from this imported history. This is done by clicking on the "History options" button (wheel/gear icon) in the upper right part of the screen, right above the search box. Select the "Extract Workflow" option here. 
+By now you can view the history, but to run the actual workflow you have to **extract** it first from this imported history. This is done by clicking on the **"History options" button (wheel/gear icon)** in the upper right part of the screen, right above the search box. Select the **"Extract Workflow"** option here. 
 
 ![Galaxy extract workflow](images/workflows/sacurine/galaxy_extract_workflow.png)
 
-Same as for the history, you can now change the name of the workflow, and click on the "Create Workflow" button below the name to extract and save the workflow to your account. When done correctly, you should now see a blue bar with some text that allows you to edit or run the workflow. 
+Same as for the history, you can now change the name of the workflow, and click on the **"Create Workflow"** button below the name to extract and save the workflow to your account. When done correctly, you should now see a blue bar with some text that allows you to **edit** or **run** the workflow. 
 
 ![Galaxy extracted workflow](images/workflows/sacurine/galaxy_extracted_workflow.png)
 
 If so, you can proceed to the next step.
 
 ### Step 4: Edit the workflow
-You are now able to view, edit and run the extracted workflow. In the menu at the top of the page you find an option "Workflow". On that page you can select the extracted workflow from step 3. When you choose the edit option you can change the individual tools and the parameters used when running the workflow. For example you could change the "(Corrected) p-value significance threshold" from 0.05 to 0.1 of the Univariate tool to adapt the workflow to your needs. 
+You are now able to **view**, **edit** and **run** the extracted workflow. In the menu at the top of the page you find an option "Workflow". On that page you can select the extracted workflow from step 3. When you choose the edit option you can change the individual tools and the parameters used when running the workflow. For example you could change the "(Corrected) p-value significance threshold" from 0.05 to 0.01 in the Univariate tool to get more stringent results. 
 
 ![Galaxy edit workflow](images/workflows/sacurine/galaxy_edit_workflow.png)
 
-After you make changes to the workflow you have to save them before leaving the "edit" page. This is done by clicking the "Settings" button (wheel/gear icon) in the upper right part of the screen.
+After you make changes to the workflow you have to **save** them before leaving the "edit" page. This is done by clicking the **"Settings" button (wheel/gear icon)** in the upper right part of the screen. **Saving workflows is very important since, unlike histories, workflows are not saved automatically**.
 
 ### Step 5: Run the workflow
-Same as step 4, in the menu at the top of the page you find an option "Workflow". On that page you can select the edited workflow from step 4. But now instead of selecting "edit", we choose "run". This page will allow you to overwrite or create a new history, and select the required input data. Choose a new history, and make sure the "dataMatrix.tsv" is selected in the first input field, "sampleMetaData" in the second, and "variableMetaData.tsv" in the third. When this is done you can click on "Run workflow", a blue button on the top of the page. 
+Same as step 4, in the menu at the top of the page you find an option **"Workflow"**. On that page you can select the edited workflow from step 4. But now instead of selecting "edit", we choose **"run"**. This page will allow you to overwrite or create a new history, and select the required input data. Choose a new history, and make sure the "dataMatrix.tsv" is selected in the first input field, "sampleMetaData" in the second, and "variableMetaData.tsv" in the third. When this is done you can click on "Run workflow", a blue button on the top of the page. 
 
 ![Galaxy run workflow](images/workflows/sacurine/galaxy_run_workflow.png)
 
