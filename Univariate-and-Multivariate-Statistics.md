@@ -117,5 +117,6 @@ Now that we have successfully ran an imported history and workflow, we can look 
 
 ![Galaxy view results](images/workflows/sacurine/galaxy_view_results.png)
 
+For **details about the statistical modules** (parameters, diagnostics, output files and graphics) please see the course presentations on the Workflow4Metabolomics plaform about [**univariate**](http://workflow4metabolomics.org/sites/workflow4metabolomics.org/files/w4e2017-%20HOW_TO_HYPOTHESIS_TESTING.pdf) and [**multivariate**](http://workflow4metabolomics.org/sites/workflow4metabolomics.org/files/w4e2017--multivariate-statistics.pdf) analysis by Marie Tremblay-Franco and Etienne Thévenot.
 
 Thank you for working your way through the tutorial. Other tutorials are available on our website.
