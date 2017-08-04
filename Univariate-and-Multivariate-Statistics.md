@@ -98,7 +98,8 @@ You are now able to **view**, **edit** and **run** the extracted workflow. In th
 
 ![Galaxy edit workflow](images/workflows/sacurine/galaxy_edit_workflow.png)
 
-After you make changes to the workflow you have to **save** them before leaving the "edit" page. This is done by clicking the **"Settings" button (wheel/gear icon)** in the upper right part of the screen. **Saving workflows is very important since, unlike histories, workflows are not saved automatically**.
+After you make changes to the workflow you have to **save** them before leaving the "edit" page. This is done by clicking the **"Settings" button (wheel/gear icon)** in the upper right part of the screen.
+**Warning: Saving workflows is very important since, unlike histories, workflows are not saved automatically**.
 
 ### Step 5: Run the workflow
 Same as step 4, in the menu at the top of the page you find an option **"Workflow"**. On that page you can select the edited workflow from step 4. But now instead of selecting "edit", we choose **"run"**. This page will allow you to overwrite or create a new history, and select the required input data. Choose a new history, and make sure the "dataMatrix.tsv" is selected in the first input field, "sampleMetaData" in the second, and "variableMetaData.tsv" in the third. When this is done you can click on "Run workflow", a blue button on the top of the page. 
