@@ -16,7 +16,7 @@ The PhenoMeNal infrastructure will be available for deployment in public and pri
 - [Fluxomics](fluxomics-workflow)
 - [MS MetFrag XCMS](MS-MetFrag-XCMS-Workflow)
 - [NMR1d](NMR1d-Workflow)
-- [Sacurine Statistical](Sacurine-statistical-workflow)
+- [Univariate and Multivariate Statistics](Univariate-and-Multivariate-Statistics)
 <!--
 - [MTBLS-233 Workflow Tutorial](mtbls233-workflow)
 -->
