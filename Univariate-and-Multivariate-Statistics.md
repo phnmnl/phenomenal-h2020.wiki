@@ -99,6 +99,7 @@ You are now able to **view**, **edit** and **run** the extracted workflow. In th
 ![Galaxy edit workflow](images/workflows/sacurine/galaxy_edit_workflow.png)
 
 After you make changes to the workflow you have to **save** them before leaving the "edit" page. This is done by clicking the **"Settings" button (wheel/gear icon)** in the upper right part of the screen.
+
 **Warning: Saving workflows is very important since, unlike histories, workflows are not saved automatically**.
 
 ### Step 5: Run the workflow
