@@ -6,12 +6,13 @@
 3. build **predictive models** of these responses
 4. **select variables** which significantly contribute to the performance of these models
 
-These steps 
-
-The **Univariate and Multivariate Statistics** workflow contains four modules to perform such statistics:
+The **Univariate and Multivariate Statistics** workflow contains three modules to perform such statistics:
 - **univariate** for step 2
 - **multivariate** for steps 1 (Principal Component Analysis) and 3 (Partial Least-Squares)
 - **biosigner** for step 4 (significant signatures for either Partial Least Square Discriminant Analysis, Random Forest, or Support Vector Machine classifiers between two groups).
+
+These analyses apply to a sample by variable table of intensities (e.g. an MS peak table, or an NMR table of bucket intensities) in addition to, for steps 2-3, the values of the response (e.g. treatment, body mass index, etc.).
+
 
 # "Univariate and Multivariate Statistics" workflow
 The workflow is available at our public instance: [http://public.phenomenal-h2020.eu/](http://public.phenomenal-h2020.eu/). You will be able to:
@@ -41,7 +42,7 @@ The complete workflow can be viewed in action by watching the following two vide
 
 [![find and use Galaxy](http://img.youtube.com/vi/6aqcO7PeSdE/0.jpg)](http://www.youtube.com/watch?v=6aqcO7PeSdE)
 
-### STEP 2: Sacurine workflow tutorial
+### STEP 2: Univariate and Multivariate Statistics workflow tutorial
 This video tutorial explains the procedure to load the workflow and match the loaded data to the inputs of the workflow.
 
 [![load and run the workflow](http://img.youtube.com/vi/ABW9982s5gY/0.jpg)](http://www.youtube.com/watch?v=ABW9982s5gY)
