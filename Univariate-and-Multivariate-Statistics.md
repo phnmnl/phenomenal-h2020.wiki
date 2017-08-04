@@ -9,7 +9,7 @@
 Three **modules** have been developed in Galaxy to perform such statistics:
 - **univariate** for step 2
 - **multivariate** ([**Wold, 2001**](https://doi.org/10.1016/S0169-7439(01)00155-1); [**Trygg and Wold, 2002**](https://doi.org/10.1002/cem.695); [**Thevenot et al, 2015**](https://doi.org/10.1021/acs.jproteome.5b00354)) for steps 1 (Principal Component Analysis) and 3 (Partial Least-Squares)
-- **biosigner** ([**Rinaudo et al, 2016**](http://dx.doi.org/10.3389/fmolb.2016.00026)) for step 4 (significant signatures for either Partial Least Square Discriminant Analysis, Random Forest, or Support Vector Machine classifiers between two groups).
+- **biosigner** ([**Rinaudo et al, 2016**](https://doi.org/10.3389/fmolb.2016.00026)) for step 4 (significant signatures for either Partial Least Square Discriminant Analysis, Random Forest, or Support Vector Machine classifiers between two groups).
 They are available on the [**Workflow4Metabolomics**](http://workflow4metabolomics.org/) e-infrastructure ([**Guitton et al, 2017**](https://doi.org/10.1016/j.biocel.2017.07.002)), and also on the [**PhenoMeNal instance**](http://public.phenomenal-h2020.eu/) as described in this tutorial. 
 
 These analyses take a input a sample by variable **table of intensities** (e.g. an MS peak table, or an NMR table of bucket intensities) in addition to, for steps 2-3, the values of the **response** (e.g. treatment, body mass index, etc.). They return metrics about samples (e.g. scores) or variables (e.g. **p-values**, loadings, **Variable Importance in Projection**).
@@ -30,7 +30,7 @@ The **workflow** ([**W4M00001**](https://doi.org/10.15454/1.4811121736910142E12)
 3. [**Orthogonal Partial Least Squares - Discriminant Analysis (OPLS-DA)**](https://en.wikipedia.org/wiki/Partial_least_squares_regression) modeling of gender
 4. Selection of significant signatures for prediction with either Partial Least Squares - Discriminant Analysis ([**PLS-DA**](https://en.wikipedia.org/wiki/Partial_least_squares_regression)), [**Random Forest**](https://en.wikipedia.org/wiki/Random_forest), or [**Support Vector Machine (SVM)**](https://en.wikipedia.org/wiki/Support_vector_machine).
 
-Note: More details about this history can be found on the Workflow4Metabolomics platform (W4M00001; [DOI:10.15454/1.4811121736910142E12](https://doi.org/10.15454/1.4811121736910142E12).
+Note: More details about this history can be found on the Workflow4Metabolomics platform (**W4M00001**; [**DOI:10.15454/1.4811121736910142E12**](https://doi.org/10.15454/1.4811121736910142E12)).
 
 # Tutorial
 
