@@ -10,7 +10,7 @@ Three modules have been developed in Galaxy to perform such statistics:
 - **univariate** for step 2
 - **multivariate** ([**Thevenot et al, 2015**](http://dx.doi.org/10.1021/acs.jproteome.5b00354)) for steps 1 (Principal Component Analysis) and 3 (Partial Least-Squares)
 - **biosigner** ([**Rinaudo et al, 2016**](http://dx.doi.org/10.3389/fmolb.2016.00026)) for step 4 (significant signatures for either Partial Least Square Discriminant Analysis, Random Forest, or Support Vector Machine classifiers between two groups).
-They are available on the [**Workflow4Metabolomics**](http://workflow4metabolomics.org/) e-infrastructure ([**Guitton et al, 2017**](https://doi.org/)), and also on the PhenoMeNal instance ([http://public.phenomenal-h2020.eu/](http://public.phenomenal-h2020.eu/)) as described in this tutorial. 
+They are available on the [**Workflow4Metabolomics**](http://workflow4metabolomics.org/) e-infrastructure ([**Guitton et al, 2017**](https://doi.org/)), and also on the [**PhenoMeNal instance**](http://public.phenomenal-h2020.eu/) as described in this tutorial. 
 
 These analyses take a input a sample by variable **table of intensities** (e.g. an MS peak table, or an NMR table of bucket intensities) in addition to, for steps 2-3, the values of the **response** (e.g. treatment, body mass index, etc.). They return metrics about samples (e.g. scores) or variables (e.g. *p*-value, loadings, Variable Importance in Projection).
 
