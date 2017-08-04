@@ -1,10 +1,17 @@
-# Context
+# Introduction
 
-*Statistics* are a critical step in metabolomics data analysis, e.g. to:
-- explore the dataset (visualize the data, detect outlier samples or variables
-- identify cluster of samples), identify which variables have intensities signficantly distinct between levels of qualitative factor (or are signficantly correlated with a quantitative response)
-- build predictive models of these responses
-- select variables which significantly contribute to the performance of these models. 
+**Statistics** are a critical step in metabolomics data analysis, e.g. to:
+1. **explore** the dataset (visualize the data, detect outlier samples or variables, identify cluster of samples)
+2. identify which variables have intensities **signficantly distinct** between levels of qualitative factor (or are signficantly correlated with a quantitative response)
+3. build **predictive models** of these responses
+4. **select variables** which significantly contribute to the performance of these models
+
+These steps 
+
+The **Univariate and Multivariate Statistics** workflow contains four modules to perform such statistics:
+- **univariate** for step 2
+- **multivariate** for steps 1 (Principal Component Analysis) and 3 (Partial Least-Squares)
+- **biosigner** for step 4 (significant signatures for either Partial Least Square Discriminant Analysis, Random Forest, or Support Vector Machine classifiers between two groups).
 
 # "Univariate and Multivariate Statistics" workflow
 The workflow is available at our public instance: [http://public.phenomenal-h2020.eu/](http://public.phenomenal-h2020.eu/). You will be able to:
