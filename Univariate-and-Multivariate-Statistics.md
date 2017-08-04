@@ -10,7 +10,7 @@ Three **modules** have been developed in Galaxy to perform such statistics:
 - **univariate** for step 2
 - **multivariate** ([**Wold, 2001**](https://doi.org/10.1016/S0169-7439(01)00155-1); [**Trygg and Wold, 2002**](https://doi.org/10.1002/cem.695); [**Thevenot et al, 2015**](https://doi.org/10.1021/acs.jproteome.5b00354)) for steps 1 (Principal Component Analysis) and 3 (Partial Least-Squares)
 - **biosigner** ([**Rinaudo et al, 2016**](https://doi.org/10.3389/fmolb.2016.00026)) for step 4 (significant signatures for either Partial Least Square Discriminant Analysis, Random Forest, or Support Vector Machine classifiers between two groups).
-They are available on the [**Workflow4Metabolomics**](http://workflow4metabolomics.org/) e-infrastructure ([**Guitton et al, 2017**](https://doi.org/10.1016/j.biocel.2017.07.002)), and also on the [**PhenoMeNal instance**](http://public.phenomenal-h2020.eu/) as described in this tutorial. 
+They are available on the [**Workflow4Metabolomics**](http://workflow4metabolomics.org/) e-infrastructure ([**Guitton et al, 2017**](https://doi.org/10.1016/j.biocel.2017.07.002)), and also on the [**PhenoMeNal instance**](http://public.phenomenal-h2020.eu/) as described in the tutorial below. 
 
 These analyses take a input a sample by variable **table of intensities** (e.g. an MS peak table, or an NMR table of bucket intensities) in addition to, for steps 2-3, the values of the **response** (e.g. treatment, body mass index, etc.). They return metrics about samples (e.g. scores) or variables (e.g. **p-values**, loadings, **Variable Importance in Projection**).
 
@@ -34,25 +34,19 @@ Note: More details about this history can be found on the Workflow4Metabolomics 
 
 # Tutorial
 
-The workflow is available at our public instance: [http://public.phenomenal-h2020.eu/](http://public.phenomenal-h2020.eu/). You will be able to:
+The purpose of this tutorial is to **show you how to import and re-run the history**, to better understand how to use the statistical modules for your **own analyses**.
 
-- import the history into your own account, 
-- extract the workflow, 
-- modify the workflow input parameters (optionally), 
-- and run it with either the example data or your own.
+The **history** (i.e., the workflow and associated input and ouput data) is available at our [**PhenoMeNal public instance**](http://public.phenomenal-h2020.eu/).
 
-If you are new to Galaxy we strongly advise you to first read the **"Galaxy 101 - What is Galaxy?"** tutorial which can be found at [galaxyproject.org/tutorials/g101/](https://galaxyproject.org/tutorials/g101/). This will help you get a better understanding about the basic concepts when running workflows in Galaxy.
+The tutorial (which you can follow either with the **videos** or with the accompanying **text**) shows you how to:
+- **import the history** into your own account, 
+- **extract the workflow**, 
+- **modify the workflow** input parameters (optionally), 
+- and **run it** with either the example data or your own.
 
+**Enjoy your analyses** and feel free to **report any feedback** to us by [**email**](mailto:phenomenal-help@ebi.ac.uk) or via the [**Online Feedback Form**](http://phenomenal-h2020.eu/home/help/).
 
-# Background
-
-Characterization of the **physiological variations of the metabolome in biofluids** is critical to **understand human physiology** and to **avoid confounding effects** in **cohort studies** aiming at **biomarker discovery**. In this study, conducted by the [**MetaboHUB**](http://www.metabohub.fr/index.php?lang=en&Itemid=473) French Infrastructure for Metabolomics, **urine samples from 183 adults** were analyzed by reversed phase (C18) ultra-high performance liquid chromatography (UPLC) coupled to high-resolution mass spectrometry (LTQ-Orbitrap). After preprocessing of the raw files, a total of **109 metabolites were identified** in the **negative ionization** mode at confidence levels provided by the metabolomics standards initiative (**MSI**) **levels 1 or 2** ([**Roux et al, 2012**](http://dx.doi.org/10.1021/ac300829f)).
-
-The **physiological variations** of the identified metabolites with **age**, **body mass index**, and **gender**, were analyzed by **univariate hypothesis testing** (with control of the False Discovery Rate; **univariate** module) and **multivariate OPLS modeling** ([**Thevenot et al, 2015**](http://dx.doi.org/10.1021/acs.jproteome.5b00354); **multivariate** module), and a **metabolite signature for significant gender classification** by OPLS-DA, Random Forest or SVM was further identified ([**Rinaudo et al, 2016**](http://dx.doi.org/10.3389/fmolb.2016.00026); **biosigner** module).
-
-The **history** (workflow and input/output data) is **publicly available** on the [**Workflow4Metabolomics**](http://workflow4metabolomics.org/) e-infrastructure ([**Giacomoni et al, 2015**](http://bioinformatics.oxfordjournals.org/content/31/9/1493.abstract)) with reference [**W4M00001_Sacurine-statistics**](http://galaxy.workflow4metabolomics.org/history/list_published) (credentials can be obtained by [**requesting an account**](http://workflow4metabolomics.org/account)).
-
-**Raw files** (in both Thermo proprietary and **mzML** open formats) are **publicly available** on the [**MetaboLights**](http://www.ebi.ac.uk/metabolights/index) repository ([MTBLS404](http://www.ebi.ac.uk/metabolights/MTBLS404)).
+Note: if you are new to Galaxy we strongly advise you to first read the [**"Galaxy 101 - What is Galaxy?"**](https://galaxyproject.org/tutorials/g101/) tutorial which will help you get a better understanding about the basic concepts when running workflows in Galaxy.
 
 ## Video
 The complete workflow can be viewed in action by watching the following two video tutorials:
@@ -66,8 +60,7 @@ This video tutorial explains the procedure to load the workflow and match the lo
 
 [![load and run the workflow](http://img.youtube.com/vi/ABW9982s5gY/0.jpg)](http://www.youtube.com/watch?v=ABW9982s5gY)
 
-
-## Tutorial
+## Accompanying text
 
 ### Step 1: Register and login
 On the welcome page of Galaxy you will find a menu item "Login or register". Please make sure you are logged in before proceeding to step two. If you don't have an account yet, you can use the registration form to request access. If you proceed without an account you will not be able to extract the workflows and re-run it, you will only be able to view the results of the shared history.
