@@ -12,19 +12,19 @@ Three modules have been developed in Galaxy to perform such statistics:
 - **biosigner** ([**Rinaudo et al, 2016**](http://dx.doi.org/10.3389/fmolb.2016.00026)) for step 4 (significant signatures for either Partial Least Square Discriminant Analysis, Random Forest, or Support Vector Machine classifiers between two groups).
 They are available on the [**Workflow4Metabolomics**](http://workflow4metabolomics.org/) e-infrastructure ([**Guitton et al, 2017**](https://doi.org/10.1016/j.biocel.2017.07.002)), and also on the [**PhenoMeNal instance**](http://public.phenomenal-h2020.eu/) as described in this tutorial. 
 
-These analyses take a input a sample by variable **table of intensities** (e.g. an MS peak table, or an NMR table of bucket intensities) in addition to, for steps 2-3, the values of the **response** (e.g. treatment, body mass index, etc.). They return metrics about samples (e.g. scores) or variables (e.g. ***p*-values**, loadings, **Variable Importance in Projection**).
+These analyses take a input a sample by variable **table of intensities** (e.g. an MS peak table, or an NMR table of bucket intensities) in addition to, for steps 2-3, the values of the **response** (e.g. treatment, body mass index, etc.). They return metrics about samples (e.g. scores) or variables (e.g. **p-values**, loadings, **Variable Importance in Projection**).
 
 # The "Univariate and Multivariate Statistics" history
 
 This history, which is publicly available on the [**PhenoMeNal instance**](http://public.phenomenal-h2020.eu/), is an example of a statistical workflow applied to metabolomics data. The objective is to characterize the **physiological variations** of the **urine metabolome** with age, body mass index, and **gender** in a **human cohort** ([**Thevenot et al, 2015**](https://doi.org/10.1021/acs.jproteome.5b00354)).
 
-The **dataset** ([**MTBLS404**](www.ebi.ac.uk/metabolights/MTBLS404)) consists in:
+The **dataset** ([**MTBLS404**](http://www.ebi.ac.uk/metabolights/MTBLS404)) consists in:
 1. a peak table of 183 samples and 110 metabolites
 2.  
 
-The **workflow** consists in:
+The **workflow** ([**W4M00001**](https://doi.org/10.15454/1.4811121736910142E12)) consists in:
 1. [**Principal Component Analysis (PCA)**](https://en.wikipedia.org/wiki/Principal_component_analysis) of the dataset
-2. [**Student's *t*-test**](https://en.wikipedia.org/wiki/Student%27s_t-test) of intensity differences between gender, with correction for multiple testing (False Discovery Rate, FDR)
+2. [**Student's t-test**](https://en.wikipedia.org/wiki/Student%27s_t-test) of intensity differences between gender, with correction for multiple testing (False Discovery Rate, FDR)
 3. [**Orthogonal Partial Least Squares - Discriminant Analysis (OPLS-DA)**](https://en.wikipedia.org/wiki/Partial_least_squares_regression) modeling of gender
 4. Selection of significant signatures for prediction with either Partial Least Squares - Discriminant Analysis ([**PLS-DA**](https://en.wikipedia.org/wiki/Partial_least_squares_regression)), [**Random Forest**](https://en.wikipedia.org/wiki/Random_forest), or [**Support Vector Machine (SVM)**](https://en.wikipedia.org/wiki/Support_vector_machine).
 
