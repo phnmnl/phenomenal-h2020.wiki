@@ -1,0 +1,1 @@
+page has move to: https://github.com/phnmnl/phenomenal-h2020/wiki/Univariate-and-Multivariate-Statistics
