@@ -6,12 +6,15 @@
 3. build **predictive models** of these responses
 4. **select variables** which significantly contribute to the performance of these models
 
-The **Univariate and Multivariate Statistics** workflow contains three modules to perform such statistics:
+Three modules are available on Galaxy to perform such statistics:
 - **univariate** for step 2
-- **multivariate** for steps 1 (Principal Component Analysis) and 3 (Partial Least-Squares)
+- **multivariate** ([**Thevenot et al, 2015**](http://dx.doi.org/10.1021/acs.jproteome.5b00354)) for steps 1 (Principal Component Analysis) and 3 (Partial Least-Squares)
 - **biosigner** for step 4 (significant signatures for either Partial Least Square Discriminant Analysis, Random Forest, or Support Vector Machine classifiers between two groups).
 
-These analyses apply to a sample by variable table of intensities (e.g. an MS peak table, or an NMR table of bucket intensities) in addition to, for steps 2-3, the values of the response (e.g. treatment, body mass index, etc.).
+These analyses take a input a sample by variable **table of intensities** (e.g. an MS peak table, or an NMR table of bucket intensities) in addition to, for steps 2-3, the values of the **response** (e.g. treatment, body mass index, etc.). They return metrics about samples (e.g. scores) or variables (e.g. *p*-value, loadings, Variable Importance in Projection).
+
+
+
 
 
 # "Univariate and Multivariate Statistics" workflow
