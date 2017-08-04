@@ -16,11 +16,13 @@ These analyses take a input a sample by variable **table of intensities** (e.g. 
 
 # The "Univariate and Multivariate Statistics" history
 
-This history, which is publicly available on the [**PhenoMeNal instance**](http://public.phenomenal-h2020.eu/), is an example of a statistical workflow applied to metabolomics data. The objective is to characterize the **physiological variations** of the **urine metabolome** with age, body mass index, and **gender** in a **human cohort** ([**Thevenot et al, 2015**](https://doi.org/10.1021/acs.jproteome.5b00354)).
+This history, which is publicly available on the [**PhenoMeNal instance**](http://public.phenomenal-h2020.eu/), is an example of a statistical workflow applied to metabolomics data. The objective is to characterize the **physiological variations** of the **urine metabolome** with age, body mass index (BMI), and **gender** in a **human cohort** ([**Thevenot et al, 2015**](https://doi.org/10.1021/acs.jproteome.5b00354)).
 
 The **dataset** ([**MTBLS404**](http://www.ebi.ac.uk/metabolights/MTBLS404)) consists in:
 1. a peak table of 183 samples and 110 metabolites
-2.  
+2. the age, BMI, and gender of the 183 volunteers
+
+Note: More details about the **format** of the **dataMatrix**, **sampleMetadata**, and **variableMetadata** files can be found on slides 4-9 from [**this presentation**](http://workflow4metabolomics.org/sites/workflow4metabolomics.org/files/w4e2017-Data_processing.pdf)
 
 The **workflow** ([**W4M00001**](https://doi.org/10.15454/1.4811121736910142E12)) consists in:
 1. [**Principal Component Analysis (PCA)**](https://en.wikipedia.org/wiki/Principal_component_analysis) of the dataset
@@ -28,15 +30,7 @@ The **workflow** ([**W4M00001**](https://doi.org/10.15454/1.4811121736910142E12)
 3. [**Orthogonal Partial Least Squares - Discriminant Analysis (OPLS-DA)**](https://en.wikipedia.org/wiki/Partial_least_squares_regression) modeling of gender
 4. Selection of significant signatures for prediction with either Partial Least Squares - Discriminant Analysis ([**PLS-DA**](https://en.wikipedia.org/wiki/Partial_least_squares_regression)), [**Random Forest**](https://en.wikipedia.org/wiki/Random_forest), or [**Support Vector Machine (SVM)**](https://en.wikipedia.org/wiki/Support_vector_machine).
 
-The workflow is applied to an annotated dataset of human urine samples (183 samples and 110 annotated metabolites).
-
-The objective is to study the variations of concentrations with gender.
-
-[**Thevenot et al, 2015**](https://doi.org/10.1021/acs.jproteome.5b00354))
-
-Note:
-- More details about the format of the dataMatrix, sampleMetadata, and variableMetadata can be found on slides 4-9 from this [presentation](http://workflow4metabolomics.org/sites/workflow4metabolomics.org/files/w4e2017-Data_processing.pdf)
-- More details about this history can be found on the Workflow4Metabolomics platform (W4M00001; [DOI:10.15454/1.4811121736910142E12](https://doi.org/10.15454/1.4811121736910142E12).
+Note: More details about this history can be found on the Workflow4Metabolomics platform (W4M00001; [DOI:10.15454/1.4811121736910142E12](https://doi.org/10.15454/1.4811121736910142E12).
 
 # Tutorial
 
