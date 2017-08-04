@@ -1,6 +1,4 @@
-# Introduction
-
-## Statistics
+# Statistical analysis of metabolomics data
 
 **Statistics** are a critical step in metabolomics data analysis, e.g. to:
 1. **explore** the dataset (visualize the data, detect outlier samples or variables, identify cluster of samples)
@@ -16,11 +14,21 @@ They are available on the [**Workflow4Metabolomics**](http://workflow4metabolomi
 
 These analyses take a input a sample by variable **table of intensities** (e.g. an MS peak table, or an NMR table of bucket intensities) in addition to, for steps 2-3, the values of the **response** (e.g. treatment, body mass index, etc.). They return metrics about samples (e.g. scores) or variables (e.g. ***p*-values**, loadings, **Variable Importance in Projection**).
 
-## The "Univariate and Multivariate Statistics" history
+# The "Univariate and Multivariate Statistics" history
 
 This history, which is publicly available on the [**PhenoMeNal instance**](http://public.phenomenal-h2020.eu/) is an example of a statistical workflow applied to metabolomics data.
 
+The workflow consists in:
+1. a PCA
+2. a t-test with correction for multiple testing (FDR)
+3. an OPLS-DA analysis
+4. the selection of significant signatures for prediction with either PLS-DA, Random Forest, or SVM.
+The workflow is applied to an annotated dataset of human urine samples (183 samples and 110 annotated metabolites).
+The objective is to study the variations of concentrations with gender.
 
+Note:
+- More details about the format of the dataMatrix, sampleMetadata, and variableMetadata can be found on slides 4-9 from this [presentation](http://workflow4metabolomics.org/sites/workflow4metabolomics.org/files/w4e2017-Data_processing.pdf)
+- More details about this history can be found on the Workflow4Metabolomics platform (W4M00001; [DOI:10.15454/1.4811121736910142E12](https://doi.org/10.15454/1.4811121736910142E12).
 
 The workflow is available at our public instance: [http://public.phenomenal-h2020.eu/](http://public.phenomenal-h2020.eu/). You will be able to:
 
