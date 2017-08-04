@@ -21,8 +21,7 @@ This history, which is publicly available on the [**PhenoMeNal instance**](http:
 The **dataset** ([**MTBLS404**](http://www.ebi.ac.uk/metabolights/MTBLS404)) consists in:
 1. a peak table of 183 samples and 110 metabolites
 2. the age, BMI, and gender of the 183 volunteers
-
-Note: More details about the **format** of the **dataMatrix**, **sampleMetadata**, and **variableMetadata** files can be found on slides 4-9 from [**this presentation**](http://workflow4metabolomics.org/sites/workflow4metabolomics.org/files/w4e2017-Data_processing.pdf)
+The **format** of the dataset consist in 3 tables: the **dataMatrix**, the **sampleMetadata**, and the **variableMetadata** tabulated files (.tsv files which you can open with spreadsheet software such as Excel or [OpenOffice](https://www.openoffice.org/)). More details about these formats can be found on slides 4-9 from [**this presentation**](http://workflow4metabolomics.org/sites/workflow4metabolomics.org/files/w4e2017-Data_processing.pdf).
 
 The **workflow** ([**W4M00001**](https://doi.org/10.15454/1.4811121736910142E12)) consists in:
 1. [**Principal Component Analysis (PCA)**](https://en.wikipedia.org/wiki/Principal_component_analysis) of the dataset
