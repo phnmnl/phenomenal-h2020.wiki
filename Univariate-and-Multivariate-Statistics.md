@@ -1,6 +1,6 @@
 
 
-# Sacurine statistical workflow
+# "Univariate and Multivariate Statistics" workflow
 The workflow is available at our public instance: [http://public.phenomenal-h2020.eu/](http://public.phenomenal-h2020.eu/). You will be able to:
 
 - import the history into your own account, 
