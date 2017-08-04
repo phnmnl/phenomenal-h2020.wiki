@@ -60,7 +60,7 @@ This video tutorial explains the procedure to load the workflow and match the lo
 
 [![load and run the workflow](http://img.youtube.com/vi/ABW9982s5gY/0.jpg)](http://www.youtube.com/watch?v=ABW9982s5gY)
 
-## Text with snapshots
+## Accompanying text with snapshots
 
 ### Step 1: Register and login
 On the welcome page of Galaxy you will find a **menu item "Login or register"**. Please make sure you are logged in before proceeding to step two. If you don't have an account yet, you can use the registration form to request access. If you proceed without an account you will not be able to extract the workflows and re-run it, you will only be able to view the results of the shared history.
