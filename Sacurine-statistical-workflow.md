@@ -1,4 +1,5 @@
-# Statistical analysis of metabolomics data
+# Univariate and Multivariate Statistics
+## Statistical analysis of metabolomics data
 
 **Statistics** are a critical step in metabolomics data analysis, e.g. to:
 1. **explore** the dataset (visualize the data, detect outlier samples or variables, identify cluster of samples)
