@@ -1,4 +1,4 @@
-- [Sacurine Statistical Workflow Tutorial](Sacurine-statistical-workflow)
+- [Univariate and Multivariate Statistics](Sacurine-statistical-workflow)
 - [Fluxomics Workflow Tutorial](fluxomics-workflow)
 - [MS MetFrag XCMS Workflow Tutorial](MS-MetFrag-XCMS-Workflow)
 - [1D NMR Workflow Tutorial](NMR1d-Workflow)
