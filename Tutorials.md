@@ -1,4 +1,5 @@
-- [Univariate and Multivariate Statistics Workflow](Sacurine-statistical-workflow)
-- [Fluxomics Workflow](fluxomics-workflow)
-- [MS MetFrag XCMS Workflow](MS-MetFrag-XCMS-Workflow)
-- [1D NMR Workflow](NMR1d-Workflow)
+# Workflows
+- [1D NMR](NMR1d-Workflow)
+- [Fluxomics](fluxomics-workflow)
+- [MS MetFrag XCMS](MS-MetFrag-XCMS-Workflow)
+- [Univariate and Multivariate Statistics](Sacurine-statistical-workflow)
