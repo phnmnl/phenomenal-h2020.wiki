@@ -23,9 +23,10 @@ NMR workflow overview
 
 10.- You can move around the workflow canvas by dragging the blue box on the lower right of the window.
 
-11.- The first tool, ‘mtbls_nmr_raw_importer’ imports NMR data from MetaboLights study of choice. Please note, that the workflow will only work with a subset of MetaboLights NMR studies that have their raw data properly formatted in certain structure, in terms of file locations.
+11.- The first tool, ‘mtbls_nmr_raw_importer’ imports NMR data from MetaboLights study of choice. Please note, that the workflow will only work with a subset of MetaboLights NMR studies that have their raw data properly formatted in certain structure, in terms of file locations (all in red are needed).
 
 ![NMR file structure](images/workflows/filestruc1.png)
+The data coloured in red have to be in one zip file, for each sample.
 
 12.- Click on the first tool, mtbls_nmr_raw_importer, and you will notice that the right hand side frame changes to display information and options for this tool. From top to bottom, past the ‘Label’ and ‘Annotation’ fields, you will find the MetaboLights Study Identifier field. You can change the content available there to the study desired. You could change this to MTBLS249 for example, but MTBLS1 is a good example as it is not so large. This is still too large for a laptop but due to high parallelization, it might become very slow and unresponsive, running it locally.
 
@@ -54,6 +55,7 @@ NMR workflow overview
 21.- We are now going to load the data into the history. Download the data from this link to your computer. Go to the upper left part of the browser window where there is a button with an arrow pointing up, next to the word “Tools”. Press that button.
 
 22.- A new window is shown, here you can select files in your computer to be uploaded to Galaxy. Click on the button “Choose local file” and navigate in your computer to find the file “NP_macro_cmd_ADG19007_nmrML.txt”, select it and press “Open”. On the window that you are now on, press the blue “Start” button to the lower right. This will start the upload process. Then press the button “Close”
+
 
 ![NMR processing macro](images/workflows/macro.png)
 
