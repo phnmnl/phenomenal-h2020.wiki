@@ -1,5 +1,6 @@
 To follow the demonstration for this workflow, please download the macro settings file for MTBLS1 used in this example, available [here](https://raw.githubusercontent.com/phnmnl/container-rnmr1d/develop/NP_macro_cmd_ADG19007_nmrML.txt) (right-click and choose "save this link as...", or equivalent, and name it `NP_macro_cmd_ADG19007_nmrML.txt`.
 
+NMR workflow overview
 ![NMR 1D Galaxy Workflow](images/workflows/nmr1d_workflow.png)
 
 1.- Welcome to the 1D NMR Workflow demonstration on Galaxy, brought to you by the PhenoMeNal project, funded by the European Commission's Horizon 2020 programme.
@@ -24,17 +25,21 @@ To follow the demonstration for this workflow, please download the macro setting
 
 11.- The first tool, ‘mtbls_nmr_raw_importer’ imports NMR data from MetaboLights study of choice. Please note, that the workflow will only work with a subset of MetaboLights NMR studies that have their raw data properly formatted in certain structure, in terms of file locations.
 
+![NMR MetaboLights Importer](images/workflows/importnmr.png)
+
 12.- Click on the first tool, mtbls_nmr_raw_importer, and you will notice that the right hand side frame changes to display information and options for this tool. From top to bottom, past the ‘Label’ and ‘Annotation’ fields, you will find the MetaboLights Study Identifier field. You can change the content available there to the study desired. You could change this to MTBLS249 for example, but MTBLS1 is a good example as it is not so large. This is still too large for a laptop but due to high parallelization, it might become very slow and unresponsive, running it locally.
 
 13.- You can notice that between the mtbls_nmr_raw_importer and nmrmlconv the connection cable seems to have multiple threads. This is because the first tool is passing to the second tool a collection of files, and hence the process with be parallelized per each file.
 
-14.- The second tool, nmrmlconv, takes raw data as provided by the metabolights downloader in a zip file, and converts it to NMRml, an open source raw format.
+14.- The second tool, nmrmlconv, takes raw data as provided by the metabolights downloader in a zip file, and converts it to nmrML, an open source raw format.
 
 15.- Click on nmrmlconv. Here you can select the ‘Vendor format’ to be used. 
 
-16.- Each nmrML file produced by nmrmlconv will be passed separately to Zip nmrml collection, to put them all together in a single zip file, so that this single file can be passed to the following tool, rnmr1d, which will runs the main analysis steps, including the initial pre-processing to the final alignment of the spectra.
+16.- Each nmrML file produced by nmrmlconv will be passed separately to Zip nmrML collection, to put them all together in a single zip file, so that this single file can be passed to the following tool, rnmr1d, which will runs the main analysis steps, including the initial pre-processing to the final alignment of the spectra.
 
 17.- rnmr1d receives a macro file containing parameters for setup, you can download an example on the top of the wiki page leading to this video / tutorial. We will explain how to upload the file to Galaxy when we actually execute the workflow in a few more steps ahead. Alternatively, you can use the “1D NMR MTBLS1 History”, under Shared data, Histories. 
+
+![NMR processing](images/workflows/1dnmrp.png)
 
 18.- rnmr1d will run the fourier transformation (ftt), zero-filling, line broadening, phase-correction and baseline correction. This steps are considered the pre-processing steps. After those step, the alignment and bucketing of spectra takes place. The data matrix file is produced as output and then fed into the following step, 
 
