@@ -26,6 +26,7 @@ NMR workflow overview
 11.- The first tool, ‘mtbls_nmr_raw_importer’ imports NMR data from MetaboLights study of choice. Please note, that the workflow will only work with a subset of MetaboLights NMR studies that have their raw data properly formatted in certain structure, in terms of file locations (all in red are needed).
 
 ![NMR file structure](images/workflows/filestruc1.png)
+
 The data coloured in red have to be in one zip file, for each sample.
 
 12.- Click on the first tool, mtbls_nmr_raw_importer, and you will notice that the right hand side frame changes to display information and options for this tool. From top to bottom, past the ‘Label’ and ‘Annotation’ fields, you will find the MetaboLights Study Identifier field. You can change the content available there to the study desired. You could change this to MTBLS249 for example, but MTBLS1 is a good example as it is not so large. This is still too large for a laptop but due to high parallelization, it might become very slow and unresponsive, running it locally.
