@@ -2,7 +2,7 @@
 
 By [**Etienne Thévenot**](http://etiennethevenot.pagesperso-orange.fr/) (last updated: 2017-08-15)
 
-<a herf="workflow4metabolomics.org/"><img src="images/workflows/sacurine/w4m.png" border="0" width="50"></a>
+<a herf="workflow4metabolomics.org/"><img src="images/workflows/sacurine/w4m.png" border="0" width="50" alt="nom"></a>
 
 ## Introduction
 
