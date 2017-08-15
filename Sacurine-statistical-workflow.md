@@ -123,7 +123,9 @@ Now that we have successfully ran an imported history and workflow, we can look 
 
 ![Galaxy view results](images/workflows/sacurine/galaxy_view_results.png)
 
-![Galaxy PCA results](images/workflows/sacurine/Galaxy6-[Multivariate__figure.pdf].png)
+##### PCA
+
+![Galaxy PCA results](images/workflows/sacurine/Galaxy6-[Multivariate__figure.pdf].jpg)
 **PCA summary plot.** **Top left** `overview`: the **scree** plot (i.e.,
 inertia barplot) suggests that 3 components may be sufficient to capture most of
 the inertia; **Top right** `outlier`: this graphics shows the distances within
