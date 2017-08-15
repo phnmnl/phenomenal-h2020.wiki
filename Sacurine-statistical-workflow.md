@@ -123,8 +123,9 @@ Now that we have successfully ran an imported history and workflow, we can look 
 
 ![Galaxy view results](images/workflows/sacurine/galaxy_view_results.png)
 
-<!--
+- **Principal component analysis [6: Multivariate__fig.pdf]**
 
+![Galaxy PCA results](images/workflows/sacurine/Galaxy6-[Multivariate__figure.pdf].jpg)
 **PCA summary plot.** **Top left** `overview`: the **scree** plot (i.e.,
 inertia barplot) suggests that 3 components may be sufficient to capture most of
 the inertia; **Top right** `outlier`: this graphics shows the distances within
@@ -148,7 +149,69 @@ Note:
    variance exceeds 50%. If the 50% have not been reached at the 10th component,
    a warning message will be issued (you can still compute the following
    components by specifying the `predI` value).
--->
+
+- **Partial least-squares: PLS and PLS-DA [13. Multivariate__fig.pdf]**
+
+For **PLS (and OPLS)**, the **Y** response(s) must be provided to the `opls`
+method. **Y** can be either a numeric vector (respectively matrix) for single
+(respectively multiple) **(O)PLS regression**, or a character factor for
+**(O)PLS-DA classification** as in the following example with the *gender*
+qualitative response:
+
+![Galaxy OPLS-DA results](images/workflows/sacurine/Galaxy6-[Multivariate__figure.pdf].jpg)
+**OPLS-DA model of the gender response.** **Top left**:
+`significance` diagnostic: the **R2Y** and **Q2Y** of the model are compared
+with the corresponding values obtained after random permutation of the *y*
+response; **Top right**: `inertia` barplot: the graphic here suggests that 3
+orthogonal components may be sufficient to capture most of the inertia; **Bottom
+left**: `outlier` diagnostics; **Bottom right**: `x-score` plot: the number of
+components and the cumulative **R2X**, **R2Y** and **Q2Y** are indicated below the
+plot.
+
+To perform **OPLS(-DA)**, we set `orthoI` (number of components which are
+*ortho*gonal; *I*nteger) to either a specific number of orthogonal components,
+or to NA. Let us build an OPLS-DA model of the *gender* response.
+
+Note:
+
+1. When set to NA (as in the default), **the number of components** `predI` is
+   determined automatically as follows [@Eriksson2001]: A new component *h* is
+   added to the model if:
+
+  + $R2Y_h \geq 0.01$, i.e., the percentage of **Y** dispersion (i.e., sum of
+    squares) explained by component *h* is more than 1 percent, and
+
+  + $Q2Y_h=1-PRESS_h/RSS_{h-1} \geq 0$ for PLS (or 5% when the number of
+    samples is less than 100) or 1% for OPLS: $Q2Y_h \geq 0$ means that the
+    predicted residual sum of squares ($PRESS_h$) of the model including the new
+    component *h* estimated by 7-fold cross-validation is less than the residual
+    sum of squares ($RSS_{h-1}$) of the model with the previous components only
+    (with $RSS_0$ being the sum of squared **Y** values).
+
+2. The **predictive performance** of the full model is assessed by the
+cumulative **Q2Y** metric: $Q2Y=1-\prod\limits_{h=1}^r (1-Q2Y_h)$. We have $Q2Y
+\in [0,1]$, and the higher the **Q2Y**, the better the performance. Models
+trained on datasets with a larger number of features compared with the number of
+samples can be prone to **overfitting**: in that case, high **Q2Y** values are
+obtained by chance only. To estimate the significance of **Q2Y** (and **R2Y**)
+for single response models, permutation testing [@Szymanska2012] can be used:
+models are built after random permutation of the **Y** values, and $Q2Y_{perm}$
+are computed. The *p*-value is equal to the proportion of $Q2Y_{perm}$ above
+$Q2Y$ (the **default number of permutations is 20** as a compromise between quality
+control and computation speed; it can be increased with the `permI` parameter,
+e.g. to 1,000, to assess if the model is significant at the 0.05 level),
+
+3. The **NIPALS** algorithm is used for PLS (and OPLS); *dataMatrix* matrices
+with (a moderate amount of) missing values can thus be analysed.
+
+1. For OPLS modeling of a single response, the number of predictive component is
+1,
+
+2. In the (`x-score` plot), the predictive component is displayed as abscissa
+and the (selected; default = 1) orthogonal component as ordinate.
+
+We see that our model with 3 predictive (*pre*) components has significant and
+quite high R2Y and Q2Y values.
 
 You can find additional **details about the statistical modules** (parameters, diagnostics, output files and graphics) in the course presentations on the Workflow4Metabolomics plaform about [**univariate**](http://workflow4metabolomics.org/sites/workflow4metabolomics.org/files/w4e2017-%20HOW_TO_HYPOTHESIS_TESTING.pdf) and [**multivariate**](http://workflow4metabolomics.org/sites/workflow4metabolomics.org/files/w4e2017--multivariate-statistics.pdf) statistics.
 
