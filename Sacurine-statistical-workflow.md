@@ -123,7 +123,7 @@ Now that we have successfully ran an imported history and workflow, we can look 
 
 ![Galaxy view results](images/workflows/sacurine/galaxy_view_results.png)
 
-##### Principal component analysis [6: Multivariate__fig.pdf]
+- **Principal component analysis [6: Multivariate__fig.pdf]**
 
 ![Galaxy PCA results](images/workflows/sacurine/Galaxy6-[Multivariate__figure.pdf].jpg)
 **PCA summary plot.** **Top left** `overview`: the **scree** plot (i.e.,
@@ -150,8 +150,7 @@ Note:
    a warning message will be issued (you can still compute the following
    components by specifying the `predI` value).
 
-
-##### Partial least-squares: PLS and PLS-DA [13. Multivariate__fig.pdf]
+- **Partial least-squares: PLS and PLS-DA [13. Multivariate__fig.pdf]**
 
 For **PLS (and OPLS)**, the **Y** response(s) must be provided to the `opls`
 method. **Y** can be either a numeric vector (respectively matrix) for single
@@ -159,8 +158,8 @@ method. **Y** can be either a numeric vector (respectively matrix) for single
 **(O)PLS-DA classification** as in the following example with the *gender*
 qualitative response:
 
-
-**Figure 3: PLS-DA model of the gender response.** **Top left**:
+![Galaxy OPLS-DA results](images/workflows/sacurine/Galaxy6-[Multivariate__figure.pdf].jpg)
+**OPLS-DA model of the gender response.** **Top left**:
 `significance` diagnostic: the **R2Y** and **Q2Y** of the model are compared
 with the corresponding values obtained after random permutation of the *y*
 response; **Top right**: `inertia` barplot: the graphic here suggests that 3
@@ -168,6 +167,10 @@ orthogonal components may be sufficient to capture most of the inertia; **Bottom
 left**: `outlier` diagnostics; **Bottom right**: `x-score` plot: the number of
 components and the cumulative **R2X**, **R2Y** and **Q2Y** are indicated below the
 plot.
+
+To perform **OPLS(-DA)**, we set `orthoI` (number of components which are
+*ortho*gonal; *I*nteger) to either a specific number of orthogonal components,
+or to NA. Let us build an OPLS-DA model of the *gender* response.
 
 Note:
 
@@ -200,6 +203,12 @@ e.g. to 1,000, to assess if the model is significant at the 0.05 level),
 
 3. The **NIPALS** algorithm is used for PLS (and OPLS); *dataMatrix* matrices
 with (a moderate amount of) missing values can thus be analysed.
+
+1. For OPLS modeling of a single response, the number of predictive component is
+1,
+
+2. In the (`x-score` plot), the predictive component is displayed as abscissa
+and the (selected; default = 1) orthogonal component as ordinate.
 
 We see that our model with 3 predictive (*pre*) components has significant and
 quite high R2Y and Q2Y values.
