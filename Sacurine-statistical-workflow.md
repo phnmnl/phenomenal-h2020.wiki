@@ -1,10 +1,10 @@
-# W4M univariate-multivariate-statistics: Univariate and Multivariate Statistical Analysis of Metabolomics Data 
+# **W4M univariate-multivariate-statistics** tutorial
 
 By [**Etienne Thévenot**](http://etiennethevenot.pagesperso-orange.fr/) (last updated: 2017-08-15)
 
-<a href="http://workflow4metabolomics.org/"><img src="images/workflows/sacurine/w4m.png" border="0" width="50" alt="nom"></a>
+<a href="http://workflow4metabolomics.org/"><img src="images/workflows/sacurine/w4m.png" border="0" width="50" alt="w4m logo"></a>
 
-## Introduction
+## Univariate and Multivariate Statistical Analysis of Metabolomics Data
 
 **Statistics** are a critical step in metabolomics data analysis, e.g. to:
 1. **explore** the dataset (visualize the data, detect outlier samples or variables, identify cluster of samples)
@@ -20,7 +20,7 @@ They are available on the [**Workflow4Metabolomics**](http://workflow4metabolomi
 
 These analyses take a input a sample by variable **table of intensities** (e.g. an MS peak table, or an NMR table of bucket intensities) in addition to, for steps 2-3, the values of the **response** (e.g. treatment, body mass index, etc.). They return metrics about samples (e.g. scores) or variables (e.g. **p-values**, loadings, **Variable Importance in Projection**).
 
-## The "Univariate and Multivariate Statistics" history
+## The "W4M univariate-multivariate-statistics" history
 
 This history, which is publicly available on the [**PhenoMeNal instance**](http://public.phenomenal-h2020.eu/), is an example of a statistical workflow applied to metabolomics data. The objective is to characterize the **physiological variations** of the **urine metabolome** with age, body mass index (BMI), and **gender** in a **human cohort** ([**Thévenot et al, 2015**](https://doi.org/10.1021/acs.jproteome.5b00354)).
 
