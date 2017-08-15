@@ -1,6 +1,4 @@
-# Univariate and Multivariate Statistical Analysis of Metabolomics Data
-
-<img src="images/workflows/sacurine/w4m.png" width="20"/>
+# Univariate and Multivariate Statistical Analysis of Metabolomics Data <img src="images/workflows/sacurine/w4m.png" width="50"/>
 
 By [**Etienne Thévenot**](http://etiennethevenot.pagesperso-orange.fr/) (last updated: 2017-08-15)
 
