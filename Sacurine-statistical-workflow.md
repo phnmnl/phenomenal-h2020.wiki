@@ -123,6 +123,8 @@ Now that we have successfully ran an imported history and workflow, we can look 
 
 ![Galaxy view results](images/workflows/sacurine/galaxy_view_results.png)
 
+Here we describe some of the ouputs from each module.
+
 - **Principal component analysis [6: Multivariate__figure.pdf]**
 
 ![Galaxy PCA results](images/workflows/sacurine/Galaxy6-[Multivariate__figure.pdf].png)
@@ -221,7 +223,7 @@ quite high R2Y and Q2Y values.
 
 ![Galaxy Biosigner results](images/workflows/sacurine/Galaxy16-[Biosigner__figure-tier.pdf].png)
 
-You can find additional **details about the statistical modules** (parameters, diagnostics, output files and graphics) in the vignettes from the [**ropls**](bioconductor.org/packages/ropls/) and [**biosigner**](bioconductor.org/packages/biosigner/) packages, as well as in the course presentations on the Workflow4Metabolomics plaform about [**univariate**](http://workflow4metabolomics.org/sites/workflow4metabolomics.org/files/w4e2017-%20HOW_TO_HYPOTHESIS_TESTING.pdf) and [**multivariate**](http://workflow4metabolomics.org/sites/workflow4metabolomics.org/files/w4e2017--multivariate-statistics.pdf) statistics.
+You can find additional **details about the statistical modules** (parameters, diagnostics, output files and graphics) in the vignettes from the [**ropls**](http://bioconductor.org/packages/ropls/) and [**biosigner**](http://bioconductor.org/packages/biosigner/) packages, as well as in the course presentations on the Workflow4Metabolomics plaform about [**univariate**](http://workflow4metabolomics.org/sites/workflow4metabolomics.org/files/w4e2017-%20HOW_TO_HYPOTHESIS_TESTING.pdf) and [**multivariate**](http://workflow4metabolomics.org/sites/workflow4metabolomics.org/files/w4e2017--multivariate-statistics.pdf) statistics.
 
 ## Enjoy your analyses!
 
