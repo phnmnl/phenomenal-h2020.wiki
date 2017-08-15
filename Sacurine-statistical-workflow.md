@@ -143,13 +143,13 @@ higher indice; **Bottom right** `x-loading`: the 3 variables with most extreme
 values (positive and negative) for each loading are black colored and labeled.
 
 Note:
-   1. A specific `Graphic type` can be selected within the `Advanced graphical parameters` [default = `summary`]
+    1. A specific `Graphic type` can be selected within the `Advanced graphical parameters` [default = `summary`]
 
-   2. Since the **dataMatrix** does not contain missing value, the singular value
+    2. Since the **dataMatrix** does not contain missing value, the singular value
    decomposition was used by default; NIPALS can be selected with the
    `Algorithm` argument within the `Advanced computational parameters`,
 
-   3. The default (NA) `Number of predictive components` for
+    3. The default (NA) `Number of predictive components` for
    PCA means that components (up to 10) will be computed until the cumulative
    variance exceeds 50%. If the 50% have not been reached at the 10th component,
    a warning message will be issued (you can still compute the following
