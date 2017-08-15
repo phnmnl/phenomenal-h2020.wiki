@@ -127,13 +127,13 @@ Here we describe some of the ouputs from each module.
 
 ##### 1) **Principal component analysis [6: Multivariate__figure.pdf]**
 
-The defaults graphic is shown below (the points have been colored in the score plots by setting `Ellipses` to the 'gender' factor from the **sampleMetadata** file, in the `Advanced graphical parameters`). We observe that the difference between genders is not main source of variance in the first two PCA dimensions.
+The defaults graphic is shown below (as we are more interested in the *gender* factor here, we asked to color the points from the score plots by setting `Ellipses` to *gender*, in the `Advanced graphical parameters`). We observe that the difference between genders is not main source of variance in the first two PCA dimensions.
 
 ![Galaxy PCA results](images/workflows/sacurine/Galaxy6-[Multivariate__figure.pdf].png)
 **PCA summary plot.** **Top left** `overview`: the **scree** plot (i.e.,
 inertia barplot) suggests that 3 components may be sufficient to capture most of
 the inertia; **Top right** `outlier`: this graphics shows the distances within
-and orthogonal to the projection plane [@Hubert2005]: the name of the samples
+and orthogonal to the projection plane (see [Hubert et al., 2005](https://pdfs.semanticscholar.org/250b/4f05982b491ad80ba8b986d958eedb69a6be.pdf)): the name of the samples
 with a high value for at least one of the distances are indicated; **Bottom
 left** `x-score`: the variance along each axis equals the variance captured by
 each component: it therefore depends on the total variance of the dataMatrix *X*
@@ -149,9 +149,9 @@ Note:
 
 3. The default (NA) `Number of predictive components` for PCA means that components (up to 10) will be computed until the cumulative variance exceeds 50%. If the 50% have not been reached at the 10th component, a warning message will be issued (you can still compute the following components by specifying the `Number of predictive components` value).
 
-4. The values of the scores (respectively the loadings) along the two selected components have been added to the [4. Multivariate_sampleMetadata.tsv] (respectively to the [5. Multivariate_variableMetadata.tsv]) tables
+4. The values of the scores (respectively the loadings) along the two selected components have been added to the **[4. Multivariate_sampleMetadata.tsv]** (respectively to the **[5. Multivariate_variableMetadata.tsv]**) tables
 
-5. The values of the variance captured by the 9 components can be seen in the [7. Multivariate_information.txt] text file
+5. The values of the variance captured by the 9 components can be seen in the **[7. Multivariate_information.txt]** text file
 
 ##### 2) **Univariate hypothesis testing [8: Univariate_Multivariate_variableMetadata.tsv]**
 
