@@ -123,9 +123,9 @@ Now that we have successfully ran an imported history and workflow, we can look 
 
 ![Galaxy view results](images/workflows/sacurine/galaxy_view_results.png)
 
-- **Principal component analysis [6: Multivariate__fig.pdf]**
+- **Principal component analysis [6: Multivariate__figure.pdf]**
 
-![Galaxy PCA results](images/workflows/sacurine/Galaxy6-[Multivariate__figure.pdf].jpg)
+![Galaxy PCA results](images/workflows/sacurine/Galaxy6-[Multivariate__figure.pdf].png)
 **PCA summary plot.** **Top left** `overview`: the **scree** plot (i.e.,
 inertia barplot) suggests that 3 components may be sufficient to capture most of
 the inertia; **Top right** `outlier`: this graphics shows the distances within
@@ -150,7 +150,9 @@ Note:
    a warning message will be issued (you can still compute the following
    components by specifying the `predI` value).
 
-- **Partial least-squares: PLS and PLS-DA [13. Multivariate__fig.pdf]**
+- **Univariate hypothesis testing [8: Univariate_Multivariate_variableMetadata.tsv]**
+
+- **Partial least-squares: PLS and PLS-DA [13. Multivariate__figure.pdf]**
 
 For **PLS (and OPLS)**, the **Y** response(s) must be provided to the `opls`
 method. **Y** can be either a numeric vector (respectively matrix) for single
@@ -158,7 +160,7 @@ method. **Y** can be either a numeric vector (respectively matrix) for single
 **(O)PLS-DA classification** as in the following example with the *gender*
 qualitative response:
 
-![Galaxy OPLS-DA results](images/workflows/sacurine/Galaxy6-[Multivariate__figure.pdf].jpg)
+![Galaxy OPLS-DA results](images/workflows/sacurine/Galaxy13-[Multivariate__figure.pdf].png)
 **OPLS-DA model of the gender response.** **Top left**:
 `significance` diagnostic: the **R2Y** and **Q2Y** of the model are compared
 with the corresponding values obtained after random permutation of the *y*
@@ -212,6 +214,10 @@ and the (selected; default = 1) orthogonal component as ordinate.
 
 We see that our model with 3 predictive (*pre*) components has significant and
 quite high R2Y and Q2Y values.
+
+- **Selection of significant signatures [16: Biosigner_figure-tier.pdf]**
+
+![Galaxy Biosigner results](images/workflows/sacurine/Galaxy16-[Biosigner_figure-tier.pdf].png)
 
 You can find additional **details about the statistical modules** (parameters, diagnostics, output files and graphics) in the course presentations on the Workflow4Metabolomics plaform about [**univariate**](http://workflow4metabolomics.org/sites/workflow4metabolomics.org/files/w4e2017-%20HOW_TO_HYPOTHESIS_TESTING.pdf) and [**multivariate**](http://workflow4metabolomics.org/sites/workflow4metabolomics.org/files/w4e2017--multivariate-statistics.pdf) statistics.
 
