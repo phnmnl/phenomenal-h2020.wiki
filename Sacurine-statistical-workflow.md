@@ -150,8 +150,10 @@ Note:
 
 You can find additional **details about the statistical modules** (parameters, diagnostics, output files and graphics) in the course presentations on the Workflow4Metabolomics plaform about [**univariate**](http://workflow4metabolomics.org/sites/workflow4metabolomics.org/files/w4e2017-%20HOW_TO_HYPOTHESIS_TESTING.pdf) and [**multivariate**](http://workflow4metabolomics.org/sites/workflow4metabolomics.org/files/w4e2017--multivariate-statistics.pdf) statistics.
 
-Thank you for working your way through the tutorial and enjoy further analyses with your own data. Other tutorials are available on our website.
+## Enjoy your analyses!
+
+Thank you for working your way through the tutorial and enjoy further analyses with your own data. Other tutorials are available on our website (see our the PhenoMeNal [**wiki**](https://github.com/phnmnl/phenomenal-h2020/wiki)).
 
 ## Acknowledgements
 
-All of these Galaxy modules have been containerized by Pierrick Roger and integrated into the PhenoMeNal instance with the help of Pablo Moreno. Michael van Vliet did a huge work in improving and testing this tutorial.
+All of these Galaxy modules have been containerized by [**Pierrick Roger**](https://fr.linkedin.com/in/pierrick-roger-mele-90022434/en) and integrated into the PhenoMeNal instance with the help of [**Pablo Moreno**](https://www.ebi.ac.uk/about/people/pablo-moreno). [**Michael van Vliet**](https://www.researchgate.net/profile/Michael_Vliet) did a huge work in improving and testing this tutorial.
