@@ -123,8 +123,7 @@ Now that we have successfully ran an imported history and workflow, we can look 
 
 ![Galaxy view results](images/workflows/sacurine/galaxy_view_results.png)
 
-<!--
-
+![Galaxy PCA results](images/workflows/sacurine/Galaxy6-[Multivariate__figure.pdf].png)
 **PCA summary plot.** **Top left** `overview`: the **scree** plot (i.e.,
 inertia barplot) suggests that 3 components may be sufficient to capture most of
 the inertia; **Top right** `outlier`: this graphics shows the distances within
@@ -148,7 +147,7 @@ Note:
    variance exceeds 50%. If the 50% have not been reached at the 10th component,
    a warning message will be issued (you can still compute the following
    components by specifying the `predI` value).
--->
+
 
 You can find additional **details about the statistical modules** (parameters, diagnostics, output files and graphics) in the course presentations on the Workflow4Metabolomics plaform about [**univariate**](http://workflow4metabolomics.org/sites/workflow4metabolomics.org/files/w4e2017-%20HOW_TO_HYPOTHESIS_TESTING.pdf) and [**multivariate**](http://workflow4metabolomics.org/sites/workflow4metabolomics.org/files/w4e2017--multivariate-statistics.pdf) statistics.
 
