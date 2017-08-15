@@ -125,7 +125,7 @@ Now that we have successfully ran an imported history and workflow, we can look 
 
 Here we describe some of the ouputs from each module.
 
-- **Principal component analysis [6: Multivariate__figure.pdf]**
+1. **Principal component analysis [6: Multivariate__figure.pdf]**
 
 The defaults graphic is shown below (the points have been colored in the score plots by setting `Ellipses` to the 'gender' factor from the **sampleMetadata** file, in the `Advanced graphical parameters`). We observe that the difference between genders is not main source of variance in the first two PCA dimensions.
 
@@ -155,7 +155,7 @@ Note:
    a warning message will be issued (you can still compute the following
    components by specifying the `Number of predictive components` value).
 
-- **Univariate hypothesis testing [8: Univariate_Multivariate_variableMetadata.tsv]**
+2. **Univariate hypothesis testing [8: Univariate_Multivariate_variableMetadata.tsv]**
 
 ![Galaxy Univariate results](images/workflows/sacurine/Galaxy9-[Univariate_figure.pdf].png)
 
