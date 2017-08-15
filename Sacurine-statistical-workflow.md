@@ -221,7 +221,7 @@ quite high R2Y and Q2Y values.
 
 ![Galaxy Biosigner results](images/workflows/sacurine/Galaxy16-[Biosigner__figure-tier.pdf].png)
 
-You can find additional **details about the statistical modules** (parameters, diagnostics, output files and graphics) in the course presentations on the Workflow4Metabolomics plaform about [**univariate**](http://workflow4metabolomics.org/sites/workflow4metabolomics.org/files/w4e2017-%20HOW_TO_HYPOTHESIS_TESTING.pdf) and [**multivariate**](http://workflow4metabolomics.org/sites/workflow4metabolomics.org/files/w4e2017--multivariate-statistics.pdf) statistics.
+You can find additional **details about the statistical modules** (parameters, diagnostics, output files and graphics) in the vignettes from the [**ropls**](bioconductor.org/packages/ropls/) and [**biosigner**](bioconductor.org/packages/biosigner/) packages, as well as in the course presentations on the Workflow4Metabolomics plaform about [**univariate**](http://workflow4metabolomics.org/sites/workflow4metabolomics.org/files/w4e2017-%20HOW_TO_HYPOTHESIS_TESTING.pdf) and [**multivariate**](http://workflow4metabolomics.org/sites/workflow4metabolomics.org/files/w4e2017--multivariate-statistics.pdf) statistics.
 
 ## Enjoy your analyses!
 
