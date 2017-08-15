@@ -1,4 +1,4 @@
-# Univariate and Multivariate Statistical Analysis of Metabolomics Data 
+# W4M univariate-multivariate-statistics: Univariate and Multivariate Statistical Analysis of Metabolomics Data 
 
 By [**Etienne Thévenot**](http://etiennethevenot.pagesperso-orange.fr/) (last updated: 2017-08-15)
 
