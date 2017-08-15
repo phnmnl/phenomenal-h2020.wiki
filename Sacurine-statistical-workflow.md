@@ -4,6 +4,7 @@ By [**Etienne Thévenot**](http://etiennethevenot.pagesperso-orange.fr/) (last u
 
 ***
 
+## Introduction
 
 **Statistics** are a critical step in metabolomics data analysis, e.g. to:
 1. **explore** the dataset (visualize the data, detect outlier samples or variables, identify cluster of samples)
@@ -19,7 +20,7 @@ They are available on the [**Workflow4Metabolomics**](http://workflow4metabolomi
 
 These analyses take a input a sample by variable **table of intensities** (e.g. an MS peak table, or an NMR table of bucket intensities) in addition to, for steps 2-3, the values of the **response** (e.g. treatment, body mass index, etc.). They return metrics about samples (e.g. scores) or variables (e.g. **p-values**, loadings, **Variable Importance in Projection**).
 
-# The "Univariate and Multivariate Statistics" history
+## The "Univariate and Multivariate Statistics" history
 
 This history, which is publicly available on the [**PhenoMeNal instance**](http://public.phenomenal-h2020.eu/), is an example of a statistical workflow applied to metabolomics data. The objective is to characterize the **physiological variations** of the **urine metabolome** with age, body mass index (BMI), and **gender** in a **human cohort** ([**Thévenot et al, 2015**](https://doi.org/10.1021/acs.jproteome.5b00354)).
 
@@ -37,7 +38,7 @@ The **workflow** ([**W4M00001**](https://doi.org/10.15454/1.4811121736910142E12)
 
 Note: More details about this history can be found on the Workflow4Metabolomics platform (**W4M00001**; [**DOI:10.15454/1.4811121736910142E12**](https://doi.org/10.15454/1.4811121736910142E12)).
 
-# Tutorial
+## Tutorial
 
 The purpose of this tutorial is to **show you how to import and re-run the history**, to better understand how to use the statistical modules for your **own analyses**.
 
@@ -53,26 +54,26 @@ The tutorial (which you can follow either with the **videos** or with the accomp
 
 Note: if you are new to Galaxy we strongly advise you to first read the [**"Galaxy 101 - What is Galaxy?"**](https://galaxyproject.org/tutorials/g101/) tutorial which will help you get a better understanding about the basic concepts when running workflows in Galaxy.
 
-## Video
+### Video
 The complete workflow can be viewed in action by watching the following two video tutorials:
 
-### STEP 1: How to find and use the Galaxy application
+#### STEP 1: How to find and use the Galaxy application
 
 [![find and use Galaxy](http://img.youtube.com/vi/6aqcO7PeSdE/0.jpg)](http://www.youtube.com/watch?v=6aqcO7PeSdE)
 
-### STEP 2: Univariate and Multivariate Statistics workflow tutorial
+#### STEP 2: Univariate and Multivariate Statistics workflow tutorial
 This video tutorial explains the procedure to load the workflow and match the loaded data to the inputs of the workflow.
 
 [![load and run the workflow](http://img.youtube.com/vi/ABW9982s5gY/0.jpg)](http://www.youtube.com/watch?v=ABW9982s5gY)
 
-## Accompanying text with snapshots
+### Accompanying text with snapshots
 
-### Step 1: Register and login
+#### Step 1: Register and login
 On the welcome page of Galaxy you will find a **menu item "Login or register"**. Please make sure you are logged in before proceeding to step two. If you don't have an account yet, you can use the registration form to request access. If you proceed without an account you will not be able to extract the workflows and re-run it, you will only be able to view the results of the shared history.
 
 ![Galaxy login menu](images/workflows/sacurine/galaxy_login_menu.png)
 
-### Step 2: Import the workflow
+#### Step 2: Import the workflow
 In the same menu at the top of the page you will find an option **"Shared Data"**. Here you are able to load the history of this tutorial by going to the "Histories" option of the drop-down menu. This will bring you to an overview of histories shared by others. 
 
 ![Galaxy history menu](images/workflows/sacurine/galaxy_shared_data_history_menu.png)
@@ -87,7 +88,7 @@ If all went well, you should see a list of intermediate datasets, all shown on a
 
 When done correctly, you should see the history appear in the right part of the screen. If so, you can proceed to the next step.
 
-### Step 3: Extract the workflow
+#### Step 3: Extract the workflow
 By now you can view the history, but to run the actual workflow you have to **extract** it first from this imported history. This is done by clicking on the **"History options" button (wheel/gear icon)** in the upper right part of the screen, right above the search box. Select the **"Extract Workflow"** option here. 
 
 ![Galaxy extract workflow](images/workflows/sacurine/galaxy_extract_workflow.png)
@@ -98,7 +99,7 @@ Same as for the history, you can now change the name of the workflow, and click 
 
 If so, you can proceed to the next step.
 
-### Step 4: Edit the workflow
+#### Step 4: Edit the workflow
 You are now able to **view**, **edit** and **run** the extracted workflow. In the menu at the top of the page you find an option "Workflow". On that page you can select the extracted workflow from step 3. When you choose the edit option you can change the individual tools and the parameters used when running the workflow. For example you could change the "(Corrected) p-value significance threshold" from 0.05 to 0.01 in the Univariate tool to get more stringent results. 
 
 ![Galaxy edit workflow](images/workflows/sacurine/galaxy_edit_workflow.png)
@@ -107,7 +108,7 @@ After you make changes to the workflow you have to **save** them before leaving 
 
 **Warning: Saving workflows is very important since, unlike histories, workflows are not saved automatically**.
 
-### Step 5: Run the workflow
+#### Step 5: Run the workflow
 Same as step 4, in the menu at the top of the page you find an option **"Workflow"**. On that page you can select the edited workflow from step 4. But now instead of selecting "edit", we choose **"run"**. This page will allow you to overwrite or create a new history, and select the required input data. Choose a new history, and make sure the "dataMatrix.tsv" is selected in the first input field, "sampleMetaData" in the second, and "variableMetaData.tsv" in the third. When this is done you can click on "Run workflow", a blue button on the top of the page. 
 
 ![Galaxy run workflow](images/workflows/sacurine/galaxy_run_workflow.png)
@@ -116,7 +117,7 @@ The tools of the workflow will now be scheduled to run as soon as resource becom
 
 ![Galaxy select hisotry](images/workflows/sacurine/galaxy_select_history.png)
 
-### Step 6: View the results
+#### Step 6: View the results
 
 Now that we have successfully ran an imported history and workflow, we can look at the results. All tools with output will show an "eye"-icon in the green box of the workflow history. This will open/preview the results in Galaxy. Optionally you can edit, download or delete results.
 
