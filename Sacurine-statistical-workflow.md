@@ -152,6 +152,8 @@ Note:
 
 - **Univariate hypothesis testing [8: Univariate_Multivariate_variableMetadata.tsv]**
 
+![Galaxy Univariate results](images/workflows/sacurine/Galaxy9-[Univariate_figure.pdf].png)
+
 - **Partial least-squares: PLS and PLS-DA [13. Multivariate__figure.pdf]**
 
 For **PLS (and OPLS)**, the **Y** response(s) must be provided to the `opls`
