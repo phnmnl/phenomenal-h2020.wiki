@@ -19,13 +19,13 @@ These analyses take a input a sample by variable **table of intensities** (e.g. 
 
 This history, which is publicly available on the [**PhenoMeNal instance**](http://public.phenomenal-h2020.eu/), is an example of a statistical workflow applied to metabolomics data. The objective is to characterize the **physiological variations** of the **urine metabolome** with age, body mass index (BMI), and **gender** in a **human cohort** ([**Thévenot et al, 2015**](https://doi.org/10.1021/acs.jproteome.5b00354)).
 
-The **dataset** ([**MTBLS404**](http://www.ebi.ac.uk/metabolights/MTBLS404)) consists in:
+The **dataset** ([**MTBLS404**](http://www.ebi.ac.uk/metabolights/MTBLS404)) consists of:
 1. a peak table of 183 samples and 110 metabolites
 2. the age, BMI, and gender of the 183 volunteers
 
-The **format** of the dataset consists in 3 tables: the **dataMatrix**, the **sampleMetadata**, and the **variableMetadata** tabulated files (.tsv files which you can open with spreadsheet software such as [Excel](https://products.office.com/en-us/excel) or [OpenOffice](https://www.openoffice.org/)). More details about these formats can be found on slides 4-9 from [**this presentation**](http://workflow4metabolomics.org/sites/workflow4metabolomics.org/files/w4e2017-Data_processing.pdf).
+The **format** of the dataset consists of 3 tables: the **dataMatrix**, the **sampleMetadata**, and the **variableMetadata** tabulated files (.tsv files which you can open with spreadsheet software such as [Excel](https://products.office.com/en-us/excel) or [OpenOffice](https://www.openoffice.org/)). More details about these formats can be found on slides 4-9 from [**this presentation**](http://workflow4metabolomics.org/sites/workflow4metabolomics.org/files/w4e2017-Data_processing.pdf).
 
-The **workflow** ([**W4M00001**](https://doi.org/10.15454/1.4811121736910142E12)) consists in:
+The **workflow** ([**W4M00001**](https://doi.org/10.15454/1.4811121736910142E12)) consists of:
 1. [**Principal Component Analysis (PCA)**](https://en.wikipedia.org/wiki/Principal_component_analysis) of the dataset
 2. [**Student's t-test**](https://en.wikipedia.org/wiki/Student%27s_t-test) of intensity differences between gender, with correction for multiple testing (False Discovery Rate, FDR)
 3. [**Orthogonal Partial Least Squares - Discriminant Analysis (OPLS-DA)**](https://en.wikipedia.org/wiki/Partial_least_squares_regression) modeling of gender
