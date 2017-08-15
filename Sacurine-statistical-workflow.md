@@ -127,6 +127,8 @@ Here we describe some of the ouputs from each module.
 
 - **Principal component analysis [6: Multivariate__figure.pdf]**
 
+The defaults graphic is shown below (the points have been colored in the score plots by setting `Ellipses` to the 'gender' factor from the **sampleMetadata** file, in the `Advanced graphical parameters`). We observe that the difference between genders is not main source of variance in the first two PCA dimensions.
+
 ![Galaxy PCA results](images/workflows/sacurine/Galaxy6-[Multivariate__figure.pdf].png)
 **PCA summary plot.** **Top left** `overview`: the **scree** plot (i.e.,
 inertia barplot) suggests that 3 components may be sufficient to capture most of
@@ -141,16 +143,17 @@ higher indice; **Bottom right** `x-loading`: the 3 variables with most extreme
 values (positive and negative) for each loading are black colored and labeled.
 
 Note:
+1. A specific `Graphic type` can be selected within the `Advanced graphical parameters` [default = `summary`]
 
-1. Since **dataMatrix** does not contain missing value, the singular value
+2. Since the **dataMatrix** does not contain missing value, the singular value
    decomposition was used by default; NIPALS can be selected with the
-   `algoC` argument specifying the *algo*rithm (*C*haracter),
+   `Algorithm` argument within the `Advanced computational parameters`,
 
-2. The `predI = NA` default number of *pred*ictive components (*I*nteger) for
+3. The default (NA) `Number of predictive components` for
    PCA means that components (up to 10) will be computed until the cumulative
    variance exceeds 50%. If the 50% have not been reached at the 10th component,
    a warning message will be issued (you can still compute the following
-   components by specifying the `predI` value).
+   components by specifying the `Number of predictive components` value).
 
 - **Univariate hypothesis testing [8: Univariate_Multivariate_variableMetadata.tsv]**
 
