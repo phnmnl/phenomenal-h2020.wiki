@@ -4,7 +4,7 @@ By [**Etienne Thévenot**](http://etiennethevenot.pagesperso-orange.fr/) (last u
 
 <a href="http://workflow4metabolomics.org/"><img src="images/workflows/sacurine/w4m.png" border="0" width="50" alt="w4m logo"></a>
 
-## Univariate and Multivariate Statistical Analysis of Metabolomics Data
+## Univariate and Multivariate Analysis of Metabolomics Data
 
 **Statistics** are a critical step in metabolomics data analysis, e.g. to:
 1. **explore** the dataset (visualize the data, detect outlier samples or variables, identify cluster of samples)
