@@ -2,8 +2,6 @@
 
 By [**Etienne Thévenot**](http://etiennethevenot.pagesperso-orange.fr/) (last updated: 2017-08-15)
 
-***
-
 ## Introduction
 
 **Statistics** are a critical step in metabolomics data analysis, e.g. to:
