@@ -1,5 +1,7 @@
 # Univariate and Multivariate Statistical Analysis of Metabolomics Data
 
+By [**Etienne Thévenot**](http://etiennethevenot.pagesperso-orange.fr/) (last updated: 2017-08-15)
+
 **Statistics** are a critical step in metabolomics data analysis, e.g. to:
 1. **explore** the dataset (visualize the data, detect outlier samples or variables, identify cluster of samples)
 2. identify which variables have intensities **signficantly distinct** between levels of qualitative factor (or are signficantly correlated with a quantitative response)
@@ -122,3 +124,5 @@ You can find additional **details about the statistical modules** (parameters, d
 Thank you for working your way through the tutorial and enjoy further analyses with your own data. Other tutorials are available on our website.
 
 ## Acknowledgements
+
+All of these Galaxy modules have been containerized by Pierrick Roger and integrated into the PhenoMeNal instance with the help of Pablo Moreno. Michael van Vliet did a huge work in improving and testing this tutorial.
