@@ -1,5 +1,4 @@
-# Univariate and Multivariate Statistics
-## Statistical analysis of metabolomics data
+# Univariate and Multivariate Statistical Analysis of Metabolomics Data
 
 **Statistics** are a critical step in metabolomics data analysis, e.g. to:
 1. **explore** the dataset (visualize the data, detect outlier samples or variables, identify cluster of samples)
@@ -121,3 +120,5 @@ Now that we have successfully ran an imported history and workflow, we can look 
 You can find additional **details about the statistical modules** (parameters, diagnostics, output files and graphics) in the course presentations on the Workflow4Metabolomics plaform about [**univariate**](http://workflow4metabolomics.org/sites/workflow4metabolomics.org/files/w4e2017-%20HOW_TO_HYPOTHESIS_TESTING.pdf) and [**multivariate**](http://workflow4metabolomics.org/sites/workflow4metabolomics.org/files/w4e2017--multivariate-statistics.pdf) statistics.
 
 Thank you for working your way through the tutorial and enjoy further analyses with your own data. Other tutorials are available on our website.
+
+## Acknowledgements
