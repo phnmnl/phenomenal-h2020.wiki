@@ -154,7 +154,7 @@ You can find additional **details about the statistical modules** (parameters, d
 
 ## Enjoy your analyses!
 
-Thank you for working your way through the tutorial and enjoy further analyses with your own data. Other tutorials are available on our website (see our the PhenoMeNal [**wiki**](https://github.com/phnmnl/phenomenal-h2020/wiki)).
+Thank you for working your way through the tutorial and enjoy further analyses with your own data. Other tutorials are available on our website (see the PhenoMeNal [**wiki**](https://github.com/phnmnl/phenomenal-h2020/wiki)).
 
 ## Acknowledgements
 
