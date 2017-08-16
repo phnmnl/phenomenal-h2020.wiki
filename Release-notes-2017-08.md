@@ -1,5 +1,6 @@
 The 2017-08 release of PhenoMeNal, also known as “Bucetin”, was released August 16th. In comparison to the previous release this was an upgrade of the 2017-02 beta release. It has a richer set of tools and is no longer considered beta.
 
+PhenoMeNal Gateway Portal [http://portal.phenomenal-h2020.eu/]
 * Development of User Audit Metadata Storage 
 * Containerisation of PhenoMeNal Portal Components
   * The App Library
