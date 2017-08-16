@@ -14,7 +14,7 @@ The main deployment components of the release are:
 # PhenoMeNal Galaxy workflow environment
 
 The Bucetine release of the PhenoMeNal Galaxy container includes:
-* >150 Galaxy tools, based on more than >50 containers, including
+* \>150 Galaxy tools, based on more than \>50 containers, including
   * 7 NMR Tools
   * 26 MS Tools (plus 97 MS tools from OpenMS)
   * 14 Data transfer/ISA processing tools.
