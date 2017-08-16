@@ -1,16 +1,9 @@
-As of the Bucetin release (2017-08), for this first NMR workflow version, we only support data in MetaboLights that follows certain formatting. This is due to the fact that researchers collect NMR raw data in different ways. If you would like to use this workflow version with your own data, please follow the data formatting used in MTBLS1, which is explained in the following figure:
-
-![NMR file structure](images/workflows/filestruc1.png)
-
-The data coloured in red has to be in one single zip file, for each sample. Then each sample needs to be uploaded as a separate zip, and create a data set collection in Galaxy with those. This of course means that you need to write your own macro file for your data (in replacement of the `NP_macro_cmd_ADG19007_nmrML.txt` file).
-
-Due to the high parallelisation used in the workflow, it might become slow and unresponsive on a laptop or small machine. It is recommended to run on a cloud deployment or the PhenoMeNal public instance.
-
-For tutorial purposes, we will proceed here with the MTBLS1 execution of the workflow:
 
 # NMR Workflow MTBLS1 Tutorial
 
 To follow the demonstration for this workflow, please download the macro settings file for MTBLS1 used in this example, available [here](https://raw.githubusercontent.com/phnmnl/container-rnmr1d/develop/NP_macro_cmd_ADG19007_nmrML.txt) (right-click and choose "save this link as...", or equivalent, and name it `NP_macro_cmd_ADG19007_nmrML.txt`.
+
+Please read [this section](#using-your-own-data) if you plan to use your own data. 
 
 NMR workflow overview
 ![NMR 1D Galaxy Workflow](images/workflows/nmr1d_workflow.png)
@@ -83,3 +76,14 @@ NMR workflow overview
 29.- Files will start to appear progressively on the history to the right, changing colours from grey to green to show status. A small clock will be displayed when the job is actually running. The run will take approximately 10 minutes.
 
 30.- Once all files are shown in green (might be useful to refresh the history with the circled arrows next to “History”) you can download the NMR data matrix pressing on “NMR data matrix” and then on the diskette icon on the lower left of that frame. You can view the PDF plot of the aligned spectra by clicking on the eye icon next to “PDF Plot file”.
+
+# Using your own data
+
+As of the Bucetin release (2017-08), for this first NMR workflow version, we only support data in MetaboLights that follows certain formatting. This is due to the fact that researchers collect NMR raw data in different ways. If you would like to use this workflow version with your own data (not supported, but posible for advanced users), please follow the data formatting used in MTBLS1, which is explained in the following figure:
+
+![NMR file structure](images/workflows/filestruc1.png)
+
+The data coloured in red has to be in one single zip file, for each sample. Then each sample needs to be uploaded as a separate zip, and create a data set collection in Galaxy with those. This of course means that you need to write your own macro file for your data (in replacement of the `NP_macro_cmd_ADG19007_nmrML.txt` file).
+
+Due to the high parallelisation used in the workflow, it might become slow and unresponsive on a laptop or small machine. It is recommended to run on a cloud deployment or the PhenoMeNal public instance.
+
