@@ -1,4 +1,4 @@
-The 2017-08 release of PhenoMeNal, also known as “Bucetin”, was released August 16th. In comparison to the previous release this was an upgrade of the 2017-02 beta release. It has a richer set of tools and is no longer considered beta.
+The 2017-08 release of PhenoMeNal, also known as “Bucetin”, was released mid August 16th. It represents a major upgrade to the 2017-02 beta release. It has a richer set of tools, depends on improved deployment software, includes workflows for MS and NMR, and is no longer considered beta. Tools also had too pass more stringent testing to be included, compared to the beta release. The same is true for workflows.
 
 The main user facing components of the release are:
 * [PhenoMenal Galaxy workflow environment](#PhenoMeNal-Galaxy-workflow-environment) container version [v17.05-pheno_cv1.2.99](http://phenomenal-h2020.eu/jenkins/job/container-galaxy-k8s-runtime/99/) with [>150 tools (based on >50 containers on fixed versions)](https://github.com/phnmnl/container-galaxy-k8s-runtime/blob/v17.05-pheno-bucetin/README.md).
