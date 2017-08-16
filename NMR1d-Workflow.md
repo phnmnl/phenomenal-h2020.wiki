@@ -3,7 +3,9 @@
 
 To follow the demonstration for this workflow, please download the macro settings file for MTBLS1 used in this example, available [here](https://raw.githubusercontent.com/phnmnl/container-rnmr1d/develop/NP_macro_cmd_ADG19007_nmrML.txt) (right-click and choose "save this link as...", or equivalent, and name it `NP_macro_cmd_ADG19007_nmrML.txt`.
 
-Please read [this section](#using-your-own-data) if you plan to use your own data. 
+This tutorial and the current version (2017-08 Bucetine) of the NMR 1D workflow is supported with data formatted as in MTBLS1. Please read [this section](#using-your-own-data) if you plan to use your own data. 
+
+Due to the high parallelisation used in the workflow, it might become slow and unresponsive on a laptop or small machine. It is recommended to run on a cloud deployment or the PhenoMeNal public instance.
 
 NMR workflow overview
 ![NMR 1D Galaxy Workflow](images/workflows/nmr1d_workflow.png)
@@ -83,7 +85,5 @@ As of the Bucetin release (2017-08), for this first NMR workflow version, we onl
 
 ![NMR file structure](images/workflows/filestruc1.png)
 
-The data coloured in red has to be in one single zip file, for each sample. Then each sample needs to be uploaded as a separate zip, and create a data set collection in Galaxy with those. This of course means that you need to write your own macro file for your data (in replacement of the `NP_macro_cmd_ADG19007_nmrML.txt` file).
-
-Due to the high parallelisation used in the workflow, it might become slow and unresponsive on a laptop or small machine. It is recommended to run on a cloud deployment or the PhenoMeNal public instance.
+The data coloured in red has to be in one single zip file, for each sample. Then each sample needs to be uploaded as a separate zip, and create a data set collection in Galaxy with those [according to this instructions](https://galaxyproject.org/tutorials/collections/). This of course means that you need to write your own macro file for your data (in replacement of the `NP_macro_cmd_ADG19007_nmrML.txt` file).
 
