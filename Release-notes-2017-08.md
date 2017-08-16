@@ -11,6 +11,19 @@ The main deployment components of the release are:
 * KubeNow version [versionNumber](linkToVersion)
 * Galaxy Helm Chart version [0.3.1](https://github.com/pcm32/galaxy-helm-charts/tree/develop/galaxy)
 
+# PhenoMeNal Galaxy workflow environment
+
+The Bucetine release of the PhenoMeNal Galaxy container includes:
+* >150 Galaxy tools including
+  * 7 NMR Tools
+  * 26 MS Tools (plus 97 MS tools from OpenMS)
+  * 14 Data transfer/ISA processing tools.
+  * 6 Statistics tools.
+* 4 Workflows pre-assembled as example
+  * Fluxomics 13C-labeled MS Workflow
+  * 1D NMR Workflow
+  * LC-MS/MS XCMS-Metfrag Workflow
+  * Multi-omics univariate/multivariate analysis Workflow (W4M)
 
 # PhenoMeNal Gateway Portal
 
