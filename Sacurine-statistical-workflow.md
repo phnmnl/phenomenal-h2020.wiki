@@ -232,4 +232,4 @@ Thank you for working your way through the tutorial and enjoy further analyses w
 
 ## Acknowledgements
 
-All of these Galaxy modules have been containerized by [**Pierrick Roger**](https://fr.linkedin.com/in/pierrick-roger-mele-90022434/en) and integrated into the PhenoMeNal instance with the help of [**Pablo Moreno**](https://www.ebi.ac.uk/about/people/pablo-moreno). [**Michael van Vliet**](https://www.researchgate.net/profile/Michael_Vliet) did a huge work in improving and testing this tutorial.
+The Galaxy modules have been containerized by Kristian Peters (IPB-Halle), Reza Salek (EMBL-EBI) feedback and testing the modules. The Rnmr1D NMR data processing tool in "R" was written by Daneil Jacob (INRA) and integrated into the PhenoMeNal instance with the help of Pablo Moreno (EMBL-EBI). A huge thnak you to the PhenoMeNal NMR working group in improving and testing modules and this tutorial.
