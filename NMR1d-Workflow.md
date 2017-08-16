@@ -10,7 +10,7 @@ Due to the high parallelisation used in the workflow, it might become slow and u
 
 For tutorial purposes, we will proceed here with the MTBLS1 execution of the workflow:
 
-**NMR Workflow MTBLS1 Tutorial**
+# NMR Workflow MTBLS1 Tutorial
 
 NMR workflow overview
 ![NMR 1D Galaxy Workflow](images/workflows/nmr1d_workflow.png)
