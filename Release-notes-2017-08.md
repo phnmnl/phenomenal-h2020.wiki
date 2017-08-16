@@ -1,7 +1,7 @@
 The 2017-08 release of PhenoMeNal, also known as “Bucetin”, was released August 16th. In comparison to the previous release this was an upgrade of the 2017-02 beta release. It has a richer set of tools and is no longer considered beta.
 
 The main user facing components of the release are:
-* [PhenoMenal Galaxy workflow environment](#PhenoMeNal-Galaxy-workflow-environment) container version [rc_v17.05-pheno_cv1.1.97](http://phenomenal-h2020.eu/jenkins/job/container-galaxy-k8s-runtime/97/) with [>150 tools (based on >50 containers on fixed versions)](https://github.com/phnmnl/container-galaxy-k8s-runtime/blob/release/v17.05-pheno-bucetin/README.md).
+* [PhenoMenal Galaxy workflow environment](#PhenoMeNal-Galaxy-workflow-environment) container version [v17.05-pheno_cv1.2.99](http://phenomenal-h2020.eu/jenkins/job/container-galaxy-k8s-runtime/99/) with [>150 tools (based on >50 containers on fixed versions)](https://github.com/phnmnl/container-galaxy-k8s-runtime/blob/v17.05-pheno-bucetin/README.md).
 * Luigi workflow environment container version [v2.6.0_cv0.1.6](http://phenomenal-h2020.eu/jenkins/job/container-luigi/6/).
 * Jupyter Notebooks container version [v387f29b6ca83_cv0.4.9](http://phenomenal-h2020.eu/jenkins/job/container-jupyter/9/).
 
@@ -24,6 +24,8 @@ The Bucetine release of the PhenoMeNal Galaxy container includes:
   * 1D NMR Workflow
   * LC-MS/MS XCMS-Metfrag Workflow
   * Multi-omics univariate/multivariate analysis Workflow (W4M)
+
+More details available on the PhenoMeNal Galaxy container [README file](https://github.com/phnmnl/container-galaxy-k8s-runtime/blob/v17.05-pheno-bucetin/README.md)
 
 # PhenoMeNal Gateway Portal
 
