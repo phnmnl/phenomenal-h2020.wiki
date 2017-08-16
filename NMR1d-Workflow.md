@@ -7,8 +7,20 @@ This tutorial and the current version (2017-08 Bucetine) of the NMR 1D workflow 
 
 Due to the high parallelisation used in the workflow, it might become slow and unresponsive on a laptop or small machine. It is recommended to run on a cloud deployment or the PhenoMeNal public instance.
 
-NMR workflow overview
+## NMR workflow overview
 ![NMR 1D Galaxy Workflow](images/workflows/nmr1d_workflow.png)
+
+### Video
+The complete workflow can be viewed in action by watching the following two video tutorials:
+
+#### STEP 1: How load and edit the NMR Galaxy application
+
+[![loading the NMR workflow](https://i.ytimg.com/vi/pHB9pN2jXMA/1.jpg?time=1502906790471)](https://www.youtube.com/watch?v=pHB9pN2jXMA)
+
+#### STEP 2: Runing the NMR Galaxy workflow
+Coming soon
+
+### Accompanying text with snapshots
 
 1.- Welcome to the 1D NMR Workflow demonstration on Galaxy, brought to you by the PhenoMeNal project, funded by the European Commission's Horizon 2020 programme.
 
