@@ -38,16 +38,16 @@ The [PhenoMeNal Gateway Portal](http://portal.phenomenal-h2020.eu/) Bucetine rel
 * Fully deployable on Kubernetes through Portal [helm charts](https://github.com/phnmnl/helm-charts)
 * OpenStack API Integration into PhenoMeNal Portal (this will be enabled in short time)
 
+# Cloud deploy KubeNow
+
+# KubeNow
+
 # Galaxy Helm Chart
 
 A Helm chart for deploying Galaxy on Kubernetes clusters and local minikube installations (mostly for development):
 * Support for production and development environments
 * Support for Postgresql or SQLite deployment
 * Injection of user setup and other environment variables
-
-# Cloud deploy KubeNow
-
-# KubeNow
 
 The following tools are included in this release, and available in Galaxy
 
