@@ -15,10 +15,11 @@ The complete workflow can be viewed in action by watching the following two vide
 
 #### STEP 1: How load and edit the NMR Galaxy application
 
-[![loading the NMR workflow](https://i.ytimg.com/vi/pHB9pN2jXMA/1.jpg?time=1502906790471)](https://www.youtube.com/watch?v=pHB9pN2jXMA)
+[![loading the NMR workflow](http://img.youtube.com/vi/pHB9pN2jXMA/sddefault.jpg)](https://www.youtube.com/watch?v=pHB9pN2jXMA)
 
 #### STEP 2: Runing the NMR Galaxy workflow
 Coming soon
+
 
 ### Accompanying text with snapshots
 
@@ -91,7 +92,7 @@ Coming soon
 
 30.- Once all files are shown in green (might be useful to refresh the history with the circled arrows next to “History”) you can download the NMR data matrix pressing on “NMR data matrix” and then on the diskette icon on the lower left of that frame. You can view the PDF plot of the aligned spectra by clicking on the eye icon next to “PDF Plot file”.
 
-# Using your own data
+## Using your own data
 
 As of the Bucetin release (2017-08), for this first NMR workflow version, we only support data in MetaboLights that follows certain formatting. This is due to the fact that researchers collect NMR raw data in different ways. If you would like to use this workflow version with your own data (not supported, but posible for advanced users), please follow the data formatting used in MTBLS1, which is explained in the following figure:
 
