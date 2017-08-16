@@ -1,5 +1,15 @@
 The 2017-08 release of PhenoMeNal, also known as “Bucetin”, was released August 16th. In comparison to the previous release this was an upgrade of the 2017-02 beta release. It has a richer set of tools and is no longer considered beta.
 
+* Development of User Audit Metadata Storage 
+* Containerisation of PhenoMeNal Portal Components
+* * The App Library
+* * The Wiki
+* * The PhenoMeNal Portal Frontend
+* * User Audit Metadata Storage
+* * User Audit Database
+
+* OpenStack API Integration into PhenoMeNal Portal (Coming soon)
+
 The following tools are included in this release, and available in Galaxy
 
 | Section | Category | Tool | Version |
