@@ -1,5 +1,14 @@
 To follow the demonstration for this workflow, please download the macro settings file for MTBLS1 used in this example, available [here](https://raw.githubusercontent.com/phnmnl/container-rnmr1d/develop/NP_macro_cmd_ADG19007_nmrML.txt) (right-click and choose "save this link as...", or equivalent, and name it `NP_macro_cmd_ADG19007_nmrML.txt`.
 
+As of the Bucetin release (2017-08), for this first NMR workflow version, we only support data in MetaboLights that follows certain formatting. This is due to the fact that researchers collect NMR raw data in different ways. If you would like to use this workflow version with your own data, please follow the data formatting used in MTBLS1, which is explained in the following figure:
+
+![NMR file structure](images/workflows/filestruc1.png)
+The data coloured in red has to be in one single zip file, for each sample. Then each sample needs to be uploaded as a separate zip, and create a data set collection in Galaxy with those. This of course means that you need to write your own macro file for your data (in replacement of the `NP_macro_cmd_ADG19007_nmrML.txt` file).
+
+For tutorial purposes, we will proceed here with the MTBLS1 execution of the workflow:
+
+**NMR Workflow MTBLS1 Tutorial**
+
 NMR workflow overview
 ![NMR 1D Galaxy Workflow](images/workflows/nmr1d_workflow.png)
 
@@ -24,10 +33,6 @@ NMR workflow overview
 10.- You can move around the workflow canvas by dragging the blue box on the lower right of the window.
 
 11.- The first tool, ‘mtbls_nmr_raw_importer’ imports NMR data from MetaboLights study of choice. Please note, that the workflow will only work with a subset of MetaboLights NMR studies that have their raw data properly formatted in certain structure, in terms of file locations (all in red are needed).
-
-![NMR file structure](images/workflows/filestruc1.png)
-
-The data coloured in red have to be in one zip file, for each sample.
 
 12.- Click on the first tool, mtbls_nmr_raw_importer, and you will notice that the right hand side frame changes to display information and options for this tool. From top to bottom, past the ‘Label’ and ‘Annotation’ fields, you will find the MetaboLights Study Identifier field. You can change the content available there to the study desired. You could change this to MTBLS249 for example, but MTBLS1 is a good example as it is not so large. This is still too large for a laptop but due to high parallelization, it might become very slow and unresponsive, running it locally.
 
