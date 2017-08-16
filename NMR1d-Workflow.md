@@ -87,3 +87,11 @@ As of the Bucetin release (2017-08), for this first NMR workflow version, we onl
 
 The data coloured in red has to be in one single zip file, for each sample. Then each sample needs to be uploaded as a separate zip, and create a data set collection in Galaxy with those [according to this instructions](https://galaxyproject.org/tutorials/collections/). This of course means that you need to write your own macro file for your data (in replacement of the `NP_macro_cmd_ADG19007_nmrML.txt` file).
 
+
+## References
+
+Jacob D, Deborde C, Lefebvre M, Maucourt M, Moing A. NMRProcFlow: a graphical and interactive tool dedicated to 1D spectra processing for NMR-based metabolomics. Metabolomics. 2017;13(4):36. doi:10.1007/s11306-017-1178-y.
+
+## Acknowledgements
+
+The Galaxy modules have been containerized by Kristian Peters (IPB-Halle), Reza Salek (EMBL-EBI) feedback and testing the modules. The Rnmr1D NMR data processing tool in "R" was written by Daneil Jacob (INRA) and integrated into the PhenoMeNal instance with the help of Pablo Moreno (EMBL-EBI). A huge thank you to the PhenoMeNal NMR working group in improving and testing modules.
