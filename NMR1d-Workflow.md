@@ -1,6 +1,8 @@
 
 # NMR Workflow MTBLS1 Tutorial
 
+This workflow performs the processing of 1D NMR experiments from raw data to a data matrix required for visualisation and statistics. The first tool imports NMR data from MetaboLights study of choice, which is then converted it to nmrML, an open source raw format. The rnmr1d tool will run the fourier transformation (ftt), zero-filling, line broadening, phase-correction and baseline correction. This steps are considered the pre-processing steps. After those step, the alignment and bucketing of spectra takes place. The data matrix file is produced as output and then fed into the following step that will produce a stacked plot with all spectra.
+
 To follow the demonstration for this workflow, please download the macro settings file for MTBLS1 used in this example, available [here](https://raw.githubusercontent.com/phnmnl/container-rnmr1d/develop/NP_macro_cmd_ADG19007_nmrML.txt) (right-click and choose "save this link as...", or equivalent, and name it `NP_macro_cmd_ADG19007_nmrML.txt`.
 
 This tutorial and the current version (2017-08 Bucetine) of the NMR 1D workflow is supported with data formatted as in MTBLS1. Please read [this section](#using-your-own-data) if you plan to use your own data. 
