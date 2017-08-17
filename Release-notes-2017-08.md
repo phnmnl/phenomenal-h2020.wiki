@@ -41,6 +41,11 @@ The [PhenoMeNal Gateway Portal](http://portal.phenomenal-h2020.eu/) Bucetine rel
 * OpenStack API Integration into PhenoMeNal Portal (this will be enabled in short time)
 
 # Cloud deploy KubeNow
+Cloud deployment backend of PhenoMeNal Gateway Portal and standalone Command Line Client for rapid and customized deployment of PhenoMeNal CRE
+
+* Supports Amazon Web Services, Google Cloud Platform and OpenStack
+* Simple usage via Dockerzed command line client
+* Extended logging capabilities
 
 # KubeNow
 
