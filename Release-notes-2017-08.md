@@ -7,7 +7,7 @@ The main user facing components of the release are:
 
 The main deployment components of the release are:
 * [PhenoMeNal Gateway Portal](#PhenoMeNal-Gateway-Portal) container version [v1.0.0_cv0.3.35](http://phenomenal-h2020.eu/jenkins/job/container-phenomenal-portal/35/)
-* [Deployment logic cloud-deploy-kubenow](#cloud-deploy-kubenow) (KubeNow wrap-up for the EBI Portal) [version](linkToVersion)
+* [Deployment logic cloud-deploy-kubenow](#cloud-deploy-kubenow) (KubeNow wrap-up for the EBI Portal) [0.2](https://github.com/phnmnl/cloud-deploy-kubenow/tree/development/bucetin)
 * [KubeNow](#KubeNow) version [0.3.1](https://github.com/kubenow/KubeNow/tree/master)
 * [Galaxy Helm Chart](#Galaxy-Helm-Chart) version [0.3.1](https://github.com/pcm32/galaxy-helm-charts/tree/develop/galaxy)
 
