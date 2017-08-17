@@ -44,9 +44,9 @@ The [PhenoMeNal Gateway Portal](http://portal.phenomenal-h2020.eu/) Bucetine rel
 
 # KubeNow
 
-A Kubernetes cluster up and running in less than 10 minutes (provisioned with kubeadm):
-* Supports Amazon Web Services, Google Cloud Platform and OpenStack
-* Simple useage via dockerzed command line client
+* A Kubernetes cluster up and running in less than 10 minutes (provisioned with kubeadm)
+* Supports deployment on Amazon Web Services, Google Cloud Platform and OpenStack
+* Simple usage via Dockerzed command line client
 * Weave networking
 * Traefik HTTP reverse proxy and load balancer
 * Cloudflare dynamic DNS integration
