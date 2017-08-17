@@ -109,4 +109,4 @@ Jacob D, Deborde C, Lefebvre M, Maucourt M, Moing A. NMRProcFlow: a graphical an
 
 ## Acknowledgements
 
-The Galaxy modules have been containerized by Kristian Peters (IPB-Halle), Reza Salek (EMBL-EBI) feedback and testing the modules. The Rnmr1D NMR data processing tool in "R" was written by Daneil Jacob (INRA) and integrated into the PhenoMeNal instance with the help of Pablo Moreno (EMBL-EBI). A huge thank you to the PhenoMeNal NMR working group in improving and the testing modules.
+The Galaxy modules have been containerized by Kristian Peters (IPB-Halle), Reza Salek (EMBL-EBI) feedback and testing the modules. The Rnmr1D NMR data processing tool in "R" was written by Daneil Jacob (INRA). Tools integrated into the PhenoMeNal instance with the help of Pablo Moreno (EMBL-EBI). A huge thank you to the PhenoMeNal NMR working group in improving and the testing modules.
