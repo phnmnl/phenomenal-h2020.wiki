@@ -164,13 +164,13 @@ Below is a description of some of the ouputs from each module. You can find **ad
 
 The **multivariate** module enables to perform either **principal component analysis** (PCA), **partial least-squares** (PLS and PLS-DA), and **orthogonal partial least-squares** (OPLS and OPLS-DA, see [section 4.iii](#4iii)).
 
-| `Y Response` | `Number of predictive components` | `Number of orthogonal components`  
---- | --- | --- | ---  
-PCA | none | |  
-PLS | quantitative column of **sampleMetadata** | | 0  
-PLS-DA | qualitative column of **sampleMetadata** | | 0  
-OPLS |quantitative column of **sampleMetadata** | 1 |   
-OPLS-DA | qualitative column of **sampleMetadata** | 1 |   
+|        | `Y Response`                              | `Number of predictive components` | `Number of orthogonal components` |  
+| ------ | ----------------------------------------- | :-------------------------------: | :----------------------------------------: |
+|PCA     | none                                      |                                   |      |
+|PLS     | quantitative column of **sampleMetadata** |                                   | 0  |
+|PLS-DA  | qualitative column of **sampleMetadata**  |                                   | 0 |
+|OPLS    | quantitative column of **sampleMetadata** | 1                                 |  |
+|OPLS-DA | qualitative column of **sampleMetadata**  | 1                                 |  |
 
 Here, the `Y Response` parameter has been set to 'none' in order to perform unsupervised PCA data exploration.
  
