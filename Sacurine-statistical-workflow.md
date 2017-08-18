@@ -1,4 +1,4 @@
-# **W4M univariate-multivariate-statistics** tutorial
+# Univariate and Multivariate Statistics
 
 By [**Etienne Thévenot**](http://etiennethevenot.pagesperso-orange.fr/) (last updated: 2017-08-15)
 
@@ -6,7 +6,7 @@ By [**Etienne Thévenot**](http://etiennethevenot.pagesperso-orange.fr/) (last u
 
 ## Univariate and Multivariate Analysis of Metabolomics Data
 
-**Statistics** are a critical step in metabolomics data analysis, e.g. to:
+**Statistics** are a critical step in metabolomics (and the other *omics*) data analysis, e.g. to:
 1. **explore** the dataset (visualize the data, detect outlier samples or variables, identify cluster of samples)
 2. identify which variables have intensities **signficantly distinct** between levels of qualitative factor (or are signficantly correlated with a quantitative response)
 3. build **predictive models** of these responses
@@ -20,7 +20,7 @@ They are available on the [**Workflow4Metabolomics**](http://workflow4metabolomi
 
 These analyses take a input a sample by variable **table of intensities** (e.g. an MS peak table, or an NMR table of bucket intensities) in addition to, for steps 2-3, the values of the **response** (e.g. treatment, body mass index, etc.). They return metrics about samples (e.g. scores) or variables (e.g. **p-values**, loadings, **Variable Importance in Projection**).
 
-## The "W4M univariate-multivariate-statistics" history
+## The "W4M univariate-multivariate-statistics" history (W4M00001)
 
 This history, which is publicly available on the [**PhenoMeNal instance**](http://public.phenomenal-h2020.eu/), is an example of a statistical workflow applied to metabolomics data. The objective is to characterize the **physiological variations** of the **urine metabolome** with age, body mass index (BMI), and **gender** in a **human cohort** ([**Thévenot et al, 2015**](https://doi.org/10.1021/acs.jproteome.5b00354)).
 
@@ -123,7 +123,9 @@ Now that we have successfully ran an imported history and workflow, we can look 
 
 ![Galaxy view results](images/workflows/sacurine/galaxy_view_results.png)
 
-Here we describe some of the ouputs from each module.
+Below is a description of some of the ouputs from each module. You can find **additional details about the statistical modules** (parameters, diagnostics, output files and graphics) in:
+* the vignettes from the [**ropls**](http://bioconductor.org/packages/ropls/) and [**biosigner**](http://bioconductor.org/packages/biosigner/) packages
+* the course presentations on the Workflow4Metabolomics plaform about [**univariate**](http://workflow4metabolomics.org/sites/workflow4metabolomics.org/files/w4e2017-%20HOW_TO_HYPOTHESIS_TESTING.pdf) and [**multivariate**](http://workflow4metabolomics.org/sites/workflow4metabolomics.org/files/w4e2017--multivariate-statistics.pdf) statistics.
 
 ##### 1) **Principal component analysis [6: Multivariate__figure.pdf]**
 
@@ -222,9 +224,150 @@ quite high R2Y and Q2Y values.
 
 ##### 4) **Selection of significant signatures [16: Biosigner_figure-tier.pdf]**
 
+The **biosigner** module implements a new method to select variables which significantly contribute to the prediction performance of a classifier ([**Rinaudo et al., 2016**](https://doi.org/10.3389/fmolb.2016.00026/)):
+
+**Feature selection**, i.e., the selection of the few features (i.e., the molecular signature) which are of highest discriminating value, is a critical step in building a robust and relevant classifier (such as **Partial Least Square Discriminant Analysis** (PLS-DA), **Random Forest** (RF) and **Support Vector Machines** (SVM)). Since the comprehensive analysis of all combinations of features is not computationally tractable, several **selection techniques** have been described. The major challenge for such methods is to be **fast** and extract **restricted and stable molecular signatures** which still provide **high performance** of the classifier.
+
+
+[**biosigner**](http://bioconductor.org/packages/biosigner/)
+[**Rinaudo et al., 2016**](https://doi.org/10.3389/fmolb.2016.00026/)
+
+
+1. the dataset is split into training and testing subsets (by bootstraping,
+   controling class proportion),
+
+2. model is trained on the training set and balanced accuracy is evaluated on
+   the test set,
+
+3. the features are ranked according to their importance in the model,
+
+4. the relevant feature subset at level *f* is found by a binary search: a
+   feature subset is considered relevant if and only if, when randomly permuting
+   the intensities of other features in the test subsets, the proportion of
+   increased or equal prediction accuracies is lower than a defined threshold
+   *f*,
+
+5. the dataset is restricted to the selected features and steps 1 to 4 are
+   repeated until the selected list of features is stable.
+
+Three binary classifiers are included, namely **PLS-DA**, **RF** and **SVM**, as the performances of each machine
+learning approach may vary depending on the structure of the dataset. The algorithm returns the **tier** of each feature for the selected classifer(s): tier **S** corresponds to the **final signature**, i.e., features which have been found significant in all the selection steps; features with tier *A* have been found significant in all but the last selection, and so on for tier *B* to *D*. Tier *E* regroup all previous round of selection.
+
+As for a classical classification algorithm, the `biosign` method takes as input the `x` samples times features data frame (or matrix) of intensities, and the `y` factor (or character vector) of class labels (note that only binary classification is currently available). It returns the signature (`signatureLs`: selected feature names) and the trained model (`modelLs`) for each of the selected classifier. The `plot` method for `biosign` objects enable to visualize the individual boxplots of the selected features. Finally, the `predict` method allows to apply the trained classifier(s) on new datasets.
+
+The algorithm has been successfully applied to **transcriptomics** and **metabolomics** data [@Rinaudo2016; see also the *Hands-on* section below).
+
 ![Galaxy Biosigner results](images/workflows/sacurine/Galaxy16-[Biosigner__figure-tier.pdf].png)
 
-You can find additional **details about the statistical modules** (parameters, diagnostics, output files and graphics) in the vignettes from the [**ropls**](http://bioconductor.org/packages/ropls/) and [**biosigner**](http://bioconductor.org/packages/biosigner/) packages, as well as in the course presentations on the Workflow4Metabolomics plaform about [**univariate**](http://workflow4metabolomics.org/sites/workflow4metabolomics.org/files/w4e2017-%20HOW_TO_HYPOTHESIS_TESTING.pdf) and [**multivariate**](http://workflow4metabolomics.org/sites/workflow4metabolomics.org/files/w4e2017--multivariate-statistics.pdf) statistics.
+
+
+Let us look for signatures of *type* in the *diaplasma* dataset by using the
+`biosign` method. To speed up computations in this demo vignette, we restrict
+the number of features (from 5,501 to about 500) and the number of bootstraps (5
+instead of 50 [default]); the selection on the whole dataset, 50 bootstraps, and
+the 3 classifiers, takes around 10 min.
+
+```{r select}
+featureSelVl <- variableMetadata[, "mzmed"] >= 450 &
+variableMetadata[, "mzmed"] < 500
+sum(featureSelVl)
+dataMatrix <- dataMatrix[, featureSelVl]
+variableMetadata <- variableMetadata[featureSelVl, ]
+```
+
+```{r biosign_false, eval = FALSE}
+set.seed(123)
+diaSign <- biosign(dataMatrix, sampleMetadata[, "type"], bootI = 5)
+set.seed(NULL)
+```
+
+```{r biosign, echo = FALSE}
+set.seed(123)
+diaSign <- biosign(dataMatrix, sampleMetadata[, "type"], bootI = 5,
+plotL = FALSE)
+plot(diaSign, file.pdfC = "figures/diasign.png")
+set.seed(NULL)
+```
+![**Figure 2:** Relevant signatures for the *PLS-DA*, *Random Forest*, and *SVM*
+classifiers extracted from the diaplasma dataset. The *S* tier corresponds to the
+final metabolite signature, i.e., metabolites which passed through all the
+selection steps.](figures/diasign.png)
+
+The arguments are:
+
++ `x`: the numerical matrix (or data frame) of intensities (samples as rows,
+  variables as columns),
+
++ `y`: the factor (or character) specifying the sample labels from the 2
+  classes,
+
++ `methodVc`: the classifier(s) to be used; here, the default *all* value means
+  that all classifiers available (*plsda*, *randomforest*, and *svm*) are
+  selected,
+
++ `bootI`: the number of bootstraps is set to 5 to speed up computations when
+  generating this vignette; we however recommend to keep the default 50 value
+  for your analyzes (otherwise signatures may be less stable).
+
+Note:
+
+1. If some features from the `x` matrix/data frame contain missing values (NA),
+   these features will be removed prior to modeling with Random Forest and SVM
+   (in contrast, the NIPALS algorithm from PLS-DA can handle missing values),
+
+2. The `set.seed` command was used here to be sure that the results from this
+   vignette can be reproduced exactly; by choosing alternative seeds (and the
+   default `bootI` = 50), similar signatures are obtained, showing the stability
+   of the selection.
+
+
+The resulting signatures for the 3 selected classifiers are both printed and
+plotted as **tiers** from *S*, *A*, up to *E* by decreasing relevance. The (*S*)
+tier corresponds to the final signature, i.e. features which passed through all
+the backward selection steps. In contrast, features from the other tiers were
+discarded during the last (*A*) or previous (*B* to *E*) selection rounds.
+
+Note that *tierMaxC = 'A'* argument in the *print* and *plot* methods can be
+used to view the features from the larger *S+A* signatures (especially when no
+*S* features have been found, or when the performance of the *S* model is much
+lower than the *S+A* model).
+
+The **performance** of the model built with the input dataset (*balanced
+accuracy*: mean of the *sensitivity* and *specificity*), or the subset
+restricted to the *S* or *S+A* signatures are shown. We see that with 1 to 5 *S*
+feature signatures (i.e., less than 1% of the input), the 3 classifiers achieve
+good performances (even higher than the full Random Forest and SVM
+models). Furthermore, reducing the number of features decreases the risk of
+building non-significant models (i.e., models which do not perform significantly
+better than those built after randomly permuting the labels). The signatures
+from the 3 classifiers have some distinct features, which highlights the
+interest of comparing various machine learning approaches.
+
+The **individual boxplots** of the features from the *complete* signature can be
+visualized with:
+
+```{r boxplot_false, eval = FALSE}
+plot(diaSign, typeC = "boxplot")
+```
+
+```{r boxplot, echo = FALSE}
+plot(diaSign, typeC = "boxplot", file.pdfC = "figures/diasign_box.png")
+```
+![**Figure 3:** Individual boxplots of the features selected for at least one of
+the classification methods. Features selected for a single classifier are
+colored (*red* for PLS-DA, *green* for Random Forest and *blue* for SVM).](figures/diasign_box.png)
+
+Let us see the metadata of the *complete* signature:
+
+```{r signature}
+variableMetadata[getSignatureLs(diaSign)[["complete"]], ]
+```
+
+We observe that the *taurochenodeoxycholic acid* has been annotated, in addition
+to another [M-H]- ion at 470.233 Da. Six out of the 8 features are very
+significant by univariate hypothesis testings of difference between *type*
+medians, and to a lesser extent, of the correlation with *age* and *body mass
+index*.
 
 ## Enjoy your analyses!
 
