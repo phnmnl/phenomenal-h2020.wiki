@@ -166,11 +166,11 @@ The **multivariate** module enables to perform either **principal component anal
 
 ||`Y Response`|`Number of predictive components`|`Number of orthogonal components`|  
 |---|---|:---:|:---:|
-|PCA|none|NA or >0|0|
-|PLS|*quantitative* column of **sampleMetadata**|NA or >0|0|
-|PLS-DA|*qualitative* column of **sampleMetadata**|NA or >0|0|
-|OPLS|*quantitative* column of **sampleMetadata**|1|NA or >0|
-|OPLS-DA|*qualitative* column of **sampleMetadata**|1|NA or >0|
+|PCA|*none*|NA or >0|0|
+|PLS|*quantitative* column of sampleMetadata|NA or >0|0|
+|PLS-DA|*qualitative* column of sampleMetadata|NA or >0|0|
+|OPLS|*quantitative* column of sampleMetadata|1|NA or >0|
+|OPLS-DA|*qualitative* column of sampleMetadata|1|NA or >0|
 
 Here, the `Y Response` parameter has been set to 'none' in order to perform unsupervised PCA data exploration.
  
