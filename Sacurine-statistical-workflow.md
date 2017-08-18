@@ -6,8 +6,8 @@ By [**Etienne Thévenot**](http://etiennethevenot.pagesperso-orange.fr/) (last u
 
 1. [Univariate and multivariate analysis of metabolomics data](#1)
 2. [The "W4M univariate-multivariate-statistics" history (W4M00001)](#2)
-    1. [Sub paragraph](#subparagraph1)
 3. [Tutorial](#3)
+    1. [Video](#i)
 
 ## 1. Univariate and multivariate analysis of metabolomics data <a name="1"></a>
 
