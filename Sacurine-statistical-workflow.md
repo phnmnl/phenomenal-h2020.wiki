@@ -9,8 +9,10 @@ By [**Etienne Thévenot**](http://etiennethevenot.pagesperso-orange.fr/) (last u
 3. [Tutorial](#3)
     1. [Video](#i)
     2. [Accompanying text with snapshots](#ii)
-4. [Enjoy your analyses!](#4)
-5. [Acknowledgements](#5)
+4. [Interpretation of the results](#4)
+    1. [Principal component analysis](#aa)
+5. [Enjoy your analyses!](#5)
+6. [Acknowledgements](#6)
 
 ## 1. Univariate and multivariate analysis of metabolomics data <a name="1"></a>
 
