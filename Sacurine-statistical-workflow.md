@@ -48,7 +48,6 @@ The tutorial (which you can follow either with the **videos** or with the accomp
 - **modify the workflow** input parameters (optionally), 
 - and **run it** with either the example data or your own.
 
-
 Note: if you are new to Galaxy we strongly advise you to first read the [**"Galaxy 101 - What is Galaxy?"**](https://galaxyproject.org/tutorials/g101/) tutorial which will help you get a better understanding about the basic concepts when running workflows in Galaxy.
 
 ### Video
@@ -122,7 +121,7 @@ Now that we have successfully ran an imported history and workflow, we can look 
 
 Below is a description of some of the ouputs from each module. You can find **additional details about the statistical modules** (parameters, diagnostics, output files and graphics) in:
 * the documentation section at the bottom of the Galaxy pages (where you select your parameters) 
-* the course presentations on the Workflow4Metabolomics plaform about [**univariate**](http://workflow4metabolomics.org/sites/workflow4metabolomics.org/files/w4e2017-%20HOW_TO_HYPOTHESIS_TESTING.pdf) and [**multivariate**](http://workflow4metabolomics.org/sites/workflow4metabolomics.org/files/w4e2017--multivariate-statistics.pdf) statistics
+* the course presentations on the [**Workflow4Metabolomics**](http://workflow4metabolomics.org/) plaform about [**univariate**](http://workflow4metabolomics.org/sites/workflow4metabolomics.org/files/w4e2017-%20HOW_TO_HYPOTHESIS_TESTING.pdf) and [**multivariate**](http://workflow4metabolomics.org/sites/workflow4metabolomics.org/files/w4e2017--multivariate-statistics.pdf) statistics
 * the vignettes from the [**ropls**](http://bioconductor.org/packages/ropls/) and [**biosigner**](http://bioconductor.org/packages/biosigner/) packages
 
 ##### 1) **Principal component analysis [6: Multivariate__figure.pdf]**
@@ -130,16 +129,8 @@ Below is a description of some of the ouputs from each module. You can find **ad
 The defaults graphic is shown below (as we are more interested in the *gender* factor here, we asked to color the points from the score plots by setting `Ellipses` to *gender*, in the `Advanced graphical parameters`). We observe that the difference between genders is not main source of variance in the first two PCA dimensions.
 
 ![Galaxy PCA results](images/workflows/sacurine/Galaxy6-[Multivariate__figure.pdf].png)
-**PCA summary plot.** **Top left** `overview`: the **scree** plot (i.e.,
-inertia barplot) suggests that 3 components may be sufficient to capture most of
-the inertia; **Top right** `outlier`: this graphics shows the distances within
-and orthogonal to the projection plane (see [Hubert et al., 2005](https://pdfs.semanticscholar.org/250b/4f05982b491ad80ba8b986d958eedb69a6be.pdf)): the name of the samples
-with a high value for at least one of the distances are indicated; **Bottom
-left** `x-score`: the variance along each axis equals the variance captured by
-each component: it therefore depends on the total variance of the dataMatrix *X*
-and of the percentage of this variance captured by the component (indicated in
-the labels); it decreases when going from one component to a component with
-higher indice; **Bottom right** `x-loading`: the 3 variables with most extreme
+**PCA `summary` plot.** **Top left** `overview`: the **scree** plot (i.e., inertia barplot) suggests that 3 components may be sufficient to capture most of the inertia; **Top right** `outlier`: this graphics shows the distances within
+and orthogonal to the projection plane (see [Hubert et al., 2005](https://pdfs.semanticscholar.org/250b/4f05982b491ad80ba8b986d958eedb69a6be.pdf)): the name of the samples with a high value for at least one of the distances are indicated; **Bottom left** `x-score`: the variance along each axis equals the variance captured by each component: it therefore depends on the total variance of the dataMatrix *X* and of the percentage of this variance captured by the component (indicated in the labels); it decreases when going from one component to a component with higher indice; **Bottom right** `x-loading`: the 3 variables with most extreme
 values (positive and negative) for each loading are black colored and labeled.
 
 Note:
@@ -222,90 +213,23 @@ quite high R2Y and Q2Y values.
 
 ##### 4) **Selection of significant signatures [16: Biosigner_figure-tier.pdf]**
 
-The **biosigner** module implements an innovative method to select variables which significantly contribute to the prediction performance of a binary classifier (i.e. for the discrimination between two classes; [**Rinaudo et al., 2016**](https://doi.org/10.3389/fmolb.2016.00026/)). The procedure is iterative: once a selection of variables has been found, the dataset is restricted to these significant variables, and the procedure is re-run until, for a given round, all candidate variables are found significant (in this case the signature consists of these variables), or until there is no variable left to be tested (in this case the signature is empty). The biosigner algorithm therefore returns a stable final **S** signature (possibly empty), in addition to several **tiers** (from **A** to **E**) corresponding to the variables discarded during one of the previous iterations (e.g., variables from the **A** tier were selected in all but the last iteration).
+The **biosigner** module, based on the [**biosigner**](http://bioconductor.org/packages/biosigner/) R/Bioconductor package, implements an innovative method to select variables which **significantly** contribute to the **prediction performance** of a **binary** classifier (i.e. for the discrimination between two classes; [**Rinaudo et al., 2016**](https://doi.org/10.3389/fmolb.2016.00026/)): a group of variables is **significant** if the prediction performance of the classifier decreases when the values of these variables are permutated in a test subset.
 
-**Feature selection**, i.e., the selection of the few features (i.e., the molecular signature) which are of highest discriminating value, is a critical step in building a robust and relevant classifier (such as **Partial Least Square Discriminant Analysis** (PLS-DA), **Random Forest** (RF) and **Support Vector Machines** (SVM)). Since the comprehensive analysis of all combinations of features is not computationally tractable, several **selection techniques** have been described. The major challenge for such methods is to be **fast** and extract **restricted and stable molecular signatures** which still provide **high performance** of the classifier.
+The procedure is repeated **iteratively** by applying the algorithm to the dataset restricted to the significant variables until, for a given round, all candidate variables are found significant (in this case the signature consists of these variables), or until there is no variable left to be tested (in this case the signature is empty). The biosigner module therefore returns a stable final **S** signature (possibly empty), in addition to several **tiers** (from **A** to **E**) corresponding to the variables discarded during one of the previous iterations (e.g., variables from the **A** tier were selected in all but the last iteration).
 
+Because test subsets are generated by a random process (bootstrap), the module may generate slightly distinct signatures when re-applied to the same input data. Fixing the `Seed` in the `Advanced computational parameters` ensures that results will be identical.
 
-[**biosigner**](http://bioconductor.org/packages/biosigner/)
-[**Rinaudo et al., 2016**](https://doi.org/10.3389/fmolb.2016.00026/)
+Signatures from **three distinct classifiers** can be run in parallel, namely **Partial Least Square Discriminant Analysis** (PLS-DA), **Random Forest** (RF) and **Support Vector Machines** (SVM), as the performances of each machine learning approach may vary depending on the structure of the dataset. The signature for each of the selected classifier(s) as an additional column of the **variableMetadata** table. In addition the tiers and **individual boxplots** of the selected features are plotted.
 
+The module has been successfully applied to **transcriptomics** and **metabolomics** data ([**Rinaudo et al., 2016**](https://doi.org/10.3389/fmolb.2016.00026/)).
 
-1. the dataset is split into training and testing subsets (by bootstraping,
-   controling class proportion),
-
-2. model is trained on the training set and balanced accuracy is evaluated on
-   the test set,
-
-3. the features are ranked according to their importance in the model,
-
-4. the relevant feature subset at level *f* is found by a binary search: a
-   feature subset is considered relevant if and only if, when randomly permuting
-   the intensities of other features in the test subsets, the proportion of
-   increased or equal prediction accuracies is lower than a defined threshold
-   *f*,
-
-5. the dataset is restricted to the selected features and steps 1 to 4 are
-   repeated until the selected list of features is stable.
-
-Three binary classifiers are included, namely **PLS-DA**, **RF** and **SVM**, as the performances of each machine
-learning approach may vary depending on the structure of the dataset. The algorithm returns the **tier** of each feature for the selected classifer(s): tier **S** corresponds to the **final signature**, i.e., features which have been found significant in all the selection steps; features with tier *A* have been found significant in all but the last selection, and so on for tier *B* to *D*. Tier *E* regroup all previous round of selection.
-
-As for a classical classification algorithm, the `biosign` method takes as input the `x` samples times features data frame (or matrix) of intensities, and the `y` factor (or character vector) of class labels (note that only binary classification is currently available). It returns the signature (`signatureLs`: selected feature names) and the trained model (`modelLs`) for each of the selected classifier. The `plot` method for `biosign` objects enable to visualize the individual boxplots of the selected features. Finally, the `predict` method allows to apply the trained classifier(s) on new datasets.
-
-The algorithm has been successfully applied to **transcriptomics** and **metabolomics** data [@Rinaudo2016; see also the *Hands-on* section below).
+Notes:
+1. only **binary** classification is currently available
+2. if the **dataMatrix** contains **missing values** (NA), these features will be removed prior to modeling with Random Forest and SVM (in contrast, the NIPALS algorithm from PLS-DA can handle missing values)
 
 ![Galaxy Biosigner results](images/workflows/sacurine/Galaxy16-[Biosigner__figure-tier.pdf].png)
+Selected variables from the dataset for the *PLS-DA*, *Random Forest*, or *SVM* prediction of *gender*. The **S** tier corresponds to the final metabolite signature, i.e., metabolites which passed through all the selection steps.
 
-
-
-Let us look for signatures of *type* in the *diaplasma* dataset by using the
-`biosign` method. To speed up computations in this demo vignette, we restrict
-the number of features (from 5,501 to about 500) and the number of bootstraps (5
-instead of 50 [default]); the selection on the whole dataset, 50 bootstraps, and
-the 3 classifiers, takes around 10 min.
-
-```{r select}
-featureSelVl <- variableMetadata[, "mzmed"] >= 450 &
-variableMetadata[, "mzmed"] < 500
-sum(featureSelVl)
-dataMatrix <- dataMatrix[, featureSelVl]
-variableMetadata <- variableMetadata[featureSelVl, ]
-```
-
-```{r biosign_false, eval = FALSE}
-set.seed(123)
-diaSign <- biosign(dataMatrix, sampleMetadata[, "type"], bootI = 5)
-set.seed(NULL)
-```
-
-```{r biosign, echo = FALSE}
-set.seed(123)
-diaSign <- biosign(dataMatrix, sampleMetadata[, "type"], bootI = 5,
-plotL = FALSE)
-plot(diaSign, file.pdfC = "figures/diasign.png")
-set.seed(NULL)
-```
-![**Figure 2:** Relevant signatures for the *PLS-DA*, *Random Forest*, and *SVM*
-classifiers extracted from the diaplasma dataset. The *S* tier corresponds to the
-final metabolite signature, i.e., metabolites which passed through all the
-selection steps.](figures/diasign.png)
-
-The arguments are:
-
-+ `x`: the numerical matrix (or data frame) of intensities (samples as rows,
-  variables as columns),
-
-+ `y`: the factor (or character) specifying the sample labels from the 2
-  classes,
-
-+ `methodVc`: the classifier(s) to be used; here, the default *all* value means
-  that all classifiers available (*plsda*, *randomforest*, and *svm*) are
-  selected,
-
-+ `bootI`: the number of bootstraps is set to 5 to speed up computations when
-  generating this vignette; we however recommend to keep the default 50 value
-  for your analyzes (otherwise signatures may be less stable).
 
 Note:
 
