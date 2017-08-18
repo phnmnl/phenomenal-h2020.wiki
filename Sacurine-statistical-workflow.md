@@ -2,6 +2,13 @@
 
 By [**Etienne Thévenot**](http://etiennethevenot.pagesperso-orange.fr/) (last updated: 2017-08-15)
 
+# Contents
+
+1. [Introduction](#introduction)
+2. [Some paragraph](#paragraph1)
+    1. [Sub paragraph](#subparagraph1)
+3. [Another paragraph](#paragraph2)
+
 ## Univariate and multivariate analysis of metabolomics data
 
 **Statistics** are a critical step in metabolomics (and the other *omics*) data analysis, e.g. to:
