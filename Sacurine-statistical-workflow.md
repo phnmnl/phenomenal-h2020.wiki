@@ -16,6 +16,8 @@ By [**Etienne Thévenot**](http://etiennethevenot.pagesperso-orange.fr/) (last u
     3. [Orthogonal Partial Least Squares - Discriminant Analysis (OPLS-DA)](#4iii)
     4. [Selection of significant signatures](#4iv)
 5. [Enjoy your analyses!](#5)
+    1. [Formats](#5i)
+    2. [Feedback and help](#5ii)
 6. [Acknowledgements](#6)
 
 <a name="1"></a>
@@ -270,11 +272,13 @@ Signatures consisting of 2 (Random Forest) or 3 (PLS-DA, SVM) metabolites (i.e.,
 
 Thank you for working your way through the tutorial and enjoy further analyses with **your own data**.
 
-### Format
+<a name="5i"></a>
+### 5.i) Input format
 
 The **format** of the dataset consists of 3 tables: the **dataMatrix**, the **sampleMetadata**, and the **variableMetadata** tabulated files (.tsv files which you can open with spreadsheet software such as [Excel](https://products.office.com/en-us/excel) or [OpenOffice](https://www.openoffice.org/)). The column names of the **dataMatrix** (**sample names**) must be **exactly the same** as the row names of the **sampleMetadata**. The row names of the **dataMatrix** (**variable names**) must be **exactly the same** as the row names of the **variableMetadata**. Please use **alphanumerical characters** ([0-9], [a-z], [A-Z]) and '_' only in your sample and variable names, **without blanks**. No specific column name is required in the **sampleMetadata** (which should contain your factors of interest for the statistics). The 3 tables must have at least 1 column (in addition to the row names). More details about these formats can be found on slides 4-9 from [**this presentation**](http://workflow4metabolomics.org/sites/workflow4metabolomics.org/files/w4e2017-Data_processing.pdf).
 
-### Feedback and help
+<a name="5ii"></a>
+### 5.ii) Feedback and help
 
 Feel free to **report any feedback** to us by [**email**](mailto:phenomenal-help@ebi.ac.uk) or via the [**Online Feedback Form**](http://phenomenal-h2020.eu/home/help/).
 
