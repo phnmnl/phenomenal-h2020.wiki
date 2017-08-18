@@ -16,7 +16,7 @@ By [**Etienne Thévenot**](http://etiennethevenot.pagesperso-orange.fr/) (last u
     3. [Orthogonal Partial Least Squares - Discriminant Analysis (OPLS-DA)](#4iii)
     4. [Selection of significant signatures](#4iv)
 5. [Enjoy your analyses!](#5)
-    1. [Formats](#5i)
+    1. [Input format](#5i)
     2. [Feedback and help](#5ii)
 6. [Acknowledgements](#6)
 
