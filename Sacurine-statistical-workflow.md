@@ -17,7 +17,6 @@ By [**Etienne Thévenot**](http://etiennethevenot.pagesperso-orange.fr/) (last u
 
 <a name="1"></a>
 ## 1. Univariate and multivariate analysis of metabolomics data
-[Back to "Contents"](#contents)
 
 **Statistics** are a critical step in metabolomics (and the other *omics*) data analysis, e.g. to:
 1. **explore** the dataset (visualize the data, detect outlier samples or variables, identify cluster of samples)
@@ -32,6 +31,8 @@ Three **modules** have been developed in Galaxy to perform such statistics:
 They are available on the [**Workflow4Metabolomics**](http://workflow4metabolomics.org/) e-infrastructure ([**Guitton et al, 2017**](https://doi.org/10.1016/j.biocel.2017.07.002)), and also on the [**PhenoMeNal instance**](http://public.phenomenal-h2020.eu/) as described in the tutorial below. 
 
 These analyses take a input a sample by variable **table of intensities** (e.g. an MS peak table, or an NMR table of bucket intensities) in addition to, for steps 2-3, the values of the **response** (e.g. treatment, body mass index, etc.). They return metrics about samples (e.g. scores) or variables (e.g. **p-values**, loadings, **Variable Importance in Projection**).
+
+[Back to "Contents"](#contents)
 
 <a name="2"></a>
 ## 2. The "W4M univariate-multivariate-statistics" history (W4M00001)
