@@ -268,7 +268,17 @@ Signatures consisting of 2 (Random Forest) or 3 (PLS-DA, SVM) metabolites (i.e.,
 <a name="5"></a>
 ## 5. Enjoy your analyses!
 
-Thank you for working your way through the tutorial and enjoy further analyses with your own data. Feel free to **report any feedback** to us by [**email**](mailto:phenomenal-help@ebi.ac.uk) or via the [**Online Feedback Form**](http://phenomenal-h2020.eu/home/help/). Other tutorials are available on our website (see the PhenoMeNal [**wiki**](https://github.com/phnmnl/phenomenal-h2020/wiki)). 
+Thank you for working your way through the tutorial and enjoy further analyses with **your own data**.
+
+### Format
+
+The **format** of the dataset consists of 3 tables: the **dataMatrix**, the **sampleMetadata**, and the **variableMetadata** tabulated files (.tsv files which you can open with spreadsheet software such as [Excel](https://products.office.com/en-us/excel) or [OpenOffice](https://www.openoffice.org/)). The column names of the **dataMatrix** (**sample names**) must be **exactly the same** as the row names of the **sampleMetadata**. The row names of the **dataMatrix** (**variable names**) must be **exactly the same** as the row names of the **variableMetadata**. Please use **alphanumerical characters** ([0-9], [a-z], [A-Z]) and '_' only in your sample and variable names, **without blanks**. No specific column name is required in the **sampleMetadata** (which should contain your factors of interest for the statistics). The 3 tables must have at least 1 column (in addition to the row names). More details about these formats can be found on slides 4-9 from [**this presentation**](http://workflow4metabolomics.org/sites/workflow4metabolomics.org/files/w4e2017-Data_processing.pdf).
+
+### Feedback and help
+
+Feel free to **report any feedback** to us by [**email**](mailto:phenomenal-help@ebi.ac.uk) or via the [**Online Feedback Form**](http://phenomenal-h2020.eu/home/help/).
+
+Other tutorials are available on our website (see the PhenoMeNal [**wiki**](https://github.com/phnmnl/phenomenal-h2020/wiki)). 
 
 [Back to "Contents"](#contents)
 
