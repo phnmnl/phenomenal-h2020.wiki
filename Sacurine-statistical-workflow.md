@@ -160,12 +160,12 @@ Below is a description of some of the ouputs from each module. You can find **ad
 [Back to "Contents"](#contents)
 
 <a name="4i"></a>
-### i) Principal component analysis [6: Multivariate__figure.pdf]
+### i) Principal component analysis
 
 The defaults graphic is shown below (as we are more interested in the *gender* factor here, we asked to color the points from the score plots by setting `Ellipses` to *gender*, in the `Advanced graphical parameters`). We observe that the difference between genders is not main source of variance in the first two PCA dimensions.
 
 ![Galaxy PCA results](images/workflows/sacurine/Galaxy6-[Multivariate__figure.pdf].png)
-**PCA `summary` plot.** **Top left** `overview`: the **scree** plot (i.e., inertia barplot) suggests that 3 components may be sufficient to capture most of the inertia; **Top right** `outlier`: this graphics shows the distances within
+**Figure 4i: PCA `summary` plot.** **Top left** `overview`: the **scree** plot (i.e., inertia barplot) suggests that 3 components may be sufficient to capture most of the inertia; **Top right** `outlier`: this graphics shows the distances within
 and orthogonal to the projection plane (see [Hubert et al., 2005](https://pdfs.semanticscholar.org/250b/4f05982b491ad80ba8b986d958eedb69a6be.pdf)): the name of the samples with a high value for at least one of the distances are indicated; **Bottom left** `x-score`: the variance along each axis equals the variance captured by each component: it therefore depends on the total variance of the dataMatrix *X* and of the percentage of this variance captured by the component (indicated in the labels); it decreases when going from one component to a component with higher indice; **Bottom right** `x-loading`: the 3 variables with most extreme
 values (positive and negative) for each loading are black colored and labeled.
 
@@ -183,14 +183,15 @@ Note:
 [Back to "Contents"](#contents)
 
 <a name="4ii"></a>
-### ii) Univariate hypothesis testing [8: Univariate_Multivariate_variableMetadata.tsv]
+### ii) Univariate hypothesis testing
 
 ![Galaxy Univariate results](images/workflows/sacurine/Galaxy9-[Univariate_figure.pdf].png)
+**Figure 4ii:**
 
 [Back to "Contents"](#contents)
 
 <a name="4iii"></a>
-### iii) Orthogonal Partial Least Squares - Discriminant Analysis [13. Multivariate__figure.pdf]
+### iii) Orthogonal Partial Least Squares - Discriminant Analysis
 
 For **PLS (and OPLS)**, the **Y** response(s) must be provided to the `opls`
 method. **Y** can be either a numeric vector (respectively matrix) for single
@@ -199,7 +200,7 @@ method. **Y** can be either a numeric vector (respectively matrix) for single
 qualitative response:
 
 ![Galaxy OPLS-DA results](images/workflows/sacurine/Galaxy13-[Multivariate__figure.pdf].png)
-**OPLS-DA model of the gender response.** **Top left**:
+**Figure 4iii: OPLS-DA model of the gender response.** **Top left**:
 `significance` diagnostic: the **R2Y** and **Q2Y** of the model are compared
 with the corresponding values obtained after random permutation of the *y*
 response; **Top right**: `inertia` barplot: the graphic here suggests that 3
@@ -256,7 +257,7 @@ quite high R2Y and Q2Y values.
 [Back to "Contents"](#contents)
 
 <a name="4iv"></a>
-### iv) Selection of significant signatures [16: Biosigner_figure-tier.pdf]
+### iv) Selection of significant signatures
 
 #### Principle
 
@@ -279,7 +280,7 @@ Notes:
 Signatures consisting of 2 (Random Forest) or 3 (PLS-DA, SVM) metabolites (i.e., less than 3% of the initial features) were identified by biosigner (**[16: Biosigner__figure-tier.pdf]**). Testosterone glucuronide was common to all 3 signatures, and oxoglutaric acid and p-anisic acid to 2 of them. All selected metabolites had a clearcut difference of intensities between males and females (**[17: Biosigner__figure-boxplot.pdf]**). Prediction accuracies of the models restricted to the signatures (3% of the initial variables) were almost as good as (and superior to for PLS-DA) the models trained on the full dataset (**[18: Biosigner__information.txt]**).
 
 ![Galaxy Biosigner results](images/workflows/sacurine/Galaxy16-[Biosigner__figure-tier.pdf].png)
-Selected variables from the dataset for the **PLS-DA**, **Random Forest**, or **SVM** prediction of *gender*. The **S** tier corresponds to the final metabolite signature, i.e., metabolites which passed through all the selection steps.
+**Figure 4iv: 4Selected variables from the dataset for the PLS-DA, Random Forest, or SVM prediction of gender**. The **S** tier corresponds to the final metabolite signature, i.e., metabolites which passed through all the selection steps.
 
 [Back to "Contents"](#contents)
 
