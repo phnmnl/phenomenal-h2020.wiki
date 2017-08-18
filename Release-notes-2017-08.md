@@ -67,6 +67,33 @@ A Helm chart for deploying Galaxy on Kubernetes clusters and local minikube inst
 # Galaxy Tool versions
 | Section | Category | Tool | Version |
 | :-------- | :-------- | :-------- | --------: |
+| Generic | Get Data | upload |  |
+| Generic | Text Manipulation | fixedValueColumn |  |
+| Generic | Text Manipulation | catWrapper |  |
+| Generic | Text Manipulation | condense_characters |  |
+| Generic | Text Manipulation | convert_characters |  |
+| Generic | Text Manipulation | mergeCols |  |
+| Generic | Text Manipulation | CreateInterval |  |
+| Generic | Text Manipulation | cutWrapper |  |
+| Generic | Text Manipulation | changeCase |  |
+| Generic | Text Manipulation | pasteWrapper |  |
+| Generic | Text Manipulation | remove_beginning |  |
+| Generic | Text Manipulation | randomlines |  |
+| Generic | Text Manipulation | headWrapper |  |
+| Generic | Text Manipulation | tailWrapper |  |
+| Generic | Text Manipulation | trimmer |  |
+| Generic | Text Manipulation | wc_gnu |  |
+| Generic | Text Manipulation | secure_hash_message_digest |  |
+| Generic | Filter and Sort | filtering |  |
+| Generic | Filter and Sort | sorter |  |
+| Generic | Filter and Sort | grep |  |
+| Generic | Join, Subtract and Group | joiner |  |
+| Generic | Join, Subtract and Group | compare |  |
+| Generic | Join, Subtract and Group | grouping |  |
+| Generic | Join, Subtract and Group | zip-collection | 0.1 |
+| Generic | Statistics | gsummary |  |
+| Generic | Statistics | uniq |  |
+| Generic | Graph/Display Data | boxplot |  |
 | PhenoMeNal H2020 Tools | Transfer | metabolights-downloader | 0.1.0 |
 | PhenoMeNal H2020 Tools | Transfer | metabolights-labs-uploader | 0.1.0 |
 | PhenoMeNal H2020 Tools | Fluxomics | ramid | 0.1.0 |
