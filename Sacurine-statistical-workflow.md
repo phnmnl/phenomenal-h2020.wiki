@@ -34,7 +34,7 @@ The **workflow** ([**W4M00001**](https://doi.org/10.15454/1.4811121736910142E12)
 3. [**Orthogonal Partial Least Squares - Discriminant Analysis (OPLS-DA)**](https://en.wikipedia.org/wiki/Partial_least_squares_regression) modeling of gender
 4. Selection of significant signatures for prediction with either Partial Least Squares - Discriminant Analysis ([**PLS-DA**](https://en.wikipedia.org/wiki/Partial_least_squares_regression)), [**Random Forest**](https://en.wikipedia.org/wiki/Random_forest), or [**Support Vector Machine (SVM)**](https://en.wikipedia.org/wiki/Support_vector_machine).
 
-Note: More details about this history can be found on the Workflow4Metabolomics platform (**W4M00001**; [**DOI:10.15454/1.4811121736910142E12**](https://doi.org/10.15454/1.4811121736910142E12)).
+Note: More details about this history can be found on the [**Workflow4Metabolomics**](http://workflow4metabolomics.org/) platform (**W4M00001**; [**DOI:10.15454/1.4811121736910142E12**](https://doi.org/10.15454/1.4811121736910142E12)).
 
 ## Tutorial
 
@@ -48,7 +48,6 @@ The tutorial (which you can follow either with the **videos** or with the accomp
 - **modify the workflow** input parameters (optionally), 
 - and **run it** with either the example data or your own.
 
-**Enjoy your analyses** and feel free to **report any feedback** to us by [**email**](mailto:phenomenal-help@ebi.ac.uk) or via the [**Online Feedback Form**](http://phenomenal-h2020.eu/home/help/).
 
 Note: if you are new to Galaxy we strongly advise you to first read the [**"Galaxy 101 - What is Galaxy?"**](https://galaxyproject.org/tutorials/g101/) tutorial which will help you get a better understanding about the basic concepts when running workflows in Galaxy.
 
@@ -122,8 +121,9 @@ Now that we have successfully ran an imported history and workflow, we can look 
 ![Galaxy view results](images/workflows/sacurine/galaxy_view_results.png)
 
 Below is a description of some of the ouputs from each module. You can find **additional details about the statistical modules** (parameters, diagnostics, output files and graphics) in:
+* the documentation section at the bottom of the Galaxy pages (where you select your parameters) 
+* the course presentations on the Workflow4Metabolomics plaform about [**univariate**](http://workflow4metabolomics.org/sites/workflow4metabolomics.org/files/w4e2017-%20HOW_TO_HYPOTHESIS_TESTING.pdf) and [**multivariate**](http://workflow4metabolomics.org/sites/workflow4metabolomics.org/files/w4e2017--multivariate-statistics.pdf) statistics
 * the vignettes from the [**ropls**](http://bioconductor.org/packages/ropls/) and [**biosigner**](http://bioconductor.org/packages/biosigner/) packages
-* the course presentations on the Workflow4Metabolomics plaform about [**univariate**](http://workflow4metabolomics.org/sites/workflow4metabolomics.org/files/w4e2017-%20HOW_TO_HYPOTHESIS_TESTING.pdf) and [**multivariate**](http://workflow4metabolomics.org/sites/workflow4metabolomics.org/files/w4e2017--multivariate-statistics.pdf) statistics.
 
 ##### 1) **Principal component analysis [6: Multivariate__figure.pdf]**
 
@@ -222,7 +222,7 @@ quite high R2Y and Q2Y values.
 
 ##### 4) **Selection of significant signatures [16: Biosigner_figure-tier.pdf]**
 
-The **biosigner** module implements a new method to select variables which significantly contribute to the prediction performance of a classifier ([**Rinaudo et al., 2016**](https://doi.org/10.3389/fmolb.2016.00026/)):
+The **biosigner** module implements an innovative method to select variables which significantly contribute to the prediction performance of a binary classifier (i.e. for the discrimination between two classes; [**Rinaudo et al., 2016**](https://doi.org/10.3389/fmolb.2016.00026/)). The procedure is iterative: once a selection of variables has been found, the dataset is restricted to these significant variables, and the procedure is re-run until, for a given round, all candidate variables are found significant (in this case the signature consists of these variables), or until there is no variable left to be tested (in this case the signature is empty). The biosigner algorithm therefore returns a stable final **S** signature (possibly empty), in addition to several **tiers** (from **A** to **E**) corresponding to the variables discarded during one of the previous iterations (e.g., variables from the **A** tier were selected in all but the last iteration).
 
 **Feature selection**, i.e., the selection of the few features (i.e., the molecular signature) which are of highest discriminating value, is a critical step in building a robust and relevant classifier (such as **Partial Least Square Discriminant Analysis** (PLS-DA), **Random Forest** (RF) and **Support Vector Machines** (SVM)). Since the comprehensive analysis of all combinations of features is not computationally tractable, several **selection techniques** have been described. The major challenge for such methods is to be **fast** and extract **restricted and stable molecular signatures** which still provide **high performance** of the classifier.
 
@@ -369,7 +369,7 @@ index*.
 
 ## Enjoy your analyses!
 
-Thank you for working your way through the tutorial and enjoy further analyses with your own data. Other tutorials are available on our website (see the PhenoMeNal [**wiki**](https://github.com/phnmnl/phenomenal-h2020/wiki)).
+Thank you for working your way through the tutorial and enjoy further analyses with your own data. Feel free to **report any feedback** to us by [**email**](mailto:phenomenal-help@ebi.ac.uk) or via the [**Online Feedback Form**](http://phenomenal-h2020.eu/home/help/). Other tutorials are available on our website (see the PhenoMeNal [**wiki**](https://github.com/phnmnl/phenomenal-h2020/wiki)). 
 
 ## Acknowledgements
 
