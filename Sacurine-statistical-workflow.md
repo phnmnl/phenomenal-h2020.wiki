@@ -4,12 +4,12 @@ By [**Etienne Thévenot**](http://etiennethevenot.pagesperso-orange.fr/) (last u
 
 ## Contents
 
-1. [Univariate and multivariate analysis of metabolomics data](#I)
-2. [Some paragraph](#paragraph1)
+1. [Univariate and multivariate analysis of metabolomics data](#1)
+2. [The "W4M univariate-multivariate-statistics" history (W4M00001)](#2)
     1. [Sub paragraph](#subparagraph1)
-3. [Another paragraph](#paragraph2)
+3. [Tutorial](#3)
 
-## I. Univariate and multivariate analysis of metabolomics data <a name="I"></a>
+## 1. Univariate and multivariate analysis of metabolomics data <a name="1"></a>
 
 **Statistics** are a critical step in metabolomics (and the other *omics*) data analysis, e.g. to:
 1. **explore** the dataset (visualize the data, detect outlier samples or variables, identify cluster of samples)
@@ -25,7 +25,7 @@ They are available on the [**Workflow4Metabolomics**](http://workflow4metabolomi
 
 These analyses take a input a sample by variable **table of intensities** (e.g. an MS peak table, or an NMR table of bucket intensities) in addition to, for steps 2-3, the values of the **response** (e.g. treatment, body mass index, etc.). They return metrics about samples (e.g. scores) or variables (e.g. **p-values**, loadings, **Variable Importance in Projection**).
 
-## The "W4M univariate-multivariate-statistics" history (W4M00001)
+## 2. The "W4M univariate-multivariate-statistics" history (W4M00001) <a name="2"></a>
 
 This history, which is publicly available on the [**PhenoMeNal instance**](http://public.phenomenal-h2020.eu/), is an example of a statistical workflow applied to metabolomics data. The objective is to characterize the **physiological variations** of the **urine metabolome** with age, body mass index (BMI), and **gender** in a **human cohort** ([**Thévenot et al, 2015**](https://doi.org/10.1021/acs.jproteome.5b00354)).
 
@@ -43,7 +43,7 @@ The **workflow** ([**W4M00001**](https://doi.org/10.15454/1.4811121736910142E12)
 
 Note: More details about this history can be found on the [**Workflow4Metabolomics**](http://workflow4metabolomics.org/) platform (**W4M00001**; [**DOI:10.15454/1.4811121736910142E12**](https://doi.org/10.15454/1.4811121736910142E12)).
 
-## Tutorial
+## 3. Tutorial <a name="3"></a>
 
 The purpose of this tutorial is to **show you how to import and re-run the history**, to better understand how to use the statistical modules for your **own analyses**.
 
