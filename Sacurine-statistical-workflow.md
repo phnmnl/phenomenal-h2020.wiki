@@ -7,10 +7,10 @@ By [**Etienne Thévenot**](http://etiennethevenot.pagesperso-orange.fr/) (last u
 1. [Univariate and multivariate analysis of metabolomics data](#1)
 2. [The "W4M univariate-multivariate-statistics" history (W4M00001)](#2)
 3. [Tutorial](#3)
-    1. [Video](#i)
-    2. [Accompanying text with snapshots](#ii)
+    1. [Video](#3i)
+    2. [Accompanying text with snapshots](#3ii)
 4. [Interpretation of the results](#4)
-    1. [Principal component analysis](#aa)
+    1. [Principal component analysis](#4i)
 5. [Enjoy your analyses!](#5)
 6. [Acknowledgements](#6)
 
@@ -31,7 +31,8 @@ They are available on the [**Workflow4Metabolomics**](http://workflow4metabolomi
 
 These analyses take a input a sample by variable **table of intensities** (e.g. an MS peak table, or an NMR table of bucket intensities) in addition to, for steps 2-3, the values of the **response** (e.g. treatment, body mass index, etc.). They return metrics about samples (e.g. scores) or variables (e.g. **p-values**, loadings, **Variable Importance in Projection**).
 
-## 2. The "W4M univariate-multivariate-statistics" history (W4M00001) <a name="2"></a>
+<a name="2"></a>
+## 2. The "W4M univariate-multivariate-statistics" history (W4M00001)
 
 This history, which is publicly available on the [**PhenoMeNal instance**](http://public.phenomenal-h2020.eu/), is an example of a statistical workflow applied to metabolomics data. The objective is to characterize the **physiological variations** of the **urine metabolome** with age, body mass index (BMI), and **gender** in a **human cohort** ([**Thévenot et al, 2015**](https://doi.org/10.1021/acs.jproteome.5b00354)).
 
@@ -49,7 +50,8 @@ The **workflow** ([**W4M00001**](https://doi.org/10.15454/1.4811121736910142E12)
 
 Note: More details about this history can be found on the [**Workflow4Metabolomics**](http://workflow4metabolomics.org/) platform (**W4M00001**; [**DOI:10.15454/1.4811121736910142E12**](https://doi.org/10.15454/1.4811121736910142E12)).
 
-## 3. Tutorial <a name="3"></a>
+<a name="3"></a>
+## 3. Tutorial
 
 The purpose of this tutorial is to **show you how to import and re-run the history**, to better understand how to use the statistical modules for your **own analyses**.
 
@@ -63,7 +65,8 @@ The tutorial (which you can follow either with the **videos** or with the accomp
 
 Note: if you are new to Galaxy we strongly advise you to first read the [**"Galaxy 101 - What is Galaxy?"**](https://galaxyproject.org/tutorials/g101/) tutorial which will help you get a better understanding about the basic concepts when running workflows in Galaxy.
 
-### Video <a name="i"></a>
+<a name="3i"></a>
+### i) Video
 
 The complete workflow can be viewed in action by watching the following two video tutorials:
 
@@ -76,7 +79,8 @@ This video tutorial explains the procedure to load the workflow and match the lo
 
 [![load and run the workflow](http://img.youtube.com/vi/ABW9982s5gY/0.jpg)](http://www.youtube.com/watch?v=ABW9982s5gY)
 
-### Accompanying text with snapshots <a name="ii"></a>
+<a name="3ii"></a>
+### ii) Accompanying text with snapshots
 
 #### Step 1: Register and login
 On the welcome page of Galaxy you will find a **menu item "Login or register"**. Please make sure you are logged in before proceeding to step two. If you don't have an account yet, you can use the registration form to request access. If you proceed without an account you will not be able to extract the workflows and re-run it, you will only be able to view the results of the shared history.
@@ -133,14 +137,16 @@ Now that we have successfully ran an imported history and workflow, we can look 
 
 ![Galaxy view results](images/workflows/sacurine/galaxy_view_results.png)
 
-## 4. Interpretation of the results <a name="4"></a>
+<a name="4"></a>
+## 4. Interpretation of the results
 
 Below is a description of some of the ouputs from each module. You can find **additional details about the statistical modules** (parameters, diagnostics, output files and graphics) in:
 * the documentation section at the bottom of the Galaxy pages (where you select your parameters) 
 * the course presentations on the [**Workflow4Metabolomics**](http://workflow4metabolomics.org/) plaform about [**univariate**](http://workflow4metabolomics.org/sites/workflow4metabolomics.org/files/w4e2017-%20HOW_TO_HYPOTHESIS_TESTING.pdf) and [**multivariate**](http://workflow4metabolomics.org/sites/workflow4metabolomics.org/files/w4e2017--multivariate-statistics.pdf) statistics
 * the vignettes from the [**ropls**](http://bioconductor.org/packages/ropls/) and [**biosigner**](http://bioconductor.org/packages/biosigner/) packages
 
-### 1) **Principal component analysis [6: Multivariate__figure.pdf]**
+<a name="4i"></a>
+### i) Principal component analysis [6: Multivariate__figure.pdf]
 
 The defaults graphic is shown below (as we are more interested in the *gender* factor here, we asked to color the points from the score plots by setting `Ellipses` to *gender*, in the `Advanced graphical parameters`). We observe that the difference between genders is not main source of variance in the first two PCA dimensions.
 
@@ -160,11 +166,13 @@ Note:
 
 5. The values of the variance captured by the 9 components can be seen in the **[7. Multivariate_information.txt]** text file
 
-### 2) **Univariate hypothesis testing [8: Univariate_Multivariate_variableMetadata.tsv]**
+<a name="4ii"></a>
+### ii) Univariate hypothesis testing [8: Univariate_Multivariate_variableMetadata.tsv]
 
 ![Galaxy Univariate results](images/workflows/sacurine/Galaxy9-[Univariate_figure.pdf].png)
 
-### 3) **Partial least-squares: PLS and PLS-DA [13. Multivariate__figure.pdf]**
+<a name="4iii"></a>
+### iii) Orthogonal Partial Least Squares - Discriminant Analysis [13. Multivariate__figure.pdf]
 
 For **PLS (and OPLS)**, the **Y** response(s) must be provided to the `opls`
 method. **Y** can be either a numeric vector (respectively matrix) for single
@@ -227,7 +235,8 @@ and the (selected; default = 1) orthogonal component as ordinate.
 We see that our model with 3 predictive (*pre*) components has significant and
 quite high R2Y and Q2Y values.
 
-### 4) **Selection of significant signatures [16: Biosigner_figure-tier.pdf]**
+<a name="4iv"></a>
+### iv) Selection of significant signatures [16: Biosigner_figure-tier.pdf]
 
 #### Principle
 
@@ -252,10 +261,12 @@ Signatures consisting of 2 (Random Forest) or 3 (PLS-DA, SVM) metabolites (i.e.,
 ![Galaxy Biosigner results](images/workflows/sacurine/Galaxy16-[Biosigner__figure-tier.pdf].png)
 Selected variables from the dataset for the **PLS-DA**, **Random Forest**, or **SVM** prediction of *gender*. The **S** tier corresponds to the final metabolite signature, i.e., metabolites which passed through all the selection steps.
 
-## 5. Enjoy your analyses! <a name="5"></a>
+<a name="5"></a>
+## 5. Enjoy your analyses!
 
 Thank you for working your way through the tutorial and enjoy further analyses with your own data. Feel free to **report any feedback** to us by [**email**](mailto:phenomenal-help@ebi.ac.uk) or via the [**Online Feedback Form**](http://phenomenal-h2020.eu/home/help/). Other tutorials are available on our website (see the PhenoMeNal [**wiki**](https://github.com/phnmnl/phenomenal-h2020/wiki)). 
 
-## 6. Acknowledgements <a name="6"></a>
+<a name="6"></a>
+## 6. Acknowledgements
 
 All of these Galaxy modules have been containerized by [**Pierrick Roger**](https://fr.linkedin.com/in/pierrick-roger-mele-90022434/en) and integrated into the PhenoMeNal instance with the help of [**Pablo Moreno**](https://www.ebi.ac.uk/about/people/pablo-moreno). [**Michael van Vliet**](https://www.researchgate.net/profile/Michael_Vliet) did a huge work in improving and testing this tutorial.
