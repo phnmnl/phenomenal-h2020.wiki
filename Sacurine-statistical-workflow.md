@@ -1,6 +1,6 @@
 # Univariate hypothesis testing, multivariate modeling, and feature selection
 
-By [**Etienne Thévenot**](http://etiennethevenot.pagesperso-orange.fr/) (last updated: 2017-08-15)
+By [**Etienne Thévenot**](http://etiennethevenot.pagesperso-orange.fr/) (last updated: 2017-08-18)
 
 <a name="contents"></a>
 ## Contents
@@ -160,8 +160,10 @@ Below is a description of some of the ouputs from each module. You can find **ad
 [Back to "Contents"](#contents)
 
 <a name="4i"></a>
-### 4.i) Principal component analysis
+### 4.i) Principal component analysis (PCA)
 
+The **multivariate** module enables to perform either **principal component analysis** (PCA), **partial least-squares** (PLS and PLS-DA), and **orthogonal partial least-squares** (OPLS and OPLS-DA, see [section 4.iii](#4iii)). Here, the `Y Response` parameter has been set to 'none' in order to perform unsupervised PCA data exploration.
+ 
 The defaults graphic is shown below (as we are more interested in the *gender* factor here, we asked to color the points from the score plots by setting `Ellipses` to *gender*, in the `Advanced graphical parameters`). We observe that the difference between genders is not main source of variance in the first two PCA dimensions.
 
 ![Galaxy PCA results](images/workflows/sacurine/Galaxy6-[Multivariate__figure.pdf].png)
@@ -192,13 +194,29 @@ For each variable, we get in the 3 columns added to the **variableMetadata** fil
 * the corrected *p*-value (**_fdr** column)
 * the indicator of significance at our input threshold (**_sig**)
 
+The **boxplots** from all variables with significant mean difference between genders are available within the **[9. Univariate_figure.pdf]** file.
+
 ![Galaxy Univariate results](images/workflows/sacurine/Galaxy9-[Univariate_figure.pdf].png)
-**Figure 4.ii: Boxplots from all variables with significant mean difference between genders ([9. Univariate_figure.pdf])**. *Testosterone glucuronide* is very significant (corrected *p*-value < 1e-9; page nb 38). The male volunteer (#38) has a suprisingly low measured concentration. 
+**Figure 4.ii: Boxplot from all variables with significant mean difference between genders ([9. Univariate_figure.pdf])**. *Testosterone glucuronide* is very significant (corrected *p*-value < 1e-9; page nb 38). The male volunteer (#38) has a suprisingly low measured concentration. 
 
 [Back to "Contents"](#contents)
 
 <a name="4iii"></a>
-### 4.iii) Orthogonal Partial Least Squares - Discriminant Analysis
+### 4.iii) Orthogonal Partial Least Squares - Discriminant Analysis (OPLS-DA)
+
+Latent variable modeling with Principal Component Analysis (PCA) and Partial Least Squares (PLS) are powerful methods for visualization, regression, classification, and feature selection of omics data where the number of variables exceeds the number of samples and with multicollinearity among variables (Wold et al, 2001; Thenenhaus, 1998; Wehrens, 2011; Eriksson et al, 2006; Trygg et al, 2007). Orthogonal Partial Least Squares (OPLS) enables to separately model the variation correlated (predictive) to the factor of interest and the uncorrelated (orthogonal) variation (Trygg and Wold, 2002). While performing similarly to PLS, OPLS facilitates interpretation. Successful applications of these chemometrics techniques include spectroscopic data such as Raman spectroscopy, nuclear magnetic resonance (NMR), mass spectrometry (MS) in metabolomics and proteomics, but also transcriptomics data. In addition to scores, loadings and weights plots, the module provides metrics and graphics to determine the optimal number of components (e.g. with the R2 and Q2 coefficients; Wold et al, 2001; Thenenhaus, 1998; Eriksson et al, 2006), check the validity of the model by permutation testing (Szymanska et al, 2012), detect outliers (Wold et al, 2001; Thenenhaus, 1998; Hubert et al, 2005), and provide several metrics to assess the importance of the variables in the model (e.g. Variable Importance in Projection or regression coefficients; Wold et al, 2001; Mehmood et al, 2012; Galindo-Prieto et al, 2014). The module is an implementation of the ropls R package available from Bioconductor (Thevenot et al, 2015).
+
+Comments
+Overfitting
+Overfitting (i.e., building a model with good performances on the training set but poor performances on a new test set) is a major caveat of machine learning techniques applied to data sets with more variables than samples. A simple simulation with a random dataMatrix and a random response shows that perfect PLS-DA classification can be achieved as soon as the number of variables exceeds the number of samples (Wehrens, 2011). It is therefore essential to check that the Q2 value of the model is significant by random permutation of the labels: the number of permutations (advanced computational parameter) is set to 20 by default but should be increased for confirmation of the results.
+VIP from OPLS models
+The classical VIP metric is not useful for OPLS modeling of a single response since (Galindo-Prieto et al, 2014; Thevenot et al, 2015). In fact, when features are standardized, we can demonstrate a mathematical relationship between VIP and p-values from a Pearson correlation test (Thevenot et al, 2015): classical VIP are therefore univariate for OPLS(-DA) models (and identical whatever the number of orthogonal components of the model).
+Galindo-Prieto et al. (2014) have therefore recently suggested new VIP metrics for OPLS, VIP*pred* and VIP*ortho*, to separately measure the influence of the features in the modeling of the dispersion correlated to, and orthogonal to the response, respectively.
+For OPLS(-DA) models, the output variableMetadata contains the 2 metrics: VIP_pred is a measure of the variable importance in prediction and VIP_ortho is a measure of the variable importance in orthogonal modeling. VIP_pred and VIP_ortho are scaled as the classical VIP (i.e., the mean of their squared values equals 1).
+(Orthogonal) Partial Least Squares Discriminant Analysis: (O)PLS-DA
+The approach for discriminant analysis implemented in the module relies on internal conversion of the response into a dummy vector (resp. a matrix when the number of classes is > 2), mean-centering and unit-variance scaling of the vector (resp. the matrix), and PLS (resp. PLS2) regression modeling.
+When the sizes of the 2 classes are unbalanced, Brereton and Lloyd (2014) have demonstrated that a bias is introduced in the computation of the decision rule, which penalizes the class with the highest size. In the multiclass case, the proportions of 0 and 1 in the columns is usually unbalanced (even in the case of balanced size of the classes) resulting in a bias (Brereton and Llyod, 2014).
+With the current implementation of the module, we thus recommend to stick to binary discrimination and use balanced classes for optimal use.
 
 For **PLS (and OPLS)**, the **Y** response(s) must be provided to the `opls`
 method. **Y** can be either a numeric vector (respectively matrix) for single
