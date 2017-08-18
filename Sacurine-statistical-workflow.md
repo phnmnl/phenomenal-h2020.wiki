@@ -2,8 +2,6 @@
 
 By [**Etienne Thévenot**](http://etiennethevenot.pagesperso-orange.fr/) (last updated: 2017-08-15)
 
-<a href="http://workflow4metabolomics.org/"><img src="images/workflows/sacurine/w4m.png" border="0" width="50" alt="w4m logo"></a>
-
 ## Univariate and Multivariate Analysis of Metabolomics Data
 
 **Statistics** are a critical step in metabolomics (and the other *omics*) data analysis, e.g. to:
