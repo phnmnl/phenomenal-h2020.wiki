@@ -11,7 +11,10 @@ By [**Etienne Thévenot**](http://etiennethevenot.pagesperso-orange.fr/) (last u
     1. [Video](#3i)
     2. [Accompanying text with snapshots](#3ii)
 4. [Interpretation of the results](#4)
-    1. [Principal component analysis](#4i)
+    1. [Principal component analysis (PCA)](#4i)
+    2. [Univariate hypothesis testing](#4ii)
+    3. [Orthogonal Partial Least Squares - Discriminant Analysis (OPLS-DA)](#4iii)
+    4. [Selection of significant signatures](#4iv)
 5. [Enjoy your analyses!](#5)
 6. [Acknowledgements](#6)
 
@@ -53,6 +56,8 @@ The **workflow** ([**W4M00001**](https://doi.org/10.15454/1.4811121736910142E12)
 
 Note: More details about this history can be found on the [**Workflow4Metabolomics**](http://workflow4metabolomics.org/) platform (**W4M00001**; [**DOI:10.15454/1.4811121736910142E12**](https://doi.org/10.15454/1.4811121736910142E12)).
 
+[Back to "Contents"](#contents)
+
 <a name="3"></a>
 ## 3. Tutorial
 
@@ -81,6 +86,8 @@ The complete workflow can be viewed in action by watching the following two vide
 This video tutorial explains the procedure to load the workflow and match the loaded data to the inputs of the workflow.
 
 [![load and run the workflow](http://img.youtube.com/vi/ABW9982s5gY/0.jpg)](http://www.youtube.com/watch?v=ABW9982s5gY)
+
+[Back to "Contents"](#contents)
 
 <a name="3ii"></a>
 ### ii) Accompanying text with snapshots
@@ -140,6 +147,8 @@ Now that we have successfully ran an imported history and workflow, we can look 
 
 ![Galaxy view results](images/workflows/sacurine/galaxy_view_results.png)
 
+[Back to "Contents"](#contents)
+
 <a name="4"></a>
 ## 4. Interpretation of the results
 
@@ -147,6 +156,8 @@ Below is a description of some of the ouputs from each module. You can find **ad
 * the documentation section at the bottom of the Galaxy pages (where you select your parameters) 
 * the course presentations on the [**Workflow4Metabolomics**](http://workflow4metabolomics.org/) plaform about [**univariate**](http://workflow4metabolomics.org/sites/workflow4metabolomics.org/files/w4e2017-%20HOW_TO_HYPOTHESIS_TESTING.pdf) and [**multivariate**](http://workflow4metabolomics.org/sites/workflow4metabolomics.org/files/w4e2017--multivariate-statistics.pdf) statistics
 * the vignettes from the [**ropls**](http://bioconductor.org/packages/ropls/) and [**biosigner**](http://bioconductor.org/packages/biosigner/) packages
+
+[Back to "Contents"](#contents)
 
 <a name="4i"></a>
 ### i) Principal component analysis [6: Multivariate__figure.pdf]
@@ -169,10 +180,14 @@ Note:
 
 5. The values of the variance captured by the 9 components can be seen in the **[7. Multivariate_information.txt]** text file
 
+[Back to "Contents"](#contents)
+
 <a name="4ii"></a>
 ### ii) Univariate hypothesis testing [8: Univariate_Multivariate_variableMetadata.tsv]
 
 ![Galaxy Univariate results](images/workflows/sacurine/Galaxy9-[Univariate_figure.pdf].png)
+
+[Back to "Contents"](#contents)
 
 <a name="4iii"></a>
 ### iii) Orthogonal Partial Least Squares - Discriminant Analysis [13. Multivariate__figure.pdf]
@@ -238,6 +253,8 @@ and the (selected; default = 1) orthogonal component as ordinate.
 We see that our model with 3 predictive (*pre*) components has significant and
 quite high R2Y and Q2Y values.
 
+[Back to "Contents"](#contents)
+
 <a name="4iv"></a>
 ### iv) Selection of significant signatures [16: Biosigner_figure-tier.pdf]
 
@@ -264,12 +281,18 @@ Signatures consisting of 2 (Random Forest) or 3 (PLS-DA, SVM) metabolites (i.e.,
 ![Galaxy Biosigner results](images/workflows/sacurine/Galaxy16-[Biosigner__figure-tier.pdf].png)
 Selected variables from the dataset for the **PLS-DA**, **Random Forest**, or **SVM** prediction of *gender*. The **S** tier corresponds to the final metabolite signature, i.e., metabolites which passed through all the selection steps.
 
+[Back to "Contents"](#contents)
+
 <a name="5"></a>
 ## 5. Enjoy your analyses!
 
 Thank you for working your way through the tutorial and enjoy further analyses with your own data. Feel free to **report any feedback** to us by [**email**](mailto:phenomenal-help@ebi.ac.uk) or via the [**Online Feedback Form**](http://phenomenal-h2020.eu/home/help/). Other tutorials are available on our website (see the PhenoMeNal [**wiki**](https://github.com/phnmnl/phenomenal-h2020/wiki)). 
 
+[Back to "Contents"](#contents)
+
 <a name="6"></a>
 ## 6. Acknowledgements
 
 All of these Galaxy modules have been containerized by [**Pierrick Roger**](https://fr.linkedin.com/in/pierrick-roger-mele-90022434/en) and integrated into the PhenoMeNal instance with the help of [**Pablo Moreno**](https://www.ebi.ac.uk/about/people/pablo-moreno). [**Michael van Vliet**](https://www.researchgate.net/profile/Michael_Vliet) did a huge work in improving and testing this tutorial.
+
+[Back to "Contents"](#contents)
