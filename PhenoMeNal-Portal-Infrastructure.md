@@ -22,7 +22,7 @@ AAP stands for Authentication and Authorisation Protocol which is developed and 
 * Code Base Repo: TBA
 * Container Repo: N/a
 
-
+APP is hosted in the PhenoMeNal Kubenetes cluster. It must be hosted within the Elixir cloud infrastructure. The PhenoMeNal Portal will redirect the users to the APP web interface where users can login with their own accounts. Once a user was logged in, the user would be returning back to the PhenoMeNal Portal main frontend with a valid JWT token (JSON Web Token) which can be used to trigger API calls for Cloud Research Environment deployment.
 
 
 
