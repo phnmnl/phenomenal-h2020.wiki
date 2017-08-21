@@ -1,15 +1,15 @@
-## Overview
+# Overview
 The PhenoMeNal Portal is also branded as [PhenoMeNal Gateway](https://portal.phenomenal-h2020.eu/home), that allows users to deploy their own Cloud Research Environment on different cloud platforms. At the moment, the PhenoMeNal Portal now supports OpenStack, Amazon Web Services, and Google Cloud Engine. More cloud platforms will be supported in future release, for example, Microsoft Azure. 
 
-## Infrastructure of the PhenoMeNal Portal
+# Infrastructure of the PhenoMeNal Portal
 The PhenoMeNal Portal now consists a number of components which has been containerised in docker containers and has been running in Kubenetes cluster.
 
-# Kubenetes Cluster
+## Kubenetes Cluster
 Kubernetes (commonly referred to as "K8s") is an open-source system for automating deployment, scaling and management of containerised applications. It aims to provide a platform for automating deployment, scaling, and operations of application containers across clusters of hosts. It supports a range of container tools, including Docker. The current PhenoMeNal Kubenetes cluster is running Docker container tool.
 
 In order to set up the Kubenetes cluster, the helm deployment settings are required to be defined. [https://github.com/phnmnl/helm-charts](https://github.com/phnmnl/helm-charts) is the helm deployment setting for the PhenoMeNal Kubenetes cluster.
 
-# Main Frontend for Portal + App Library + Wiki
+## Main Frontend for Portal + App Library + Wiki
 The main frontend for Portal + App Library + Wiki is a web interface that is publicly hosted at [https://portal.phenomenal-h2020.eu/](https://portal.phenomenal-h2020.eu/home). Its development version of the PhenoMeNal portal is hosted at [https://portaldev.phenomenal-h2020.eu/](https://portaldev.phenomenal-h2020.eu/home)
 * Languages used: Angular 2+, HTML5, CSS3
 * Code Base Repo: [https://github.com/phnmnl/ng2-phenomenal-portal](https://github.com/phnmnl/ng2-phenomenal-portal)
@@ -19,7 +19,7 @@ The main frontend for Portal + App Library + Wiki is a Single Page Application (
 
 The Main Frontend provides a web interface that allows users to deploy Cloud Research Environment, searching for tutorials and applications within the PhenoMeNal Portal by making AJAX calls to the backend components of the PhenoMeNal Portal. The Backend components includes the following AAP, App Library PHP middleware, User and Audit database, Github Wiki Caching middleware.
 
-# AAP
+## AAP
 
 AAP stands for Authentication and Authorisation Protocol which is developed and maintained by [Elixir](https://www.elixir-europe.org/). It is a Single Sign-On facility that allows users to register and login to the PhenoMeNal Portal with their existing accounts. At the moment, AAP Supports institutional account, ORCHID, LinkedIn, and Google account. 
 
@@ -29,15 +29,15 @@ AAP stands for Authentication and Authorisation Protocol which is developed and 
 
 APP is hosted in the PhenoMeNal Kubenetes cluster. It must be hosted within the Elixir cloud infrastructure. The PhenoMeNal Portal will redirect the users to the APP web interface where users can login with their own accounts. Once a user was logged in, the user would be returning back to the PhenoMeNal Portal main frontend with a valid JWT token (JSON Web Token) which can be used to trigger API calls for Cloud Research Environment deployment.
 
-# App Library PHP Middleware
+## App Library PHP Middleware
 
-# User and Audit Metadata Backend
+## User and Audit Metadata Backend
 
-# User and Audit Metadata MySQL database
+## User and Audit Metadata MySQL database
 
-# Github Wiki Caching middleware
+## Github Wiki Caching middleware
 
-# Domain-specific Frontend to TSI Cloud Portal
+## Domain-specific Frontend to TSI Cloud Portal
 
 
 
