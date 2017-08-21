@@ -44,7 +44,7 @@ The User and Audit Metadata backend is a PHP middleware that handle requests fro
 * Code Base Repo: [https://github.com/phnmnl/portal-metadata-backend](https://github.com/phnmnl/portal-metadata-backend)
 * Container Repo: [https://github.com/phnmnl/container-portal-metadata-backend](https://github.com/phnmnl/container-portal-metadata-backend)
 
-
+This code base is developed using PHP 7.1 and SLIM framework. For the reference of how SLIM framework works, please refers to [https://www.slimframework.com/](https://www.slimframework.com/).
 
 ## User and Audit Metadata MySQL database
 
