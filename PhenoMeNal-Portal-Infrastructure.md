@@ -16,7 +16,11 @@ The Main Frontend provides a web interface that allows users to deploy Cloud Res
 
 # AAP
 
+AAP stands for Authentication and Authorisation Protocol which is developed and maintained by [Elixir](https://www.elixir-europe.org/). It is a Single Sign-On facility that allows users to register and login to the PhenoMeNal Portal with their existing accounts. At the moment, AAP Supports institutional account, ORCHID, LinkedIn, and Google account. 
 
+* Languages used: Java 8, Spring Boot, Spring MVC
+* Code Base Repo: TBA
+* Container Repo: N/a
 
 
 
