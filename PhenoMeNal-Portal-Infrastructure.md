@@ -9,5 +9,5 @@ The main frontend for Portal + App Library + Wiki is a web interface that is pub
 * Languages used: Angular 2+, HTML5, CSS3
 * Code Base Repo: [https://github.com/phnmnl/ng2-phenomenal-portal](https://github.com/phnmnl/ng2-phenomenal-portal)
 * Container Repo: [https://github.com/phnmnl/container-phenomenal-portal](https://github.com/phnmnl/container-phenomenal-portal)
-* Description: 
+* Description: The main frontend for Portal + App Library + Wiki is a Single Page Application (SPA) developed by using a Javascript framework called Angular (Formerly known as Angular 2+) supported by Google. This Javascript framework enables fast application development, fast web page rendering, taking advantages of using Model-View-Controller and it is ideal for responsive application development. 
 
