@@ -20,7 +20,6 @@ The main frontend for Portal + App Library + Wiki is a Single Page Application (
 The Main Frontend provides a web interface that allows users to deploy Cloud Research Environment, searching for tutorials and applications within the PhenoMeNal Portal by making AJAX calls to the backend components of the PhenoMeNal Portal. The Backend components includes the following AAP, App Library PHP middleware, User and Audit database, Github Wiki Caching middleware.
 
 ## AAP
-
 AAP stands for Authentication and Authorisation Protocol which is developed and maintained by [Elixir](https://www.elixir-europe.org/). It is a Single Sign-On facility that allows users to register and login to the PhenoMeNal Portal with their existing accounts. At the moment, AAP Supports institutional account, ORCHID, LinkedIn, and Google account. 
 
 * Languages used: Java 8, Spring Boot, Spring MVC
@@ -30,10 +29,13 @@ AAP stands for Authentication and Authorisation Protocol which is developed and 
 APP is hosted in the PhenoMeNal Kubenetes cluster. It must be hosted within the Elixir cloud infrastructure. The PhenoMeNal Portal will redirect the users to the APP web interface where users can login with their own accounts. Once a user was logged in, the user would be returning back to the PhenoMeNal Portal main frontend with a valid JWT token (JSON Web Token) which can be used to trigger API calls for Cloud Research Environment deployment.
 
 ## App Library PHP Middleware
+App Library PHP middleware is a software programme that constantly fetches README.md of containerised applications from the PhenoMeNal GitHub Repository. Each developer who is responsible for the containerisation of applications must write README.md and place it at the top of the directory in the master branch. App Library PHP middleware will then be able to fetch and parse the information within README.md and return them back as JSON responses. The PhenoMeNal main frontend portal will then consume the JSON responses and display information accordingly.
 
 * Languages used: PHP 5
 * Code Base Repo: [https://github.com/phnmnl/php-phenomenal-portal-app-library](https://github.com/phnmnl/php-phenomenal-portal-app-library)
 * Container Repo: [https://github.com/phnmnl/container-phenomenal-portal-app-library](https://github.com/phnmnl/container-phenomenal-portal-app-library)
+
+The App Library PHP middleware will not be updated automatically. The administrator is required to add a new repo directory to the config file, a command will then need to be run for caching README.md at the middleware. For further information please visit [App Library PHP middleware](https://github.com/phnmnl/php-phenomenal-portal-app-library) 
 
 ## User and Audit Metadata Backend
 
