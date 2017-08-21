@@ -5,7 +5,7 @@ The PhenoMeNal Portal is also branded as [PhenoMeNal Gateway](https://portal.phe
 The PhenoMeNal Portal now consists a number of components which has been containerised in docker containers and has been running in Kubenetes cluster.
 
 # Main Frontend for Portal + App Library + Wiki
-The main frontend for Portal + App Library + Wiki is a web interface that is hosted at [https://portal.phenomenal-h2020.eu/](https://portal.phenomenal-h2020.eu/home).
+The main frontend for Portal + App Library + Wiki is a web interface that is publicly hosted at [https://portal.phenomenal-h2020.eu/](https://portal.phenomenal-h2020.eu/home). Its development version of the PhenoMeNal portal is hosted at [https://portaldev.phenomenal-h2020.eu/](https://portaldev.phenomenal-h2020.eu/home)
 * Languages used: Angular 2+, HTML5, CSS3
 * Code Base Repo: [https://github.com/phnmnl/ng2-phenomenal-portal](https://github.com/phnmnl/ng2-phenomenal-portal)
 * Container Repo: [https://github.com/phnmnl/container-phenomenal-portal](https://github.com/phnmnl/container-phenomenal-portal)
