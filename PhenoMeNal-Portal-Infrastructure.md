@@ -31,11 +31,23 @@ APP is hosted in the PhenoMeNal Kubenetes cluster. It must be hosted within the 
 
 ## App Library PHP Middleware
 
+* Languages used: PHP 5
+* Code Base Repo: [https://github.com/phnmnl/php-phenomenal-portal-app-library](https://github.com/phnmnl/php-phenomenal-portal-app-library)
+* Container Repo: [https://github.com/phnmnl/container-phenomenal-portal-app-library](https://github.com/phnmnl/container-phenomenal-portal-app-library)
+
 ## User and Audit Metadata Backend
+
+* Languages used: PHP 7.1, SLIM Framework
+* Code Base Repo: [https://github.com/phnmnl/portal-metadata-backend](https://github.com/phnmnl/portal-metadata-backend)
+* Container Repo: [https://github.com/phnmnl/container-portal-metadata-backend](https://github.com/phnmnl/container-portal-metadata-backend)
 
 ## User and Audit Metadata MySQL database
 
 ## Github Wiki Caching middleware
+
+* Languages used: PHP 5
+* Code Base Repo: [https://github.com/phnmnl/php-phenomenal-portal-wiki](https://github.com/phnmnl/php-phenomenal-portal-wiki)
+* Container Repo: [https://github.com/phnmnl/container-phenomenal-portal-wiki](https://github.com/phnmnl/container-phenomenal-portal-wiki)
 
 ## Domain-specific Frontend to TSI Cloud Portal
 
