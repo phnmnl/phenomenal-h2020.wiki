@@ -7,6 +7,8 @@ The PhenoMeNal Portal now consists a number of components which has been contain
 # Kubenetes Cluster
 Kubernetes (commonly referred to as "K8s") is an open-source system for automating deployment, scaling and management of containerised applications. It aims to provide a platform for automating deployment, scaling, and operations of application containers across clusters of hosts. It supports a range of container tools, including Docker. The current PhenoMeNal Kubenetes cluster is running Docker container tool.
 
+In order to set up the Kubenetes cluster, the helm deployment settings are required to be defined. [https://github.com/phnmnl/helm-charts](https://github.com/phnmnl/helm-charts) is the helm deployment setting for the PhenoMeNal Kubenetes cluster.
+
 # Main Frontend for Portal + App Library + Wiki
 The main frontend for Portal + App Library + Wiki is a web interface that is publicly hosted at [https://portal.phenomenal-h2020.eu/](https://portal.phenomenal-h2020.eu/home). Its development version of the PhenoMeNal portal is hosted at [https://portaldev.phenomenal-h2020.eu/](https://portaldev.phenomenal-h2020.eu/home)
 * Languages used: Angular 2+, HTML5, CSS3
