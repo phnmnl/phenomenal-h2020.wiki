@@ -38,7 +38,7 @@ App Library PHP middleware is a software programme that constantly fetches READM
 The App Library PHP middleware will not be updated automatically. The administrator is required to add a new repo directory to the config file, a command will then need to be run for caching README.md at the middleware. For further information please visit [App Library PHP middleware](https://github.com/phnmnl/php-phenomenal-portal-app-library) 
 
 ## User and Audit Metadata Backend
-The User and Audit Metadata backend is a PHP middleware that handle requests from the PhenoMeNal Portal main frontend, including fetching user and audit metadata, adding user and audit metadata to the database. For example, the agreement and term and conditions of users will be recorded in the User and Audit Metadata MySQL database when a user agrees the terms before using the PhenoMeNal Portal.
+The User and Audit Metadata backend is a PHP middleware that handle requests from the PhenoMeNal Portal main frontend, including fetching user and audit metadata, adding user and audit metadata to the database. The user and audit metadata are generated through the use of the PhenoMeNal Portal. For example, the agreement and term and conditions of users will be recorded in the User and Audit Metadata MySQL database when a user agrees the terms before using the PhenoMeNal Portal.
 
 * Languages used: PHP 7.1, SLIM Framework
 * Code Base Repo: [https://github.com/phnmnl/portal-metadata-backend](https://github.com/phnmnl/portal-metadata-backend)
@@ -47,8 +47,10 @@ The User and Audit Metadata backend is a PHP middleware that handle requests fro
 This code base is developed using PHP 7.1 and SLIM framework. For the reference of how SLIM framework works, please refers to [https://www.slimframework.com/](https://www.slimframework.com/).
 
 ## User and Audit Metadata MySQL database
+The User and Audit Metadata MySQL database provides the persistence for User and Audit Metadata which are generated through the use of the PhenoMeNal Portal. MySQL database settings have been extracted and stored in the helm deployment setting, which can be easily modified by the administrator.
 
 ## Github Wiki Caching middleware
+Github Wiki Caching middleware is a software programme that constantly fetches the content of Wiki from [a PhenoMeNal GitHub Repository](https://github.com/phnmnl/phenomenal-h2020/wiki). Github Wiki Caching middleware will then be able to fetch and parse the information within Wiki and return them back as JSON responses. The PhenoMeNal main frontend portal will then consume the JSON responses and display information accordingly.
 
 * Languages used: PHP 5
 * Code Base Repo: [https://github.com/phnmnl/php-phenomenal-portal-wiki](https://github.com/phnmnl/php-phenomenal-portal-wiki)
