@@ -38,10 +38,13 @@ App Library PHP middleware is a software programme that constantly fetches READM
 The App Library PHP middleware will not be updated automatically. The administrator is required to add a new repo directory to the config file, a command will then need to be run for caching README.md at the middleware. For further information please visit [App Library PHP middleware](https://github.com/phnmnl/php-phenomenal-portal-app-library) 
 
 ## User and Audit Metadata Backend
+The User and Audit Metadata backend is a PHP middleware that handle requests from the PhenoMeNal Portal main frontend, including fetching user and audit metadata, adding user and audit metadata to the database. For example, the agreement and term and conditions of users will be recorded in the User and Audit Metadata MySQL database when a user agrees the terms before using the PhenoMeNal Portal.
 
 * Languages used: PHP 7.1, SLIM Framework
 * Code Base Repo: [https://github.com/phnmnl/portal-metadata-backend](https://github.com/phnmnl/portal-metadata-backend)
 * Container Repo: [https://github.com/phnmnl/container-portal-metadata-backend](https://github.com/phnmnl/container-portal-metadata-backend)
+
+
 
 ## User and Audit Metadata MySQL database
 
