@@ -4,6 +4,10 @@ The PhenoMeNal Portal is also branded as [PhenoMeNal Gateway](https://portal.phe
 ## Infrastructure of the PhenoMeNal Portal
 The PhenoMeNal Portal now consists a number of components which has been containerised in docker containers and has been running in Kubenetes cluster.
 
+# Kubenetes Cluster
+
+
+
 # Main Frontend for Portal + App Library + Wiki
 The main frontend for Portal + App Library + Wiki is a web interface that is publicly hosted at [https://portal.phenomenal-h2020.eu/](https://portal.phenomenal-h2020.eu/home). Its development version of the PhenoMeNal portal is hosted at [https://portaldev.phenomenal-h2020.eu/](https://portaldev.phenomenal-h2020.eu/home)
 * Languages used: Angular 2+, HTML5, CSS3
@@ -23,6 +27,16 @@ AAP stands for Authentication and Authorisation Protocol which is developed and 
 * Container Repo: N/a
 
 APP is hosted in the PhenoMeNal Kubenetes cluster. It must be hosted within the Elixir cloud infrastructure. The PhenoMeNal Portal will redirect the users to the APP web interface where users can login with their own accounts. Once a user was logged in, the user would be returning back to the PhenoMeNal Portal main frontend with a valid JWT token (JSON Web Token) which can be used to trigger API calls for Cloud Research Environment deployment.
+
+# App Library PHP Middleware
+
+# User and Audit Metadata Backend
+
+# User and Audit Metadata MySQL database
+
+# Github Wiki Caching middleware
+
+# Domain-specific Frontend to TSI Cloud Portal
 
 
 
