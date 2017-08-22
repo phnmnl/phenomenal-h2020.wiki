@@ -11,6 +11,7 @@ In order to set up the Kubenetes cluster, the helm deployment settings are requi
 
 ## Main Frontend for Portal + App Library + Wiki
 The main frontend for Portal + App Library + Wiki is a web interface that is publicly hosted at [https://portal.phenomenal-h2020.eu/](https://portal.phenomenal-h2020.eu/home). Its development version of the PhenoMeNal portal is hosted at [https://portaldev.phenomenal-h2020.eu/](https://portaldev.phenomenal-h2020.eu/home)
+
 * Languages used: Angular 2+, HTML5, CSS3
 * Code Base Repo: [https://github.com/phnmnl/ng2-phenomenal-portal](https://github.com/phnmnl/ng2-phenomenal-portal)
 * Container Repo: [https://github.com/phnmnl/container-phenomenal-portal](https://github.com/phnmnl/container-phenomenal-portal)
@@ -57,6 +58,8 @@ Github Wiki Caching middleware is a software programme that constantly fetches t
 * Container Repo: [https://github.com/phnmnl/container-phenomenal-portal-wiki](https://github.com/phnmnl/container-phenomenal-portal-wiki)
 
 ## Domain-specific Frontend to TSI Cloud Portal
+Domain-specific Frontend to TSI Cloud Portal is web frontend offered by TSI Cloud Portal. It has similar functionality as the PhenoNeNal main frontend.
 
-
-
+* Languages used: Angular 2+, HTML5, CSS3
+* Code Base Repo: TBA
+* Container Repo: N/a
