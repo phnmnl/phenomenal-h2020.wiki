@@ -44,6 +44,7 @@ If you aim to contribute to this wiki, please read the [wiki contribution guidel
 - [e-infrastructure requirements for PhenoMeNal VRE on local systems](eInfra-requirements-local-systems)
 - [Using Galaxy with Kubernetes to run containerized tools](galaxy-with-k8s)
 - [Using Docker](Using-Docker)
+- [PhenoMeNal Portal Infrastructure](PhenoMeNal-Portal-Infrastructure)
 
 ### Documents and Tutorials
 - [de.NBI Summer school cloud computing 2017](de.NBI-summer-school-2017-on-cloud-computing)
