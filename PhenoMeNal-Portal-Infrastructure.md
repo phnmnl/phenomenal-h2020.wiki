@@ -8,11 +8,11 @@ The PhenoMeNal Portal now consists a number of components which have been contai
 
 Kubernetes (commonly referred to as "K8s") is an open-source system for automating deployment, scaling and management of containerised applications. It aims to provide a platform for automating deployment, scaling, and operations of application containers across clusters of hosts. It supports a range of container tools, including Docker. The current PhenoMeNal Kubenetes cluster is running Docker container tool.
 
-<-- TODO: explain briefly what is helm and what we did with it for portal before using it in the next paragraph -->
+<!-- TODO: explain briefly what is helm and what we did with it for portal before using it in the next paragraph -->
 
 In order to deploy the Portal in a Kubenetes cluster, the helm deployment settings are required to be defined. [https://github.com/phnmnl/helm-charts](https://github.com/phnmnl/helm-charts) is the helm chart for running PhenoMeNal Portal on a Kubenetes cluster.
 
-<-- TODO: maybe add an example line of helm install, you can get content from what is in Del 9.2.5 -->
+<!-- TODO: maybe add an example line of helm install, you can get content from what is in Del 9.2.5 -->
 
 ## Main Frontend for Portal + App Library + Wiki
 
