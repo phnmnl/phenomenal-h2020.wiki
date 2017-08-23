@@ -9,38 +9,38 @@ PhenoMeNal provides access to popular analysis tools such as XCMS, rNMR, IPO, Wo
 
 **Figure 1** The PhenoMeNalGateway homepage is easily accessible by clicking on the Portal tab of the menu panel on the [PhenoMeNal website](http://phenomenal-h2020.eu/home/).
 
-#Why do we need PhenoMeNal?
+# Why do we need PhenoMeNal?
 When trying to do computational data analysis, researchers will often confront the difficult reality of having to install complex pieces of scientific software and their dependencies, and setup intricate methods of connecting those tools together, having to deal with data standards handling and data transformations. This normally requires a high level of expertise in bioinformatics that most data producers don’t have access to. PhenoMeNal aims to bridge that technical gap by providing an automatic way of setting up a plethora of metabolomics software. 
 
 ![Note](./images/cre/2.png)
 
-##Examples of why we need PhenoMeNal
-###Programming expertise
+## Examples of why we need PhenoMeNal
+### Programming expertise
 
-####Problem:
+#### Problem:
 No programming experience
 
-####PhenoMeNal solution: 
+#### PhenoMeNal solution: 
 It allows user with no programming experience to put many of these tools together in pipelines, through a proven workflow environment (Galaxy) that has been used successfully in other fields of life sciences for more than 10 years now.
 
-###Computational complexities  and associated costs
+### Computational complexities  and associated costs
 
-####Problem: 
+#### Problem: 
 Complex installations
 
-####PhenoMeNal solution: 
+#### PhenoMeNal solution: 
 PhenoMeNal provides a scalable infrastructure which helps the user to abstract the complexity of setting up a computer cluster, networks, security, etc. In essence, you get your own cluster with the software you need preinstalled to do metabolomics data analysis.
 
-###Problem:
+### Problem:
 Extreme data volumes and data transfers
 
-###PhenoMeNal solution:
+### PhenoMeNal solution:
 Bring the compute to the data: often people take their data to a collaborator’s computer cluster for data analysis, where all tools have been previously installed. In a world of growing a growing cohorts, where data grows larger and larger, moving data around becomes more and more complex. PhenoMeNal reverts this paradigm, by allowing users to put the compute infrastructure next to where the data is.
 
-###Problem:
+### Problem:
 Vendor lock-in
 
-###PhenoMeNal solution:
+### PhenoMeNal solution:
 When going through a public cloud provider, like Amazon AWS or Google GCE, PhenoMeNal provides the  ability to run data analysis in as few or as many machines you require to be able to timely analyze your data.
 
 #Source of data in PhenoMeNal
@@ -50,8 +50,8 @@ PhenoMeNal is an e-infrastructure for managing, preserving and computing with me
 
 **Figure 2**  PhenoMeNal uses and provides help to pre-package data from the user. 
 
-#How can PhenoMeNal help with your research
-##When to use PhenoMeNal
+# How can PhenoMeNal help with your research
+## When to use PhenoMeNal
 You can use PhenoMeNal:
 
 - As an easy to use, cloud based scalable software infrastructure for metabolomic research.
@@ -62,12 +62,12 @@ You can use PhenoMeNal:
 
 ![note1](./images/cre/4.png)
 
-#When not to use PhenoMeNal
-##PhenoMeNal cannot help you if you:
+# When not to use PhenoMeNal
+## PhenoMeNal cannot help you if you:
 
 - Want to use any kind of cloud services for purposes other than metabolomics data analysis. For this, you need to visit some cloud providers for further information.
 
-##Limitations:
+## Limitations:
 
 - Size of the data uploaded in the sponsored PhenoMeNal instance; You can upload more data on an instance created with your credit on a cloud provider, or within your institutions OpenStack installation (a private cloud provider).
 
@@ -75,7 +75,7 @@ You can use PhenoMeNal:
 
 - If you’re data uses non-standard formats, it might require some additional data transformation steps that depend on other tools which probably are not available in PhenoMeNal. 
 
-#How to deploy PhenoMeNal CRE 
+# How to deploy PhenoMeNal CRE 
 1. You can create your CRE instance on a cloud provider of your choice by clicking the ‘Create Cloud Research Environment’ at the index page, or click on “Galaxy workflow” to create your workflow in a cloud environment.
 
     ![figure5](./images/cre/5.png)
@@ -160,8 +160,8 @@ Although many things work differently in the backstage of a PhenoMeNal Galaxy in
 [https://usegalaxy.org/tours](https://usegalaxy.org/tours)
 These will give you a walkthrough the Galaxy user interface, the same used by the PhenoMeNal Galaxy CRE. After you go through those tours, you should feel comfortable to start trying the PhenoMeNal Galaxy CRE with our tools.
 
-#PhenoMeNal App Library
-##Browsing the  PhenoMeNal App Library
+# PhenoMeNal App Library
+## Browsing the  PhenoMeNal App Library
 The PhenoMeNal application library referred to as the “App Library” is a service catalogue providing a list of tools contained within the PhenoMeNal CRE. These tools are available via Galaxy workflows and Jupyter libraries.
 
 To search for a metabolomics analysis tool, type the name of the tool in the search box. You can also filter your results on the basis of functionality, approach, and Instrument data type by checking the boxes of the search tree on the left
@@ -170,7 +170,7 @@ To search for a metabolomics analysis tool, type the name of the tool in the sea
 
 **Figure 9** App Library listing the available tools
 
-#When to use Galaxy VRE: guided examples
+# When to use Galaxy VRE: guided examples
 1. This section shows you how to use Galaxy VRE. First, open the Galaxy VRE. If this is your first time in the Galaxy VRE,  you need to register your account. Otherwise, please login with your registered account (Figure 12).
 
     ![figure20](./images/cre/20.png)
@@ -213,36 +213,36 @@ You will notice you will a list of history on the right hand side to be edited i
 
 **Figure 17** Galaxy Walkthrough - data download
 
-#Summary
-##What is PhenoMeNal?
+# Summary
+## What is PhenoMeNal?
 PhenoMeNal is a comprehensive and standardised e-infrastructure that supports the data processing and analysis pipelines for molecular phenotype data generated by metabolomics applications. 
 
-##Why use PhenoMeNal?
+## Why use PhenoMeNal?
 The accumulation of unprecedented numbers of high dimensional and increasingly complex datasets covering Metabolic  Phenotyping, personal genomes and other data, offers great promise for capturing subtle and complex biologically imprinted effect of accumulated exposure (exposome) on health. Processing and analysis of such data, however, requires advanced computation and data management.
 
-##What tools are provided?
+## What tools are provided?
 PhenoMeNal provides wide range of metabolomics tools (29 tools and counting). For further information, please visit http://portal.phenomenal-h2020.eu/app-library
 
-##How to access PhenoMeNal?
+## How to access PhenoMeNal?
 PhenoMeNal can be accessed via the PhenoMeNal Gateway http://portal.phenomenal-h2020.eu/
 
-##How can I download PhenoMeNal data?
+## How can I download PhenoMeNal data?
 You can download PhenoMeNal data through MetaboLights Labs Downloader from Galaxy VRE. The tool can produce both Zipped and individual versions of MAF (Metabolite Annotation File) and ISA files, for different downstream usages in Galaxy, as well as a TAR archive file containing all the data files obtained from MetaboLights for that study. By default, these files are only visible to the user that downloaded them; they need to be actively shared to become visible to other users within Galaxy.
 
 
-##How can I upload PhenoMeNal data?
+## How can I upload PhenoMeNal data?
 You can upload PhenoMeNal data through MetaboLights Labs Uploader from Galaxy VRE. The user can select data from files available in their Galaxy history for upload. When uploading, the user can either create a new Project within the MetaboLights Labs Workspace or provide the Project ID for an existing Labs Project to add more data. 
 
-#References
+# References
 - Rocca-Serra, P., Salek, R.M., Arita, M., Correa, E., Dayalan, S., Gonzalez-Beltran A., Ebbels T. et al. (2016) Data standards can boost metabolomics research, and if there is a will, there is a way. Metabolomics, 12(1):14. DOI: 10.1007/s11306-015-0879-3
 - Merlet, B., Paulhe N., Vinson, F., Frainay, C., Chazalvie,l M., Poupin, N., Gloaguen, Y. et al. (2016) A Computational Solution to Automatically Map Metabolite Libraries in the Context of Genome Scale MetabolicNetworks. Front Mol Biosci., Feb 16; 3:2. DOI:  10.3389/fmolb.2016.00002
 - Blaise, B.J., Correia, G., Tin, A., Young, J.H., Vergnaud, A.C., Lewis, M., Pearce, J.T.  et al. (2016) Power Analysis and Sample Size Determination in Metabolic Phenotyping. Anal Chem. May 17; 88(10): 5179-88. DOI:10.1021/acs.analchem.6b00188
 - Saccenti, E., Menichetti, G., Ghini, V., Remondini, D., Tenori, L., and Luchinat, C. (2016) Entropy–Based Network Representation of the Individual Metabolic Phenotype. J Proteome Res. Sep 2; 15(9): 3298-307. DOI:10.1021/acs.jproteome.6b00454
 - Karaman, I., Ferreira, D.L., Boulange, C.L., Kaluarachchi, M.R., Herrington, D., Dona, A.C, Castagné, R. et al. (2016) A Workflow For Integrated Processing of Multi-Cohort Untargeted 1H NMR Metabolomics Data In Large ScaleMetabolic Epidemiology. J Proteome Res. 2016 Sep 15. DOI: 10.1021/acs.jproteome.6b00125
 
-#Contributors
-##Namrata Kale
+# Contributors
+## Namrata Kale
 Namrata S. Kale obtained her PhD in natural product chemistry from Indian Institute of Technology, New Delhi, India. She is currently a member of the Cheminformatics and Metabolism group at EMBL-EBI, where she works as a Project Manager for PhenoMeNal
-##Sijin He
+## Sijin He
 Dr. Sijin He received a BSc in Mathematics (1st Class Hon) from University College London in 2007 and a MSc in Computing Science from Imperial College London in 2008. In August 2013, he received PhD in Computer Science at Imperial College London on cloud computing. He worked as a postdoctoral research in Data Science Institute. He is currently working as a full-stack software developer for PhenoMeNal H2020 project at EMBL-EBI. 
-##Pablo Moreno
+## Pablo Moreno
