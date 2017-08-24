@@ -27,10 +27,10 @@ Phenomenal-KubeNow are distributed via [GitHub](http://github.com):
 
 All of the commands in this documentation are meant to be run in the cloud-deploy-kubenow directory.
 
-## Provider specific tutorials:
+Now follow the links below depending on your cloud provider:
 
-### [Deploy on Amazon Web Services](link here)
+[Deploy on Amazon Web Services](link here)
 
-### [Deploy on Google Cloud Platform](link here)
+[Deploy on Google Cloud Platform](link here)
 
-### [Deploy on Openstack](link here)
+[Deploy on Openstack](link here)
