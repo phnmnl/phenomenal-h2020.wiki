@@ -1,4 +1,7 @@
 
+Please follow [[this guide|Starting-a-PhenoMeNal-CRE-on-a-public-or-private-cloud-provider]]
+for the General prerequisites for a deployment on a private of public cloud provider. 
+
 **Amazon specific prerequisites**
 
 - You have an IAM user along with its *access key* and *security credentials* (http://docs.aws.amazon.com/IAM/latest/UserGuide/id_users_create.html)
