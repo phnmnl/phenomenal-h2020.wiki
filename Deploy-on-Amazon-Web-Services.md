@@ -1,5 +1,3 @@
-Deploy on Amazon Web Services
------------
 **Amazon specific prerequisites**
 
 - You have an IAM user along with its *access key* and *security credentials* (http://docs.aws.amazon.com/IAM/latest/UserGuide/id_users_create.html)
