@@ -1,3 +1,7 @@
+
+Please follow [[this guide|Starting-a-PhenoMeNal-CRE-on-a-public-or-private-cloud-provider]]
+for the General prerequisites for a deployment on a private of public cloud provider. 
+
 **Openstack specific prerequisites**
 
 - You have downloaded the OpenStack RC file (credentials) for your tenancy: https://docs.openstack.org/user-guide/common/cli-set-environment-variables-using-openstack-rc.html#download-and-source-the-openstack-rc-file
