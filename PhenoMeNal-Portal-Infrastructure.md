@@ -12,6 +12,7 @@ In order to deploy the Portal in a Kubenetes cluster, the helm deployment settin
 
 In general, Kubernetes cluster continuous releases of well documented and user friendly packages. These packages are being created as Helm Charts and can be installed using the Helm tool. Helm allows users to easily templatize their Kubernetes manifests and provide a set of configuration parameters that allows users to customize their deployment. Helm is the package manager (analogous to yum and apt) and Charts are packages (analogous to debs and rpms). The home for these Charts is the Kubernetes Charts repository which provides continuous integration for pull requests, as well as automated releases of Charts in the master branch. 
 
+
 <!-- TODO: maybe add an example line of helm install, you can get content from what is in Del 9.2.5 -->
 
 ## Main Frontend for Portal + App Library + Wiki
