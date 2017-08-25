@@ -5,7 +5,7 @@ This workflow performs the processing of 1D NMR experiments from raw data to a d
 
 To follow the demonstration for this workflow, please download the macro settings file for MTBLS1 used in this example, available [here](https://raw.githubusercontent.com/phnmnl/container-rnmr1d/develop/NP_macro_cmd_ADG19007_nmrML.txt) (right-click and choose "save this link as...", or equivalent, and name it `NP_macro_cmd_ADG19007_nmrML.txt`.
 
-This tutorial and the current version (2017-08 Bucetine) of the NMR 1D workflow is supported with data formatted as in MTBLS1. Please read [this section](NMR1D:-Using-your-own-data) if you plan to use your own data. 
+This tutorial and the current version (2017-08 Bucetine) of the NMR 1D workflow is supported with data formatted as in MTBLS1. Please read [this section](NMR1D-Using-your-own-data) if you plan to use your own data. 
 
 Due to the high parallelisation used in the workflow, it might become slow and unresponsive on a laptop or small machine. It is recommended to run on a cloud deployment or the PhenoMeNal public instance.
 
