@@ -4,7 +4,7 @@ for the General prerequisites for a deployment on a private of public cloud prov
 
 **Openstack specific prerequisites**
 
-- You have downloaded the OpenStack RC file (credentials) for your tenancy: https://docs.openstack.org/user-guide/common/cli-set-environment-variables-using-openstack-rc.html#download-and-source-the-openstack-rc-file
+- You have downloaded the OpenStack RC file (credentials) for your tenancy: https://access.redhat.com/documentation/en-US/Red_Hat_Enterprise_Linux_OpenStack_Platform/4/html/End_User_Guide/cli_openrc.html
 
 **Configuration**
 
