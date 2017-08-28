@@ -22,14 +22,14 @@ In this configuration file you will need to set:
 
 - **`TF_VAR_os_credentials_file`**: your openstack credentials file: [How to download your credentials file](https://access.redhat.com/documentation/en-US/Red_Hat_Enterprise_Linux_OpenStack_Platform/4/html/End_User_Guide/cli_openrc.html)
 
-- **`TF_VAR_external_network_uuid`**: the uuid of the external network in the OpenStack tenancy - usually this is called `ext-net` or `public`, to find out you either look in your openstack web interface or via terminal command `neutron net-list`. [Here is the link to the detailed guide in the KubeNow documentation](http://kubenow.readthedocs.io/en/stable/getting_started/bootstrap.html#bootstrap-on-openstack)
+- **`TF_VAR_external_network_uuid`**: the uuid of the external network in the OpenStack tenancy - usually this is called `ext-net` or `public`, to find out you either look in your openstack web interface or via terminal command `neutron net-list`. [Here is the link to a detailed detailed guide of how to list networks in the KubeNow documentation](http://kubenow.readthedocs.io/en/stable/getting_started/bootstrap.html#bootstrap-on-openstack)
 
 - **`TF_VAR_floating_ip_pool`**: a floating IP pool name (this is usually the name of the external network, see parameter above)
 
 - **`TF_VAR_dns_nameservers`**: (optional, only needed if you want to use other dns-servers than default 8.8.8.8 and 8.8.4.4)
 
 *Master configuration*
-- **`TF_VAR_master_flavor`**: an instance flavor for the master - [Here is the link to the detailed guide in the [KubeNow documentation](http://kubenow.readthedocs.io/en/stable/getting_started/bootstrap.html#bootstrap-on-openstack) of how to list and find available flavors in your OpenStack teenancy.
+- **`TF_VAR_master_flavor`**: an instance flavor for the master - [Here is the link to the detailed guide of how to list flavors in the KubeNow documentation](http://kubenow.readthedocs.io/en/stable/getting_started/bootstrap.html#bootstrap-on-openstack) of how to list and find available flavors in your OpenStack teenancy.
 - **`TF_VAR_master_as_edge`**:
 
 *Node configuration*
