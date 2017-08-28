@@ -22,8 +22,10 @@ In this configuration file you will need to set:
 
 - **`TF_VAR_os_credentials_file`**: your openstack credentials file: https://docs.openstack.org/user-guide/common/cli-set-environment-variables-using-openstack-rc.html#download-and-source-the-openstack-rc-file
 
-- **`TF_VAR_floating_ip_pool`**: a floating IP pool name
-- **`TF_VAR_external_network_uuid`**: the uuid of the external network in the OpenStack tenancy (usually this is called ext-net, to find out you either look in your openstack web interface or via terminal command `neutron net-list`)
+- **`TF_VAR_external_network_uuid`**: the uuid of the external network in the OpenStack tenancy (usually this is called `ext-net` or `public`, to find out you either look in your openstack web interface or via terminal command `neutron net-list`)
+
+- **`TF_VAR_floating_ip_pool`**: a floating IP pool name (this is usually the name of the external network, see parameter above)
+
 - **`TF_VAR_dns_nameservers`**: (optional, only needed if you want to use other dns-servers than default 8.8.8.8 and 8.8.4.4)
 
 *Master configuration*
