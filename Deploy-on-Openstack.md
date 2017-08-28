@@ -4,7 +4,7 @@ for the General prerequisites for a deployment on a private of public cloud prov
 
 **Openstack specific prerequisites**
 
-- You have downloaded the OpenStack RC file (credentials) for your tenancy: https://access.redhat.com/documentation/en-US/Red_Hat_Enterprise_Linux_OpenStack_Platform/4/html/End_User_Guide/cli_openrc.html
+- You have downloaded the OpenStack RC file (credentials) for your tenancy: [How to download your credentials file](https://access.redhat.com/documentation/en-US/Red_Hat_Enterprise_Linux_OpenStack_Platform/4/html/End_User_Guide/cli_openrc.html)
 
 **Configuration**
 
@@ -20,7 +20,7 @@ In this configuration file you will need to set:
 
 - **`TF_VAR_cluster_prefix`**: every resource in your tenancy will be named with this prefix
 
-- **`TF_VAR_os_credentials_file`**: your openstack credentials file: https://access.redhat.com/documentation/en-US/Red_Hat_Enterprise_Linux_OpenStack_Platform/4/html/End_User_Guide/cli_openrc.html
+- **`TF_VAR_os_credentials_file`**: your openstack credentials file: [How to download your credentials file](https://access.redhat.com/documentation/en-US/Red_Hat_Enterprise_Linux_OpenStack_Platform/4/html/End_User_Guide/cli_openrc.html)
 
 - **`TF_VAR_external_network_uuid`**: the uuid of the external network in the OpenStack tenancy - usually this is called `ext-net` or `public`, to find out you either look in your openstack web interface or via terminal command `neutron net-list`, please see the detailed guide in finding out in the [KubeNow documentation](http://kubenow.readthedocs.io/en/stable/getting_started/bootstrap.html#bootstrap-on-openstack)
 
