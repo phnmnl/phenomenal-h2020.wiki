@@ -29,7 +29,7 @@ In this configuration file you will need to set:
 - **`TF_VAR_dns_nameservers`**: (optional, only needed if you want to use other dns-servers than default 8.8.8.8 and 8.8.4.4)
 
 *Master configuration*
-- **`TF_VAR_master_flavor`**: an instance flavor for the master - There is a detailed guide in the [KubeNow documentation](http://kubenow.readthedocs.io/en/stable/getting_started/bootstrap.html#bootstrap-on-openstack) of how to list and find available flavours in your OpenStack teenancy.
+- **`TF_VAR_master_flavor`**: an instance flavor for the master - There is a detailed guide in the [KubeNow documentation](http://kubenow.readthedocs.io/en/stable/getting_started/bootstrap.html#bootstrap-on-openstack) of how to list and find available flavors in your OpenStack teenancy.
 - **`TF_VAR_master_as_edge`**:
 
 *Node configuration*
