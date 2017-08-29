@@ -33,4 +33,4 @@ Now follow the links below depending on your cloud provider:
 
 [Deploy on Google Cloud Platform](Deploy-on-Google-Cloud-Platform)
 
-[Deploy on Openstack](Deploy-on-Openstack)
+[Deploy on Openstack](Starting-up-a-PhenoMeNal-VRE-on-OpenStack)
