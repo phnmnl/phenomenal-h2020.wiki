@@ -10,7 +10,8 @@ The PhenoMeNal infrastructure will be available for deployment in public and pri
 - [Vocabulary and definitions in PhenoMeNal](Vocabulary-and-definitions-in-PhenoMeNal)
 
 ### Creating PhenoMeNal Cloud Research Environments
-- [Starting a PhenoMeNal CRE via PhenoMeNal Portal](PhenoMeNal-Accessing-Metabolomics-Workflows-in-Galaxy)
+- [Overview Cloud Research Environment](Overview-Cloud-Research-Environment)
+- [Starting a PhenoMeNal CRE via PhenoMeNal Portal](Deployment-Cloud-Research-Environment)
 - [Starting a PhenoMeNal CRE on a public or private cloud provider](Starting-a-PhenoMeNal-CRE-on-a-public-or-private-cloud-provider)
 - [Starting a PhenoMeNal CRE on a local server (bare-metal)](Starting-a-PhenoMeNal-CRE-on-a-local-server-(bare-metal))
 - [e-infrastructure requirements for PhenoMeNal CRE on local systems](eInfra-requirements-local-systems)
