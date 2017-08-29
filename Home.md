@@ -1,8 +1,8 @@
 # PhenoMeNal H2020 wiki
-PhenoMeNal provides Virtual Research Environments (VRE) for interoperable and scalable metabolomics analysis. This wiki holds information pertaining to its usage and development.
+PhenoMeNal provides Cloud Research Environments (CRE) for interoperable and scalable metabolomics analysis. This wiki holds information pertaining to its usage and development.
 
 ## Resources for Users
-The PhenoMeNal infrastructure will be available for deployment in public and private clouds, as well as local hardware. The main access for users will be through our Virtual Research Environment (VRE).
+The PhenoMeNal infrastructure will be available for deployment in public and private clouds, as well as local hardware. The main access for users will be through our Cloud Research Environment (CRE).
 
 ### Overview of the PhenoMeNal e-infrastructure
 - [PhenoMeNal and the e-infrastructure landscape](Phenomenal-eInfrastructure-Landscape)
@@ -13,10 +13,8 @@ The PhenoMeNal infrastructure will be available for deployment in public and pri
 - [Starting a PhenoMeNal CRE via PhenoMeNal Portal](PhenoMeNal-Accessing-Metabolomics-Workflows-in-Galaxy)
 - [Starting a PhenoMeNal CRE on a public or private cloud provider](Starting-a-PhenoMeNal-CRE-on-a-public-or-private-cloud-provider)
 - [Starting a PhenoMeNal CRE on a local server (bare-metal)](Starting-a-PhenoMeNal-CRE-on-a-local-server-(bare-metal))
-
-### Creating PhenoMeNal Virtual Research Environments
-- [e-infrastructure requirements for PhenoMeNal VRE on local systems](eInfra-requirements-local-systems)
-- [Starting up a PhenoMeNal VRE on OpenStack](Starting-up-a-PhenoMeNal-VRE-on-OpenStack)
+- [e-infrastructure requirements for PhenoMeNal CRE on local systems](eInfra-requirements-local-systems)
+- [Starting up a PhenoMeNal CRE on OpenStack](Starting-up-a-PhenoMeNal-VRE-on-OpenStack)
 
 ### Workflow Tutorials
 - [Fluxomics](fluxomics-workflow)
