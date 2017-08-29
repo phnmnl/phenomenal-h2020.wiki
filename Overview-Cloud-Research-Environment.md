@@ -110,6 +110,5 @@ Namrata S. Kale obtained her PhD in natural product chemistry from Indian Instit
 Dr. Sijin He received a BSc in Mathematics (1st Class Hon) from University College London in 2007 and a MSc in Computing Science from Imperial College London in 2008. In August 2013, he received PhD in Computer Science at Imperial College London on cloud computing. He worked as a postdoctoral research in Data Science Institute. He is currently working as a full-stack software developer for PhenoMeNal H2020 project at EMBL-EBI. 
 ## Pablo Moreno
 ## Ola Spjuth
-## Kristian Peters
-## Steffen Neumann
+
 
