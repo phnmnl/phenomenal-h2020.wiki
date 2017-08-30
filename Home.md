@@ -1,10 +1,9 @@
 # PhenoMeNal H2020 wiki
 PhenoMeNal provides Cloud Research Environments (CRE) for interoperable and scalable metabolomics analysis. This wiki holds information pertaining to its usage and development.
 
-## Resources for Users
+## Overview of the PhenoMeNal e-infrastructure
 The PhenoMeNal infrastructure will be available for deployment in public and private clouds, as well as local hardware. The main access for users will be through our Cloud Research Environment (CRE).
 
-### Overview of the PhenoMeNal e-infrastructure
 - [PhenoMeNal and the e-infrastructure landscape](Phenomenal-eInfrastructure-Landscape)
 - [Introduction to PhenoMeNal architecture and components](Overview-of-PhenoMeNal-Architecture-and-Components)
 - [Vocabulary and definitions in PhenoMeNal](Vocabulary-and-definitions-in-PhenoMeNal)
@@ -24,7 +23,7 @@ We have written Helm charts for the [application deployment of Galaxy](https://g
 - [Starting a PhenoMeNal CRE on a local server (bare-metal)](Starting-a-PhenoMeNal-CRE-on-a-local-server-(bare-metal))
 - [Starting up a PhenoMeNal CRE on OpenStack](Starting-up-a-PhenoMeNal-VRE-on-OpenStack)
 
-### Workflow Tutorials
+## Workflow Tutorials
 While Cloud Research Environments are usually deployed once by technically experienced users, end-users such as clinicians or biochemists most often make use of workflow management systems such as Galaxy. We have dedicated much resources to build computational workflows and provide ample documentation and tutorials for the workflows in order for the end-users to directly start applying them. More tutorials and workflows will follow in the future.
 
 - [Fluxomics](fluxomics-workflow)
