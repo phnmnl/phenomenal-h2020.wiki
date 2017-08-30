@@ -139,7 +139,9 @@ Other tutorials are available on our website (see the PhenoMeNal [**wiki**](http
 <a name="4"></a>
 ## 4. Acknowledgements
 
-All of these Galaxy modules have been containerized by [**Pablo Moreno**](https://www.ebi.ac.uk/about/people/pablo-moreno) and integrated into the PhenoMeNal instance with the help of [**Pablo Moreno**](https://www.ebi.ac.uk/about/people/pablo-moreno).
+All tools have been developed by the group of Marta Cascante, from the University of Barcelona.
+
+All of these tools have been containerized by [**Pablo Moreno**](https://www.ebi.ac.uk/about/people/pablo-moreno).
 
 [Back to "Contents"](#contents)
 
