@@ -1,9 +1,145 @@
 # Fluxomics tutorial
 
-The science behind 13C traced MS fluxomics data analysis is explained on this [video](https://youtu.be/14I6-xF7AIM).
+By [**Pablo Moreno**](https://www.ebi.ac.uk/about/people/pablo-moreno) (last updated: 2017-08-31)
 
-To try the workflow, please download and unzip first this [data](https://drive.google.com/open?id=0B7S2ZMhdzWwbcmp3YUI0eEliM0E) to your own machine (click on the download button to the upper right of your browser window). Once you have that data unzipped, please follow this video tutorial ["Fluxomics workflow demo"](https://youtu.be/SaXjdFDfIJU) from a fresh VRE deployment, which will explain how to use the different pieces of data on the workflow.
+<a name="contents"></a>
+## Contents
+
+1. [Background](#1)
+2. [Tutorial](#2)
+	1. [Step 1: Register and login](#step_1)
+	2. [Step 2: Load the example data](#step_2)
+	3. [Step 3: Load the workflow](#step_3)
+	4. [Step 4: Adjust the workflow tool input parameters and run it](#step_4)
+	5. [Step 5: Access the visualisations](#step_5)
+3. [Feedback and help](#3)
+4. [Acknowledgements](#4)
+
+<a name="1"></a>
+## 1. Background
+The science behind 13C traced MS fluxomics data analysis is explained in this [video](https://youtu.be/14I6-xF7AIM). The following publications provide detailed information of several aspects of the workflow:
+
+- Selivanov, V.A.; Benito, A.; Miranda, A.; Aguilar, E.; Polat, I.H.; Centelles, J.J.; Jayaraman, A.; Lee, P.W.; Marin, S.; Cascante, M. (2017). [MIDcor, an R-program for deciphering mass interferences in mass spectra of metabolites enriched in stable isotopes.](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5291980/) BMC Bioinformatics 18(1), 88
+- Foguet, C.; Marin, S.; Selivanov, V.A.; Fanchon, E.; Lee, W.N.; Guinovart, J.J.; de Atauri, P.; Cascante, M. (2016). [HepatoDyn: A Dynamic Model of Hepatocyte Metabolism That Integrates 13C Isotopomer Data.](https://www.ncbi.nlm.nih.gov/pubmed/27124774) PLoS Computational Biology 12(4), e1004899.
+- Guzman, S., S. Marin, A. Miranda, V. A. Selivanov, J. J. Centelles, R. Harmancey, F. Smih, A. Turkieh, Y. Durocher, A. Zorzano, P. Rouet & M. Cascante (2014). [C-13 metabolic flux analysis shows that resistin impairs the metabolic response to insulin in L6E9 myotubes.](https://www.ncbi.nlm.nih.gov/pubmed/25217974) BMC systems biology, 8.
+- M. Cascante & S. Marin (2008). [Metabolomics and fluxomics approaches.](https://www.ncbi.nlm.nih.gov/pubmed/18793124) Essays In Biochemistry, 45 67-82;
 
 
-Note, if you are trying an older version of VRE previous to August 2017 (Beta release Betaine), use [this data](https://drive.google.com/open?id=0B7S2ZMhdzWwbSVJGMVAtUlE4Qzg) instead.
+<a name="2"></a>
+## 2. Tutorial
+
+The purpose of this tutorial is to **show you how to load and run a shared workflow**, to better understand how to use the fluxomics workflow for your **own analyses**.
+
+The **workflow** is **only** available at our [**PhenoMeNal public instance**](http://public.phenomenal-h2020.eu/).
+
+The tutorial (which you can follow either with the **videos** or with the accompanying **text**) shows you how to:
+- **import the workflow** into your own account, 
+- **set the required input parameters/data**,
+- access the **visualisations** 
+- and **run it** with either the example data or your own.
+
+Note: if you are new to Galaxy we strongly advise you to first read the [**"Galaxy 101 - What is Galaxy?"**](https://galaxyproject.org/tutorials/g101/) tutorial which will help you get a better understanding about the basic concepts when running workflows in Galaxy.
+
+<a name="step_1"></a>
+#### Step 1: Register and login
+On the welcome page of Galaxy you will find a **menu item "Login or register"**. Please make sure you are logged in before proceeding to step two. If you don't have an account yet, you can use the registration form to request access. If you proceed without an account you will not be able to import the workflow and run it.
+
+![Galaxy login menu](images/workflows/sacurine/galaxy_login_menu.png)
+
+<a name="step_2"></a>
+### Step 2: Load the example data
+Before we can run a workflow we need input data. For the Fluxomics workflow we need the following [collection of files](https://drive.google.com/open?id=0B7S2ZMhdzWwbcmp3YUI0eEliM0E) as input:
+
+1. ramid - exchange file: **ramidin_wd.csv** defining the (raw) data files to use and their available meta-data.
+2. ramid - data files (.zip): **wd.zip** containing the actual data files.
+3. iso2flux - tracing model: **tracing_model.csv**
+4. iso2flux - SBML file: **sbml_model.sbml**
+5. iso2flux - contraints settings: **constraints.csv**
+6. escher-fluxomics - visualisation layout settings: **map\_w\_layout.json**
+
+[Download this archive](https://drive.google.com/open?id=0B7S2ZMhdzWwbcmp3YUI0eEliM0E) and extract it on your local PC or laptop.
+
+Next is to make the data available in Galaxy. This can be done in serveral ways, for this tutorial we will be using the **build-in file uploader** of Galaxy. The file uploader is available in the menu on the left as the first option under "Get Data". Click on the "Upload File" link to open the pop-up. Either use the "Choose local file" option at the bottom of the pop-up, or drag and drop the files listed above from the archive (.zip) to upload the data. When done correctly, you should see the files listed as shown below.
+
+![Upload data](images/workflows/flux/upload_data.png)
+
+Before we click on start to start the upload we need to change the "Type" of the ramid data files (wd.zip) to zip. This will prevent Galaxy from extracting the files from the archive after uploading. After changing the type to "zip" we can click on start to initiate the upload.
+
+When all files have been uploaded they will show up marked in green, and the status will be 100%. We can now use the "close" link in the bottom right to go back to the Galaxy main page. Here we will see a history in the right pane of the screen with all the uploaded files.
+
+<a name="step_3"></a>
+### Step 3: Load the workflow
+
+Next is to load the "shared" workflow to you account. This option can be found in the "Shared Data" menu at this top of the screen. Click on the "Workflows" button to proceed to the selection step.
+
+![Import shared workflow](images/workflows/flux/import_shared_workflow_menu.png)
+
+On this page you can find workflows that are shared by others. For this tutorial we should select the workflow listed as: "**Fluxomics stationary 13C-MS iso2flux with visualization**", and click on the import option as shown below.
+
+![Import shared workflow](images/workflows/flux/import_shared_workflow.png)
+
+When done correctly you should get a confirmation giving you the option to "start using this workflow".
+
+![Import shared workflow](images/workflows/flux/import_shared_workflow_confirm.png)
+
+Click on the link to start using the workflow. It has now been imported to your own collection of workflows and is ready to be used.
+
+<a name="step_4"></a>
+### Step 4: Adjust the workflow tool input parameters and run it
+
+Now that both the data and the workflow are available in Galaxy under your own account we can start processing data. Go to the "Workflow" menu as shown below.
+
+![Load workflow](images/workflows/flux/load_workflow.png)
+
+Here you will find all workflows available to you, including the workflow imported in step 3. When you click on a workflow from the list you are presented with a list of option like: edit, run, share, delete, etc. For this tutorial we will be selecting "run" of the imported fluxomics workflow.
+
+![Select workflow](images/workflows/flux/select_workflow.png)
+
+**Important!** before we can run the workflow we have to provide it with the correct input parameters. If all went well you should see something that looks like the screenshot below. Galaxy will automatically try to map the available data from the history on the right to the required input parameters by the workflow tools. Before we click on "Run workflow" shown in the top right corner of the page we have to correct the input parameters where needed. Carefully check if the selected files are correct, and if not, correct them as shown here.
+
+![Set input](images/workflows/flux/set_input.png)
+
+The first option you see is to "send the results to a new history". Galaxy is able to keep one or more histories accessible, where a history is an overview of the individual tools that ran and their results/status. By default it is set to "no".
+
+**Run workflow** if all input settings are correct we can run the workflow by clicking the blue button in the top right corner. This will confirm that you have invoked the workflow. If you selected to send the results to a new history you will have to switch to the new history before seeing the results. Switching histories can be done using the 2-pane icon in the top right of the screen. 
+
+![Switch history](images/workflows/flux/switch_history.png)
+
+Please note, depending on the queu, sometimes it takes several minutes before the history is visible. Eventually, when done, your history should look like this: 
+
+![Done](images/workflows/flux/done_running.png)
+
+Congratulations, you ran the fluxomics workflow. 
+
+<a name="step_5"></a>
+### Step 5: Access the visualisations
+
+You finished the exection of the workflow, now it is time to look at the results. All the intermediate data, of the individual tools should now be available in the history. To view the data you can use the "eye"-icon. Depending on the data type (pdf, image, text, html) it will show you the results in the main window of Galaxy to review the output. Other options include downloading, re-running, tagging and annotation of datasets, etc.
+ 
+![Visual](images/workflows/flux/show_visual.png)
+
+Click the "eye"-icon of the last tool that ran, the "Interactive pathways visualization", to see the html page showing the pathway with links and details about the reactions.
+
+![Visual](images/workflows/flux/visual.png)
+
+
+## Older version(s)
+### Beta
+Note, if you are trying an older version of VRE previous to August 2017 (Beta release Betaine), use [this data](https://drive.google.com/open?id=0B7S2ZMhdzWwbSVJGMVAtUlE4Qzg) and this video tutorial ["Fluxomics workflow demo"](https://youtu.be/SaXjdFDfIJU) instead.
+
+<a name="3"></a>
+## 3. Feedback and help
+
+Feel free to **report any feedback** to us by [**email**](mailto:phenomenal-help@ebi.ac.uk) or via the [**Online Feedback Form**](http://phenomenal-h2020.eu/home/help/).
+
+Other tutorials are available on our website (see the PhenoMeNal [**wiki**](https://github.com/phnmnl/phenomenal-h2020/wiki)). 
+
+[Back to "Contents"](#contents)
+
+<a name="4"></a>
+## 4. Acknowledgements
+
+All of these Galaxy modules have been containerized by [**Pablo Moreno**](https://www.ebi.ac.uk/about/people/pablo-moreno) and integrated into the PhenoMeNal instance with the help of [**Pablo Moreno**](https://www.ebi.ac.uk/about/people/pablo-moreno).
+
+[Back to "Contents"](#contents)
 

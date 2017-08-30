@@ -9,7 +9,7 @@ By [**Etienne Thévenot**](http://etiennethevenot.pagesperso-orange.fr/) (last u
 2. [The "W4M univariate-multivariate-statistics" history (W4M00001)](#2)
 3. [Tutorial](#3)
     1. [Video](#3i)
-    2. [Accompanying text with snapshots](#3ii)
+    2. [Accompanying text with screenhots](#3ii)
 4. [Interpretation of the results](#4)
     1. [Principal component analysis (PCA)](#4i)
     2. [Univariate hypothesis testing](#4ii)
@@ -24,6 +24,7 @@ By [**Etienne Thévenot**](http://etiennethevenot.pagesperso-orange.fr/) (last u
 ## 1. Univariate and multivariate analysis of metabolomics data
 
 **Statistics** are a critical step in metabolomics (and the other *omics*) data analysis, e.g. to:
+
 1. **explore** the dataset (visualize the data, detect outlier samples or variables, identify cluster of samples)
 2. identify which variables have intensities **signficantly distinct** between levels of qualitative factor (or are signficantly correlated with a quantitative response)
 3. build **predictive models** of these responses
@@ -65,7 +66,7 @@ Note: More details about this history can be found on the [**Workflow4Metabolomi
 
 The purpose of this tutorial is to **show you how to import and re-run the history**, to better understand how to use the statistical modules for your **own analyses**.
 
-The **history** (i.e., the workflow and associated input and ouput data) is available at our [**PhenoMeNal public instance**](http://public.phenomenal-h2020.eu/).
+The **history** (i.e., the workflow and associated input and ouput data) is **only** available at our [**PhenoMeNal public instance**](http://public.phenomenal-h2020.eu/).
 
 The tutorial (which you can follow either with the **videos** or with the accompanying **text**) shows you how to:
 - **import the history** into your own account, 
@@ -92,14 +93,14 @@ This video tutorial explains the procedure to load the workflow and match the lo
 [Back to "Contents"](#contents)
 
 <a name="3ii"></a>
-### ii) Accompanying text with snapshots
+### ii) Accompanying text with screenhots
 
 #### Step 1: Register and login
 On the welcome page of Galaxy you will find a **menu item "Login or register"**. Please make sure you are logged in before proceeding to step two. If you don't have an account yet, you can use the registration form to request access. If you proceed without an account you will not be able to extract the workflows and re-run it, you will only be able to view the results of the shared history.
 
 ![Galaxy login menu](images/workflows/sacurine/galaxy_login_menu.png)
 
-#### Step 2: Import the workflow
+#### Step 2: Import the history
 In the same menu at the top of the page you will find an option **"Shared Data"**. Here you are able to load the history of this tutorial by going to the "Histories" option of the drop-down menu. This will bring you to an overview of histories shared by others. 
 
 ![Galaxy history menu](images/workflows/sacurine/galaxy_shared_data_history_menu.png)
@@ -289,6 +290,6 @@ Other tutorials are available on our website (see the PhenoMeNal [**wiki**](http
 <a name="6"></a>
 ## 6. Acknowledgements
 
-All of these Galaxy modules have been containerized by [**Pierrick Roger**](https://fr.linkedin.com/in/pierrick-roger-mele-90022434/en) and integrated into the PhenoMeNal instance with the help of [**Pablo Moreno**](https://www.ebi.ac.uk/about/people/pablo-moreno). [**Michael van Vliet**](https://www.researchgate.net/profile/Michael_Vliet) did a huge work in improving and testing this tutorial.
+All of these Galaxy modules have been containerized by [**Pierrick Roger**](https://fr.linkedin.com/in/pierrick-roger-mele-90022434/en) and integrated into the PhenoMeNal instance with the help of [**Pablo Moreno**](https://www.ebi.ac.uk/about/people/pablo-moreno). [**Michael van Vliet**](https://www.universiteitleiden.nl/en/staffmembers/michael-van-vliet) did a huge work in improving and testing this tutorial.
 
 [Back to "Contents"](#contents)
