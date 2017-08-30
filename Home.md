@@ -25,6 +25,8 @@ We have written Helm charts for the [application deployment of Galaxy](https://g
 - [Starting up a PhenoMeNal CRE on OpenStack](Starting-up-a-PhenoMeNal-VRE-on-OpenStack)
 
 ### Workflow Tutorials
+While Cloud Research Environments are usually deployed once by technically experienced users, end-users such as clinicians or biochemists most often make use of workflow management systems such as Galaxy. We have dedicated much resources to build computational workflows and provide ample documentation and tutorials for the workflows in order for the end-users to directly start applying them. More tutorials and workflows will follow in the future.
+
 - [Fluxomics](fluxomics-workflow)
 - [MS MetFrag XCMS](MS-MetFrag-XCMS-Workflow)
 - [NMR1d](NMR1d-Workflow)
