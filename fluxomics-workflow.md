@@ -1,5 +1,3 @@
-# Fluxomics tutorial
-
 By [**Pablo Moreno**](https://www.ebi.ac.uk/about/people/pablo-moreno) and [**Michael van Vliet**](https://www.universiteitleiden.nl/en/staffmembers/michael-van-vliet#tab-1) (last updated: 2017-08-31)
 
 <a name="contents"></a>
