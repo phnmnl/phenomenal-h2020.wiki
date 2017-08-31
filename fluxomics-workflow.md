@@ -1,6 +1,6 @@
 # Fluxomics tutorial
 
-By [**Pablo Moreno**](https://www.ebi.ac.uk/about/people/pablo-moreno) (last updated: 2017-08-31)
+By [**Pablo Moreno**](https://www.ebi.ac.uk/about/people/pablo-moreno) and [**Michael van Vliet**](https://www.universiteitleiden.nl/en/staffmembers/michael-van-vliet#tab-1) (last updated: 2017-08-31)
 
 <a name="contents"></a>
 ## Contents
@@ -30,7 +30,7 @@ The science behind 13C traced MS fluxomics data analysis is explained in this [v
 
 The purpose of this tutorial is to **show you how to load and run a shared workflow**, to better understand how to use the fluxomics workflow for your **own analyses**.
 
-The **workflow** is **only** available at our [**PhenoMeNal public instance**](http://public.phenomenal-h2020.eu/).
+The **workflow** is available at our [**PhenoMeNal public instance**](http://public.phenomenal-h2020.eu/) and on deployed PhenoMeNal Cloud Research Environments (CRE).
 
 The tutorial (which you can follow either with the **videos** or with the accompanying **text**) shows you how to:
 - **import the workflow** into your own account, 
@@ -42,7 +42,7 @@ Note: if you are new to Galaxy we strongly advise you to first read the [**"Gala
 
 <a name="step_1"></a>
 #### Step 1: Register and login
-On the welcome page of Galaxy you will find a **menu item "Login or register"**. Please make sure you are logged in before proceeding to step two. If you don't have an account yet, you can use the registration form to request access. If you proceed without an account you will not be able to import the workflow and run it.
+On the welcome page of Galaxy you will find a **menu item "Login or register"**. Please make sure you are logged in before proceeding to step two. If you don't have an account yet, you can use the registration form to request access. To get an account on the **PhenoMeNal public instance** please check [this tutorial]().  If you proceed without an account you will not be able to import the workflow and run it.
 
 ![Galaxy login menu](images/workflows/sacurine/galaxy_login_menu.png)
 
