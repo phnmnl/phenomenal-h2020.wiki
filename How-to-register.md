@@ -7,7 +7,7 @@ Go to the [Portal](https://portal.phenomenal-h2020.eu) and click on the **"Login
 
 *Figure 1.​ PhenoMeNal Gateway login button.*
 
-Access to the Portal is handled by the Elixir SSO third party service, which offers several login options like ORCID, LinkedIn, Google, and your institutional account(s) as listed below in figure 2. Choose which option you want to use to access the portal and follow the required steps that come with the specific login provider. When successful, you should end up on a page where you give consent about releasing personal information to Elixir which will look similar to *figure 3. After giving consent by clicking on **"Yes, continue"** you will be redirected back to the PheneMeNal portal, see figure 4. Click **"Continue"** and proceed to step 2 of this tutorial, the registration.
+Access to the Portal is handled by the Elixir SSO third party service, which offers several login options like ORCID, LinkedIn, Google, and your institutional account(s) as listed below in figure 2. Choose which option you want to use to access the portal and follow the required steps that come with the specific login provider. When successful, you should end up on a page where you give consent about releasing personal information to Elixir which will look similar to figure 3. After giving consent by clicking on **"Yes, continue"** you will be redirected back to the PheneMeNal portal, see figure 4. Click **"Continue"** and proceed to step 2 of this tutorial, the registration.
 
 <kbd>![Elixir SSO](images/generic/sso_elixir.png)</kbd>
 
