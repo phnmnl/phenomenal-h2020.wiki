@@ -38,13 +38,13 @@ After giving consent by clicking on **"Yes, continue"** you will be redirected b
 
 *Figure 5. After giving consent to the Elixir SSO service.*
 
-First time users will be asked to confirm:
+First time users will then be asked to confirm:
 
 1. to have read the ELSI requirements,
 2. to use only anonymised data in any PhenoMeNal CRE, and
 3. to accept the terms and conditions,
 
-before you click **"Continue"** to proceed. If you agree with the above, and have click **"Continue"**, you can go to step 2 of the tutorial: Registration.
+before you click **"Continue"** to proceed. If you agree with the above, and have clicked **"Continue"**, you can go to step 2 of the tutorial: Registration.
 
 ### 2. Registration
 
