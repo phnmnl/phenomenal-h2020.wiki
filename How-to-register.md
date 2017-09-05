@@ -32,11 +32,19 @@ Choose which option you want to use to access the PhenoMeNal Gateway and follow 
 
 *Figure 4. Elixir SSO service consent.*
 
-After giving consent by clicking on **"Yes, continue"** you will be redirected back to the PhenoMeNal Gateway, see figure 5. Click **"Continue"** and proceed to step 2 of this tutorial, the registration.
+After giving consent by clicking on **"Yes, continue"** you will be redirected back to the PhenoMeNal Gateway, see figure 5. 
 
 <kbd>![Elixir SSO](images/generic/after_elixir_consent.png)</kbd>
 
 *Figure 5. After giving consent to the Elixir SSO service.*
+
+First time users will be asked to confirm:
+
+1. to have read the ELSI requirements,
+2. to use only anonymised data in any PhenoMeNal CRE, and
+3. to accept the terms and conditions,
+
+before you click **"Continue"** to proceed. If you agree with the above, and have click **"Continue"**, you can go to step 2 of the tutorial: Registration.
 
 ### 2. Registration
 
