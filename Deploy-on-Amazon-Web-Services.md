@@ -66,6 +66,13 @@ In this configuration file you will need to set:
     Luigi          = http://luigi.<your-prefix>.<yourdomain>
     Kube-dashboard = http://dashboard.<your-prefix>.<yourdomain>
 
+  and if you want to ssh into the master node:
+    
+    # first add your private key to your ssh-agent:
+    ssh-add deployments/id-phnmnl-config.aws/vre.key
+    # then
+    ssh ubuntu@master.<yourdomain>
+
   and to destroy use:
 
     ./phenomenal.sh destroy aws
