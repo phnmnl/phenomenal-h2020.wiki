@@ -3,7 +3,7 @@ for the General prerequisites for a deployment on a private of public cloud prov
 
 **Server specific prerequisites**
 
-- You have a Linux server (tested on Ubuntu 16.04 and Centos 7) with KVM(https://www.linux-kvm.org/page/Main_Page) and libvirt(https://libvirt.org/) installed
+- You have a Linux server (tested on Ubuntu 16.04 and Centos 7) with [KVM](https://www.linux-kvm.org/page/Main_Page) and [libvirt](https://libvirt.org/) installed.
 
 **Configuration**
 
