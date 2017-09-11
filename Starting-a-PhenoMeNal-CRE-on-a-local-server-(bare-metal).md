@@ -1,94 +1,82 @@
-This page will guide you to set up a PhenoNeNal CRE on a local server (bare metal).
+Please follow [[this guide|Starting-a-PhenoMeNal-CRE-on-a-public-or-private-cloud-provider]]
+for the General prerequisites for a deployment on a private of public cloud provider. 
 
+**Server specific prerequisites**
 
-Prerequisites
------------
+- You have a Linux server (tested on Ubuntu 16.04 and Centos 7) with KVM(https://www.linux-kvm.org/page/Main_Page) and libvirt(https://libvirt.org/) installed
 
-There are some tools that you need installed on your local machine, in order to provision Phenomenal-KubeNow:
-- [Git](https:git-scm.com/) to clone/download the install scripts from github repo
-- [Vagrant](http://terraform.io/) (1.9.1 or higher) to fire-up the virtual machines on the host computer
-- [VirtualBox](http://terraform.io) (5.0 or higher) virtual machines provider
-- [Ansible](http://ansible.com/) (2.2.0.0 or higher) to provision the VMs (e.g. install and configure networking, reverse proxy etc.)
-
-Hardware requirements
------------
-
-- You need at least a Intel Core i7 processor with 16GB of memory for a local deployment to be successful.
-
-Get Phenomenal-KubeNow
------------
-
-Phenomenal-KubeNow are distributed via [GitHub](http://github.com):
-     
-    # the repository contains submodules therefore `--recursive` parameter when cloning e.g.
-    git clone --recursive https://github.com/phnmnl/cloud-deploy-kubenow.git
-    
-    cd cloud-deploy-kubenow
-    
-**Note:** You might get an error message: `fatal: clone of 'git@github.com:EMBL-EBI-TSI/phenomenal-cloudflare.git' into submodule path 'phenomenal-cloudflare' failed`. This is because you don't have the access rights to read the private repository containing secret api keys (this is an error you should ignore if you are deploying your local instance of the research environment)
+**Configuration**
 
 All of the commands in this documentation are meant to be run in the cloud-deploy-kubenow directory.
 
-Deploy
------------
-**Configuration** 
+Start by creating your configuration file: ``config.kvm.sh`` There is a template that you can use for your convenience:
+
+    mv config.kvm.sh-template config.kvm.sh
+
+In this configuration file you will need to set:
 
 *Cluster*
 
-In the Vagrantfile please configure the following:
+- **`TF_VAR_cluster_prefix`**: every resource in your tenancy will be named with this prefix
 
-- **`cluster_prefix`**: all your cluster resources will be named with this prefix
-- **`first_ssh_port`**: first port number on localhost that will be used for host-machine ssh communication
+- **`TF_VAR_os_credentials_file`**: your openstack credentials file: [How to download your credentials file](https://access.redhat.com/documentation/en-US/Red_Hat_Enterprise_Linux_OpenStack_Platform/4/html/End_User_Guide/cli_openrc.html)
 
-- **`master_cpus`**: number of virtual cpu's for the master ( need to be at least 2)
-- **`master_memory`**: memory for master node ( need to be at least 2000MB )
+- **`TF_VAR_external_network_uuid`**: the uuid of the external network in the OpenStack tenancy - usually this is called `ext-net` or `public`, to find out you either look in your openstack web interface or via terminal command `neutron net-list`. [Here is the link to a detailed detailed guide of how to list networks in the KubeNow documentation](http://kubenow.readthedocs.io/en/stable/getting_started/bootstrap.html#bootstrap-kubernetes)
 
-- **`node_count`**: number of Kubernetes worker nodes to be created
-- **`node_cpus`**: number of virtual cpu's for the Kubernetes worker nodes ( need to be at least 3)
-- **`node_memory`**: memory for Kubernetes worker nodes ( need to be at least 2000MB )
+- **`TF_VAR_floating_ip_pool`**: a floating IP pool name (this is usually the name of the external network, see parameter above)
 
-- **`node_count`**: number of edge nodes to be created
-- **`node_cpus`**: number of virtual cpu's for the edge nodes ( need to be at least 2)
-- **`node_memory`**: memory for edge nodes ( need to be at least 2000MB )
+- **`TF_VAR_dns_nameservers`**: (optional, only needed if you want to use other dns-servers than default 8.8.8.8 and 8.8.4.4)
 
-- **`guest_port_80_forward`**: cluster http port (80) is forwarded to this port on the local host
+*Master configuration*
+- **`TF_VAR_master_flavor`**: an instance flavor for the master - [Here is the link to the detailed guide of how to list flavors in the KubeNow documentation](http://kubenow.readthedocs.io/en/stable/getting_started/bootstrap.html#bootstrap-kubernetes) of how to list and find available flavors in your OpenStack teenancy.
+- **`TF_VAR_master_as_edge`**:
 
+*Node configuration*
+- **`TF_VAR_node_count`**: number of Kubernetes nodes to be created (no floating IP is needed for these nodes)
+- **`TF_VAR_node_flavor`**: an instance flavor name for the Kubernetes nodes
 
-*Galaxy & Jupyter*
+*Gluster configuration*
+- **`TF_VAR_glusternode_count`**: number of egde nodes to be created (1 - 3 depending on preferred replication factor)
+- **`TF_VAR_glusternode_flavor`**: an instance flavor for the glusternodes
+- **`TF_VAR_glusternode_extra_disk_size`**: disk size of the fileserver size in GB
 
-In the file deploy_vagrantversion.sh please configure the following:
+*Edge configuration (optional)*
+- **`TF_VAR_edge_count`**: number of egde nodes to be created
+- **`TF_VAR_edge_flavor`**: an instance flavor for the edge nodes
 
-- **`galaxy_admin_email`**: the local galaxy admin (you?)
-- **`galaxy_admin_password`**: min 6 characters admin password
-- **`jupyter_password`**: password for your notebook
+*Cloudflare (optional)* - See: KubeNow [Cloudflare documentation.](http://kubenow.readthedocs.io/en/latest/getting_started/install-core.html#cloudflare-account-configuration)
+- **`TF_VAR_use_cloudflare`**: wether you want to use cloudflare as dns provider
+- **`TF_VAR_cloudflare_email`**: the mail that you used to register your Cloudflare account
+- **`TF_VAR_cloudflare_token`**: an authentication token that you can generate from the Cloudflare web interface
+- **`TF_VAR_cloudflare_domain`**: a zone that you created in your Cloudflare account. This typically matches your domain name (e.g. somedomain.com)
 
-*/etc/hosts* 
+*Galaxy*
+- **`TF_VAR_galaxy_admin_email`**: the local galaxy admin (you?)
+- **`TF_VAR_galaxy_admin_password`**: min 6 characters admin password
 
-You need to add the following lines to your `/etc/hosts` file:
+*Jupyter*
+- **`TF_VAR_jupyter_password`**: password for your notebook
 
-    127.0.0.1   notebook.<your-prefix>.local
-    127.0.0.1   galaxy.<your-prefix>.local
-    127.0.0.1   luigi.<your-prefix>.local
 
 
 **Once you are done with your settings you are ready to deploy the cluster:**
 
-    # first create the virtual machines
-    vagrant up
-    
-    # then install and configure phenomenal software on the machines
-    ./deploy_vagrantversion.sh
-    
-  Or if you want to do it in one go:
-  
-    vagrant up && ./deploy_vagrantversion.sh
+    ./phenomenal.sh deploy ostack
 
   when deployment is finished then you should be able to reach the services at:
+
+    Galaxy         = http://galaxy.<your-prefix>.<yourdomain>
+    Jupyter        = http://notebook.<your-prefix>.<yourdomain>
+    Luigi          = http://luigi.<your-prefix>.<yourdomain>
+    Kube-dashboard = http://dashboard.<your-prefix>.<yourdomain>
+
+  and if you want to ssh into the master node:
     
-    Galaxy  = http://galaxy.<your-prefix>.local:8080
-    Jupyter = http://notebook.<your-prefix>.local:8080
-    Luigi   = http://luigi.<your-prefix>.local:8080
+    # first add your private key to your ssh-agent:
+    ssh-add deployments/id-phnmnl-config.ostack/vre.key
+    # then
+    ssh ubuntu@master.<yourdomain>
 
   and to destroy use:
 
-    vagrant destroy --force
+    ./phenomenal.sh destroy ostack
