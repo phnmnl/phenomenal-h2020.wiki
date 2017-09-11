@@ -17,6 +17,8 @@ This will bring you to the [login](https://portal.phenomenal-h2020.eu/login) pag
 
 *Figure 2.​ PhenoMeNal Gateway login page.*
 
+**Please note!** Returning users can use the “[reset password option](https://public.phenomenal-h2020.eu/user/reset_password)” to reset their credentials when forgotten or lost.
+
 #### Elixir SSO
 
 Access to the PhenoMeNal Gateway is handled by the [**Elixir SSO** third party service](https://www.elixir-europe.org/services/compute/aai-overview), which offers several login options like ORCID, LinkedIn, Google, and your institutional account(s) as listed below in figure 3. Click on **"SSO"** to continue, and select your preferred login option.
@@ -40,9 +42,9 @@ After giving consent by clicking on **"Yes, continue"** you will be redirected b
 
 First time users will then be asked to confirm:
 
-1. to have read the ELSI requirements,
-2. to use only anonymised data in any PhenoMeNal CRE, and
-3. to accept the terms and conditions,
+1. to have read the [ELSI requirements](http://phenomenal-h2020.eu/home/wp-content/uploads/2017/03/PhenoMeNal-ELSI-Terms-of-Use-1.pdf),
+2. to use only [anonymised data](http://phenomenal-h2020.eu/home/help/login/elsi-diagrams/) in any PhenoMeNal CRE, and
+3. to accept the [terms and conditions](http://phenomenal-h2020.eu/home/wp-content/uploads/2017/03/Phenomenal-Terms-of-Use-version-1.0.pdf),
 
 before you click **"Continue"** to proceed. If you agree with the above, and have clicked **"Continue"**, you can go to step 2 of the tutorial: Registration.
 
