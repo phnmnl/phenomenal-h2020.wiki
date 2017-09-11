@@ -26,18 +26,21 @@ In this configuration file you will need to set:
 - **`TF_VAR_master_vcpu`**:
 - **`TF_VAR_master_memory`**:
 
-*Node configuration*
-- **`TF_VAR_node_count`**: number of Kubernetes nodes to be created (no floating IP is needed for these nodes)
-- **`TF_VAR_node_flavor`**: an instance flavor name for the Kubernetes nodes
+# Storage configuration
+export TF_VAR_phenomenal_pvc_size="95Gi"
+#export TF_VAR_volume_pool="default"
 
-*Gluster configuration*
-- **`TF_VAR_glusternode_count`**: number of egde nodes to be created (1 - 3 depending on preferred replication factor)
-- **`TF_VAR_glusternode_flavor`**: an instance flavor for the glusternodes
-- **`TF_VAR_glusternode_extra_disk_size`**: disk size of the fileserver size in GB
+# If this option is set a extra volume is created and attached to vm
+export TF_VAR_master_extra_disk_size="100" # GiB
 
-*Edge configuration (optional)*
-- **`TF_VAR_edge_count`**: number of egde nodes to be created
-- **`TF_VAR_edge_flavor`**: an instance flavor for the edge nodes
+# If this option is set a directory of host is mounted via virtio
+# vmhost-to-vm write-through
+#export TF_VAR_hostpath_vol_size="100Gi"
+#export TF_VAR_hostpath_vol_path="/mnt/data"
+
+#export TF_VAR_nfs_vol_size="100Gi"
+#export TF_VAR_nfs_server="192.x.x.x"
+#export TF_VAR_nfs_path="/shared/data"
 
 *Cloudflare (optional)* - See: KubeNow [Cloudflare documentation.](http://kubenow.readthedocs.io/en/latest/getting_started/install-core.html#cloudflare-account-configuration)
 - **`TF_VAR_use_cloudflare`**: wether you want to use cloudflare as dns provider
@@ -53,10 +56,9 @@ In this configuration file you will need to set:
 - **`TF_VAR_jupyter_password`**: password for your notebook
 
 
-
 **Once you are done with your settings you are ready to deploy the cluster:**
 
-    ./phenomenal.sh deploy ostack
+    ./phenomenal.sh deploy kvm
 
   when deployment is finished then you should be able to reach the services at:
 
@@ -68,10 +70,10 @@ In this configuration file you will need to set:
   and if you want to ssh into the master node:
     
     # first add your private key to your ssh-agent:
-    ssh-add deployments/id-phnmnl-config.ostack/vre.key
+    ssh-add deployments/id-phnmnl-config.kvm/vre.key
     # then
     ssh ubuntu@master.<yourdomain>
 
   and to destroy use:
 
-    ./phenomenal.sh destroy ostack
+    ./phenomenal.sh destroy kvm
