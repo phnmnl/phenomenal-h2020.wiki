@@ -4,12 +4,7 @@ Obtaining a Galaxy account for a PhenoMeNal Cloud Research Environment (CRE) dep
 
 This is the instance running at https://public.phenomenal-h2020.eu/, which is shared with other users and is not expected to be used for sensitive/private data, but only for trials before deciding to deploy your own PhenoMeNal Cloud Research Environment on a cloud provider where you have an account.
 
-To obtain an account here on the public instance: 
-
-- Visit the [PhenoMeNal Portal](https://portal.phenomenal-h2020.eu/)
-- Click on the `Create Cloud Research Environment` button. This might take you first to the Elixir Single-sign-on, please sign in with one of the accepted accounts (Google, LinkedIn, ORCID or supported academic institutional account), and come back to the Portal page. 
-- Once in the [CRE creation page](https://portaldev.phenomenal-h2020.eu/cloud-research-environment/setup), go to the `PhenoMeNal Cloud` and press `Register`. 
-- This will prompt for a user email and a password (which needs to be confirmed). Once you have added those details and pressed `Register` again, the account will be ready at https://public.phenomenal-h2020.eu/.
+To obtain an account on the public instance follow [these directions](How-to-register).
 
 ## PhenoMeNal CRE deployed on a cloud provider (Google GCE, Amazon AWS, OpenStack)
 
