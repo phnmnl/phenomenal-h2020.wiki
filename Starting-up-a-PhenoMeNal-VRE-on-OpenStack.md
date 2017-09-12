@@ -29,7 +29,7 @@ In this configuration file you will need to set:
 
 *Master configuration*
 - **`TF_VAR_master_flavor`**: an instance flavor for the master - [Here is the link to the detailed guide of how to list flavors in the KubeNow documentation](http://kubenow.readthedocs.io/en/stable/getting_started/bootstrap.html#bootstrap-kubernetes) of how to list and find available flavors in your OpenStack teenancy.
-- **`TF_VAR_master_as_edge`**:
+- **`TF_VAR_master_as_edge`**: master is acting as gateway for accessing services
 
 *Node configuration*
 - **`TF_VAR_node_count`**: number of Kubernetes nodes to be created (no floating IP is needed for these nodes)
