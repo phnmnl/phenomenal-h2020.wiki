@@ -34,3 +34,5 @@ Now follow the links below depending on your cloud provider:
 [Deploy on Google Cloud Platform](Deploy-on-Google-Cloud-Platform)
 
 [Deploy on Openstack](Starting-up-a-PhenoMeNal-VRE-on-OpenStack)
+
+[Deploy on Bare metal (KVM)](Starting-a-PhenoMeNal-CRE-on-a-local-server-(bare-metal))
