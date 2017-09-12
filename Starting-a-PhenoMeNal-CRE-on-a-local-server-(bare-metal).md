@@ -7,7 +7,7 @@ for the General prerequisites for a deployment on a private of public cloud prov
 
 **Configuration**
 
-All of the commands in this documentation are meant to be run in the cloud-deploy-kubenow directory.
+All of the commands in this documentation are meant to be run in the cloud-deploy-kubenow directory on your KVM host.
 
 Start by creating your configuration file: ``config.kvm.sh`` There is a template that you can use for your convenience:
 
