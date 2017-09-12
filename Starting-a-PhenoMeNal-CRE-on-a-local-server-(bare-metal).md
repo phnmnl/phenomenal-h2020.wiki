@@ -28,18 +28,16 @@ In this configuration file you will need to set:
 
 *Storage configuration*
 - **`TF_VAR_volume_pool`**: libvirt virtual disk storage pool name
-- **`TF_VAR_phenomenal_pvc_size`**: Storage size that can be used for PhenoMenal services
+- **`TF_VAR_phenomenal_pvc_size`**: storage size that can be used for PhenoMenal services
 
-- **`TF_VAR_master_extra_disk_size`**: If this option is set a extra virtual disk image is created and attached to VM as storage for PhenoMenal services
+- **`TF_VAR_master_extra_disk_size`**: if this option is set a extra virtual disk image is created and attached to VM as storage for PhenoMenal services
 
-# If this option is set a directory of host is mounted via virtio
-# vmhost-to-vm write-through
-- **`TF_VAR_hostpath_vol_size`**: If this option is set a directory of host is mounted via virtio as storage for PhenoMenal services (Only supported on Ubuntu host)
-- **`TF_VAR_hostpath_vol_path`**: Host directory to be mounted on guest
+- **`TF_VAR_hostpath_vol_size`**: if this option is set a directory of host is mounted via virtio as storage for PhenoMenal services (Only supported on Ubuntu host)
+- **`TF_VAR_hostpath_vol_path`**: host directory to be mounted on guest
 
-- **`TF_VAR_nfs_vol_size`**: If this option an existing NFS server are used as storage for PhenoMenal services
-- **`TF_VAR_nfs_server`**: IP or hostname of server
-- **`TF_VAR_nfs_path`**: Path on NFS server to be used as storage
+- **`TF_VAR_nfs_vol_size`**: if this option an existing NFS server are used as storage for PhenoMenal services
+- **`TF_VAR_nfs_server`**: ip-number or hostname of server
+- **`TF_VAR_nfs_path`**: path on NFS server to be used as storage
 
 *Cloudflare (optional)* - See: KubeNow [Cloudflare documentation.](http://kubenow.readthedocs.io/en/latest/getting_started/install-core.html#cloudflare-account-configuration)
 - **`TF_VAR_use_cloudflare`**: wether you want to use cloudflare as dns provider
@@ -54,6 +52,9 @@ In this configuration file you will need to set:
 *Jupyter*
 - **`TF_VAR_jupyter_password`**: password for your notebook
 
+*Kubernetes dashboard*
+- **`TF_VAR_dashboard_username`**: username to access your kubernetes dashboard
+- **`TF_VAR_dashboard_password`**: password for your kubernetes dashboard
 
 **Once you are done with your settings you are ready to deploy the cluster:**
 
