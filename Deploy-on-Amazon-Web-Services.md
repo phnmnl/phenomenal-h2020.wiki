@@ -26,7 +26,7 @@ In this configuration file you will need to set:
 
 *Master configuration*
 - **`TF_VAR_master_instance_type`**: an instance flavor for the master
-- **`TF_VAR_master_as_edge`**:
+- **`TF_VAR_master_as_edge`**: master is acting as gateway for accessing services
 
 *Node configuration*
 - **`TF_VAR_node_count`**: number of Kubernetes nodes to be created (no floating IP is needed for these nodes)
@@ -54,6 +54,9 @@ In this configuration file you will need to set:
 *Jupyter*
 - **`TF_VAR_jupyter_password`**: password for your notebook
 
+*Kubernetes dashboard*
+- **`TF_VAR_dashboard_username`**: username to access your kubernetes dashboard
+- **`TF_VAR_dashboard_password`**: password for your kubernetes dashboard
 
 **Once you are done with your settings you are ready to deploy the cluster:**
 
