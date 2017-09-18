@@ -10,6 +10,7 @@ By [**Pablo Moreno**](https://www.ebi.ac.uk/about/people/pablo-moreno) and [**Mi
 	3. [Step 3: Load the workflow](#step_3)
 	4. [Step 4: Adjust the workflow tool input parameters and run it](#step_4)
 	5. [Step 5: Access the visualisations](#step_5)
+	6. [Step 6: Interpretation of the results](#step_6)
 3. [Feedback and help](#3)
 4. [Acknowledgements](#4)
 
@@ -117,7 +118,8 @@ Click the "eye"-icon of the last tool that ran, the "Interactive pathways visual
 
 ![Visual](images/workflows/flux/visual.png)
 
-### Step 6: interpretation of the resultsIn the example data, we have measured by mass spectrometry the propagation of 13C from glucose (labelled in the carbon position 1 and 2) to glycogen, ribose (RNA-ribose) and lactate. Isotopologue (mass isotopomer) abundances for the three products are measured; where the number of 13C, but not the position, are recorded (ramidin_wd.csv from wd.zip). Lactate secretion flux value was set to 1 (constraints.csv). The resulting flux map, indicates that most of the secreted lactate coming from the consumed glucose, is consistent with the expected for a high glycolytic cell cultured in hypoxia. Because we have arbitrarily fixed the value of lactate production to one, this means that we refer the rest of the values to the secretion of lactate.There are other outputs containing information regarding confidence intervals (confidence intervals for all fluxes), which gives a measure of the significance of the fitted fluxes, and also outputs containing isotopologue abundances predicted using the best fit fluxes (best fit label), which are compared with those measured experimentally, together with Chi-squares that are provided to statistically asses the quality of the fitting.
+<a name="step_6"></a>
+### Step 6: Interpretation of the resultsIn the example data, we have measured by mass spectrometry the propagation of 13C from glucose (labelled in the carbon position 1 and 2) to glycogen, ribose (RNA-ribose) and lactate. Isotopologue (mass isotopomer) abundances for the three products are measured; where the number of 13C, but not the position, are recorded (ramidin_wd.csv from wd.zip). Lactate secretion flux value was set to 1 (constraints.csv). The resulting flux map, indicates that most of the secreted lactate coming from the consumed glucose, is consistent with the expected for a high glycolytic cell cultured in hypoxia. Because we have arbitrarily fixed the value of lactate production to one, this means that we refer the rest of the values to the secretion of lactate.There are other outputs containing information regarding confidence intervals (confidence intervals for all fluxes), which gives a measure of the significance of the fitted fluxes, and also outputs containing isotopologue abundances predicted using the best fit fluxes (best fit label), which are compared with those measured experimentally, together with Chi-squares that are provided to statistically asses the quality of the fitting.
 
 ![Visual](images/workflows/flux/flux_overview.png)
 
