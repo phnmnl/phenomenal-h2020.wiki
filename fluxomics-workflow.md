@@ -48,12 +48,9 @@ On the welcome page of Galaxy you will find a **menu item "Login or register"**.
 ### Step 2: Load the example data
 Before we can run a workflow we need input data. For the Fluxomics workflow we need the following [collection of files](https://drive.google.com/open?id=0B7S2ZMhdzWwbcmp3YUI0eEliM0E) as input:
 
-1. ramid - exchange file: **ramidin_wd.csv** defining the (raw) data files to use and their available meta-data.
-2. ramid - data files (.zip): **wd.zip** containing the actual data files.
-3. iso2flux - tracing model: **tracing_model.csv**
-4. iso2flux - SBML file: **sbml_model.sbml**
-5. iso2flux - contraints settings: **constraints.csv**
-6. escher-fluxomics - visualisation layout settings: **map\_w\_layout.json**
+1. ramid - exchange file: **ramidin_wd.csv**, contains the values of isototopolog abundances, signal intensities, additional descriptors, and names of corresponding netCDF files, written by a mass spectrometer.
+2. ramid - data files (.zip): **wd.zip**, zip file containing the CDF files with raw data used by ramid to evaluate mas spectra of the metabolites of interest.3. iso2flux - tracing model: **tracing_model.csv**, with the propagation rules accounting for the transitions in carbon positions, between substrates and products, including also the correspondence between model metabolites and the measured isotopologues4. iso2flux - SBML file: **sbml_model.sbml**, a sbml description of the model with all metabolites involved and the reaction steps included with their corresponding stoichiometry5. iso2flux - contraints settings: **constraints.csv**, a file accounting for reaction fluxes, with fixed upper and lower bounds. 6. escher-fluxomics - visualisation layout settings: **map\_w\_layout.json**, a file with the visualization layout settings for scheme generation"
+
 
 [Download this archive](https://drive.google.com/open?id=0B7S2ZMhdzWwbcmp3YUI0eEliM0E) and extract it on your local PC or laptop.
 
@@ -61,7 +58,7 @@ Next is to make the data available in Galaxy. This can be done in serveral ways,
 
 ![Upload data](images/workflows/flux/upload_data.png)
 
-Before we click on start to start the upload we need to change the "Type" of the ramid data files (wd.zip) to zip. This will prevent Galaxy from extracting the files from the archive after uploading. After changing the type to "zip" we can click on start to initiate the upload.
+Before we click on start to start the upload we need to change the "Type" of the data file "**wd.zip**" to zip. This will prevent Galaxy from extracting the files from the archive after uploading. After changing the type to "zip" we can click on start to initiate the upload.
 
 When all files have been uploaded they will show up marked in green, and the status will be 100%. We can now use the "close" link in the bottom right to go back to the Galaxy main page. Here we will see a history in the right pane of the screen with all the uploaded files.
 
@@ -119,6 +116,10 @@ You finished the exection of the workflow, now it is time to look at the results
 Click the "eye"-icon of the last tool that ran, the "Interactive pathways visualization", to see the html page showing the pathway with links and details about the reactions.
 
 ![Visual](images/workflows/flux/visual.png)
+
+### Step 6: interpretation of the resultsIn the example data, we have measured by mass spectrometry the propagation of 13C from glucose (labelled in the carbon position 1 and 2) to glycogen, ribose (RNA-ribose) and lactate. Isotopologue (mass isotopomer) abundances for the three products are measured; where the number of 13C, but not the position, are recorded (ramidin_wd.csv from wd.zip). Lactate secretion flux value was set to 1 (constraints.csv). The resulting flux map, indicates that most of the secreted lactate coming from the consumed glucose, is consistent with the expected for a high glycolytic cell cultured in hypoxia. Because we have arbitrarily fixed the value of lactate production to one, this means that we refer the rest of the values to the secretion of lactate.There are other outputs containing information regarding confidence intervals (confidence intervals for all fluxes), which gives a measure of the significance of the fitted fluxes, and also outputs containing isotopologue abundances predicted using the best fit fluxes (best fit label), which are compared with those measured experimentally, together with Chi-squares that are provided to statistically asses the quality of the fitting.
+
+![Visual](images/workflows/flux/flux_overview.png)
 
 
 ## Older version(s)
