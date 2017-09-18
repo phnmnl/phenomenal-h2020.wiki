@@ -1,4 +1,4 @@
-By [**Pablo Moreno**](https://www.ebi.ac.uk/about/people/pablo-moreno) and [**Michael van Vliet**](https://www.universiteitleiden.nl/en/staffmembers/michael-van-vliet#tab-1) (last updated: 2017-08-31)
+By [**Pablo Moreno**](https://www.ebi.ac.uk/about/people/pablo-moreno) and [**Michael van Vliet**](https://www.universiteitleiden.nl/en/staffmembers/michael-van-vliet#tab-1) (last updated: 2017-09-18)
 
 <a name="contents"></a>
 ## Contents
@@ -50,7 +50,11 @@ On the welcome page of Galaxy you will find a **menu item "Login or register"**.
 Before we can run a workflow we need input data. For the Fluxomics workflow we need the following [collection of files](https://drive.google.com/open?id=0B7S2ZMhdzWwbcmp3YUI0eEliM0E) as input:
 
 1. ramid - exchange file: **ramidin_wd.csv**, contains the values of isototopolog abundances, signal intensities, additional descriptors, and names of corresponding netCDF files, written by a mass spectrometer.
-2. ramid - data files (.zip): **wd.zip**, zip file containing the CDF files with raw data used by ramid to evaluate mas spectra of the metabolites of interest.3. iso2flux - tracing model: **tracing_model.csv**, with the propagation rules accounting for the transitions in carbon positions, between substrates and products, including also the correspondence between model metabolites and the measured isotopologues4. iso2flux - SBML file: **sbml_model.sbml**, a sbml description of the model with all metabolites involved and the reaction steps included with their corresponding stoichiometry5. iso2flux - contraints settings: **constraints.csv**, a file accounting for reaction fluxes, with fixed upper and lower bounds. 6. escher-fluxomics - visualisation layout settings: **map\_w\_layout.json**, a file with the visualization layout settings for scheme generation"
+2. ramid - data files (.zip): **wd.zip**, zip file containing the CDF files with raw data used by ramid to evaluate mas spectra of the metabolites of interest.
+3. iso2flux - tracing model: **tracing_model.csv**, with the propagation rules accounting for the transitions in carbon positions, between substrates and products, including also the correspondence between model metabolites and the measured isotopologues
+4. iso2flux - SBML file: **sbml_model.sbml**, a sbml description of the model with all metabolites involved and the reaction steps included with their corresponding stoichiometry
+5. iso2flux - contraints settings: **constraints.csv**, a file accounting for reaction fluxes, with fixed upper and lower bounds. 
+6. escher-fluxomics - visualisation layout settings: **map\_w\_layout.json**, a file with the visualization layout settings for scheme generation"
 
 
 [Download this archive](https://drive.google.com/open?id=0B7S2ZMhdzWwbcmp3YUI0eEliM0E) and extract it on your local PC or laptop.
@@ -119,7 +123,10 @@ Click the "eye"-icon of the last tool that ran, the "Interactive pathways visual
 ![Visual](images/workflows/flux/visual.png)
 
 <a name="step_6"></a>
-### Step 6: Interpretation of the resultsIn the example data, we have measured by mass spectrometry the propagation of 13C from glucose (labelled in the carbon position 1 and 2) to glycogen, ribose (RNA-ribose) and lactate. Isotopologue (mass isotopomer) abundances for the three products are measured; where the number of 13C, but not the position, are recorded (ramidin_wd.csv from wd.zip). Lactate secretion flux value was set to 1 (constraints.csv). The resulting flux map, indicates that most of the secreted lactate coming from the consumed glucose, is consistent with the expected for a high glycolytic cell cultured in hypoxia. Because we have arbitrarily fixed the value of lactate production to one, this means that we refer the rest of the values to the secretion of lactate.There are other outputs containing information regarding confidence intervals (confidence intervals for all fluxes), which gives a measure of the significance of the fitted fluxes, and also outputs containing isotopologue abundances predicted using the best fit fluxes (best fit label), which are compared with those measured experimentally, together with Chi-squares that are provided to statistically asses the quality of the fitting.
+### Step 6: Interpretation of the results
+In the example data, we have measured by mass spectrometry the propagation of 13C from glucose (labelled in the carbon position 1 and 2) to glycogen, ribose (RNA-ribose) and lactate. Isotopologue (mass isotopomer) abundances for the three products are measured; where the number of 13C, but not the position, are recorded (ramidin_wd.csv from wd.zip). Lactate secretion flux value was set to 1 (constraints.csv). The resulting flux map, indicates that most of the secreted lactate coming from the consumed glucose, is consistent with the expected for a high glycolytic cell cultured in hypoxia. Because we have arbitrarily fixed the value of lactate production to one, this means that we refer the rest of the values to the secretion of lactate.
+
+There are other outputs containing information regarding confidence intervals (confidence intervals for all fluxes), which gives a measure of the significance of the fitted fluxes, and also outputs containing isotopologue abundances predicted using the best fit fluxes (best fit label), which are compared with those measured experimentally, together with Chi-squares that are provided to statistically asses the quality of the fitting.
 
 ![Visual](images/workflows/flux/flux_overview.png)
 
