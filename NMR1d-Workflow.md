@@ -10,6 +10,7 @@ This tutorial and the current version (2017-08 Bucetine) of the NMR 1D workflow 
 Due to the high parallelisation used in the workflow, it might become slow and unresponsive on a laptop or small machine. It is recommended to run on a cloud deployment or the PhenoMeNal public instance.
 
 ## NMR workflow overview
+
 ![NMR 1D Galaxy Workflow](images/workflows/nmr1d_workflow.png)
 
 ### Video
