@@ -150,6 +150,15 @@ Then using the name of the deployment, for this example it would be:
 $ helm delete tufted-heron
 ```
 
+You may have to delete the secrets too that have been created by helm before used in the development version.
+
+```
+$ kubectl delete secrets/galaxy-admin-secret
+$ kubectl delete configmaps/galaxy-admin-user
+$ kubectl delete configmaps/db-connection
+$ kubectl delete secrets/galaxy-postgres-secret
+```
+
 # Deploy Jupyter using Helm
 
 Within PhenoMeNal, we also provide the ability to do some interactive data analysis through Jupyter in Python (2 or 3) and R. To lift Jupyter using Helm, you can use one of these alternatives:
