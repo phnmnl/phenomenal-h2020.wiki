@@ -21,4 +21,4 @@ The European e-Infrastructure landscape contains several key projects that are e
 * The [Helix Nebula](http://www.helix-nebula.eu/) Initiative is a partnership between industry, space and science to establish a dynamic ecosystem, benefiting from open cloud services for the seamless integration of science into a business environment.
   * So far Helix Nebula has focused on a limited set of initial use cases, but we see great opportunities to deploy PhenoMeNal CRE on Helix Nebula in the future.
 
-An extensive mapping of (e-)infrastructures relevant to PhenoMeNal is available [here](http://phenomenal-h2020.eu/home/wp-content/uploads/2016/09/PhenoMeNalDeliverable2.1revised.pdf). In particular, Appendix 6 gives a detailed overview of the many national (e-)infrastructures. The individual partners of PhenoMeNal have strong ties with the national initiatives. 
+An extensive updated mapping of (e-)infrastructures relevant to PhenoMeNal is available [here](http://phenomenal-h2020.eu/home/wp-content/uploads/2016/03/D2.3.pdf). 
