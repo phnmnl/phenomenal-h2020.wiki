@@ -10,8 +10,8 @@ The European e-Infrastructure landscape contains several key projects that are e
   * There is an opportunity to deploy PhenoMeNal CREs on INDIGO managed clusters. However, currently INDIGO only supports Mesos clusters. PhenoMeNal interacts with INDIGO and has provided feedback on the need for INDIGO to support Kubernetes clusters, which has been placed in the roadmap of INDIGO.
   * PhenoMeNal will evaluate and likely use the [OneData](https://onedata.org/) component, developed in INDIGO, to support data federation.
 
-* [ELIXIR](https://www.elixir-europe.org/) has as goal to bring together Europe’s laboratories and data centres to help coordinate the collection, quality control and storage of large amounts of biological data produced by life science experiments.
-  * PhenoMeNal is working closely with the [ELIXIR Compute Platform](https://www.elixir-europe.org/platforms/compute), which in term is closely collaborating with e.g. EGI.
+* [ELIXIR](https://www.elixir-europe.org/) has a goal to bring together Europe’s laboratories and data centres to help coordinate the collection, quality control and storage of large amounts of biological data produced by life science experiments.
+  * PhenoMeNal is working closely with the [ELIXIR Compute Platform](https://www.elixir-europe.org/platforms/compute), which in turn is closely collaborating with e.g. EGI.
 
 * [EGI](https://www.egi.eu/) is a federated e-Infrastructure set up to provide advanced computing services for research and innovation.
   * PhenoMeNal was selected as one of the highly prioritized Use Case providers for EGI, highlights the importance of EGI to support containers and container-orchestration
