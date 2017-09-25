@@ -74,6 +74,20 @@ $ helm install --set galaxy_admin_email="youremail@yourdomain",galaxy_admin_pass
 
 Please not the difference on the **development_folder** setting, unique to Windows. Fields `galaxy_admin_email` and `galaxy_admin_password` require your attention.
 
+### Custom deployment
+
+Sometimes you need to make modifications to your deployment, e.g. if your files are located in a custom folder. In this case you can mount the host directory to minikube via:
+
+```
+minikube mount /usr/src/:/usr/src
+```
+
+The you can deploy it manually with this custom directory:
+
+```
+$ helm install --set galaxy_admin_email="youremail@yourdomain",galaxy_admin_password="yourpassword",galaxy_api_key="qwertyuio",development_folder=/usr/src/where-galaxy-config-tools-are,pv_minikube="yes" galaxy-helm-repo/galaxy
+```
+
 ## Deploy for users in minikube
 
 This is an alternative to the previous, but instead we remove the `development_folder` variable:
