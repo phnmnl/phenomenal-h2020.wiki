@@ -1,4 +1,4 @@
-##Overview
+Overview
 The European e-Infrastructure landscape contains several key projects that are either, directly or indirectly, relevant to PhenoMeNal. In addition, commercial public cloud providers also offer e-infrastructure services that are of importance to the scientists. However, there is currently a gap between the researchers that want to analyze data and the current e-infrastructure providers. It is simply a technically too complex process for most scientists to take advantage of the e-infrastructure offerings. PhenoMeNal aims to bridge this gap by providing easily accessible scalable Virtual Research Environments that hide the complexity of e-infrastructure under user-friendly interfaces.
 
 ![PhenoMeNal Architecture](images/architecture/ph-landscape.png)
