@@ -7,7 +7,7 @@ The main components of the  PhenoMeNal CRE are as follows:
 
 ## Introduction and architecture
 
-The PhenoMeNal CRE is designed as a microservice architecture, with services implemented as VMIs and software containers. It makes use of Docker for its software container platform and Kubernetes (K8s) as the container orchestrator. The PhenoMeNal tools, available as containers, can be easily deployed without manual installation and dependency management. In addition, these containers, in an elastic IT-environment, can be scaled to run parallel analysis on multiple compute nodes. All technical details are transparent for the researcher. 
+The PhenoMeNal CRE is designed as a [microservice](https://portal.phenomenal-h2020.eu/help/Vocabulary-and-definitions-in-PhenoMeNal) architecture, with services implemented as VMIs and software containers. It makes use of Docker for its software container platform and Kubernetes (K8s) as the container orchestrator. The PhenoMeNal tools, available as containers, can be easily deployed without manual installation and dependency management. In addition, these containers, in an elastic IT-environment, can be scaled to run parallel analysis on multiple compute nodes. All technical details are transparent for the researcher. 
 For an overview of the architecture, see the stack-based diagram below **Figure 1**.
 
 
