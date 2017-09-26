@@ -1,4 +1,4 @@
-The PhenoMeNal Cloud Research Environment (CRE) can be launched on cloud resources or in-house servers that enables users to carry out scalable and integrated metabolomics data analysis.
+The PhenoMeNal Cloud Research Environment (CRE) can be launched on cloud resources or in-house servers and enables users to carry out scalable and integrated metabolomics data analysis.
 
 The PhenoMeNal CRE consists of the following main components:  
 * Software tools which are standardised and wrapped as software containers
@@ -7,7 +7,9 @@ The PhenoMeNal CRE consists of the following main components:
 
 ## Introduction and architecture
 
-The PhenoMeNal Cloud Research Environment (CRE) is designed as a microservice architecture, with services being implemented as VMIs and software containers (we use Docker in PhenoMeNal for containers). Most tools are available as containers, and they can be easily deployed without manual installation and dependency management, and containers can, in an elastic IT-environment, scale out to run analysis in parallel on multiple compute nodes. All technical details are transparent for the researcher. For the container orchestrator layer we use Kubernetes. For an overview of the architecture, see Figure X.
+The PhenoMeNal CRE is designed as a microservice architecture, with services implemented as VMIs and software containers. PhenoMeNal makes use of Docker for its software container platform. Most tools are available as containers and can be easily deployed without manual installation and dependency management. In addition, these containers, in an elastic IT-environment, can be scaled to run parallel analysis on multiple compute nodes. PhenoMeNal makes use of Kubernetes (K8s) for the the container orchestration. All technical details are transparent for the researcher. 
+For an overview of the architecture, see Figure X.
+
 
 The stack-based diagram below explains the PhenoMeNal architecture and chosen implementations:
 
