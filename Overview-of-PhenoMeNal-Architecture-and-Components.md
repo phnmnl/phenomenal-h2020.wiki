@@ -1,4 +1,4 @@
-The PhenoMeNal Cloud Research Environment (CRE) is a completely contained working environment launched on e.g. cloud resources or in-house servers that enables users (e.g. researchers) to carry out scalable and integrated metabolomics data analysis.
+The PhenoMeNal Cloud Research Environment (CRE) can be launched on cloud resources or in-house servers that enables users to carry out scalable and integrated metabolomics data analysis.
 
 The PhenoMeNal CRE consists of the following main components:  
 * Software tools which are standardised and wrapped as software containers
