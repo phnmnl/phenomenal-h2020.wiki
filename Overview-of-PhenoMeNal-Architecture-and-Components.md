@@ -1,6 +1,6 @@
-The PhenoMeNal Cloud Research Environment (CRE) can be launched on cloud resources or in-house servers and enables users to carry out scalable and integrated metabolomics data analysis.
+The PhenoMeNal Cloud Research Environment (CRE) can be launched on cloud resources or in-house servers and enables its users to carry out scalable and integrated metabolomics data analysis.
 
-The PhenoMeNal CRE consists of the following main components:  
+The main components of the  PhenoMeNal CRE are as follows:  
 * Software tools which are standardised and wrapped as software containers
 * Standardised and interoperable data formats
 * Interfaces such as the Galaxy workflow engine and Jupyter Notebooks that can be used to consume and link tools in an analysis.
