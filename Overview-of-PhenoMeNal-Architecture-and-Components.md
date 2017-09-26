@@ -8,14 +8,13 @@ The main components of the  PhenoMeNal CRE are as follows:
 ## Introduction and architecture
 
 The PhenoMeNal CRE is designed as a microservice architecture, with services implemented as VMIs and software containers. It makes use of Docker for its software container platform and Kubernetes (K8s) as the container orchestrator. The PhenoMeNal tools, available as containers, can be easily deployed without manual installation and dependency management. In addition, these containers, in an elastic IT-environment, can be scaled to run parallel analysis on multiple compute nodes. All technical details are transparent for the researcher. 
-For an overview of the architecture, see **Figure 1**.
+For an overview of the architecture, see the stack-based diagram below **Figure 1**.
 
 
-The stack-based diagram below explains the PhenoMeNal architecture and chosen implementations:
 
 ![PhenoMeNal Architecture](images/architecture/PhenoMeNal_architecture.png)
 
-Figure: The PhenoMeNal architecture (right) with selected implementations, depicted as a stack diagram and aligned to general microservice-based architectures (left).
+**Figure 1**: The PhenoMeNal architecture (right) with selected implementations, depicted as a stack diagram and aligned to general microservice-based architectures (left).
 
 On the lowest level is the actual **hardware**; computer or a virtual _cloud_ running on a cluster miles away. The user makes use of provisioning software to prepare and equip the virtual cluster with necessary software-layers. This often starts with a system kernel, which controls the very basics of the computer system. The kernel is the intermediary between the hardware (possibly virtual) and OS. It deals with resource management, load-balancing, runtime scheduling and more. Every single node runs its own kernel and OS, with a cluster OS layered on top as an abstraction-layer, making it appear as if all the nodes are part of one big computer. Combining the fundamental functions provided by the kernel with a Cluster OS of choice results in a virtual cluster with combined resources and the ability to split workloads between nodes as if they were all part of the same physical machine. The operating system then takes over and handles most of the communication.
 
