@@ -8,7 +8,7 @@ The main components of the  PhenoMeNal CRE are as follows:
 ## Introduction and architecture
 
 The PhenoMeNal CRE is designed as a [microservice](https://portal.phenomenal-h2020.eu/help/Vocabulary-and-definitions-in-PhenoMeNal) architecture, with the services implemented as VMIs and software containers. It makes use of **Docker** as the software container platform and **Kubernetes** (K8s) as its container orchestrator. The PhenoMeNal tools are available as containers and can be easily deployed without the need for any manual installation or management of dependencies. In addition, these containers, in an elastic IT-environment, can be scaled to run parallel analysis on multiple compute nodes.  
-For an overview of the architecture, see the stack-based diagram below **Figure 1**.
+For an overview of the architecture, see the stack-based diagram below **figure 1**.
 
 
 
@@ -29,7 +29,7 @@ The microservices running within these containers are all independent functions,
 PhenoMeNal is built to run on private machine as well as with any Infrastructure-as-a-Service-provider. [Kubernetes](https://kubernetes.io) gathers the cluster of nodes to a single workspace and functions as its kernel and OS, and [Docker](https://www.docker.com/) has been chosen as the container-environment of choice. The desired analysis functions are downloaded as small independent Docker containers and mounted through Kubernetes’ orchestration tools.
 
 ## Deployment
-PhenoMeNal has developed and uses [KubeNow](https://github.com/phnmnl/kubenow) that allows rapid deployment, scaling, and tearing down of Kubernetes clusters on public and private cloud systems (e.g., AWS, GCE and OpenStack) as well as local clusters ([Vagrant](https://www.vagrantup.com/)). KubeNow is a thin layer on top of existing established software ([Terraform](https://www.terraform.io/), [Packer](https://www.packer.io/), [Ansible](https://www.ansible.com/) and [kubeadm](https://kubernetes.io/docs/admin/kubeadm/)), see Figure below. By deploying a KubeNow cluster the user will get:
+PhenoMeNal has developed and uses [KubeNow](https://github.com/phnmnl/kubenow) that allows rapid deployment, scaling, and tearing down of Kubernetes clusters on public and private cloud systems (e.g., AWS, GCE and OpenStack) as well as local clusters ([Vagrant](https://www.vagrantup.com/)). KubeNow is a thin layer on top of existing established software ([Terraform](https://www.terraform.io/), [Packer](https://www.packer.io/), [Ansible](https://www.ansible.com/) and [kubeadm](https://kubernetes.io/docs/admin/kubeadm/)), see figure 2 below. By deploying a KubeNow cluster the user will get:
 
 * A Kubernetes cluster up and running in less than 10 minutes (provisioned with kubeadm);
 * [Weave networking](https://www.weave.works/);
@@ -39,7 +39,7 @@ PhenoMeNal has developed and uses [KubeNow](https://github.com/phnmnl/kubenow) t
 
 
 ![PhenoMeNal components](images/architecture/kubenow-comps.png)
-**Figure:** KubeNow delivers kubernetes clusters with dynamic DNS integration, networks, load balancing, and a distributed file system. KubeNow wraps around existing industry-standard tools and is used to deploy PhenoMeNal CREs.
+**Figure 2:** KubeNow delivers kubernetes clusters with dynamic DNS integration, networks, load balancing, and a distributed file system. KubeNow wraps around existing industry-standard tools and is used to deploy PhenoMeNal CREs.
 
 
 ## Workflow orchestration
@@ -50,4 +50,4 @@ Apart from lifting a complete virtual infrastructure and setting up a kubernetes
 PhenoMeNal provisions services as containers in an scalable infrastructure and makes them easily available through workflow environments. Containers are written by individual tool developers with source published in code repositories (e.g. [GitHub](https://github.com)). The [PhenoMeNal Continuous Integration System](http://phenomenal-h2020.eu/jenkins/) pulls the source code, builds the containers, tests the containers, and if tests passes pushes them to container repositories such as Docker Hub and PhenoMeNal private container repository (see Figure below). From the CRE, these containers are made available for download and use from within the workflow engine (such as Galaxy) and can be scheduled inside the Kubernetes cluster.
 
 ![PhenoMeNal components](images/architecture/ph-container-devel.png)
-**Figure:** Overview of the continuous development and operation in PhenoMeNal.
+**Figure 3:** Overview of the continuous development and operation in PhenoMeNal.
