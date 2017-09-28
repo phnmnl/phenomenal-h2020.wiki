@@ -3,7 +3,7 @@
 
     ![figure5](./images/cre/27.png)
 
-    **Figure 5** PhenoMeNal Gateway homepage
+    **Figure 5** PhenoMeNal Gateway homepage is easily accessible by clicking on the 'Portal' tab in the menu on the [PhenoMeNal project website](http://phenomenal-h2020.eu/home/). You can create workflows and browse metabolomics tools from this page.
 
 
 
@@ -136,4 +136,3 @@ You will notice you will a list of history on the right hand side to be edited i
 ![figure26](./images/cre/26.png)
 
 **Figure 17** Galaxy Walkthrough - data download
-
