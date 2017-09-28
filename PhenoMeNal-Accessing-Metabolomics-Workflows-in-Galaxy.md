@@ -5,7 +5,7 @@
 
     **Figure 5** PhenoMeNal Gateway homepage
 
-    ![note2](./images/cre/6.png)
+
 
 2. Sign to deploy the CRE via Elixir Single Sign-On (SSO) using your existing ORCID, LinkedIn or Google account credentials to login. Alternately sign in using your institutional account. 
 For a detailed tutorial on how to register [click here](https://github.com/phnmnl/phenomenal-h2020/wiki/How-to-register)
