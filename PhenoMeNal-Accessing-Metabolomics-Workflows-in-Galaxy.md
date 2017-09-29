@@ -40,6 +40,9 @@
 
     ![figure12](./images/cre/12.png)
 
+    **Figure 5** User registration form 
+
+
 ## Deployment Alternative 2: Amazon AWS
 This alternative requires that you have an Amazon AWS account with credit. Please make sure to switch off the deployment once you are done using it, otherwise this will continue to use your Amazon AWS credit. Follow the directions that are available in the figures ahead to deploy a PhenoMeNal VRE to Amazon AWS. You will first select the AWS as your desired provider, then enter your AWS credentials, define an Admin user for your Galaxy instance, and finally launch the deployment process.
 
