@@ -70,7 +70,7 @@ In order to secure the Galaxy instance that will be deployed within your CRE in 
 
 The PhenoMeNal Galaxy installation consists of set of tools available through a workflow environment.  
 
-Use your user credentials (as acquired in the above steps) to login to the PhenoMeNal CRE deployed Galaxy instance. Go to the User drop-down menu on the top bar, as shown in figure 9 and select the Login option in the menu.
+1. Login to the PhenoMeNal CRE deployed Galaxy instanceUse using your user credentials (as acquired in the above steps). Go to the User drop-down menu on the top bar, as shown in figure 9 and select the Login option in the menu.
 
 ![figure16](./images/cre/16.png)
 
