@@ -63,8 +63,8 @@ Note: Please make sure to switch off the deployment once you are done using it, 
 
 Enter your Amazon AWS Access Key ID and Secret Access Key. If you have an account with Amazon AWS, but you don’t know how to get these access tokens, please see the following link: [http://docs.aws.amazon.com/IAM/latest/UserGuide/id_credentials_access-keys.html#Using_CreateAccessKey](http://docs.aws.amazon.com/IAM/latest/UserGuide/id_credentials_access-keys.html#Using_CreateAccessKey). After that, select the region where you want to deploy.
 
- ![figure15](./images/cre/15.png)
- **Figure 8** Creating Galaxy username and password on AWS
+![figure15](./images/cre/15.png)
+**Figure 8** Creating Galaxy username and password on AWS
 
 In order to secure the Galaxy instance that will be deployed within your CRE in Amazon AWS, you need to provide an email to create the account of the Galaxy administrator user, and setup the password for this user. You need to keep track of these details, as you will need them to log-in into the Galaxy instance deployed for you. With this user you will be able to administer the instance and create more users if needed.
 
@@ -78,7 +78,7 @@ Use your user credentials (as acquired in the above steps) to login to the Pheno
 
 **Figure 9** PhenoMeNal Galaxy login 
 
-Find the User drop-down menu as shown, and click on the Login option to start the login. Notice that the branding can change a bit depending on where and when the instance of Galaxy was deployed. Note that the Workflow and Visualization drop-down menus are disabled before login.
+Note: The branding can change a bit depending on where and when the instance of Galaxy was deployed. The Workflow and Visualization drop-down menus are disabled before login.
 
 Presented with the login prompt, enter the email used to create your account at the CRE Portal 
 
