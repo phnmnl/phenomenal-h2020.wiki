@@ -57,14 +57,14 @@ Note: Please make sure to switch off the deployment once you are done using it, 
 
  ![figure14](./images/cre/14.png)
 
- **Figure 7** Logging into Amazon using access key
+ **Figure 8** Logging into Amazon using access key
 
 Enter your Amazon AWS Access Key ID and Secret Access Key. If you have an account with Amazon AWS, but you don’t know how to get these access tokens, please see the following link: [http://docs.aws.amazon.com/IAM/latest/UserGuide/id_credentials_access-keys.html#Using_CreateAccessKey](http://docs.aws.amazon.com/IAM/latest/UserGuide/id_credentials_access-keys.html#Using_CreateAccessKey). After that, select the region where you want to deploy.
 
 3. Create Galaxy username and password. With this user you will be able to administer the instance and create more users if needed.
 
 ![figure15](./images/cre/15.png)
-**Figure 8** Creating Galaxy username and password on AWS
+**Figure 9** Creating Galaxy username and password on AWS
 
 # Deployed PhenoMeNal Galaxy Instance
 
