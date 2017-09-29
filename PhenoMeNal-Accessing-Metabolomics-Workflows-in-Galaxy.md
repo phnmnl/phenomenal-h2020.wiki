@@ -24,13 +24,13 @@
 
     ![figure9](./images/cre/9.png)
 
-    **Figure 3** Setup CRE using the free PhenoMeNal Cloud.
+    **Figure 3** Setting up of CRE using the free PhenoMeNal Cloud.
 
 2. Click “Register”
 
     ![figure10](./images/cre/10.png)
 
-    **Figure 3** Setup CRE using the free PhenoMeNal Cloud.
+    **Figure 4** Registration on the PhenoMeNal cloud.
 
 3. Create a username and password as shown in figure 5.
 
