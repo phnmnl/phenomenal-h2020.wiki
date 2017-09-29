@@ -30,7 +30,7 @@
 
     ![figure10](./images/cre/10.png)
 
-3. Create a user and password for your new user at the PhenoMeNal deployed CRE (at one of the partners installations).
+3. Create a username and password as shown in figure 4.
 
     ![figure11](./images/cre/11.png)
 
