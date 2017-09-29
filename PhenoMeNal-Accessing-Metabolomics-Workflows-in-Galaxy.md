@@ -26,7 +26,7 @@
 
     **Figure 3** Setting up of CRE using the free PhenoMeNal Cloud.
 
-2. Click “Register”
+2. Click “Register” tab to access the user registration form for creating your login
 
     ![figure10](./images/cre/10.png)
 
