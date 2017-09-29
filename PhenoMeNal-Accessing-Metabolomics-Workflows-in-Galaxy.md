@@ -70,11 +70,11 @@ Enter your Amazon AWS Access Key ID and Secret Access Key. If you have an accoun
 
 The PhenoMeNal Galaxy installation consists of set of tools available through a workflow environment.  
 
-1. Login to the PhenoMeNal CRE deployed Galaxy instanceUse using your user credentials (as acquired in the above steps). Go to the User drop-down menu on the top bar, as shown in figure 9 and select the Login option in the menu.
+1. Login to the PhenoMeNal CRE deployed Galaxy instance using your user credentials (as acquired in the above steps). Go to the User drop-down menu on the top bar, as shown in figure 9 and select the Login option in the menu.
 
 ![figure16](./images/cre/16.png)
 
-**Figure 9** PhenoMeNal Galaxy login 
+**Figure 10** PhenoMeNal Galaxy login 
 
 Note: The branding can change a bit depending on where and when the instance of Galaxy was deployed. The Workflow and Visualization drop-down menus are disabled before login.
 
@@ -82,13 +82,13 @@ Presented with the login prompt, enter the email used to create your account at 
 
 ![figure17](./images/cre/17.png)
 
-Enter the user and password previously used on registration.
+**Figure 11** Galaxy Login: Enter your username and password 
 
-Please note at this point that a Galaxy instance running on the PhenoMeNal sponsored CRE deployment is not meant for large scale data analysis, but for you to do some analysis within the infrastructure with data remaining in the system for a longer while than the other public instance open to the public. The PhenoMeNal sponsored CRE is not meant for sensitive or private data, so you should not upload that kind of data there. If you are not using the PhenoMeNal sponsored CRE but a deployment on your Amazon AWS account, then this does not apply of course.
+Note: The Galaxy instance running on the PhenoMeNal sponsored CRE deployment is not meant for large scale data analysis, but for some analysis within the infrastructure with data remaining in the system for a longer while than the other public instance. The PhenoMeNal sponsored CRE is **not** meant for sensitive or private data, so you should not upload that kind of data there. This does not apply deployment on your Amazon AWS account.
 
 ![figure18](./images/cre/18.png)
 
-**Figure 8** Galaxy CRE: After a succesful login, you should be able to upload data
+**Figure 12** Galaxy CRE: After a succesful login, you should be able to upload data
 
 Although many things work differently in the backstage of a PhenoMeNal Galaxy instance compared to other Galaxy instances, the usability and user experience is the same. As such, to familiarise yourself on how to make best use of the PhenoMeNal Galaxy CRE we can recommend the following guided Galaxy Tours:
 [https://usegalaxy.org/tours](https://usegalaxy.org/tours)
