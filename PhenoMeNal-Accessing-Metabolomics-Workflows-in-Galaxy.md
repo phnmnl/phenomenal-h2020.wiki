@@ -1,48 +1,48 @@
 # How to deploy PhenoMeNal CRE 
 1. You can create your CRE instance on a cloud provider of your choice by clicking the ‘Create Cloud Research Environment’ at the index page, or click on “Galaxy workflow” to create your workflow in a cloud environment. See figure 1 below
 
-    ![figure1](./images/cre/27.png)
+![figure1](./images/cre/27.png)
 
-    **Figure 1** PhenoMeNal Gateway homepage is easily accessible by clicking on the 'Portal' tab in the menu on the [PhenoMeNal project website](http://phenomenal-h2020.eu/home/). You can create workflows and browse metabolomics tools from this page.
+**Figure 1** PhenoMeNal Gateway homepage is easily accessible by clicking on the 'Portal' tab in the menu on the [PhenoMeNal project website](http://phenomenal-h2020.eu/home/). You can create workflows and browse metabolomics tools from this page.
 
 
 
 2. Sign in to deploy the CRE via Elixir Single Sign-On (SSO) using your existing ORCID, LinkedIn or Google account credentials. Alternately sign in using your institutional account. See figure 2. For a detailed tutorial on how to register [click here](https://github.com/phnmnl/phenomenal-h2020/wiki/How-to-register)
 
-    ![figure7](./images/cre/7.png)
+![figure7](./images/cre/7.png)
 
-    **Figure 2** Elixir Single Sign-On Page
+**Figure 2** Elixir Single Sign-On Page
 
-    ![figure8](./images/cre/8.png)
+![figure8](./images/cre/8.png)
 
 3. Select your Cloud provider
     
-    Select your cloud provider  for the CRE deployment. You can chose to use PhenoMeNal Cloud, the free cloud service, to create your own CRE. 
+Select your cloud provider  for the CRE deployment. You can chose to use PhenoMeNal Cloud, the free cloud service, to create your own CRE. 
 
 ## Deployment Alternative 1: PhenoMeNal sponsored CRE
 1. Click on the “Select” button to deploy your CRE on the free PhenoMeNal cloud as shown in figure 3 below
 
-    ![figure9](./images/cre/9.png)
+ ![figure9](./images/cre/9.png)
 
-    **Figure 3** Setting up of CRE using the free PhenoMeNal Cloud.
+ **Figure 3** Setting up of CRE using the free PhenoMeNal Cloud.
 
 2. Click “Register” tab to access the user registration form for creating your login
 
-    ![figure10](./images/cre/10.png)
+![figure10](./images/cre/10.png)
 
-    **Figure 4** Registration on the PhenoMeNal cloud.
+ **Figure 4** Registration on the PhenoMeNal cloud.
 
 3. Create a username and password as shown in figure 5.
 
-    ![figure11](./images/cre/11.png)
+![figure11](./images/cre/11.png)
 
-    **Figure 5** User registration form 
+ **Figure 5** User registration form 
 
 4. Login to enter the PhenoMeNal deployed Galaxy instance as shown in figure 6.
 
-    ![figure12](./images/cre/12.png)
+![figure12](./images/cre/12.png)
 
-    **Figure 6** User login
+ **Figure 6** User login
 
 
 ## Deployment Alternative 2: Amazon AWS
@@ -51,31 +51,32 @@ Note: Please make sure to switch off the deployment once you are done using it, 
 
 1. Click on Amazon Web services to deploy using your credentials .
 
-    ![figure13](./images/cre/13.png)
+![figure13](./images/cre/13.png)
 
-    **Figure 7** Deployment on Amazon 
+ **Figure 7** Deployment on Amazon 
 
 2. Enter your Amazon AWS Access Key ID and Secret Access Key
 
-    ![figure14](./images/cre/14.png)
+ ![figure14](./images/cre/14.png)
 
-   **Figure 7** Logging into Amazon using access key
+ **Figure 7** Logging into Amazon using access key
 
-     Enter your Amazon AWS Access Key ID and Secret Access Key. If you have an account with Amazon AWS, but you don’t know how to get these access tokens, please see the following link: [http://docs.aws.amazon.com/IAM/latest/UserGuide/id_credentials_access-keys.html#Using_CreateAccessKey](http://docs.aws.amazon.com/IAM/latest/UserGuide/id_credentials_access-keys.html#Using_CreateAccessKey). After that, select the region where you want to deploy.
+Enter your Amazon AWS Access Key ID and Secret Access Key. If you have an account with Amazon AWS, but you don’t know how to get these access tokens, please see the following link: [http://docs.aws.amazon.com/IAM/latest/UserGuide/id_credentials_access-keys.html#Using_CreateAccessKey](http://docs.aws.amazon.com/IAM/latest/UserGuide/id_credentials_access-keys.html#Using_CreateAccessKey). After that, select the region where you want to deploy.
 
-    ![figure15](./images/cre/15.png)
+ ![figure15](./images/cre/15.png)
+ **Figure 8** Creating Galaxy username and password on AWS
 
-    **Figure 8** Creating Galaxy username and password on AWS
-
-    In order to secure the Galaxy instance that will be deployed within your CRE in Amazon AWS, you need to provide an email to create the account of the Galaxy administrator user, and setup the password for this user. You need to keep track of these details, as you will need them to log-in into the Galaxy instance deployed for you. With this user you will be able to administer the instance and create more users if needed.
+In order to secure the Galaxy instance that will be deployed within your CRE in Amazon AWS, you need to provide an email to create the account of the Galaxy administrator user, and setup the password for this user. You need to keep track of these details, as you will need them to log-in into the Galaxy instance deployed for you. With this user you will be able to administer the instance and create more users if needed.
 
 # Deployed PhenoMeNal Galaxy Instance
 
-If you have gone through one of the two available options. The PhenoMeNal Galaxy installation consists of set of tools available through a workflow environment.  
+The PhenoMeNal Galaxy installation consists of set of tools available through a workflow environment.  
 
-You will first need to login to the PhenoMeNal CRE deployed Galaxy instance, with the credentials that you gave in the previous steps. Go to the User drop-down menu on the top bar, as shown in Figure loginPhenoGalaxy, and select the Login option in the menu.
+Use your user credentials (as acquired in the above steps) to login to the PhenoMeNal CRE deployed Galaxy instance. Go to the User drop-down menu on the top bar, as shown in figure 9 and select the Login option in the menu.
 
 ![figure16](./images/cre/16.png)
+
+**Figure 9** PhenoMeNal Galaxy login 
 
 Find the User drop-down menu as shown, and click on the Login option to start the login. Notice that the branding can change a bit depending on where and when the instance of Galaxy was deployed. Note that the Workflow and Visualization drop-down menus are disabled before login.
 
