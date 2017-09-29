@@ -15,9 +15,7 @@
 
 ![figure8](./images/cre/8.png)
 
-3. Select your Cloud provider
-    
-Select your cloud provider  for the CRE deployment. You can chose to use PhenoMeNal Cloud, the free cloud service, to create your own CRE. 
+3. Select your Cloud provider for the CRE deployment. You can chose to use PhenoMeNal Cloud, the free cloud service, to create your own CRE. 
 
 ## Deployment Alternative 1: PhenoMeNal sponsored CRE
 1. Click on the “Select” button to deploy your CRE on the free PhenoMeNal cloud as shown in figure 3 below
