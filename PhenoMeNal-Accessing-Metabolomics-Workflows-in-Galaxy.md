@@ -30,7 +30,6 @@
 
     ![figure10](./images/cre/10.png)
 
-**Figure 4** Registration page for creating an account
 3. Create a username and password as shown in figure 5.
 
     ![figure11](./images/cre/11.png)
