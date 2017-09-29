@@ -36,11 +36,13 @@
 
     ![figure11](./images/cre/11.png)
 
+    **Figure 5** User registration form 
+
 4. Login to enter the PhenoMeNal deployed Galaxy instance.
 
     ![figure12](./images/cre/12.png)
 
-    **Figure 5** User registration form 
+    
 
 
 ## Deployment Alternative 2: Amazon AWS
