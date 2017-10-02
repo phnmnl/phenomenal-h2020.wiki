@@ -76,7 +76,7 @@ The PhenoMeNal Galaxy installation consists of set of tools available through a 
 
 **Figure 10** PhenoMeNal Galaxy login 
 
-**Note**: The branding can change a bit depending on where and when the instance of Galaxy was deployed. The Workflow and Visualization drop-down menus are disabled before login.
+**Note**: The branding can change a bit depending on where and when the instance of Galaxy was deployed. You need to login to use the Workflow and Visualization features on the main menu of the PhenoMeNal Galaxy page.
 
 Presented with the login prompt, enter the email used to create your account at the CRE Portal 
 
