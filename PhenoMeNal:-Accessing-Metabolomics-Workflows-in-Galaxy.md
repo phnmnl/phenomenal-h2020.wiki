@@ -86,7 +86,7 @@ Presented with the login prompt, enter the email used to create your account at 
 
 **Note**: The Galaxy instance running on the PhenoMeNal sponsored CRE deployment is not meant for large scale data analysis, but for some analysis within the infrastructure with data remaining in the system for a longer while than the other public instance. The PhenoMeNal sponsored CRE is **not** meant for sensitive or private data, so you should not upload that kind of data there. This however, does not apply deployment on your Amazon AWS account.
 
-![figure18](./images/cre/18.png)
+![figure18](./images/cre/29.png)
 
 **Figure 12** Galaxy CRE: After a succesful login, you should be able to upload data
 
