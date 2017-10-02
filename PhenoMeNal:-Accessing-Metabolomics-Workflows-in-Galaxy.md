@@ -107,19 +107,16 @@ To search for a metabolomics analysis tool, type the name of the tool in the sea
 **Figure 13** App Library listing the available tools
 
 # When to use Galaxy VRE: guided examples
-1. This section shows you how to use Galaxy VRE. First, open the Galaxy VRE. If this is your first time in the Galaxy VRE,  you need to register your account. Otherwise, please login with your registered account (Figure 12).
+1. Login with your registered account (Figure 14).
 
-    ![figure20](./images/cre/20.png)
+    ![figure20](./images/cre/30.png)
 
-    **Figure 12** Galaxy Walkthrough - Login and Register
+    **Figure 14** PhenoMeNal Galaxy 
 
-2. The Galaxy Homepage page is divided into three columns (Figure 13). On the right hand side, you will see the history of the system. On the left hand side, you will see a various tools available. On the top, you will find the action bar that allows you to do various activities within Galaxy VRE using your own data. 
+The Galaxy Homepage page is divided into three columns. On the right hand side, you will see the history of the system. On the left hand side, you will see a various tools available. On the top, you will find the action bar that allows you to do various activities within Galaxy VRE using your own data. 
 
-    ![figure21](./images/cre/21.png)
-
-    **Figure 13** Galaxy Walkthrough - main page
-
-3. Create a workflow using Galaxy
+   
+2. Create a workflow using Galaxy
 
     a. On the top menu, select ‘Shared data’, from the dropdown menu, select ‘HIstories’.
     ![figure22](./images/cre/22.png)
