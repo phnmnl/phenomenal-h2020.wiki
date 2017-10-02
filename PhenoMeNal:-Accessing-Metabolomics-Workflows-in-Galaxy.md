@@ -106,7 +106,7 @@ To search for a metabolomics analysis tool, type the name of the tool in the sea
 
 **Figure 13** App Library listing the available tools
 
-# When to use Galaxy VRE: guided examples
+# Using PhenoMeNal Galaxy: guided examples
 1. Login with your registered account (Figure 14).
 
     ![figure20](./images/cre/30.png)
