@@ -45,7 +45,7 @@
 
 ## Deployment Alternative 2: Amazon AWS
 This alternative requires that you have an Amazon AWS account with credit. Follow the directions that are available in the figures ahead to deploy a PhenoMeNal VRE to Amazon AWS.
-Note: Please make sure to switch off the deployment once you are done using it, otherwise this will continue to use your Amazon AWS credit. 
+**Note**: Please make sure to switch off the deployment once you are done using it, otherwise this will continue to use your Amazon AWS credit. 
 
 1. Click on Amazon Web services to deploy using your credentials .
 
@@ -76,7 +76,7 @@ The PhenoMeNal Galaxy installation consists of set of tools available through a 
 
 **Figure 10** PhenoMeNal Galaxy login 
 
-Note: The branding can change a bit depending on where and when the instance of Galaxy was deployed. The Workflow and Visualization drop-down menus are disabled before login.
+**Note**: The branding can change a bit depending on where and when the instance of Galaxy was deployed. The Workflow and Visualization drop-down menus are disabled before login.
 
 Presented with the login prompt, enter the email used to create your account at the CRE Portal 
 
@@ -84,7 +84,7 @@ Presented with the login prompt, enter the email used to create your account at 
 
 **Figure 11** Galaxy Login: Enter your username and password 
 
-Note: The Galaxy instance running on the PhenoMeNal sponsored CRE deployment is not meant for large scale data analysis, but for some analysis within the infrastructure with data remaining in the system for a longer while than the other public instance. The PhenoMeNal sponsored CRE is **not** meant for sensitive or private data, so you should not upload that kind of data there. This does not apply deployment on your Amazon AWS account.
+**Note**: The Galaxy instance running on the PhenoMeNal sponsored CRE deployment is not meant for large scale data analysis, but for some analysis within the infrastructure with data remaining in the system for a longer while than the other public instance. The PhenoMeNal sponsored CRE is **not** meant for sensitive or private data, so you should not upload that kind of data there. This does not apply deployment on your Amazon AWS account.
 
 ![figure18](./images/cre/18.png)
 
