@@ -123,11 +123,11 @@ The Galaxy Homepage page is divided into three columns. On the right hand side, 
 
     **Figure 15** Select "Histories" to view the available datasets
 
-    b. From available data set, click on ‘w4m-sacurine-statistics’ (Figure 14). It might take a while to load, please be patient.
+    b. From available data set, click on ‘w4m-sacurine-statistics’. It might take a while to load, please be patient.
 
-    ![figure23](./images/cre/23.png)
+    ![figure23](./images/cre/32.png)
 
-    **Figure 14** Galaxy Walkthrough - data loading
+    **Figure 16** Galaxy Walkthrough - data loading
 
     The page displayed shows the public history of the data set (Figure 15). 
         - To view each section, click on the eye symbol. 
