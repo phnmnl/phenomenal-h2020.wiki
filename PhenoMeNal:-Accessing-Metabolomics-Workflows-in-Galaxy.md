@@ -18,7 +18,7 @@
 3. Select your Cloud provider; OpenStack, AWS or Google Cloud Platform for the CRE deployment. Alternately, choose PhenoMeNal Cloud, the free cloud service, to create your own CRE. 
 
 ## Deployment Alternative 1: PhenoMeNal sponsored CRE
-1. Click on the “Select” button to deploy your CRE on the free PhenoMeNal cloud as shown in figure 3 below
+1. Click on the “Select” button to deploy your CRE on the free PhenoMeNal cloud as shown in figure 3 below.
 
  ![figure9](./images/cre/9.png)
 
