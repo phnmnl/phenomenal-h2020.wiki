@@ -1,4 +1,4 @@
-# How to deploy a PhenoMeNal CRE 
+# How to deploy a PhenoMeNal Cloud Research Environment (CRE) 
 1. You can create your CRE instance on a cloud provider of your choice by clicking the ‘Create Cloud Research Environment’ at the index page, or click on “Galaxy workflow” to create your workflow in a cloud environment. See figure 1 below
 
 ![figure1](./images/cre/27.png)
