@@ -129,15 +129,9 @@ The Galaxy Homepage page is divided into three columns. On the right hand side, 
 
     **Figure 16** Galaxy Walkthrough - data loading
 
-    c. The page displayed shows the public history of the data set. 
-
-        - To view each section, click on the eye symbol. 
-        - To download the data, click on hyperlink of each data set.
-   
-
-        ![figure25](./images/cre/33.png)
-
-        **Figure 17** Results page for data display      
+    c. The page displayed shows the public history of the data set. To view each section, click on the eye symbol. To download the data, click on hyperlink of each data set.
+    ![figure25](./images/cre/33.png)
+    **Figure 17** Results page for data display      
 
 4. In order to analyse this data, you will need to make a copy of your data set in your own Galaxy VRE account. To this, click on the ‘Import history’ link. Click the title of the pop-up dialogue, change the title, then click on ‘Import’.
 
