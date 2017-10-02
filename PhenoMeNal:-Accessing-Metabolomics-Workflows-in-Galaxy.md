@@ -88,7 +88,7 @@ Presented with the login prompt, enter the email used to create your account at 
 
 
 2. The PhenoMeNal Galaxy instance offers first time users the option of "Quickstart". Visit the PhenoMeNal for [YouTube](https://www.youtube.com/channel/UCXGAvsVNQk-aUpckjRC8Ang) channel for demonstrations on the exsisting workflows. For detailed step-by-step tutorials click on the individual tabs: [Fluxomics](https://portal.phenomenal-h2020.eu/help/fluxomics-workflow), [LC-MS](https://portal.phenomenal-h2020.eu/help/MS-MetFrag-XCMS-Workflow), [NMR](https://portal.phenomenal-h2020.eu/help/NMR1d-Workflow) and [Statistics](https://portal.phenomenal-h2020.eu/help/Sacurine-statistical-workflow) or "[Request help](http://phenomenal-h2020.eu/home/help/)" from the PhenoMeNal team.
-The user can visit the official Galaxy website for documentation.
+The user can also visit the official Galaxy website for [documentation](https://galaxyproject.org/learn/).
 
 ![figure18](./images/cre/29.png)
 
