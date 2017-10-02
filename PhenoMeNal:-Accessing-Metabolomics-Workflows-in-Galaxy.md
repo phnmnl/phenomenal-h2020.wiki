@@ -130,6 +130,7 @@ The Galaxy Homepage page is divided into three columns. On the right hand side, 
     **Figure 16** Galaxy Walkthrough - data loading
 
     The page displayed shows the public history of the data set. 
+
         - To view each section, click on the eye symbol. 
         - To download the data, click on hyperlink of each data set. 
         ![figure24](./images/cre/24.png)
