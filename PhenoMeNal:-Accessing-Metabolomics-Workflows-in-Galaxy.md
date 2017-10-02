@@ -121,7 +121,7 @@ The Galaxy Homepage page is divided into three columns. On the right hand side, 
     a. On the top menu, select ‘Shared data’, from the dropdown menu, select ‘Histories’.
     ![figure22](./images/cre/31.png)
 
- **Figure 14** Select "Histories" to view the available datasets
+    **Figure 15** Select "Histories" to view the available datasets
 
     b. From available data set, click on ‘w4m-sacurine-statistics’ (Figure 14). It might take a while to load, please be patient.
 
