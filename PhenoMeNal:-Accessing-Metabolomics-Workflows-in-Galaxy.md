@@ -111,15 +111,18 @@ To search for a metabolomics analysis tool, type the name of the tool in the sea
 
     ![figure20](./images/cre/30.png)
 
-    **Figure 14** PhenoMeNal Galaxy 
+    **Figure 14** PhenoMeNal Galaxy landing page
 
 The Galaxy Homepage page is divided into three columns. On the right hand side, you will see the history of the system. On the left hand side, you will see a various tools available. On the top, you will find the action bar that allows you to do various activities within Galaxy VRE using your own data. 
 
    
-2. Create a workflow using Galaxy
+2. Create a workflow using Galaxy using the following steps
 
-    a. On the top menu, select ‘Shared data’, from the dropdown menu, select ‘HIstories’.
+    a. On the top menu, select ‘Shared data’, from the dropdown menu, select ‘Histories’.
     ![figure22](./images/cre/31.png)
+
+ **Figure 14** Select "Histories" to view the available datasets
+
 
     b. From available data set, click on ‘w4m-sacurine-statistics’ (Figure 14). It might take a while to load, please be patient.
 
