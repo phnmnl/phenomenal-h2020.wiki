@@ -113,13 +113,10 @@ To search for a metabolomics analysis tool, type the name of the tool in the sea
 
     **Figure 14** PhenoMeNal Galaxy 
 
-2. The Galaxy Homepage page is divided into three columns (Figure 13). On the right hand side, you will see the history of the system. On the left hand side, you will see a various tools available. On the top, you will find the action bar that allows you to do various activities within Galaxy VRE using your own data. 
+The Galaxy Homepage page is divided into three columns. On the right hand side, you will see the history of the system. On the left hand side, you will see a various tools available. On the top, you will find the action bar that allows you to do various activities within Galaxy VRE using your own data. 
 
-    ![figure21](./images/cre/21.png)
-
-    **Figure 13** Galaxy Walkthrough - main page
-
-3. Create a workflow using Galaxy
+   
+2. Create a workflow using Galaxy
 
     a. On the top menu, select ‘Shared data’, from the dropdown menu, select ‘HIstories’.
     ![figure22](./images/cre/22.png)
