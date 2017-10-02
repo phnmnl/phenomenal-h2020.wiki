@@ -123,7 +123,6 @@ The Galaxy Homepage page is divided into three columns. On the right hand side, 
 
  **Figure 14** Select "Histories" to view the available datasets
 
-
     b. From available data set, click on ‘w4m-sacurine-statistics’ (Figure 14). It might take a while to load, please be patient.
 
     ![figure23](./images/cre/23.png)
