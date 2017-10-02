@@ -1,13 +1,13 @@
 # How to deploy a PhenoMeNal Cloud Research Environment (CRE) 
-1. To create a CRE instance onto a cloud, click ‘Create Cloud Research Environment’ tab on the [landing page](https://portal.phenomenal-h2020.eu/home), or click on “Galaxy workflow” tab to create a workflow in a cloud environment. See figure 1 below.
+1. To create a CRE instance onto a cloud (A), click ‘Create Cloud Research Environment’ tab on the [landing page](https://portal.phenomenal-h2020.eu/home), CRE  tab on the menu , or click on “Galaxy workflow” (B) tab to create a workflow in a cloud environment (B). See figure 1 below.
 
-![figure1](./images/cre/picture28.png)
+![figure1](./images/cre/Picture28.png)
 
 **Figure 1** PhenoMeNal Gateway homepage is easily accessible by clicking on the 'Portal' tab in the menu on the [PhenoMeNal project website](http://phenomenal-h2020.eu/home/). 
 
 
 
-2. Sign in to deploy the CRE via Elixir Single Sign-On (SSO) using your existing ORCID, LinkedIn or Google account credentials. Alternately sign in using your institutional account. See figure 2. For a detailed tutorial on how to register [click here](https://github.com/phnmnl/phenomenal-h2020/wiki/How-to-register)
+2. Sign in to deploy the CRE via the Elixir Single Sign-On (SSO) using your existing ORCID, LinkedIn or Google account credentials. Alternately sign in using your institutional account. See figure 2. For a detailed tutorial on how to register [click here](https://github.com/phnmnl/phenomenal-h2020/wiki/How-to-register).
 
 ![figure7](./images/cre/7.png)
 
@@ -15,10 +15,10 @@
 
 ![figure8](./images/cre/8.png)
 
-3. Select your Cloud provider for the CRE deployment. You can chose to use PhenoMeNal Cloud, the free cloud service, to create your own CRE. 
+3. Select your Cloud provider; OpenStack, AWS or Google Cloud Platform for the CRE deployment. Alternately, choose PhenoMeNal Cloud, the free cloud service, to create your own CRE. 
 
 ## Deployment Alternative 1: PhenoMeNal sponsored CRE
-1. Click on the “Select” button to deploy your CRE on the free PhenoMeNal cloud as shown in figure 3 below
+1. Click on the “Select” button to deploy your CRE on the free PhenoMeNal cloud as shown in figure 3 below.
 
  ![figure9](./images/cre/9.png)
 
@@ -45,7 +45,7 @@
 
 ## Deployment Alternative 2: Amazon AWS
 This alternative requires that you have an Amazon AWS account with credit. Follow the directions that are available in the figures ahead to deploy a PhenoMeNal VRE to Amazon AWS.
-Note: Please make sure to switch off the deployment once you are done using it, otherwise this will continue to use your Amazon AWS credit. 
+**Note**: Please make sure to switch off the deployment once you are done using it, otherwise this will continue to use your Amazon AWS credit. 
 
 1. Click on Amazon Web services to deploy using your credentials .
 
@@ -76,7 +76,7 @@ The PhenoMeNal Galaxy installation consists of set of tools available through a 
 
 **Figure 10** PhenoMeNal Galaxy login 
 
-Note: The branding can change a bit depending on where and when the instance of Galaxy was deployed. The Workflow and Visualization drop-down menus are disabled before login.
+**Note**: The branding can change a bit depending on where and when the instance of Galaxy was deployed. The Workflow and Visualization drop-down menus are disabled before login.
 
 Presented with the login prompt, enter the email used to create your account at the CRE Portal 
 
@@ -84,7 +84,7 @@ Presented with the login prompt, enter the email used to create your account at 
 
 **Figure 11** Galaxy Login: Enter your username and password 
 
-Note: The Galaxy instance running on the PhenoMeNal sponsored CRE deployment is not meant for large scale data analysis, but for some analysis within the infrastructure with data remaining in the system for a longer while than the other public instance. The PhenoMeNal sponsored CRE is **not** meant for sensitive or private data, so you should not upload that kind of data there. This does not apply deployment on your Amazon AWS account.
+**Note**: The Galaxy instance running on the PhenoMeNal sponsored CRE deployment is not meant for large scale data analysis, but for some analysis within the infrastructure with data remaining in the system for a longer while than the other public instance. The PhenoMeNal sponsored CRE is **not** meant for sensitive or private data, so you should not upload that kind of data there. This however, does not apply deployment on your Amazon AWS account.
 
 ![figure18](./images/cre/18.png)
 
