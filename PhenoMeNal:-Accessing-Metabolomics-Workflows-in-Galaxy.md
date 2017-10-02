@@ -119,7 +119,7 @@ The Galaxy Homepage page is divided into three columns. On the right hand side, 
 2. Create a workflow using Galaxy
 
     a. On the top menu, select ‘Shared data’, from the dropdown menu, select ‘HIstories’.
-    ![figure22](./images/cre/22.png)
+    ![figure22](./images/cre/31.png)
 
     b. From available data set, click on ‘w4m-sacurine-statistics’ (Figure 14). It might take a while to load, please be patient.
 
