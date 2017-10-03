@@ -79,29 +79,6 @@ The user can also visit the official Galaxy website for [documentation](https://
 
 ![figure18](./images/cre/29.png)
 
-
-
-
-# PhenoMeNal App Library
-## Browsing the  PhenoMeNal App Library
-The PhenoMeNal application library referred to as the “[App Library](https://portal.phenomenal-h2020.eu/app-library)” is a service catalogue providing a list of tools contained within the PhenoMeNal CRE. These tools are available via Galaxy workflows and Jupyter libraries.
-
-To search for a metabolomics analysis tool, type the name of the tool in the search box. You can also filter your results on the basis of functionality, approach, and Instrument data type by checking the boxes of the search tree on the left
- 
-![figure19](./images/cre/19.png)
-
-**Figure 13** App Library listing the available tools
-
-# Using PhenoMeNal Galaxy: guided examples
-1. Login with your registered account (Figure 14).
-
-    ![figure20](./images/cre/30.png)
-
-    **Figure 14** PhenoMeNal Galaxy landing page
-
-The Galaxy Homepage page is divided into three columns. On the right hand side, you will see the history of the system. On the left hand side, you will see a various tools available. On the top, you will find the action bar that allows you to do various activities within Galaxy VRE using your own data. 
-
-   
 2. Create a workflow using Galaxy using the following steps
 
     a. On the top menu, select ‘Shared data’, from the dropdown menu, select ‘Histories’.
@@ -135,3 +112,18 @@ The Galaxy Homepage page is divided into three columns. On the right hand side, 
 
 
  **Figure 20** Example of data visualisation
+
+
+# PhenoMeNal App Library
+## Browsing the  PhenoMeNal App Library
+The PhenoMeNal application library referred to as the “[App Library](https://portal.phenomenal-h2020.eu/app-library)” is a service catalogue providing a list of tools contained within the PhenoMeNal CRE. These tools are available via Galaxy workflows and Jupyter libraries.
+
+To search for a metabolomics analysis tool, type the name of the tool in the search box. You can also filter your results on the basis of functionality, approach, and Instrument data type by checking the boxes of the search tree on the left
+ 
+![figure19](./images/cre/19.png)
+
+**Figure 13** App Library listing the available tools
+
+
+
+   
