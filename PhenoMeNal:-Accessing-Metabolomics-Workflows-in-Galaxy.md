@@ -83,27 +83,22 @@ The user can also visit the official Galaxy website for [**documentation**](http
 4. Create a workflow using Galaxy using the following steps:
 
 a. Click "**Shared data**" from the top menu and select ‘**Histories**’ from the drop down menu.
-
-    ![figure22](./images/cre/31.png)
+![figure22](./images/cre/31.png)
 
 b. Click on "**w4m-sacurine-statistics**".
-
-    ![figure23](./images/cre/32.png)
+![figure23](./images/cre/32.png)
 
   **Note**: The loading might take some time so please be patient.
 
 c. Click on the "**eye symbol**" to view each dataset displayed. To download the data, click on  **"hyperlink"** of the data set.
-
-    ![figure25](./images/cre/33.png)
+![figure25](./images/cre/33.png)
   
 
 d. Click on the "**Import history**" link make a copy of your data set in your own Galaxy CRE account. Enter the dataset name, click on "**Import**".
-
-   ![figure18](./images/cre/34.png)
+![figure18](./images/cre/34.png)
 
 
 e. View all datasets on the right side as "**History**"
-
 ![figure18](./images/cre/35.png)
 
 
