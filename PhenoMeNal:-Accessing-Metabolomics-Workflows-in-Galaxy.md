@@ -80,7 +80,7 @@ The PhenoMeNal Galaxy instance offers first time users the option of "**Quicksta
 The user can also visit the official Galaxy website for [**documentation**](https://galaxyproject.org/learn/).
 
 
-4. Create an example workflow using Galaxy using the following steps:
+4. View an example workflow using Galaxy:
 
 a. Click "**Shared data**" from the top menu and select ‘**Histories**’ from the drop down menu.
 ![figure22](./images/cre/31.png)
