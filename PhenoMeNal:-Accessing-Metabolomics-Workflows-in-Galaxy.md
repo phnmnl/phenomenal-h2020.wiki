@@ -80,12 +80,12 @@ The PhenoMeNal Galaxy instance offers first time users the option of "**Quicksta
 The user can also visit the official Galaxy website for [**documentation**](https://galaxyproject.org/learn/).
 
 
-4. Create a workflow using Galaxy using the following steps:
+4. Create an example workflow using Galaxy using the following steps:
 
 a. Click "**Shared data**" from the top menu and select ‘**Histories**’ from the drop down menu.
 ![figure22](./images/cre/31.png)
 
-b. Click on "**w4m-sacurine-statistics**".
+b. Click on "**w4m-sacurine-statistics**" from the available datasets.
 ![figure23](./images/cre/32.png)
 
   **Note**: The loading might take some time so please be patient.
