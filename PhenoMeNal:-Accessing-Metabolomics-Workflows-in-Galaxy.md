@@ -74,55 +74,47 @@ The PhenoMeNal Galaxy installation consists of set of tools available through a 
 
 **Note**: The Galaxy instance running on the PhenoMeNal sponsored CRE deployment is not meant for large scale data analysis, but for some analysis within the infrastructure with data remaining in the system for a longer while than the other public instance. The PhenoMeNal sponsored CRE is **not** meant for sensitive or private data, so you should not upload that kind of data there. This however, does not apply deployment on your Amazon AWS account.
 
-2. The PhenoMeNal Galaxy instance offers first time users the option of "Quickstart". Visit the PhenoMeNal for [YouTube](https://www.youtube.com/channel/UCXGAvsVNQk-aUpckjRC8Ang) channel for demonstrations on the exsisting workflows. For detailed step-by-step tutorials click on the individual tabs: [Fluxomics](https://portal.phenomenal-h2020.eu/help/fluxomics-workflow), [LC-MS](https://portal.phenomenal-h2020.eu/help/MS-MetFrag-XCMS-Workflow), [NMR](https://portal.phenomenal-h2020.eu/help/NMR1d-Workflow) and [Statistics](https://portal.phenomenal-h2020.eu/help/Sacurine-statistical-workflow) or "[Request help](http://phenomenal-h2020.eu/home/help/)" from the PhenoMeNal team.
-The user can also visit the official Galaxy website for [documentation](https://galaxyproject.org/learn/).
+3. The PhenoMeNal Galaxy instance offers first time users the option of "**Quickstart**". Visit the [PhenoMeNal YouTube](https://www.youtube.com/channel/UCXGAvsVNQk-aUpckjRC8Ang) channel for demonstrations on the exsisting workflows. For detailed step-by-step tutorials click on the individual tabs: [**Fluxomics**](https://portal.phenomenal-h2020.eu/help/fluxomics-workflow), [**LC-MS**](https://portal.phenomenal-h2020.eu/help/MS-MetFrag-XCMS-Workflow), [**NMR**](https://portal.phenomenal-h2020.eu/help/NMR1d-Workflow) and [**Statistics**](https://portal.phenomenal-h2020.eu/help/Sacurine-statistical-workflow) or "[**Request help**](http://phenomenal-h2020.eu/home/help/)" from the PhenoMeNal team.
+The user can also visit the official Galaxy website for [**documentation**](https://galaxyproject.org/learn/).
 
 ![figure18](./images/cre/29.png)
 
-2. Create a workflow using Galaxy using the following steps
+4. Create a workflow using Galaxy using the following steps
 
-    a. On the top menu, select ‘Shared data’, from the dropdown menu, select ‘Histories’.
+    a. Select "**Shared data**" on the top menu. Select ‘**Histories**’ from the drop down menu.
     ![figure22](./images/cre/31.png)
 
-    **Figure 15** Select "Histories" to view the available datasets
-
-    b. From available data set, click on ‘w4m-sacurine-statistics’. It might take a while to load, please be patient.
+    b. Click on ‘**w4m-sacurine-statistics**’.
 
     ![figure23](./images/cre/32.png)
 
-    **Figure 16** Galaxy Walkthrough - data loading
+  **Note**: The loading might take some time so please be patient.
 
-    c. The page displayed shows the public history of the data set. To view each section, click on the eye symbol. To download the data, click on hyperlink of each data set.
+    c. Click on the "**eye symbol**" to view each dataset dispalyed. To download the data, click on **"hyperlink"** of the data set.
     ![figure25](./images/cre/33.png)
-    **Figure 17** Results page for data display      
+  
 
-4. In order to analyse this data, you will need to make a copy of your data set in your own Galaxy VRE account. To this, click on the ‘Import history’ link. Click the title of the pop-up dialogue, change the title, then click on ‘Import’.
+4. Click on the "**Import history**" link make a copy of your data set in your own Galaxy CRE account. Enter the dataset name, click on "**Import**".
    ![figure18](./images/cre/34.png)
- **Figure 18** Import history for data analysis
 
-5. A list of history is displayed on the right hand side. 
+
+5.View all datasets on the right side as "**History**"
 
 ![figure18](./images/cre/35.png)
 
 
- **Figure 19** View history 
-
- 6. Click on the visualisation button. You will be able to see visualisation of the data set.
+6. Click on the visualisation button for visualisation of the data sets.
 ![figure20](./images/cre/36.png)
 
 
- **Figure 20** Example of data visualisation
-
-
-# PhenoMeNal App Library
-## Browsing the  PhenoMeNal App Library
+## PhenoMeNal App Library
+### Browsing the  PhenoMeNal App Library
 The PhenoMeNal application library referred to as the “[App Library](https://portal.phenomenal-h2020.eu/app-library)” is a service catalogue providing a list of tools contained within the PhenoMeNal CRE. These tools are available via Galaxy workflows and Jupyter libraries.
 
 To search for a metabolomics analysis tool, type the name of the tool in the search box. You can also filter your results on the basis of functionality, approach, and Instrument data type by checking the boxes of the search tree on the left
  
 ![figure19](./images/cre/19.png)
 
-**Figure 13** App Library listing the available tools
 
 
 
