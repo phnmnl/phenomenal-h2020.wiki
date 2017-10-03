@@ -13,9 +13,7 @@ Alternately, click on “**Galaxy workflow**” (B) tab to test drive the PhenoM
 
 ![figure7](./images/cre/7.png)
 
-
-
-![figure8](./images/cre/8.png)
+(The ELIXIR Single Sign-On (SSO) is an authentication and authorisation infrastructure (AAI) provided by ELIXIR. It enables people from the biomedical community to use their own credentials for registering and logging in a new service.)
 
 3. Select your Cloud provider; OpenStack, AWS or Google Cloud Platform for the CRE deployment. Alternately, choose PhenoMeNal Cloud, the free cloud service, to create your own CRE. 
 
