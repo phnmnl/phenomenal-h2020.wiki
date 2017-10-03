@@ -134,6 +134,8 @@ The Galaxy Homepage page is divided into three columns. On the right hand side, 
     **Figure 17** Results page for data display      
 
 4. In order to analyse this data, you will need to make a copy of your data set in your own Galaxy VRE account. To this, click on the ‘Import history’ link. Click the title of the pop-up dialogue, change the title, then click on ‘Import’.
+   ![figure18](./images/cre/34.png)
+ **Figure 18** Import history for data analysis
 
 You will notice you will a list of history on the right hand side to be edited if you wish to. You can click on one of the history items and click on the visualisation button (Figure 17). You will be able to see visualisation of the data set.
 
