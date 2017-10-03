@@ -18,32 +18,27 @@ Alternately, click on “**Galaxy workflow**” (B) tab to test drive the PhenoM
 3. Select your Cloud provider; OpenStack, AWS or Google Cloud Platform for the CRE deployment. Alternately, choose PhenoMeNal Cloud, the free cloud service, to create your own CRE. 
 
 ### Deployment Alternative 1: PhenoMeNal sponsored CRE
-1. Click on the “Select” button to deploy your CRE on the free PhenoMeNal cloud.
+1. Click on the “**Select**” button to deploy your CRE on the free PhenoMeNal cloud.
 
  ![figure9](./images/cre/9.png)
 
- **Figure 3** Setting up of CRE using the free PhenoMeNal Cloud.
+2. Click “**Register**” 
 
-2. Click “Register” tab to access the user registration form for creating your login
 
 ![figure10](./images/cre/10.png)
 
- **Figure 4** Registration on the PhenoMeNal cloud.
 
 3. Create a username and password.
 
 ![figure11](./images/cre/11.png)
 
- **Figure 5** User registration form 
 
 4. Login to enter the PhenoMeNal deployed Galaxy instance.
 
 ![figure12](./images/cre/12.png)
 
- **Figure 6** User login
 
-
-## Deployment Alternative 2: Amazon AWS
+### Deployment Alternative 2: Amazon AWS
 This alternative requires that you have an Amazon AWS account with credit. Follow the directions that are available in the figures ahead to deploy a PhenoMeNal VRE to Amazon AWS.
 **Note**: Please make sure to switch off the deployment once you are done using it, otherwise this will continue to use your Amazon AWS credit. 
 
