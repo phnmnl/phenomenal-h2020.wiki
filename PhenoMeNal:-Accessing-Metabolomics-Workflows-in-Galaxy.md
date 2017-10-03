@@ -148,4 +148,4 @@ The Galaxy Homepage page is divided into three columns. On the right hand side, 
 ![figure20](./images/cre/36.png)
 
 
- **Figure 20** Data visualisation
+ **Figure 20** Example of data visualisation
