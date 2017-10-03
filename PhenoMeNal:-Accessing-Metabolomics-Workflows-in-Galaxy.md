@@ -139,6 +139,6 @@ The Galaxy Homepage page is divided into three columns. On the right hand side, 
 
 5. You will notice you will a list of history on the right hand side to be edited if you wish to. You can click on one of the history items and click on the visualisation button. You will be able to see visualisation of the data set.
 
-![figure26](./images/cre/35.png)
+ ![figure26](./images/cre/35.png)
 
-**Figure 19** View history and visualisation of data
+ **Figure 19** View history and visualisation of data
