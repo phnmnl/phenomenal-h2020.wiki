@@ -9,7 +9,7 @@ Alternately, click on “**Galaxy workflow**” (B) tab to test drive the PhenoM
 **Note**: The public instance is aimed only to scope out the services offered by PhenoMeNal and can be accessed by everyone. The response will vary depending on the infrastructure workload/users testing the instance.
 
 
-2. Click on "Elixir SSO" tab to register/login. You can use your existing ORCID, LinkedIn, Google or institutional account to register. For step-by-step instructions, see [How to register](https://github.com/phnmnl/phenomenal-h2020/wiki/How-to-register).
+2. Click on "**Elixir SSO**" tab to register/login. You can use your existing ORCID, LinkedIn, Google or institutional account to register. For a step-by-step tutorial, see [How to register](https://github.com/phnmnl/phenomenal-h2020/wiki/How-to-register).
 
 ![figure7](./images/cre/7.png)
 
