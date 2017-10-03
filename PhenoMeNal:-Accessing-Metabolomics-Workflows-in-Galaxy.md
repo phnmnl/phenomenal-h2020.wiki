@@ -20,22 +20,19 @@ Alternately, click on “**Galaxy workflow**” (B) tab to test drive the PhenoM
 ![figure8](./images/cre/37.png)
 
 ### Deployment Alternative 1: PhenoMeNal sponsored CRE
-1. Click on the “**Select**” button to deploy your CRE on the free PhenoMeNal cloud.
 
- ![figure9](./images/cre/9.png)
-
-2. Click “**Register**” 
+1. Click “**Register**” 
 
 
 ![figure10](./images/cre/10.png)
 
 
-3. Create a **"Galaxy username", "Email"** and **"password"** to register.
+2. Create a **"Galaxy username", "Email"** and **"password"** to register.
 
 ![figure11](./images/cre/11.png)
 
 
-4. Click "**Login**" to access the PhenoMeNal deployed Galaxy instance.
+3. Click "**Login**" to access the PhenoMeNal deployed Galaxy instance.
 
 ![figure12](./images/cre/12.png)
 
