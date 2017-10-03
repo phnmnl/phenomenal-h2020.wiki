@@ -58,7 +58,7 @@ For tutorial on how to get these access tokens see
 
 ![figure15](./images/cre/15.png)
 
-### PhenoMeNal Galaxy Instance
+## PhenoMeNal Galaxy Instance
 
 The PhenoMeNal Galaxy installation consists of set of tools available through a workflow environment.  
 
