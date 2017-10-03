@@ -62,13 +62,13 @@ For tutorial on how to get these access tokens see
 
 The PhenoMeNal Galaxy installation consists of set of tools available through a workflow environment.  
 
-1. Login to the PhenoMeNal CRE deployed Galaxy instance using your user credentials (as acquired in the above steps). Go to the User drop-down menu on the top bar and select the **Login** option in the menu.
+1. Go to the User drop-down menu on the top bar and select the **Login** option in the menu.
 
 ![figure16](./images/cre/16.png)
 
 **Note**: The branding can change a bit depending on where and when the instance of Galaxy was deployed. You need to login to use the Workflow and Visualization features on the main menu of the PhenoMeNal Galaxy page.
 
-Presented with the login prompt, enter the email used to create your account at the CRE Portal 
+2. Enter the email used to create your account at the CRE Portal 
 
 ![figure17](./images/cre/17.png)
 
