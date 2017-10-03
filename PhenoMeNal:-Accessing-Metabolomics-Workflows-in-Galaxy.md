@@ -62,7 +62,7 @@ For tutorial on how to get these access tokens see
 
 The PhenoMeNal Galaxy installation consists of set of tools available through a workflow environment.  
 
-1. Go to the User drop-down menu on the top bar and select the **Login**.
+1. Click **Login** on the top menu.
 
 ![figure16](./images/cre/16.png)
 
@@ -79,7 +79,7 @@ The user can also visit the official Galaxy website for [**documentation**](http
 
 ![figure18](./images/cre/29.png)
 
-4. Create a workflow using Galaxy using the following steps
+4. Create a workflow using Galaxy using the following steps:
 
     a. Select "**Shared data**" from the top menu. Select ‘**Histories**’ from the drop down menu.
     ![figure22](./images/cre/31.png)
