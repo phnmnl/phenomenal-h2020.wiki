@@ -68,7 +68,7 @@ The PhenoMeNal Galaxy installation consists of set of tools available through a 
 
 **Note**: The branding can change a bit depending on where and when the instance of Galaxy was deployed. You need to login to use the Workflow and Visualization features on the main menu of the PhenoMeNal Galaxy page.
 
-2. Enter the email used to create your account at the CRE Portal 
+2. Enter the "**Username**" and "**Password**" (the same username and password as acquired in the steps mentioned above)
 
 ![figure17](./images/cre/17.png)
 
@@ -79,7 +79,6 @@ The user can also visit the official Galaxy website for [documentation](https://
 
 ![figure18](./images/cre/29.png)
 
-**Figure 12** Galaxy CRE page
 
 
 
