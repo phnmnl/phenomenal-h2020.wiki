@@ -1,5 +1,5 @@
 # How to deploy a PhenoMeNal Cloud Research Environment (CRE) 
-1. To create a CRE instance onto a cloud (A), click ‘Create Cloud Research Environment’ tab on the [landing page](https://portal.phenomenal-h2020.eu/home), "CRE"  tab on the menu , or click on “Galaxy workflow” (B) tab to create a workflow in a cloud environment (B). See figure 1 below.
+1. To create a CRE instance onto a cloud (A), click ‘Create Cloud Research Environment’ tab on the [landing page](https://portal.phenomenal-h2020.eu/home), "CRE"  tab on the menu , or click on “Galaxy workflow” (B) tab to create a workflow in a cloud environment (B).
 
 ![figure1](./images/cre/Picture28.png)
 
@@ -7,7 +7,7 @@
 
 
 
-2. Sign in to deploy the CRE via the Elixir Single Sign-On (SSO) using your existing ORCID, LinkedIn or Google account credentials. Alternately sign in using your institutional account. See figure 2. For a detailed tutorial on how to register [click here](https://github.com/phnmnl/phenomenal-h2020/wiki/How-to-register).
+2. Sign in to deploy the CRE via the Elixir Single Sign-On (SSO) using your existing ORCID, LinkedIn or Google account credentials. Alternately sign in using your institutional account. For a detailed tutorial on how to register [click here](https://github.com/phnmnl/phenomenal-h2020/wiki/How-to-register).
 
 ![figure7](./images/cre/7.png)
 
@@ -18,7 +18,7 @@
 3. Select your Cloud provider; OpenStack, AWS or Google Cloud Platform for the CRE deployment. Alternately, choose PhenoMeNal Cloud, the free cloud service, to create your own CRE. 
 
 ## Deployment Alternative 1: PhenoMeNal sponsored CRE
-1. Click on the “Select” button to deploy your CRE on the free PhenoMeNal cloud as shown in figure 3 below.
+1. Click on the “Select” button to deploy your CRE on the free PhenoMeNal cloud.
 
  ![figure9](./images/cre/9.png)
 
@@ -30,13 +30,13 @@
 
  **Figure 4** Registration on the PhenoMeNal cloud.
 
-3. Create a username and password as shown in figure 5.
+3. Create a username and password.
 
 ![figure11](./images/cre/11.png)
 
  **Figure 5** User registration form 
 
-4. Login to enter the PhenoMeNal deployed Galaxy instance as shown in figure 6.
+4. Login to enter the PhenoMeNal deployed Galaxy instance.
 
 ![figure12](./images/cre/12.png)
 
@@ -70,7 +70,7 @@ Enter your Amazon AWS Access Key ID and Secret Access Key. If you have an accoun
 
 The PhenoMeNal Galaxy installation consists of set of tools available through a workflow environment.  
 
-1. Login to the PhenoMeNal CRE deployed Galaxy instance using your user credentials (as acquired in the above steps). Go to the User drop-down menu on the top bar, as shown in figure 9 and select the Login option in the menu.
+1. Login to the PhenoMeNal CRE deployed Galaxy instance using your user credentials (as acquired in the above steps). Go to the User drop-down menu on the top bar and select the Login option in the menu.
 
 ![figure16](./images/cre/16.png)
 
@@ -137,7 +137,7 @@ The Galaxy Homepage page is divided into three columns. On the right hand side, 
    ![figure18](./images/cre/34.png)
  **Figure 18** Import history for data analysis
 
-5. You will notice you will a list of history on the right hand side to be edited if you wish to. 
+5. A list of history is displayed on the right hand side. 
 
 ![figure18](./images/cre/35.png)
 
