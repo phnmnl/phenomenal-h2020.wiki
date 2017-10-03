@@ -33,7 +33,7 @@ Alternately, click on “**Galaxy workflow**” (B) tab to test drive the PhenoM
 ![figure11](./images/cre/11.png)
 
 
-4. Login to enter the PhenoMeNal deployed Galaxy instance.
+4. Click "**Login**" to access the PhenoMeNal deployed Galaxy instance.
 
 ![figure12](./images/cre/12.png)
 
