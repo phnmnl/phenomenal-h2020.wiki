@@ -58,15 +58,13 @@ For tutorial on how to get these access tokens see
 
 ![figure15](./images/cre/15.png)
 
-### Deployed PhenoMeNal Galaxy Instance
+### PhenoMeNal Galaxy Instance
 
 The PhenoMeNal Galaxy installation consists of set of tools available through a workflow environment.  
 
-1. Login to the PhenoMeNal CRE deployed Galaxy instance using your user credentials (as acquired in the above steps). Go to the User drop-down menu on the top bar and select the Login option in the menu.
+1. Login to the PhenoMeNal CRE deployed Galaxy instance using your user credentials (as acquired in the above steps). Go to the User drop-down menu on the top bar and select the **Login** option in the menu.
 
 ![figure16](./images/cre/16.png)
-
-**Figure 10** PhenoMeNal Galaxy login 
 
 **Note**: The branding can change a bit depending on where and when the instance of Galaxy was deployed. You need to login to use the Workflow and Visualization features on the main menu of the PhenoMeNal Galaxy page.
 
@@ -74,10 +72,7 @@ Presented with the login prompt, enter the email used to create your account at 
 
 ![figure17](./images/cre/17.png)
 
-**Figure 11** Galaxy Login: Enter your username and password 
-
 **Note**: The Galaxy instance running on the PhenoMeNal sponsored CRE deployment is not meant for large scale data analysis, but for some analysis within the infrastructure with data remaining in the system for a longer while than the other public instance. The PhenoMeNal sponsored CRE is **not** meant for sensitive or private data, so you should not upload that kind of data there. This however, does not apply deployment on your Amazon AWS account.
-
 
 2. The PhenoMeNal Galaxy instance offers first time users the option of "Quickstart". Visit the PhenoMeNal for [YouTube](https://www.youtube.com/channel/UCXGAvsVNQk-aUpckjRC8Ang) channel for demonstrations on the exsisting workflows. For detailed step-by-step tutorials click on the individual tabs: [Fluxomics](https://portal.phenomenal-h2020.eu/help/fluxomics-workflow), [LC-MS](https://portal.phenomenal-h2020.eu/help/MS-MetFrag-XCMS-Workflow), [NMR](https://portal.phenomenal-h2020.eu/help/NMR1d-Workflow) and [Statistics](https://portal.phenomenal-h2020.eu/help/Sacurine-statistical-workflow) or "[Request help](http://phenomenal-h2020.eu/home/help/)" from the PhenoMeNal team.
 The user can also visit the official Galaxy website for [documentation](https://galaxyproject.org/learn/).
