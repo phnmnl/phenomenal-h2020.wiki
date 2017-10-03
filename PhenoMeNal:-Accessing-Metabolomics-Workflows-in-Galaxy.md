@@ -52,8 +52,6 @@ For tutorial on how to get these access tokens see
 
  ![figure14](./images/cre/14.png)
 
-
-
 3. Create **"Galaxy username"** and **"Password"**. 
 
 ![figure15](./images/cre/15.png)
@@ -75,14 +73,16 @@ The PhenoMeNal Galaxy installation consists of set of tools available through a 
 **Note**: The Galaxy instance running on the PhenoMeNal sponsored CRE deployment is not meant for large scale data analysis, but for some analysis within the infrastructure with data remaining in the system for a longer while than the other public instance. The PhenoMeNal sponsored CRE is **not** meant for sensitive or private data, so you should not upload that kind of data there. This however, does not apply deployment on your Amazon AWS account.
 
 3. Navigating the PhenoMeNal Galaxy instance
+
 ![figure18](./images/cre/29.png)
+
 The PhenoMeNal Galaxy instance offers first time users the option of "**Quickstart**". Visit the [PhenoMeNal YouTube](https://www.youtube.com/channel/UCXGAvsVNQk-aUpckjRC8Ang) channel for demonstrations on the exsisting workflows. For detailed step-by-step tutorials click on the individual tabs: [**Fluxomics**](https://portal.phenomenal-h2020.eu/help/fluxomics-workflow), [**LC-MS**](https://portal.phenomenal-h2020.eu/help/MS-MetFrag-XCMS-Workflow), [**NMR**](https://portal.phenomenal-h2020.eu/help/NMR1d-Workflow) and [**Statistics**](https://portal.phenomenal-h2020.eu/help/Sacurine-statistical-workflow) or "[**Request help**](http://phenomenal-h2020.eu/home/help/)" from the PhenoMeNal team.
 The user can also visit the official Galaxy website for [**documentation**](https://galaxyproject.org/learn/).
 
 
 4. Create a workflow using Galaxy using the following steps:
 
-    a. Select "**Shared data**" from the top menu. Select ‘**Histories**’ from the drop down menu.
+    a. Click "**Shared data**" from the top menu and select ‘**Histories**’ from the drop down menu.
     ![figure22](./images/cre/31.png)
 
     b. Click on ‘**w4m-sacurine-statistics**’.
@@ -91,11 +91,13 @@ The user can also visit the official Galaxy website for [**documentation**](http
 
   **Note**: The loading might take some time so please be patient.
 
-    c. Click on the "**eye symbol**" to view each dataset dispalyed. To download the data, click on **"hyperlink"** of the data set.
+    c. Click on the "**eye symbol**" to view each dataset dispalyed. To download the data, click on  **"hyperlink"** of the data set.
+
     ![figure25](./images/cre/33.png)
   
 
 4. Click on the "**Import history**" link make a copy of your data set in your own Galaxy CRE account. Enter the dataset name, click on "**Import**".
+
    ![figure18](./images/cre/34.png)
 
 
