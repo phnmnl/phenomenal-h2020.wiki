@@ -137,8 +137,8 @@ The Galaxy Homepage page is divided into three columns. On the right hand side, 
    ![figure18](./images/cre/34.png)
  **Figure 18** Import history for data analysis
 
-You will notice you will a list of history on the right hand side to be edited if you wish to. You can click on one of the history items and click on the visualisation button (Figure 17). You will be able to see visualisation of the data set.
+5. You will notice you will a list of history on the right hand side to be edited if you wish to. You can click on one of the history items and click on the visualisation button (Figure 17). You will be able to see visualisation of the data set.
 
-![figure26](./images/cre/26.png)
+![figure26](./images/cre/31.png)
 
-**Figure 17** Galaxy Walkthrough - data download
+**Figure 19** View history and visualisation of data
