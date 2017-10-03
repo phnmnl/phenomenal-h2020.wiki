@@ -28,7 +28,7 @@ Alternately, click on “**Galaxy workflow**” (B) tab to test drive the PhenoM
 ![figure10](./images/cre/10.png)
 
 
-3. Create a username and password.
+3. Enter **Galaxy username** and **password** to register.
 
 ![figure11](./images/cre/11.png)
 
