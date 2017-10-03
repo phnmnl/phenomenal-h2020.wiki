@@ -46,12 +46,13 @@ Alternately, click on “**Galaxy workflow**” (B) tab to test drive the PhenoM
 
 **Note**: This alternative requires an existing Amazon AWS account with credit. Please make sure to switch off the deployment once you are done using it, otherwise this will continue to use your Amazon AWS credit.
 
-2. Enter your Amazon AWS Access Key ID and Secret Access Key.
+2. Enter your **"Amazon AWS Access Key ID"** and **"Secret Access Key"**.
+For tutorial on how to get these access tokens see
+[Creating, Modifying, and Viewing Access Keys](http://docs.aws.amazon.com/IAM/latest/UserGuide/id_credentials_access-keys.html#Using_CreateAccessKey).
 
  ![figure14](./images/cre/14.png)
 
-For tutorial on how to get these access tokens:
-[http://docs.aws.amazon.com/IAM/latest/UserGuide/id_credentials_access-keys.html#Using_CreateAccessKey](http://docs.aws.amazon.com/IAM/latest/UserGuide/id_credentials_access-keys.html#Using_CreateAccessKey). After that, select the region where you want to deploy.
+
 
 3. Create Galaxy username and password. With this user you will be able to administer the instance and create more users if needed.
 
