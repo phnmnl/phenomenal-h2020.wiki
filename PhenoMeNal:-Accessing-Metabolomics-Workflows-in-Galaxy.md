@@ -9,11 +9,11 @@ Alternately, click on “Galaxy workflow” (B) tab to test drive the PhenoMeNal
 **Note**: The public instance is aimed only to scope out the services offered by PhenoMeNal and can be accessed by everyone. The response will vary depending on the infrastructure workload.
 
 
-2. Sign in to deploy the CRE via the Elixir Single Sign-On (SSO) using your existing ORCID, LinkedIn or Google account credentials. Alternately sign in using your institutional account. For a detailed tutorial on how to register [click here](https://github.com/phnmnl/phenomenal-h2020/wiki/How-to-register).
+2. Click on "Elixir SSO" tab to register/login. You can use your existing ORCID, LinkedIn, Google or institutional account to register. For a detailed tutorial on how to register [click here](https://github.com/phnmnl/phenomenal-h2020/wiki/How-to-register).
 
 ![figure7](./images/cre/7.png)
 
-**Figure 2** Elixir Single Sign-On Page
+
 
 ![figure8](./images/cre/8.png)
 
