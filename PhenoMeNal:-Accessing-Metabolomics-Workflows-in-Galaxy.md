@@ -54,12 +54,11 @@ For tutorial on how to get these access tokens see
 
 
 
-3. Create Galaxy username and password. With this user you will be able to administer the instance and create more users if needed.
+3. Create **"Galaxy username"** and **"Password"**. 
 
 ![figure15](./images/cre/15.png)
-**Figure 9** Creating Galaxy username and password on AWS
 
-# Deployed PhenoMeNal Galaxy Instance
+### Deployed PhenoMeNal Galaxy Instance
 
 The PhenoMeNal Galaxy installation consists of set of tools available through a workflow environment.  
 
