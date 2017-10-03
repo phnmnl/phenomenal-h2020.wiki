@@ -1,6 +1,6 @@
 For an overview of [PhenoMeNal services](http://phenomenal-h2020.eu/home/), how to create your cloud research environment, and how to access Galaxy workflows for metabolomics data.
 
-# How to deploy a PhenoMeNal Cloud Research Environment (CRE) 
+## How to deploy a PhenoMeNal Cloud Research Environment (CRE) 
 1. Click on‘Create Cloud Research Environment’ or "CRE"  tab  on the menu to create a CRE instance onto a cloud provider of choice (A).
 Alternately, click on “Galaxy workflow” (B) tab to test drive the PhenoMeNal public instance.
 
