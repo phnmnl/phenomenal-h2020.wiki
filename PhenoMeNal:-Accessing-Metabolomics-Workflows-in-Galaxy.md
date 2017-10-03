@@ -108,6 +108,7 @@ To search for a metabolomics analysis tool, type the name of the tool in the sea
  
 ![figure19](./images/cre/19.png)
 
-## Need help? [Click here](http://phenomenal-h2020.eu/home/help/)
+# PhenoMeNal help and support
+[For feedback and help](http://phenomenal-h2020.eu/home/help/)
 
    
