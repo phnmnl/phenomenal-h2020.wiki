@@ -11,7 +11,7 @@ This tutorial describes the step-by-step process for creating a user account to 
 <kbd>![Login](images/generic/login_button.png)</kbd>
 
 
-**Note** Returning users can use the “[reset password option](https://public.phenomenal-h2020.eu/user/reset_password)” to reset their credentials when forgotten or lost.
+**Note:** Returning users can use the “[reset password option](https://public.phenomenal-h2020.eu/user/reset_password)” to reset their credentials when forgotten or lost.
 
 #### Elixir SSO
 
