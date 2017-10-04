@@ -4,3 +4,7 @@ This tutorial is designed to help users with existing Amazon Web Services (AWS) 
 1. Enter your "**Account ID**" , "**IAM user name**" and "**Password**" in the AWS login page.
 
 ![figure1](./images/cre/38.png)
+
+2. Select "**Services**" from the top menu and click on "**IAM**" under Security, Identity & Compliance services.
+
+![figure2](./images/cre/39.png)
