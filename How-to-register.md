@@ -17,13 +17,10 @@ This tutorial describes the step-by-step process for creating a user account to 
 
 <kbd>![Elixir SSO](images/generic/sso_elixir.png)</kbd>
 
+4. Click on "**Yes continue**" to give consent about releasing personal information to Elixir.
 
-#### Consent about releasing personal information
-Choose which option you want to use to access the PhenoMeNal Gateway and follow the required steps that come with the specific login provider. When successful, you should end up on a page where you give consent about releasing personal information to Elixir which will look similar to figure 4.
 
 <kbd>![Elixir SSO](images/generic/elixir_consent.png)</kbd>
-
-*Figure 4. Elixir SSO service consent.*
 
 After giving consent by clicking on **"Yes, continue"** you will be redirected back to the PhenoMeNal Gateway, see figure 5. 
 
