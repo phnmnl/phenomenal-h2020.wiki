@@ -1,4 +1,4 @@
-This tutorial is designed to help you create an account to access the PhenoMeNal [public Cloud Research Environment](https://public.phenomenal-h2020.eu/) (CRE).
+This tutorial describes the step-by-step process to help create an account to access the PhenoMeNal [public Cloud Research Environment](https://public.phenomenal-h2020.eu/) (CRE).
 
 ### 1. Login
 
