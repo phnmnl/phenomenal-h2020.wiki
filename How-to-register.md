@@ -6,15 +6,12 @@ This tutorial describes the step-by-step process for creating a user account to 
 
 <kbd>![Home](images/generic/home.png)</kbd>
 
-#### Sign in
-
-This will bring you to the [login](https://portal.phenomenal-h2020.eu/login) page of the PhenoMeNal Gateway as shown by figure 2.
+2. Click on the "**ELIXIR SSO**" tab.
 
 <kbd>![Login](images/generic/login_button.png)</kbd>
 
-*Figure 2.​ PhenoMeNal Gateway login page.*
 
-**Please note!** Returning users can use the “[reset password option](https://public.phenomenal-h2020.eu/user/reset_password)” to reset their credentials when forgotten or lost.
+**Note** Returning users can use the “[reset password option](https://public.phenomenal-h2020.eu/user/reset_password)” to reset their credentials when forgotten or lost.
 
 #### Elixir SSO
 
@@ -60,4 +57,3 @@ This concludes this tutorial. For further questions you can visit the [help page
 
 ---
 By [**Michael van Vliet**](https://www.universiteitleiden.nl/en/staffmembers/michael-van-vliet#tab-1) (last updated: 2017-09-05)
-
