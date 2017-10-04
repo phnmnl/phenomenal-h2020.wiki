@@ -88,7 +88,7 @@ c. Click on the "**eye symbol**" to view each dataset displayed. To download the
 ![figure25](./images/cre/33.png)
   
 
-d. Click on the "**Import history**" link make a copy of your data set in your own Galaxy CRE account. Enter the dataset name, click on "**Import**".
+d. Click on the "**Import history**" link to make a copy of your data set in your own Galaxy CRE account. Enter the dataset name and click "**Import**".
 ![figure18](./images/cre/34.png)
 
 
