@@ -53,4 +53,4 @@ Note: Returning users can directly go to [https://public.phenomenal-h2020.eu](ht
 
 
 ---
-By [**Michael van Vliet**](https://www.universiteitleiden.nl/en/staffmembers/michael-van-vliet#tab-1) (last updated: 2017-09-05)
+By [**Michael van Vliet**](https://www.universiteitleiden.nl/en/staffmembers/michael-van-vliet#tab-1) (last updated: 2017-10-04 by Kenneth Haug)
