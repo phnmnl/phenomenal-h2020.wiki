@@ -13,13 +13,10 @@ This tutorial describes the step-by-step process for creating a user account to 
 
 **Note:** Returning users can use the “[reset password option](https://public.phenomenal-h2020.eu/user/reset_password)” to reset their credentials when forgotten or lost.
 
-#### Elixir SSO
-
-Access to the PhenoMeNal Gateway is handled by the [**Elixir SSO** third party service](https://www.elixir-europe.org/services/compute/aai-overview), which offers several login options like ORCID, LinkedIn, Google, and your institutional account(s) as listed below in figure 3. Click on **"SSO"** to continue, and select your preferred login option.
+3.Access to the PhenoMeNal Gateway is handled by the [**Elixir SSO** third party service](https://www.elixir-europe.org/services/compute/aai-overview), which offers several login options like ORCID, LinkedIn, Google, and your institutional account(s). Select your preferred login option.
 
 <kbd>![Elixir SSO](images/generic/sso_elixir.png)</kbd>
 
-*Figure 3. Elixir SSO service (Google example).*
 
 #### Consent about releasing personal information
 Choose which option you want to use to access the PhenoMeNal Gateway and follow the required steps that come with the specific login provider. When successful, you should end up on a page where you give consent about releasing personal information to Elixir which will look similar to figure 4.
