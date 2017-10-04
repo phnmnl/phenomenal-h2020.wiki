@@ -5,5 +5,7 @@
 - [Starting a PhenoMeNal CRE on a local server (bare-metal)](Starting-a-PhenoMeNal-CRE-on-a-local-server-(bare-metal))
 - [Vocabulary and definitions in PhenoMeNal](Vocabulary-and-definitions-in-PhenoMeNal)
 - [How to get a Galaxy account on different PhenoMeNal CREs](How-to-get-a-galaxy-account)
+* [How to register](https://github.com/phnmnl/phenomenal-h2020/wiki/How-to-register)
 
--[How to register](https://github.com/phnmnl/phenomenal-h2020/wiki/How-to-register)
+
+
