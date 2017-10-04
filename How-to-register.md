@@ -1,4 +1,4 @@
-To access the [public Cloud Research Environment](https://public.phenomenal-h2020.eu/) (CRE), hosted by PhenoMeNal, you require a test account. This tutorial will explain how to obtain such an account.
+This tutorial is designed to help you create an account to access the PhenoMeNal [public Cloud Research Environment](https://public.phenomenal-h2020.eu/) (CRE).
 
 ### 1. Login
 
@@ -63,5 +63,4 @@ This concludes this tutorial. For further questions you can visit the [help page
 
 ---
 By [**Michael van Vliet**](https://www.universiteitleiden.nl/en/staffmembers/michael-van-vliet#tab-1) (last updated: 2017-09-05)
-
 
