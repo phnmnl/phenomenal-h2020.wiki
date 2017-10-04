@@ -1,6 +1,6 @@
 This tutorial describes the step-by-step process for creating a user account to access the PhenoMeNal [public Cloud Research Environment](https://public.phenomenal-h2020.eu/) (CRE).
 
-# How to create a Login
+# How to create a login for PhenoMeNal gateway
 
 1. From your web browser go to the [PhenoMeNal Gateway](https://portal.phenomenal-h2020.eu) home page and click on the **"Login"** button in the top right corner of the screen. 
 
@@ -23,7 +23,7 @@ This tutorial describes the step-by-step process for creating a user account to 
 <kbd>![Elixir SSO](images/generic/elixir_consent.png)</kbd>
 
 
-5. Click on the checkbox to confirm:
+5. Click on the checkbox to confirm and press "**Continue**"
 
 * to have read the [ELSI requirements](http://phenomenal-h2020.eu/home/wp-content/uploads/2017/03/PhenoMeNal-ELSI-Terms-of-Use-1.pdf),
 * to use only [anonymised data](http://phenomenal-h2020.eu/home/help/login/elsi-diagrams/) in any PhenoMeNal CRE, and
@@ -31,13 +31,12 @@ This tutorial describes the step-by-step process for creating a user account to 
 
 <kbd>![Elixir SSO](images/generic/after_elixir_consent.png)</kbd>
 
-### 2. Registration
+# How to register to deploy your Cloud Research Environment (CRE) on the PhenoMeNal cloud
 
-You are now logged in to the PhenoMeNal Gateway, ready to explore the PhenoMeNal services. To get access to the public Cloud Research Environment you have to click on **"Register"** (figure 6) to obtain a test account. This will allow you to specify a desired username and password. The **"Register"** button will now disappear and offer you to login using your own username and password.
+1. Click  **"Register"** 
 
 <kbd>![Register](images/generic/register.png)</kbd>
 
-*Figure 6. Register for account on PhenoMeNal Cloud.*
 
 Next time you can go directly to the PhenoMeNal Cloud at [https://public.phenomenal-h2020.eu](https://public.phenomenal-h2020.eu)
 
