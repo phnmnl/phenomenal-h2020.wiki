@@ -22,19 +22,14 @@ This tutorial describes the step-by-step process for creating a user account to 
 
 <kbd>![Elixir SSO](images/generic/elixir_consent.png)</kbd>
 
-After giving consent by clicking on **"Yes, continue"** you will be redirected back to the PhenoMeNal Gateway, see figure 5. 
+
+5. Click on the checkbox to confirm:
+
+* to have read the [ELSI requirements](http://phenomenal-h2020.eu/home/wp-content/uploads/2017/03/PhenoMeNal-ELSI-Terms-of-Use-1.pdf),
+* to use only [anonymised data](http://phenomenal-h2020.eu/home/help/login/elsi-diagrams/) in any PhenoMeNal CRE, and
+* to accept the [terms and conditions](http://phenomenal-h2020.eu/home/wp-content/uploads/2017/03/Phenomenal-Terms-of-Use-version-1.0.pdf)
 
 <kbd>![Elixir SSO](images/generic/after_elixir_consent.png)</kbd>
-
-*Figure 5. After giving consent to the Elixir SSO service.*
-
-First time users will then be asked to confirm:
-
-1. to have read the [ELSI requirements](http://phenomenal-h2020.eu/home/wp-content/uploads/2017/03/PhenoMeNal-ELSI-Terms-of-Use-1.pdf),
-2. to use only [anonymised data](http://phenomenal-h2020.eu/home/help/login/elsi-diagrams/) in any PhenoMeNal CRE, and
-3. to accept the [terms and conditions](http://phenomenal-h2020.eu/home/wp-content/uploads/2017/03/Phenomenal-Terms-of-Use-version-1.0.pdf),
-
-before you click **"Continue"** to proceed. If you agree with the above, and have clicked **"Continue"**, you can go to step 2 of the tutorial: Registration.
 
 ### 2. Registration
 
