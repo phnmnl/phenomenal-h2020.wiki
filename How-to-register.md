@@ -38,9 +38,10 @@ This tutorial describes the step-by-step process for creating a user account to 
 <kbd>![Register](images/generic/register.png)</kbd>
 
 
-Next time you can go directly to the PhenoMeNal Cloud at [https://public.phenomenal-h2020.eu](https://public.phenomenal-h2020.eu)
+Note: Users revisiting can directly go to [https://public.phenomenal-h2020.eu](https://public.phenomenal-h2020.eu) to access the PhenoMeNal Galaxy instance.
 
-This concludes this tutorial. For further questions you can visit the [help pages](https://portal.phenomenal-h2020.eu/help), or [contact the helpdesk](http://phenomenal-h2020.eu/home/help/).
+# PhenoMeNal help and support
+[For feedback and help](http://phenomenal-h2020.eu/home/help/)
 
 
 ---
