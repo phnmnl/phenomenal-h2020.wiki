@@ -1,13 +1,10 @@
 This tutorial describes the step-by-step process for creating a user account to access the PhenoMeNal [public Cloud Research Environment](https://public.phenomenal-h2020.eu/) (CRE).
 
-### 1. Login
+# How to create a Login
 
-#### PhenoMeNal Gateway
-Go to the [PhenoMeNal Gateway](https://portal.phenomenal-h2020.eu) and click on the **"Login"** button in the top right corner of the screen. 
+1. From your web browser go to the [PhenoMeNal Gateway](https://portal.phenomenal-h2020.eu) home page and click on the **"Login"** button in the top right corner of the screen. 
 
 <kbd>![Home](images/generic/home.png)</kbd>
-
-*Figure 1.​ Homepage PhenoMeNal Gateway.*
 
 #### Sign in
 
