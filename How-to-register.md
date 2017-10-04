@@ -20,7 +20,7 @@ This tutorial describes the step-by-step process for creating a user account to 
 4. Click on "**Yes continue**" to give consent about securely releasing basic personal information to EMBL-EBI Elixir SSO service.
 
 
-<kbd>![Elixir SSO](images/generic/elixir_consent.png)</kbd>
+<kbd>![Elixir SSO](images/generic/elixir_consent.png | width=100)</kbd>
 
 
 5. You have to confirm the following checkboxes before you can press "**Continue**":
