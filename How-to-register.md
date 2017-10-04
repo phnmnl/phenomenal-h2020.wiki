@@ -23,7 +23,7 @@ This tutorial describes the step-by-step process for creating a user account to 
 <kbd>![Elixir SSO](images/generic/elixir_consent.png)</kbd>
 
 
-5. Click on the checkbox to confirm and press "**Continue**".
+5. You have to confirm the following checkboxes before you can press "**Continue**".
 
 * to have read the [ELSI requirements](http://phenomenal-h2020.eu/home/wp-content/uploads/2017/03/PhenoMeNal-ELSI-Terms-of-Use-1.pdf),
 * to use only [anonymised data](http://phenomenal-h2020.eu/home/help/login/elsi-diagrams/) in any PhenoMeNal CRE, and
