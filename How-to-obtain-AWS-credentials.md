@@ -34,4 +34,4 @@ This tutorial is designed to help users with existing [Amazon Web Services](http
 # PhenoMeNal help and support
 [For feedback and help](http://phenomenal-h2020.eu/home/help/)
 
-#Click [here](http://docs.aws.amazon.com/IAM/latest/UserGuide/id_credentials_access-keys.html#Using_CreateAccessKey) for related documentation on AWS
+# Click [here](http://docs.aws.amazon.com/IAM/latest/UserGuide/id_credentials_access-keys.html#Using_CreateAccessKey) for related documentation on AWS
