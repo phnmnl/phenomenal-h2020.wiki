@@ -19,6 +19,6 @@ This tutorial is designed to help users with existing [Amazon Web Services](http
 
 **Note:** To be able to get the access key check for "**Power user access**" under "**Permissions**".
 
-5. Click on "**Security credentials**"
+5. Select "**Security credentials**" from the menu and click on "**Create access key**".
 
 ![figure5](./images/cre/42.png)
