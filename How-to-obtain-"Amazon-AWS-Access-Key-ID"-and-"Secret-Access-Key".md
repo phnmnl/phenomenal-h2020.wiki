@@ -22,3 +22,11 @@ This tutorial is designed to help users with existing [Amazon Web Services](http
 5. Select "**Security credentials**" from the menu and click on "**Create access key**".
 
 ![figure5](./images/cre/42.png)
+
+**Note:**  You can create only *two* access keys
+
+6. View or download the secret access key
+
+![figure6](./images/cre/43.png)
+
+**Note:** The key can be viewed or downloaded only once and cannot be recovered.
