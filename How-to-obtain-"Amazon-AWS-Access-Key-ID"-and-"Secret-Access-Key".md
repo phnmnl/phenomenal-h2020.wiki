@@ -13,6 +13,8 @@ This tutorial is designed to help users with existing [Amazon Web Services](http
 
 ![figure3](./images/cre/40.png)
 
+4.Click on "**Permissions**" 
+
 ![figure4](./images/cre/41.png)
 
 **Note:** To be able to get the access key check for "**Power user access**" under "**Permissions**".
