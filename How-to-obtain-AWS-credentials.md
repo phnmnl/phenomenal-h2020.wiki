@@ -30,3 +30,6 @@ This tutorial is designed to help users with existing [Amazon Web Services](http
 ![figure6](./images/cre/43.png)
 
 **Note:** The key can be viewed or downloaded only once and cannot be recovered.
+
+# PhenoMeNal help and support
+[For feedback and help](http://phenomenal-h2020.eu/home/help/)
