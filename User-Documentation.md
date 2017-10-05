@@ -6,4 +6,4 @@
 - [Vocabulary and definitions in PhenoMeNal](Vocabulary-and-definitions-in-PhenoMeNal)
 - [How to get a Galaxy account on different PhenoMeNal CREs](How-to-get-a-galaxy-account)
 - [How to register](How-to-register)
-
+- [How to obtain AWS credentials](How-to-obtain-AWS-credentials)
