@@ -17,7 +17,7 @@ This tutorial is designed to help users with existing [Amazon Web Services](http
 
 ![figure4](./images/cre/41.png)
 
-**Note:** To be able to get the access key check for "**Power user access**" under "**Permissions**". This can be obtained from a user with "administrative rights 
+**Note:** To be able to get the access key check for "**Power user access**" under "**Permissions**". This can be obtained from a user with "administrative rights" for the account. 
 
 5. Select "**Security credentials**" from the menu and click on "**Create access key**".
 
