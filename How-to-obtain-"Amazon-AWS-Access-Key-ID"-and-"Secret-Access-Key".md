@@ -18,3 +18,7 @@ This tutorial is designed to help users with existing [Amazon Web Services](http
 ![figure4](./images/cre/41.png)
 
 **Note:** To be able to get the access key check for "**Power user access**" under "**Permissions**".
+
+5. Click on "**Security credentials**"
+
+![figure5](./images/cre/42.png)
