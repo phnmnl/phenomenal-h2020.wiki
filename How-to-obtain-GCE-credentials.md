@@ -3,3 +3,5 @@ This tutorial is designed to help users with existing [Google Cloud Platform](ht
 # How to obtain Google Cloud "private key" 
 
 1. Login to the GCP using your gmail account and select "**API**"
+
+![figure1](./images/cre/44.png)
