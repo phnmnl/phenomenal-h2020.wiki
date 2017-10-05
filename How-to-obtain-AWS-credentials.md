@@ -9,7 +9,7 @@ This tutorial is designed to help users with existing [Amazon Web Services](http
 
 ![figure2](./images/cre/39.png)
 
-3.Click on "**Users**" 
+3.Click on "**Users**". 
 
 ![figure3](./images/cre/40.png)
 
@@ -25,7 +25,7 @@ This tutorial is designed to help users with existing [Amazon Web Services](http
 
 **Note:**  You can create only *two* access keys
 
-6. View or download the secret access key
+6. View or download your secret access key.
 
 ![figure6](./images/cre/43.png)
 
