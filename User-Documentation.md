@@ -4,7 +4,6 @@
 - [How to register](How-to-register)
 - [How to obtain AWS credentials](How-to-obtain-AWS-credentials)
 - [How to obtain GCE credentials](How-to-obtain-GCE-credentials)
-- [Starting a PhenoMeNal CRE on a public or private cloud provider](Starting-a-PhenoMeNal-CRE-on-a-public-or-private-cloud-provider)
-- [Starting a PhenoMeNal CRE on a local server (bare-metal)](Starting-a-PhenoMeNal-CRE-on-a-local-server-(bare-metal))
+
 - [Vocabulary and definitions in PhenoMeNal](Vocabulary-and-definitions-in-PhenoMeNal)
 - [How to get a Galaxy account on different PhenoMeNal CREs](How-to-get-a-galaxy-account)
