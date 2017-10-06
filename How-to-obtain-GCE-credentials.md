@@ -6,4 +6,6 @@ This tutorial is designed to help users with existing [Google Cloud Platform](ht
 
 ![figure1](./images/cre/44.png)
 
-2. 
+2. Select "**Credentials**" from the left hand menu and click on "**Create credentials**"
+
+![figure2](./images/cre/45.png)
