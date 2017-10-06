@@ -11,5 +11,4 @@ This tutorial is designed to help users with existing [Google Cloud Platform](ht
 ![figure2](./images/cre/45.png)
 
 3. Click on "**Service account key**" from the drop down menu under "Create credentials".
-
 ![figure3](./images/cre/46.png)
