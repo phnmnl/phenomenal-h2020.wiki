@@ -17,7 +17,7 @@ This tutorial is designed to help users with existing [Google Cloud Platform](ht
 
 ![figure4](./images/cre/47.png)
 
-8. Save your downloaded "**New private key**".
+5. Save your downloaded "**New private key**".
 
 ![figure5](./images/cre/48.png)
 
