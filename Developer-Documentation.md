@@ -9,3 +9,5 @@
 - [e-infrastructure requirements for PhenoMeNal VRE on local systems](eInfra-requirements-local-systems)
 - [Using Galaxy with Kubernetes to run containerized tools](galaxy-with-k8s)
 - [Using Docker](Using-Docker)
+- [Starting a PhenoMeNal CRE on a public or private cloud provider](Starting-a-PhenoMeNal-CRE-on-a-public-or-private-cloud-provider)
+- [Starting a PhenoMeNal CRE on a local server (bare-metal)](Starting-a-PhenoMeNal-CRE-on-a-local-server-(bare-metal))
