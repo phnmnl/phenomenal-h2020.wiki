@@ -2,10 +2,14 @@ This tutorial is designed to help users with existing [Google Cloud Platform](ht
 
 # How to obtain Google Cloud "private key" 
 
-1. Login to the GCP using your gmail account and select "**API**"
+1. Login to the GCP using your gmail account and select "**API**".
 
 ![figure1](./images/cre/44.png)
 
-2. Select "**Credentials**" from the left hand menu and click on "**Create credentials**"
+2. Select "**Credentials**" from the left hand menu and click on "**Create credentials**".
 
 ![figure2](./images/cre/45.png)
+
+3. Click on "**Service account key**" from the drop down menu under "Create credentials".
+
+![figure3](./images/cre/46.png)
