@@ -16,3 +16,12 @@ This tutorial is designed to help users with existing [Google Cloud Platform](ht
 4. Select "**Compute Engine default service account**" and click "**Create**"
 
 ![figure4](./images/cre/47.png)
+
+8. Save your "**New private Key**".
+
+![figure5](./images/cre/48.png)
+
+**Note**:Use the complete downloaded key file in Jason format for deployment of PhenoMeNal Cloud Research Environment (CRE) onto your Google Cloud.
+
+# PhenoMeNal help and support
+[For feedback and help](http://phenomenal-h2020.eu/home/help/)
