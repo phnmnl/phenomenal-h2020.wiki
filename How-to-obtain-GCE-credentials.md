@@ -2,7 +2,7 @@ This tutorial is intended to help users that already have an existing [Google Cl
 
 # How to obtain Google Cloud "private key" 
 
-1. Login to the GCP using your gmail account and select "**API**".
+1. Login to the GCP using your gmail account and select "**APIs**".
 
 ![figure1](./images/cre/44.png)
 
