@@ -3,15 +3,14 @@
 
 This tutorial is designed to help users to set up a PhenoNeNal CRE on Amazon, Google Cloud or in a public or private OpenStack environment through the command-line: Special cases (private OpenStack, or for developers) when you want to use the infrastructure provisioning procedure without the web GUI. Alternatively, use the [PhenoMeNal portal](http://portal.phenomenal-h2020.eu) to launch a CRE on your preferred cloud providers.
 
-Prerequisites
------------
+## Prerequisites
 
 List of tools that need to be installed on your local machine, in order to provision Phenomenal-KubeNow:
 - [Git](https:git-scm.com/) to clone/download the install scripts from github repo
 - [Docker](https://www.docker.com/) to run the container with all other dependencies
 
-Get Phenomenal-KubeNow
------------
+## Get Phenomenal-KubeNow
+
 
 Phenomenal-KubeNow are distributed via [GitHub](http://github.com), and you should clone the repository to your computer from where you want to control the cluster (or on the KVM host if you are deploying bare metal):
 
