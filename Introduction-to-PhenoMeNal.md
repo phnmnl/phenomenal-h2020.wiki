@@ -9,6 +9,8 @@ This tutorial is designed to provide an overview about PhenoMeNal and how it can
 ### Cloud Research Environment
 The PhenoMeNal Cloud Research Environment (CRE) is a virtual computing infrastructure that can be installed, on demand, by anyone who has access to a cloud provider. You can follow our step-by-step procedure and install your CRE on the PhenoMeNal cloud, Amazon or Google Cloud via the [PhenoMeNal portal](https://portal.phenomenal-h2020.eu/home). Alternatively, the users can follow tutorials for the [installation on public/private clouds](https://github.com/phnmnl/phenomenal-h2020/wiki/Starting-a-PhenoMeNal-CRE-on-a-public-or-private-cloud-provider)using command-line.
 
+![Figure 1](./images/cre/49.png)
+
 
 ### PhenoMeNal App Library
 The PhenoMeNal App library is the service catalogue and provides access to popular analysis tools such as XCMS, rNMR, IPO, Workflow4Metabolomics and MetFrag amongst many others tools in [metabolomics](https://en.wikipedia.org/wiki/Metabolomics). All the listed tools are available via Galaxy workflows or Jupyter libraries through the Cloud Research Environment.
