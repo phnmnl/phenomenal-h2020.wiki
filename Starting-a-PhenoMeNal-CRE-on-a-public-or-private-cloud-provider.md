@@ -12,7 +12,7 @@ List of tools that need to be installed on your local machine, in order to provi
 ## Get Phenomenal-KubeNow
 
 
-Phenomenal-KubeNow are distributed via [GitHub](http://github.com), and you should clone the repository to your computer from where you want to control the cluster (or on the KVM host if you are deploying bare metal):
+Phenomenal-KubeNow is distributed via [GitHub](http://github.com). Clone the repository to the computer from where you want to control the cluster (or on the KVM host if you are deploying bare metal):
 
     # the repository contains submodules therefore `--recursive` parameter when cloning e.g.
     git clone --recursive https://github.com/phnmnl/cloud-deploy-kubenow.git
