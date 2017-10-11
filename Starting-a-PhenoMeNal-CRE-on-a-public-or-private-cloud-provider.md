@@ -6,7 +6,7 @@ This tutorial is designed to help users to set up a PhenoNeNal CRE on Amazon, Go
 Prerequisites
 -----------
 
-There are some tools that you need installed on your local machine, in order to provision Phenomenal-KubeNow:
+List of tools that need to be installed on your local machine, in order to provision Phenomenal-KubeNow:
 - [Git](https:git-scm.com/) to clone/download the install scripts from github repo
 - [Docker](https://www.docker.com/) to run the container with all other dependencies
 
