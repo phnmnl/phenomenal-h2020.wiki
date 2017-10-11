@@ -2,11 +2,11 @@
 Please follow [[this guide|Starting-a-PhenoMeNal-CRE-on-a-public-or-private-cloud-provider]]
 for the general prerequisites for a deployment on a private of public cloud provider. 
 
-**Amazon specific prerequisites**
+## **Amazon specific prerequisites**
 
 - You have an IAM user along with its *access key* and *security credentials* (http://docs.aws.amazon.com/IAM/latest/UserGuide/id_users_create.html)
 
-**Configuration**
+## **Configuration**
 
 All of the commands in this documentation are meant to be run in the cloud-deploy-kubenow directory.
 
