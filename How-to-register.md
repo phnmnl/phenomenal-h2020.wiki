@@ -1,8 +1,8 @@
-This tutorial describes the step-by-step process for creating a user account to access the PhenoMeNal [public Cloud Research Environment](https://public.phenomenal-h2020.eu/) (CRE).
+This tutorial describes step-by-step process the process of creating a user account to access the PhenoMeNal [public Cloud Research Environment](https://public.phenomenal-h2020.eu/) (CRE).
 
-# How to create a login for PhenoMeNal gateway
+# How to create a login for the PhenoMeNal gateway
 
-1. From your web browser go to the [PhenoMeNal Gateway](https://portal.phenomenal-h2020.eu) home page and click on the **"Login"** button in the top right corner of the screen. 
+1. From your web browser go to the [PhenoMeNal Gateway](https://portal.phenomenal-h2020.eu) home page and click on the **"Login"** button on the top right corner of the screen. 
 
 <kbd>![Home](images/generic/home.png)</kbd>
 
@@ -11,7 +11,7 @@ This tutorial describes the step-by-step process for creating a user account to 
 <kbd>![Login](images/generic/login_button.png)</kbd>
 
 
-**Note:** Returning users can use the “[reset password option](https://public.phenomenal-h2020.eu/user/reset_password)” to reset their credentials when forgotten or lost.
+**Note:** Returning users can use the “[reset password option](https://public.phenomenal-h2020.eu/user/reset_password)” to reset their password if this is forgotten or lost.
 
 3. Login is trough our [**Elixir Single Sign-On (SSO)** collaboration service](https://www.elixir-europe.org/services/compute/aai-overview), using your ORCID, LinkedIn, Google, or institutional account (eduGAIN). The figure below shows sign in using Google.
 
