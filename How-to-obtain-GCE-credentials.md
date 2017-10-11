@@ -1,4 +1,4 @@
-This tutorial is designed to help users with existing [Google Cloud Platform](https://cloud.google.com) (GCP) account to retrieve the "private key" for deployment of PhenoMeNal Cloud Research Environment (CRE) on Google Cloud.
+This tutorial is intended to help users that already have an existing [Google Cloud Platform](https://cloud.google.com) (GCP) account, on how to retrieve the "private key" for deployment of PhenoMeNal Cloud Research Environment (CRE) on Google Cloud.
 
 # How to obtain Google Cloud "private key" 
 
@@ -21,7 +21,7 @@ This tutorial is designed to help users with existing [Google Cloud Platform](ht
 
 ![figure5](./images/cre/48.png)
 
-**Note**: Use the complete downloaded key file in Jason format for deployment of PhenoMeNal Cloud Research Environment (CRE) onto your Google Cloud.
+**Note**: Use the complete downloaded key file, in JSON format, for deployment of PhenoMeNal Cloud Research Environment (CRE) onto your Google Cloud.
 
 # PhenoMeNal help and support
 [For feedback and help](http://phenomenal-h2020.eu/home/help/)
