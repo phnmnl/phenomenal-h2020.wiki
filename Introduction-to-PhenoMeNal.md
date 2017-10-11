@@ -17,9 +17,8 @@ The PhenoMeNal Cloud Research Environment (CRE) is a virtual computing infrastru
 ### PhenoMeNal App Library
 The PhenoMeNal App library is the service catalogue and provides access to popular analysis tools such as XCMS, rNMR, IPO, Workflow4Metabolomics and MetFrag amongst many others tools in [metabolomics](https://en.wikipedia.org/wiki/Metabolomics). All the listed tools are available via Galaxy workflows or Jupyter libraries through the Cloud Research Environment.
 
-![The PhenoMeNalGateway homepage is easily accessible by clicking on the Portal tab of the menu panel on the PhenoMeNal website.](./images/cre/1.png)
+![Figure 3](./images/cre/51.png)
 
-**Figure 1** The PhenoMeNalGateway homepage is easily accessible by clicking on the Portal tab of the menu panel on the [PhenoMeNal website](http://phenomenal-h2020.eu/home/).
 
 # Why do we need PhenoMeNal?
 When trying to do computational data analysis, researchers will often confront the difficult reality of having to install complex pieces of scientific software and their dependencies, and setup intricate methods of connecting those tools together, having to deal with data standards handling and data transformations. This normally requires a high level of expertise in bioinformatics that most data producers don’t have access to. PhenoMeNal aims to bridge that technical gap by providing an automatic way of setting up a plethora of metabolomics software. 
