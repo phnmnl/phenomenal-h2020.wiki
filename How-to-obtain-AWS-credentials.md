@@ -10,7 +10,7 @@ This tutorial is designed to help users with an existing [Amazon Web Services](h
 
 ![figure2](./images/cre/39.png)
 
-3.Click on "**Users**". 
+3. Click on "**Users**". 
 
 ![figure3](./images/cre/40.png)
 
