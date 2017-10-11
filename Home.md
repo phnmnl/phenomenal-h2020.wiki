@@ -1,5 +1,5 @@
 # PhenoMeNal H2020 wiki
-the PhenoMeNal infrastructure provides Cloud Research Environments (CRE) for interoperable and scalable metabolomics analysis. This wiki holds information pertaining to its usage and development.
+The PhenoMeNal infrastructure provides Cloud Research Environments (CRE) for interoperable and scalable metabolomics analysis. This wiki holds information pertaining to its usage and development.
 
 ## Overview of the PhenoMeNal e-infrastructure
 The PhenoMeNal infrastructure is available for deployment in public/private clouds, as well as local hardware. The main access for users will be through our Cloud Research Environment (CRE).
