@@ -1,6 +1,5 @@
 This tutorial is designed to help users with existing [Amazon Web Services](https://aws.amazon.com) (AWS) account to retrieve the "Access Key ID" and the "Secret Access Key" for deployment of PhenoMeNal Cloud Research Environment (CRE) on Amazon cloud. This tutorial is based on the assumption that the user has web console access. 
 
-Note: If the user has direct access to "access key" and "secret access key", the tutorial no longer needs to be followed. 
 
 # How to obtain "Amazon AWS Access Key ID" and "Secret Access Key"# 
 1. Enter your "**Account ID**" , "**IAM user name**" and "**Password**" in the AWS login page.
