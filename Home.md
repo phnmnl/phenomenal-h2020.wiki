@@ -20,7 +20,7 @@ For software provisioning, i.e. the deployment and configuration of software ins
 
 We have written Helm charts for the [application deployment of Galaxy](https://github.com/galaxyproject/galaxy-kubernetes), which have been contributed to the Galaxy community. The documentation for developers who want to extend the functionality are in the README.md and values.yaml files. Other helm charts are for [Jupyter and the Portal](https://github.com/phnmnl/helm-charts/). We also use Helm for the [continuous delivery of testing](https://github.com/phnmnl/phenomenal-h2020/wiki/Testing-Guide-Proposal-3) inside Kubernetes clusters for tools with larger data.
 
-- [Overview Cloud Research Environment](Overview-Cloud-Research-Environment)
+- [Introduction to PhenoMeNal](Introduction-to-PhenoMeNal)
 - [Starting a PhenoMeNal CRE via PhenoMeNal Portal](Deployment-Cloud-Research-Environment)
 - [Starting a PhenoMeNal CRE on a public or private cloud provider](Starting-a-PhenoMeNal-CRE-on-a-public-or-private-cloud-provider)
 - [Starting a PhenoMeNal CRE on a local server (bare-metal)](Starting-a-PhenoMeNal-CRE-on-a-local-server-(bare-metal))
