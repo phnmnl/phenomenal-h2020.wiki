@@ -1,6 +1,6 @@
 
 Please follow [[this guide|Starting-a-PhenoMeNal-CRE-on-a-public-or-private-cloud-provider]]
-for the General prerequisites for a deployment on a private of public cloud provider. 
+for the general prerequisites for a deployment on a private of public cloud provider. 
 
 **Amazon specific prerequisites**
 
