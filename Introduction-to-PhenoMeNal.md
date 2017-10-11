@@ -6,8 +6,8 @@ This tutorial is designed to provide an overview about PhenoMeNal and how it can
 
 ## Services provided by PhenoMeNal
 
-## PhenomeNal Tools and Workflows
-PhenoMeNal provides access to popular analysis tools such as XCMS, rNMR, IPO, Workflow4Metabolomics and MetFrag among many others tools in [metabolomics](https://en.wikipedia.org/wiki/Metabolomics), and combines them with the computing power of the [cloud environment](https://en.wikipedia.org/wiki/Cloud_computing). All of these is exposed to the end user through the ease of use of graphical [workflow environment](https://en.wikipedia.org/wiki/Bioinformatics_workflow_management_system) tools.
+### Tools and Workflows
+The PhenoMeNal App library provides access to popular analysis tools such as XCMS, rNMR, IPO, Workflow4Metabolomics and MetFrag amongst many others tools in [metabolomics](https://en.wikipedia.org/wiki/Metabolomics), and combines them with the computing power of the [cloud environment](https://en.wikipedia.org/wiki/Cloud_computing). All of these is exposed to the end user through the ease of use of graphical [workflow environment](https://en.wikipedia.org/wiki/Bioinformatics_workflow_management_system) tools.
 
 ![The PhenoMeNalGateway homepage is easily accessible by clicking on the Portal tab of the menu panel on the PhenoMeNal website.](./images/cre/1.png)
 
