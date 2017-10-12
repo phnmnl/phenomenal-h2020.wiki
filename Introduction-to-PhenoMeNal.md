@@ -20,6 +20,12 @@ The [PhenoMeNal App Library](https://portal.phenomenal-h2020.eu/app-library) is 
 
 ![Figure 3](./images/cre/51.png)
 
+### User support and training
+
+PhenoMeNal offers training and support to users and explicitly encourages feedback and contributions from the community. The cloud-based infrastructure for metabolomics and phenomics data processing and analysis has a global scope and is not limited to Europe. Simple user feedback can be provided via the [PhenoMeNal help desk](http://phenomenal-h2020.eu/home/help/) while active participation in the development can be channelled through the [PhenoMeNal GitHub pages](https://github.com/phnmnl/phenomenal-h2020/wiki/How-to-register). 
+
+![Figure 4](./images/cre/52.png)
+
 
 # Why do we need PhenoMeNal?
 When trying to do computational data analysis, researchers will often confront the difficult reality of having to install complex pieces of scientific software and their dependencies, and setup intricate methods of connecting those tools together, having to deal with data standards handling and data transformations. This normally requires a high level of expertise in bioinformatics that most data producers don’t have access to. PhenoMeNal aims to bridge that technical gap by providing an automatic way of setting up a plethora of metabolomics software. 
