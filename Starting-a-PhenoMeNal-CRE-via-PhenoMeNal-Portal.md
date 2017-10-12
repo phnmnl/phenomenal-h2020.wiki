@@ -2,7 +2,7 @@ This tutorial is designed to help you set-up your cloud research environment (CR
 
 # How to set-up a PhenoMeNal CRE 
 
-1. Click on "**Create Cloud Research Environment**" or "**CRE**"  tab  on the main menu of the PhenoMeNal portal home page.
+1. Click on "**Create Cloud Research Environment**" or "**CRE**"  tab  on the main menu of the [PhenoMeNal portal home page](https://portal.phenomenal-h2020.eu/home).
 
 ![figure1](./images/cre/53.png)
 
