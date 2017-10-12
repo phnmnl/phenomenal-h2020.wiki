@@ -2,8 +2,9 @@ This tutorial is designed to help you set-up your cloud research environment (CR
 
 # How to set-up a PhenoMeNal CRE 
 
-1. Click on "**Create Cloud Research Environment**" or "**CRE**"  tab  on the main menu to create a CRE instance onto a cloud provider of choice.
+1. Click on "**Create Cloud Research Environment**" or "**CRE**"  tab  on the main menu of the PhenoMeNal portal home page.
 
+![figure1](./images/cre/53.png)
 
 2. Click on "**Elixir SSO**" tab to register/login. You can use your existing ORCID, LinkedIn, Google or institutional account to register. For a step-by-step tutorial, see [How to register](https://github.com/phnmnl/phenomenal-h2020/wiki/How-to-register).
 
