@@ -4,6 +4,7 @@ The PhenoMeNal infrastructure provides a Cloud Research Environments (CRE) for i
 ## Overview of the PhenoMeNal e-infrastructure
 The PhenoMeNal infrastructure is available for deployment in public/private clouds, as well as on local servers. The main access for users will be through our Cloud Research Environment (CRE).
 
+- [Introduction to PhenoMeNal](Introduction-to-PhenoMeNal)
 - [PhenoMeNal and the e-infrastructure landscape](Phenomenal-eInfrastructure-Landscape)
 - [Introduction to PhenoMeNal architecture and components](Overview-of-PhenoMeNal-Architecture-and-Components)
 - [Vocabulary and definitions in PhenoMeNal](Vocabulary-and-definitions-in-PhenoMeNal)
@@ -21,7 +22,7 @@ For software provisioning, i.e. the deployment and configuration of software ins
 We have written Helm charts for the [application deployment of Galaxy](https://github.com/galaxyproject/galaxy-kubernetes), which have been contributed back to the general Galaxy community. The documentation for developers who want to extend the functionality are in the README.md and values.yaml files. Other helm charts are for [Jupyter and the Portal](https://github.com/phnmnl/helm-charts/). We also use Helm for the [continuous delivery of testing](https://github.com/phnmnl/phenomenal-h2020/wiki/Testing-Guide-Proposal-3) inside Kubernetes clusters for tools with larger data.
 
 See the links below for further general information:
-- [Introduction to PhenoMeNal](Introduction-to-PhenoMeNal)
+
 - [Starting a PhenoMeNal CRE via PhenoMeNal Portal](Deployment-Cloud-Research-Environment)
 - [Starting a PhenoMeNal CRE on a public or private cloud provider](Starting-a-PhenoMeNal-CRE-on-a-public-or-private-cloud-provider)
 - [Starting a PhenoMeNal CRE on a local server (bare-metal)](Starting-a-PhenoMeNal-CRE-on-a-local-server-(bare-metal))
