@@ -6,6 +6,8 @@ This tutorial is designed to help you set-up your cloud research environment (CR
 
 ![figure1](./images/cre/53.png)
 
+**Note:** The PhenoMeNal portal page can be accessed by clicking on the "**portal**" tab on the main menu of the PhenoMeNal **[home page](http://phenomenal-h2020.eu/home/)**.
+
 2. Click on "**Elixir SSO**" tab to register/login. You can use your existing ORCID, LinkedIn, Google or institutional account to register. For a step-by-step tutorial, see [How to register](https://github.com/phnmnl/phenomenal-h2020/wiki/How-to-register).
 
 ![figure7](./images/cre/7.png)
