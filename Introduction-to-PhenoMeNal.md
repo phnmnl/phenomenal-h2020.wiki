@@ -32,3 +32,7 @@ PhenoMeNal offers [training and support](http://phenomenal-h2020.eu/home/trainin
 * PhenoMeNal aims to bridge that technical gap by providing an automatic way of setting up a plethora of metabolomics software. It allows users with no programming experience to put many of these tools together in pipelines, through a proven workflow environment (Galaxy) that has been used successfully in other fields of life sciences for more than 10 years now.
 * Provides a scalable infrastructure which helps the user to abstract the complexity of setting up a computer cluster, networks, security, etc. In essence, you get your own cluster with the software you need preinstalled to do metabolomics data analysis.
 
+# PhenoMeNal help and support
+[For feedback and help](http://phenomenal-h2020.eu/home/help/)
+
+
