@@ -1,3 +1,5 @@
+This tutorial is designed to help you set-up your cloud research environment (CRE) for data analysis using the PhenoMeNal Gateway Cloud Research Environment Portal. The users can choose to deploy the CRE on the PhenoMeNal cloud or cloud provider of their choice.
+
 # How to set-up/deploy PhenoMeNal CRE 
 1. You can create your CRE instance on a cloud provider of your choice by clicking the ‘Create Cloud Research Environment’ at the index page, or click on “Galaxy workflow” to create your workflow in a cloud environment.
 
@@ -135,4 +137,3 @@ You will notice you will a list of history on the right hand side to be edited i
 ![figure26](./images/cre/26.png)
 
 **Figure 17** Galaxy Walkthrough - data download
-
