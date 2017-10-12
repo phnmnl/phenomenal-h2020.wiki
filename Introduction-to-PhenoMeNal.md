@@ -22,7 +22,7 @@ The [PhenoMeNal App Library](https://portal.phenomenal-h2020.eu/app-library) is 
 
 ### User support and training
 
-PhenoMeNal offers training and support to users and explicitly encourages feedback and contributions from the community. The cloud-based infrastructure for metabolomics and phenomics data processing and analysis has a global scope and is not limited to Europe. Simple user feedback can be provided via the [PhenoMeNal help desk](http://phenomenal-h2020.eu/home/help/) while active participation in the development can be channelled through the [PhenoMeNal GitHub pages](https://github.com/phnmnl/phenomenal-h2020/wiki/How-to-register). 
+PhenoMeNal offers [training and support](http://phenomenal-h2020.eu/home/training-online/) to users and explicitly encourages feedback and contributions from the community. The cloud-based infrastructure for metabolomics and phenomics data processing and analysis has a global scope and is not limited to Europe. Simple user feedback can be provided via the [PhenoMeNal help desk](http://phenomenal-h2020.eu/home/help/) while active participation in the development can be channelled through the [PhenoMeNal GitHub pages](https://github.com/phnmnl/phenomenal-h2020/wiki/How-to-register). 
 
 ![Figure 4](./images/cre/52.png)
 
