@@ -1,25 +1,41 @@
-This tutorial is designed to help you set-up your cloud research environment (CRE) for data analysis using the PhenoMeNal Gateway Cloud Research Environment Portal. The users can choose to deploy the CRE on the PhenoMeNal cloud or cloud provider of their choice.
+This tutorial is designed to help you set-up your cloud research environment (CRE) for data analysis using the [PhenoMeNal Gateway Cloud Research Environment Portal](https://portal.phenomenal-h2020.eu/home). The users can choose to deploy the CRE on the PhenoMeNal cloud or cloud provider of their choice.
 
-# How to set-up/deploy PhenoMeNal CRE 
-1. You can create your CRE instance on a cloud provider of your choice by clicking the ‘Create Cloud Research Environment’ at the index page, or click on “Galaxy workflow” to create your workflow in a cloud environment.
+# How to set-up a PhenoMeNal CRE 
 
-    ![figure5](./images/cre/5.png)
+1. Click on "**Create Cloud Research Environment**" or "**CRE**"  tab  on the main menu to create a CRE instance onto a cloud provider of choice (A).
+Alternately, click on “**Galaxy workflow**” (B) tab to test drive the PhenoMeNal public instance.
 
-    **Figure 5** PhenoMeNal Gateway homepage
+![figure1](./images/cre/Picture28.png)
 
-    ![note2](./images/cre/6.png)
+**Note**: The public instance is aimed only to scope out the services offered by PhenoMeNal and can be accessed by everyone. The response will vary depending on the infrastructure workload/users testing the instance.
 
-2. Sign to deploy the CRE via Elixir Single Sign-On (SSO) using your existing ORCID, LinkedIn or Google account credentials to login. Alternately sign in using your institutional account. 
 
-    ![figure7](./images/cre/7.png)
+2. Click on "**Elixir SSO**" tab to register/login. You can use your existing ORCID, LinkedIn, Google or institutional account to register. For a step-by-step tutorial, see [How to register](https://github.com/phnmnl/phenomenal-h2020/wiki/How-to-register).
 
-    **Figure 7** Elixir Single Sign-On Page
+![figure7](./images/cre/7.png)
 
-    ![figure8](./images/cre/8.png)
+**Note**: The ELIXIR Single Sign-On (SSO) is an authentication and authorisation infrastructure (AAI) provided by ELIXIR. It enables people from the biomedical community to use their own credentials for registering and logging in a new service.)
 
-3. Select your Cloud provider
-    
-    Select your cloud provider  for the CRE deployment. You can chose to use PhenoMeNal Cloud, the free cloud service, to create your own CRE. 
+3. Select your Cloud provider; OpenStack, AWS or Google Cloud Platform for the CRE deployment. Alternately, choose PhenoMeNal Cloud, the free cloud service, to create your own CRE. 
+
+![figure8](./images/cre/37.png)
+
+### Deployment Alternative 1: PhenoMeNal sponsored CRE
+
+1. Click “**Register**” 
+
+
+![figure10](./images/cre/10.png)
+
+
+2. Create a **"Galaxy username", "Email"** and **"password"** to register.
+
+![figure11](./images/cre/11.png)
+
+
+3. Click "**Login**" to access the PhenoMeNal deployed Galaxy instance.
+
+![figure12](./images/cre/12.png)
 
 ## Deployment Alternative 1: PhenoMeNal sponsored CRE$
 1. Click on the “Select” button to deploy your CRE on the free PhenoMeNal cloud
