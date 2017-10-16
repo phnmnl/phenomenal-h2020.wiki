@@ -10,5 +10,5 @@ This tutorial describes the steps required to start a PhenoMeNal cloud research 
 
 2. Create a **"Galaxy username", "Email"** and **"password"** to register.
 
-<kbd>![figure11](./images/cre/11.png)</kbd>
+![Figure2](./images/cre/11.png)
 
