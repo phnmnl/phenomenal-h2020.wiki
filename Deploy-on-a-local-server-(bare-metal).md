@@ -1,11 +1,12 @@
-Please follow [[this guide|Starting-a-PhenoMeNal-CRE-on-a-public-or-private-cloud-provider]]
-for the General prerequisites for a deployment on a private of public cloud provider. 
+This tutorial provides an overview of the steps involved in setting up a CRE on a local server (bare metal) using command-line.
 
-**Server specific prerequisites**
+**Note**: Please follow [[Starting a PhenoMeNal CRE on a public or private cloud provider|Starting-a-PhenoMeNal-CRE-on-a-public-or-private-cloud-provider]] for the General prerequisites for a deployment on a private of public cloud provider. 
+
+## **Server specific prerequisites**
 
 - You have a Linux server (tested on Ubuntu 16.04 and Centos 7) with [KVM](https://www.linux-kvm.org/page/Main_Page) and [libvirt](https://libvirt.org/) installed.
 
-**Configuration**
+## **Configuration**
 
 All of the commands in this documentation are meant to be run in the cloud-deploy-kubenow directory on your KVM host.
 
