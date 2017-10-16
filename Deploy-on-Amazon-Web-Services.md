@@ -1,6 +1,6 @@
 This tutorial provides an overview of the steps involved in setting up a CRE on AWS using command-line.  
 
-**Note**: Please follow [[this guide|Starting-a-PhenoMeNal-CRE-on-a-public-or-private-cloud-provider]] for the general prerequisites for a deployment on public or private cloud provider. 
+**Note**: Please follow [[Starting a PhenoMeNal CRE on a public or private cloud provider|Starting-a-PhenoMeNal-CRE-on-a-public-or-private-cloud-provider]] for the general prerequisites for a deployment on public or private cloud provider. 
 
 ## **Amazon specific prerequisites**
 
