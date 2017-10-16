@@ -10,9 +10,13 @@ This tutorial is designed to help you set-up your cloud research environment (CR
 
 2. Click on "**Elixir SSO**" tab to register/login. 
 
-![figure1](./images/cre/54.png)
+![figure2](./images/cre/54.png)
 
 **Note**: The ELIXIR Single Sign-On (SSO) is an authentication and authorisation infrastructure (AAI) provided by ELIXIR. It enables people from the biomedical community to use their own credentials for registering and logging in a new service.)
+
+3. Use your Google, LinkedIn, Orcid or Institutional account to login.
+
+![figure3](./images/cre/55.png)
 
 3. Select your Cloud provider; OpenStack, AWS or Google Cloud Platform for the CRE deployment. Alternately, choose PhenoMeNal Cloud, the free cloud service, to create your own CRE. 
 
