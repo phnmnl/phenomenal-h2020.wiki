@@ -12,3 +12,6 @@ This tutorial describes the steps required to start a PhenoMeNal cloud research 
 
 ![Figure2](./images/cre/11.png)
 
+3. Click "**Login**" to access the PhenoMeNal deployed Galaxy instance.
+
+![Figure3](./images/cre/12.png)
