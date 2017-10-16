@@ -5,3 +5,8 @@ This tutorial describes the steps required to start a PhenoMeNal cloud research 
 1. Go to AWS on the PhenoMeNal CRE Setup page and click "**select**".
 
 ![figure1](./images/cre/56.png)
+
+2. Enter your **"Amazon AWS Access Key ID"** and **"Secret Access Key"**.
+For tutorial on how to get these access tokens see [How to obtain AWS credentials](How-to-obtain-AWS-credentials)
+
+ ![figure2](./images/cre/14.png)
