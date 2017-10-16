@@ -2,11 +2,11 @@ This tutorial provides an overview of the steps involved in setting up a CRE on 
 
 **Note:** Please follow [[Starting a PhenoMeNal CRE on a public or private cloud provider|Starting-a-PhenoMeNal-CRE-on-a-public-or-private-cloud-provider]] for the general prerequisites for a deployment on a private of public cloud provider. 
 
-**Openstack specific prerequisites**
+## **Openstack specific prerequisites**
 
 - You have downloaded the OpenStack RC file (credentials) for your tenancy: [How to download your credentials file](https://access.redhat.com/documentation/en-US/Red_Hat_Enterprise_Linux_OpenStack_Platform/4/html/End_User_Guide/cli_openrc.html)
 
-**Configuration**
+## **Configuration**
 
 All of the commands in this documentation are meant to be run in the cloud-deploy-kubenow directory.
 
