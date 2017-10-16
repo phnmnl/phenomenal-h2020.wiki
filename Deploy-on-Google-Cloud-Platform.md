@@ -2,7 +2,7 @@ This tutorial provides an overview of the steps involved in setting up a CRE on 
 
 **Note**: Please follow [[Starting a PhenoMeNal CRE on a public or private cloud provider|Starting-a-PhenoMeNal-CRE-on-a-public-or-private-cloud-provider]] for the general prerequisites for a deployment on a private of public cloud provider. 
 
-**Google cloud specific prerequisites**
+## **Google cloud specific prerequisites**
 
  - You have enabled the Google Compute Engine API: API Manager > Library > Compute Engine API > Enable
 
@@ -10,7 +10,7 @@ This tutorial provides an overview of the steps involved in setting up a CRE on 
 
  - You installed python package apache-libcloud and jmespath (e.g. `sudo pip install apache-libcloud jmespath`)
 
-**Configuration**
+## **Configuration**
 
 All of the commands in this documentation are meant to be run in the cloud-deploy-kubenow directory.
 
@@ -86,3 +86,6 @@ In this configuration file you will need to set:
   and to destroy use:
 
     ./phenomenal.sh destroy gcp
+
+# PhenoMeNal help and support
+[For feedback and help](http://phenomenal-h2020.eu/home/help/)
