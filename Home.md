@@ -25,7 +25,6 @@ See the links below for further general information:
 
 - [Starting a PhenoMeNal CRE via PhenoMeNal Portal](Starting-a-PhenoMeNal-CRE-via-PhenoMeNal-Portal)
 - [Starting a PhenoMeNal CRE on a public or private cloud provider](Starting-a-PhenoMeNal-CRE-on-a-public-or-private-cloud-provider)
-* [Deploy on Amazon Web Services](https://github.com/phnmnl/phenomenal-h2020/wiki/Deploy-on-Amazon-Web-Services)
 - [Starting a PhenoMeNal CRE on a local server (bare-metal)](Starting-a-PhenoMeNal-CRE-on-a-local-server-(bare-metal))
 - [Starting a PhenoMeNal CRE on OpenStack](Starting-up-a-PhenoMeNal-VRE-on-OpenStack)
 
