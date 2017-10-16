@@ -25,8 +25,6 @@ See the links below for further general information:
 
 - [Starting a PhenoMeNal CRE via PhenoMeNal Portal](Starting-a-PhenoMeNal-CRE-via-PhenoMeNal-Portal)
 - [Starting a PhenoMeNal CRE on a public or private cloud provider](Starting-a-PhenoMeNal-CRE-on-a-public-or-private-cloud-provider)
-- [Starting a PhenoMeNal CRE on a local server (bare-metal)](Starting-a-PhenoMeNal-CRE-on-a-local-server-(bare-metal))
-- [Starting a PhenoMeNal CRE on OpenStack](Starting-up-a-PhenoMeNal-VRE-on-OpenStack)
 
 ## Workflow Tutorials
 While CREs are usually deployed by more technical users, end-users such as clinicians or biochemists can simply use the Galaxy workflow management system therein. We have dedicated significant resources to build reproducible workflows, accompanied by detailed documentation and tutorials so that end-users can directly start using them. More tutorials and workflows will follow in the future.
