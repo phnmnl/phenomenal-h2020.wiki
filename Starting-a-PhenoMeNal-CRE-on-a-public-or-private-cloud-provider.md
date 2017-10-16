@@ -34,7 +34,7 @@ Now follow the links below depending on your cloud provider:
 
 [Deploy on Openstack](Deploy--on-OpenStack)
 
-[Deploy on Bare metal (KVM)](Starting-a-PhenoMeNal-CRE-on-a-local-server-(bare-metal))
+[Deploy on Bare metal (KVM)](Deploy-on-a-local-server-(bare-metal))
 
 # PhenoMeNal help and support
 [For feedback and help](http://phenomenal-h2020.eu/home/help/)
