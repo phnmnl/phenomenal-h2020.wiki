@@ -1,6 +1,6 @@
 
 Please follow [[this guide|Starting-a-PhenoMeNal-CRE-on-a-public-or-private-cloud-provider]]
-for the general prerequisites for a deployment on a private of public cloud provider. 
+for the general prerequisites for a deployment AWS. 
 
 ## **Amazon specific prerequisites**
 
@@ -79,3 +79,5 @@ In this configuration file you will need to set:
   and to destroy use:
 
     ./phenomenal.sh destroy aws
+# PhenoMeNal help and support
+[For feedback and help](http://phenomenal-h2020.eu/home/help/)
