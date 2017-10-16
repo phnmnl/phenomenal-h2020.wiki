@@ -18,9 +18,9 @@ This tutorial is designed to help you set-up your cloud research environment (CR
 
 ![figure3](./images/cre/55.png)
 
-3. Select your Cloud provider; OpenStack, AWS or Google Cloud Platform for the CRE deployment. Alternately, choose PhenoMeNal Cloud, the free cloud service, to create your own CRE. 
+4.Select your Cloud provider; OpenStack, AWS or Google Cloud Platform for the CRE deployment. Alternately, choose PhenoMeNal Cloud, the free cloud service, to create your own CRE. 
 
-![figure8](./images/cre/37.png)
+![figure4](./images/cre/37.png)
 
 ### Deployment Alternative 1: PhenoMeNal sponsored CRE
 
