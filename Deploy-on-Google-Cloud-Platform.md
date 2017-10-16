@@ -1,6 +1,6 @@
 This tutorial provides an overview of the steps involved in setting up a CRE on Google cloud platform using command-line.
-**Note**: Please follow [[Starting a PhenoMeNal CRE on a public or private cloud provider|Starting-a-PhenoMeNal-CRE-on-a-public-or-private-cloud-provider]]
-for the General prerequisites for a deployment on a private of public cloud provider. 
+
+**Note**: Please follow [[Starting a PhenoMeNal CRE on a public or private cloud provider|Starting-a-PhenoMeNal-CRE-on-a-public-or-private-cloud-provider]] for the general prerequisites for a deployment on a private of public cloud provider. 
 
 **Google cloud specific prerequisites**
 
