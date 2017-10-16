@@ -18,7 +18,7 @@ This tutorial is designed to help you set-up your cloud research environment (CR
 
 ![figure3](./images/cre/55.png)
 
-**Note** For a step-by-step the process of creating a user account see "**[How to register](https://github.com/phnmnl/phenomenal-h2020/wiki/How-to-register)**"
+**Note**: For a step-by-step the process of creating a user account see "**[How to register](https://github.com/phnmnl/phenomenal-h2020/wiki/How-to-register)**"
 
 4. Select your Cloud provider; OpenStack, AWS or Google Cloud Platform for the CRE deployment. Alternately, choose PhenoMeNal Cloud, the free cloud service, to create your own CRE. 
 
