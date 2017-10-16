@@ -24,4 +24,5 @@ This tutorial is designed to help you set-up your cloud research environment (CR
 
 ![figure4](./images/cre/37.png)
 
-
+# PhenoMeNal help and support
+[For feedback and help](http://phenomenal-h2020.eu/home/help/)
