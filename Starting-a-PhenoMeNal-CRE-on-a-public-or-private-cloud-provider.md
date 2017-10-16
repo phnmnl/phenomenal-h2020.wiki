@@ -9,7 +9,7 @@ List of tools that need to be installed on your local machine, in order to provi
 - [Git](https:git-scm.com/) to clone/download the install scripts from github repo
 - [Docker](https://www.docker.com/) to run the container with all other dependencies
 
-## Get Phenomenal-KubeNow
+## Get PhenoMeNal-KubeNow
 
 
 Phenomenal-KubeNow is distributed via [GitHub](http://github.com). Clone the repository to the computer from where you want to control the cluster (or on the KVM host if you are deploying bare metal):
