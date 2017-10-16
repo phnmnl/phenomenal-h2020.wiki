@@ -84,3 +84,6 @@ In this configuration file you will need to set:
   and to destroy use:
 
     ./phenomenal.sh destroy ostack
+
+# PhenoMeNal help and support
+[For feedback and help](http://phenomenal-h2020.eu/home/help/)
