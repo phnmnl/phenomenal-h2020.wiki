@@ -11,7 +11,7 @@ We'll describe this procedure in detail in the text below.
 
 * The container is adequately versioned and is compliant with the [Dockerfile creation guide](Dockerfile-Guide).
   * Among other things, this compliancy means that the git repo has both `master` and `develop` branches.
-* The container has been tested and verified to work correctly (test it with data!). Generally this means that you have configured a test job [here](http://phenomenal-h2020.eu/jenkins/view/Container%20data%20tests/) to run the `runTest1.sh` (or equivalent) script that you provisioned in your container. The relevant Jenkins jobs shouldn't be failing.
+* The container has been tested and verified to work correctly (test it with data!). Generally this means that you have configured a test job [here](https://phenomenal-h2020.eu/jenkins/view/%20B.-%20Container%20data%20tests/) to run the `runTest1.sh` (or equivalent) script that you provisioned in your container. The relevant Jenkins jobs shouldn't be failing.
 * The container works with Galaxy or another workflow runtime environment that we support.
 * If the tool is part of a workflow, then the workflow has been tested, at least manually and the tool has been verified to work in that setting.
 
