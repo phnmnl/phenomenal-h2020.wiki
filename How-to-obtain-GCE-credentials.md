@@ -4,22 +4,22 @@ This tutorial is intended to help users that already have an existing [Google Cl
 
 1. Login to the GCP using your gmail account and select "**APIs**".
 
-![figure1](./images/cre/44.png)
+![figure1](images/cre/44.png)
 
 2. Select "**Credentials**" from the left hand menu and click on "**Create credentials**".
 
-![figure2](./images/cre/45.png)
+![figure2](images/cre/45.png)
 
 3. Click on "**Service account key**" from the drop down menu under "Create credentials".
-![figure3](./images/cre/46.png)
+![figure3](images/cre/46.png)
 
 4. Select "**Compute Engine default service account**" and click "**Create**"
 
-![figure4](./images/cre/47.png)
+![figure4](images/cre/47.png)
 
 5. Save your downloaded "**New private key**".
 
-![figure5](./images/cre/48.png)
+![figure5](images/cre/48.png)
 
 **Note**: Use the complete downloaded key file, in JSON format, for deployment of PhenoMeNal Cloud Research Environment (CRE) onto your Google Cloud.
 
