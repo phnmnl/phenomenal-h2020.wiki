@@ -2,6 +2,7 @@
 - [Introduction to PhenoMeNal architecture and components](Overview-of-PhenoMeNal-Architecture-and-Components)
 - [PhenoMeNal Accessing Metabolomics Workflows in Galaxy](PhenoMeNal-Accessing-Metabolomics-Workflows-in-Galaxy)
 - [How to register](How-to-register)
+- [How to obtain OpenStack credentials](How-to-obtain-OpenStack-credentials)
 - [How to obtain AWS credentials](How-to-obtain-AWS-credentials)
 - [How to obtain GCE credentials](How-to-obtain-GCE-credentials)
 - [eInfra requirements local systems](eInfra-requirements-local-systems)
