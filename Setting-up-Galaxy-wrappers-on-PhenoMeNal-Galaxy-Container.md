@@ -12,6 +12,8 @@ Note that `<tool file="..."/>` points to the path for the tool wrapper, within t
 
 # New scheme with CPU/Memory usage limitation per tool
 
+Besides the previous step, the following are needed to make use of memory and CPU limitation for scheduled jobs.
+
 ## Add tool to container mapping
 
 **If your tool existed in the previous scheme that didn't consider resources, it might be already added here, search by id the in the file mentioned below.**
