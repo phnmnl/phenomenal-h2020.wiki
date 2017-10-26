@@ -12,7 +12,7 @@ Note that `<tool file="..."/>` points to the path for the tool wrapper, within t
 
 # New scheme with CPU/Memory usage limitation per tool
 
-Besides the previous step, the following are needed to make use of memory and CPU limitation for scheduled jobs.
+Besides the previous step, the following are needed to make use of memory and CPU limitation for scheduled jobs. This works with builds of our Galaxy container from build [111](http://phenomenal-h2020.eu/jenkins/job/container-galaxy-k8s-runtime/111/) and on. The last number of the tag reflects the build.
 
 ## Add tool to container mapping
 
