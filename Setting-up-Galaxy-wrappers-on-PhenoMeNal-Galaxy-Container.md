@@ -59,7 +59,7 @@ In order for the tool to be operational and make use of the Galaxy-Kubernetes ab
 | large    | 1.5         | 4         | 1.8 GB      | 5 GB      |
 | xlarge   | 4           | 8         | 8 GB        | 16 GB     |
 
-To understand how CPU/Memory requests and limits work, you can read [the Kubernetes documentation of the topic](https://kubernetes.io/docs/concepts/configuration/manage-compute-resources-container/#resource-requests-and-limits-of-pod-and-container).
+To understand how CPU/Memory requests and limits work, you can read [the Kubernetes documentation of the topic](https://kubernetes.io/docs/concepts/configuration/manage-compute-resources-container/#resource-requests-and-limits-of-pod-and-container). In a nutshell, the request part is considered at node allocation time (so if your tool requests 500 MB RAM, it will only be assigned to nodes that have at least that amount of available memory not compromised to other jobs), and the limit used to constrain the job (so if a limit of 2 vCPUs is used, then the process will be throttled to only use that amount of CPU, potentially to be killed if trespassing; CPU throttling normally works well, memory throttling sometimes fails depending on where you run).
 
 2.- Add the line to assign the tool a dynamic destination bound to a resource usage category
 
