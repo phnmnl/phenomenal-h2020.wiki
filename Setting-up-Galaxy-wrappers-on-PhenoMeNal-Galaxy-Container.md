@@ -14,6 +14,8 @@ Note that `<tool file="..."/>` points to the path for the tool wrapper, within t
 
 ## Add tool to container mapping
 
+**If your tool existed in the previous scheme that didn't consider resources, it might be already added here, search by id the in the file mentioned below.**
+
 Within the `config/phenomenal_tools2container.yaml` yaml file you need to add the association of the tool to the container that it should be used to run it. In this yaml file, more than one tool can be assigned to the same container (for instance, many XCMS Galaxy tools will probably use the same XCMS container). Either add a new entry (if the desired container is not available) 
 
 ```yaml
