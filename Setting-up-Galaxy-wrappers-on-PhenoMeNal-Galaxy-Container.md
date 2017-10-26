@@ -59,7 +59,9 @@ In order for the tool to be operational and make use of the Galaxy-Kubernetes ab
 | large    | 1.5         | 4         | 1.8 GB      | 5 GB      |
 | xlarge   | 4           | 8         | 8 GB        | 16 GB     |
 
-So, for a tool that you want to allocate to the `small` category, you would write in the `job_conf.xml` file the following line inside the `<tools>...</tools>` placeholder:
+2.- Add the line to assign the tool a dynamic destination bound to a resource usage category
+
+So, for a tool that you want to allocate to the `small` category, you would write in the `job_conf.xml` file the following line inside the `<tools>...</tools>` section:
 
 ```
 <tool id="my-tool-id" destination="dynamic-k8s-small" resources="all"/>
