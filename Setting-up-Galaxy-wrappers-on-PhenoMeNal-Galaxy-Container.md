@@ -70,8 +70,9 @@ The resource profiles currently available are:
 
 What are *requests* and *limits*?
 
-Request:  predicted usage, used at scheduling time to choose a node with sufficient resources to run your tool.
-Limit: a constraint on the amount of resource the tool will be allowed to use.
+**Request**:  predicted usage, used at scheduling time to choose a node with sufficient resources to run your tool.
+
+**Limit**: a constraint on the amount of resource the tool will be allowed to use.
 
 For example, a tool requests 500 MB of RAM and has a limit of 1 GB.  It will be scheduled to run on a system with at least 500 MB of RAM free.  It ends up using more than 500 MB; if it surpasses 1 GB it will be killed.  CPU limits are normally softer, in the sense that the job will be throttled to only use the limit amount CPU.
 
@@ -80,13 +81,15 @@ To understand how CPU/Memory requests and limits work in more detail you can rea
 
 2.- Assign the tool a dynamic destination bound to a resource usage category
 
-For a tool that you want to allocate to the `small` category, you would write in the `job_conf.xml` file the following line inside the `<tools>...</tools>` section:
+To use the `small` resource usage profile with your tool (with id `my-tool-id`), add the following line to the `job_conf.xml` file, inside the `<tools>...</tools>` section:
 
 ```
 <tool id="my-tool-id" destination="dynamic-k8s-small" resources="all"/>
 ```
 
-Where the key parts are the tool_id to match what is in the id defined in the tool's XML wrapper, and the destination name. If for a change, you would need to assign the tool to a large resource category, such as `medium`, then the value for destination would be `dynamic-k8s-medium`. Please note that any other `<tool id="my-tool-id"../>` for the same `tool-id` need to be removed/replaced by the one being inserted. 
+For the `medium` profile you would use the `dynamic-k8s-medium` destination.
+In general, the destination name of the form `dynamic-k8s-xxx`, where `xxx` is on of the profile names listed in the table above (you can also find them in the `job_conf.xml` file by looking at the `<destination>` tags).
+Note that it's key that the tool `id` matches the `id` in the tool's XML wrapper.  Also, remember that any other `<tool id="my-tool-id"../>` for the same `tool-id` need to be removed/replaced by the one being inserted. 
 
 ## Deprecated: original scheme
 
