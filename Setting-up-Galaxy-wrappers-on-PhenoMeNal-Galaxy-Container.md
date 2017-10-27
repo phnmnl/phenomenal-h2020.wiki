@@ -74,7 +74,7 @@ What are *requests* and *limits*?
 
 **Limit**: a constraint on the amount of resource the tool will be allowed to use.
 
-For example, a tool requests 500 MB of RAM and has a limit of 1 GB.  It will be scheduled to run on a system with at least 500 MB of RAM free.  It ends up using more than 500 MB; if it surpasses 1 GB it will be killed.  CPU limits are normally softer, in the sense that the job will be throttled to only use the limit amount CPU.
+For example, a tool requests 500 MB of RAM and has a limit of 1 GB.  It will be scheduled to run on a system with at least 500 MB of RAM free.  If it ends up using more than 1 GB of RAM it will be killed.  CPU limits are normally softer, in the sense that the job will be throttled to only use the limit amount CPU.
 
 To understand how CPU/Memory requests and limits work in more detail you can read [the Kubernetes documentation of the topic](https://kubernetes.io/docs/concepts/configuration/manage-compute-resources-container/#resource-requests-and-limits-of-pod-and-container).
 
