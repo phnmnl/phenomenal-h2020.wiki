@@ -26,7 +26,7 @@ This tutorial is designed to help you set-up your cloud research environment (CR
 
 Now follow the links below depending on your cloud provider:
 
-* [Deploy on PhenoMeNal Cloud](Deploy-on-PhenoMeNal-Cloud)
+* [Starting a CRE on PhenoMeNal Cloud via PhenoMeNal Portal](Starting-a-CRE-on-PhenoMeNal-Cloud-via-PhenoMeNal-Portal)
 * [Starting a CRE on Amazon cloud via PhenoMeNal Portal](Starting-a-CRE--on-Amazon-cloud-via-PhenoMeNal-Portal)
 * Deploy on Google cloud platform
 * Deploy on OpenStack (coming soon)
