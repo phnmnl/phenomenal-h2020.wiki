@@ -97,6 +97,7 @@ This video tutorial explains the procedure to load the workflow and match the lo
 
 #### Step 1: Register and login
 Click on "**Login or register**" tab on the menu of welcome page of Galaxy instance. For information on how to obtain an account see [How to register](How-to-register). 
+
 **Note** : To extract the workflows and re-run it, please ensure that you are logged in before proceeding to step two. If you proceed without an account you will only be able to view the results of the shared history.
 
 ![Galaxy login menu](images/workflows/sacurine/galaxy_login_menu.png)
