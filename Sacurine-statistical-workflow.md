@@ -103,11 +103,11 @@ Click on "**Login or register**" tab on the menu of welcome page of Galaxy insta
 ![Galaxy login menu](images/workflows/sacurine/galaxy_login_menu.png)
 
 #### Step 2: Import the history
-In the same menu at the top of the page you will find an option **"Shared Data"**. Here you are able to load the history of this tutorial by going to the "Histories" option of the drop-down menu. This will bring you to an overview of histories shared by others. 
+Go to **"Shared Data"** on the top menu and click "Histories" from drop-down menu. This will bring you to an overview of histories shared by others. 
 
 ![Galaxy history menu](images/workflows/sacurine/galaxy_shared_data_history_menu.png)
 
-For this tutorial you have to select the **"Univariate and Multivariate Statistics"** history. After you click on the link it will give an **overview of the dataset**. 
+For this tutorial, select **"Univariate and Multivariate Statistics"** history. After you click on the link it will give an **overview of the dataset**. 
 
 ![Galaxy published histories](images/workflows/sacurine/galaxy_published_histories.png)
 
