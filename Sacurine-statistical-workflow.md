@@ -96,7 +96,7 @@ This video tutorial explains the procedure to load the workflow and match the lo
 ### ii) Accompanying text with screenhots
 
 #### Step 1: Register and login
-Click on "**Login or register**" tab on the menu of welcome page of Galaxy instance. For information on how to obtain an account see [How to register](How-to-register). 
+Click on "**Login or register**" tab on the menu of welcome page of Galaxy instance to enter your username and password. For information on how to obtain an account see [How to register](How-to-register). 
 
 **Note** : To extract the workflows and re-run it, please ensure that you are logged in before proceeding to step two. If you proceed without an account you will only be able to view the results of the shared history.
 
