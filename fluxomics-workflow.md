@@ -41,7 +41,7 @@ Note: if you are new to Galaxy we strongly advise you to first read the [**"Gala
 
 <a name="step_1"></a>
 #### Step 1: Register and login
-On the welcome page of Galaxy you will find a **menu item "Login or register"**. Please make sure you are logged in before proceeding to step two. If you don't have an account yet, you can use the registration form to request access. To get an account on the **PhenoMeNal public instance** please check [this tutorial]().  If you proceed without an account you will not be able to import the workflow and run it.
+On the welcome page of Galaxy you will find a **menu item "Login or register"**. Please make sure you are logged in before proceeding to step two. If you don't have an account yet, you can use the registration form to request access. To get an account on the **PhenoMeNal public instance** please check [this tutorial](How-to-register).  If you proceed without an account you will not be able to import the workflow and run it.
 
 ![Galaxy login menu](images/workflows/sacurine/galaxy_login_menu.png)
 
@@ -152,4 +152,3 @@ All tools have been developed by the group of Marta Cascante, from the Universit
 All of these tools have been containerized by [**Pablo Moreno**](https://www.ebi.ac.uk/about/people/pablo-moreno).
 
 [Back to "Contents"](#contents)
-
