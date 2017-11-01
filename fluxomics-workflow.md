@@ -27,7 +27,7 @@ The science behind 13C traced MS fluxomics data analysis is explained in this [v
 <a name="2"></a>
 ## 2. Tutorial
 
-The purpose of this tutorial is to **show you how to load and run a shared workflow**, to better understand how to use the fluxomics workflow for your **own analyses**.
+The purpose of this tutorial is to **show you how to load and run a shared workflow** and to better understand how to use the fluxomics workflow for your **own analyses**.
 
 The **workflow** is available at our [**PhenoMeNal public instance**](http://public.phenomenal-h2020.eu/) and on deployed PhenoMeNal Cloud Research Environments (CRE).
 
