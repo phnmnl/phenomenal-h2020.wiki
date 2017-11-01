@@ -1,4 +1,4 @@
-This tutorial is designed to provide an overview about PhenoMeNal and how it can be used for your research activities
+This tutorial is designed to provide an overview about PhenoMeNal and how it can be used for your research activities. 
 
 
 # What is PhenoMeNal?
@@ -35,4 +35,6 @@ PhenoMeNal offers [training and support](http://phenomenal-h2020.eu/home/trainin
 # PhenoMeNal help and support
 [For feedback and help](http://phenomenal-h2020.eu/home/help/)
 
+# Relevant materials
 
+[Phenomenal: Metabolomics data analysis in the cloud](https://www.ebi.ac.uk/training/online/course/phenomenal-metabolomics-data-analysis-cloud): Webinar
