@@ -17,10 +17,10 @@ The CRE can be started via the PhenoMeNal portal. Alternatively PhenoNeNal CRE c
 
 ## What is PhenoMeNal Galaxy Instance?
 
-It is a public instance available within the Galaxy environment to test drive a CRE. It is a shared space where you are running on the same Galaxy instance as the other users.
+It is a [public instance](https://public.phenomenal-h2020.eu) available within the Galaxy environment to test drive a CRE. It is a shared space where you are running on the same Galaxy instance as the other users.
 
 ## What is the difference between the public instance CRE and the CRE on the phenomenal cloud?
-The public instance is a shared space and time taken to process the request depends on user load. Deployment on a cloud provider of your choice is private to user and less likely to have downtime errors depending on the load.
+The public instance is a shared space and time taken to process the request depends on user load. On the other hand, deployment on a cloud provider of your choice is private to user and less likely to have downtime errors depending on the load.
 
 ## What is the security of my data on public instance CRE?
 We do not guarantee either the security or persistence of your data in public instance CRE as this is a shared installation and is only to test the infrastructure services freely before deciding to commit to their own deployment. 
