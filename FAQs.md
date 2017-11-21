@@ -1,5 +1,5 @@
 ## How can I leave you feedback?
-User feedback in important for us to improve user satisfaction and ensure our offering is fit for purpose. Please use the [Contact us](http://phenomenal-h2020.eu/home/help/) to give us feedback. 
+Sending your feedback is easy. Just click [**Contact Us**](http://phenomenal-h2020.eu/home/help/)on our [website](http://phenomenal-h2020.eu/home/), enter a description and click **Submit Ticket** send your feedback directly to our help desk. 
 
 ## What options do I have when I want to use the PhenoMeNal services?
 Depending on you preference you can choose a public or a private (local) installation of the PhenoMeNal services. Currently we support both Google Cloud and Amazon Web Services to deploy to. Please visit the [portal](https://portal.phenomenal-h2020.eu/home) to deploy to one of the public providers. Local installation can be done to OpenStack or for testing purposes you can use a MiniKube installation. More about local installation can be found on our [developers wiki](https://github.com/phnmnl/phenomenal-h2020/wiki/How-to-register).
