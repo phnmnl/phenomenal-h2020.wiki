@@ -15,32 +15,33 @@ The [App library](https://portal.phenomenal-h2020.eu/app-library) is the service
 
 The CRE can be started via the [PhenoMeNal portal](https://portal.phenomenal-h2020.eu), which can guide you through the deployment. Alternatively, the PhenoNeNal CRE can also be started through the command-line on [Amazon](Deploy-on-Amazon-Web-Services), [Google Cloud](Deploy-on-Google-Cloud-Platform), [Microsoft Azure](Deploy-on-Microsoft-Azure) or in a public or private [OpenStack](Deploy--on-OpenStack) environment. For more information go to our [help section](https://portal.phenomenal-h2020.eu/help).
 
-## What is PhenoMeNal Galaxy Instance?
+## What is the PhenoMeNal Galaxy Instance?
 
-It is a [public instance](https://public.phenomenal-h2020.eu) available within the Galaxy environment to test drive a CRE. It is a shared space where you are running on the same Galaxy instance as the other users.
+The [PhenoMeNal Galaxy Instance](https://public.phenomenal-h2020.eu) is a public PhenoMeNal instance hosting a Galaxy environment to let you test drive a CRE. Use it to see how you like PhenoMeNal. However, remember that it is a shared space: you will be sharing the Galaxy instance with other users and hardware resources are limited so you won’t be able to process very large datasets.
 
 ## What is the difference between the public instance CRE and the CRE on the phenomenal cloud?
-The public instance is a shared space and time taken to process the request depends on user load. On the other hand, deployment on a cloud provider of your choice is private to user and less likely to have downtime errors depending on the load.
+The public instance is a shared space. The time taken to process your requests depends on overall user load. Also, though we do our best, we cannot guarantee that no one else will be able to see your data. On the other hand, deployment on a cloud provider of your choice (including your private cloud) is private to you. It will be  less likely to suffer downtime. With the proper care, it can also be made completely isolated and suitable to process sensitive data.
 
 ## What is the security of my data on public instance CRE?
-We do not guarantee either the security or persistence of your data in public instance CRE as this is a shared installation and is only to test the infrastructure services freely before deciding to commit to their own deployment. 
+We do not guarantee either the security or persistence of your data in public instance CRE. This  shared installation is only intended to provide a way to test the e-infrastructure services freely before deciding to commit to their own deployment. 
 
 ## How can I run my own tools on the PhenoMeNal infrastructure?
-There are two ways to do that. You can either follow the instructions on our wiki on [how to make your software available](how-to-make-your-software-available) through PhenoMeNal or do a manual deployment of the infrastructure and add the tools directly. More information on how to manually deploy PhenoMeNal can be found also on our wiki at: [QuickStart Installation for Local PhenoMeNal Workflow](QuickStart-Installation-for-Local-PhenoMeNal-Workflow). This also explains the preferred way to test your software locally before making it available through PhenoMeNal.
+There are two ways to do that: 1) you can follow the instructions on our wiki on [how to make your software available](how-to-make-your-software-available) through PhenoMeNal; 2) you can manually deploy the infrastructure and add the tools directly. More information on how to manually deploy PhenoMeNal can be found also on our wiki at: [QuickStart Installation for Local PhenoMeNal Workflow](QuickStart-Installation-for-Local-PhenoMeNal-Workflow). 
+This page also explains the preferred way to test your software locally before making it available through PhenoMeNal.
 
 ## What does it cost?
-All software is available free of charge on [GitHub](https://github.com/phnmnl/phenomenal-h2020/wiki/How-to-register). Depending on how and where you deploy our services you may be required to pay for hosting and/or data storage/transfer. As soon as our first release is made public we will provide and example (best effort) overview of the cost for running the PhenoMeNal services on Google Cloud or Amazon Web Services.
+Nothing! All our software is freely available on [GitHub](https://github.com/phnmnl/), and access to the [portal](https://portal.phenomenal-h2020.eu/home) is of course also free). However, you may have to pay for cloud computing services to deploy your own CRE. 
 
 # User feedback and Support
 
 ## How can I leave you feedback?
-Sending your feedback is easy. Just click [**Contact Us**](http://phenomenal-h2020.eu/home/help/) on our [website](http://phenomenal-h2020.eu/home/), enter a description and click **Submit Ticket** to send your feedback directly to our help desk. 
+As easy as clicking [**Contact Us**](http://phenomenal-h2020.eu/home/help/). You can reach the same for through our [website](http://phenomenal-h2020.eu/home/). Enter a description and click **Submit Ticket** to send your feedback directly to our help desk.
 
 ## Do you offer support services for the tools in the PhenoMeNal App Library?
-We only offer support on operational aspects of the PhenoMeNal infrastructure and the cloud deployment mechanisms available though the PhenoMeNal CRE Portal. For questions about the usage of any tools available in the PhenoMeNal infrastructure, we advise users to directly contact the developers of the respective 3rd party tools. An overview of the tools and the relevant contact information can be found in the [App Library](https://portal.phenomenal-h2020.eu/app-library).  
+We can only help with operational aspects of the PhenoMeNal infrastructure and the cloud deployment mechanisms available though the PhenoMeNal CRE Portal. For questions about the usage of any tools available in the PhenoMeNal infrastructure we advise users to directly contact the respective tool developers. An overview of the tools and the relevant contact information can be found in the [App Library](https://portal.phenomenal-h2020.eu/app-library).   
 
 ## I am getting errors with my data analysis. Can you help me?
-We only offer support on operational aspects of the PhenoMeNal infrastructure and the cloud deployment mechanisms available though the PhenoMeNal CRE Portal. Queries such as these can be posted on relevant discussion forums, such as http://www.metabolomics-forum.com/. In case you would like to see additional infrastructure functionality or have queries related to adding new tools to PhenoMeNal, please contact us and we will do our best to accommodate your request.
+We can only help with operational aspects of the PhenoMeNal infrastructure and the cloud deployment mechanisms available though the PhenoMeNal CRE Portal. Queries such as these can be posted on relevant discussion forums, such as http://www.metabolomics-forum.com/. If you’d like to see additional infrastructure functionality or have queries related to adding new tools to PhenoMeNal, please contact us and we will do our best to accommodate your request.
 
-# Still have questions? [Contact us](http://phenomenal-h2020.eu/home/help/)
-
+# Still have questions? 
+[Contact us](http://phenomenal-h2020.eu/home/help/)
