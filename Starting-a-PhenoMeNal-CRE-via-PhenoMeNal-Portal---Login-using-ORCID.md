@@ -7,3 +7,9 @@ This tutorial is a sub-section of the tutorial Starting a [Starting a PhenoMeNal
 2. Enter you ORCID credentials
 
 ![figure2](./images/cre/58.png)
+
+2a. Sign-in using your institutional account
+
+Enter your organisation name and click "**Continue**"
+
+![figure3](./images/cre/59.png)
