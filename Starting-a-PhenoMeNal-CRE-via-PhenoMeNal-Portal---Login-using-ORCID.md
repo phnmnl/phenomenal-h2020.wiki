@@ -19,3 +19,7 @@ Enter your organisation name and click "**Continue**"
 3. Click "**Authorise**" to allow access to your ORCID record.
 
 ![figure4](./images/cre/60.png)
+
+4. Click on "**Yes, continue**"
+
+![figure5](./images/cre/61.png)
