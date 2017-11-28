@@ -3,3 +3,7 @@ This tutorial is a sub-section of the tutorial Starting a [Starting a PhenoMeNal
 1. Click on "**Sign in with ORCID**"
 
 ![figure1](./images/cre/57.png)
+
+2. Enter you ORCID credentials
+
+![figure2](./images/cre/58.png)
