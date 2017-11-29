@@ -23,3 +23,7 @@ Enter your organisation name and click "**Continue**"
 4. Click on "**Yes, continue**"
 
 ![figure5](./images/cre/61.png)
+
+5. Click Continue to start the deployment
+
+![figure6](./images/cre/62.png)
