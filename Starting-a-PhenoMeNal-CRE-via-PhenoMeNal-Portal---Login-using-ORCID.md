@@ -24,6 +24,9 @@ Enter your organisation name and click "**Continue**"
 
 ![figure5](./images/cre/61.png)
 
-5. Click Continue to start the deployment
+5. Click "**Continue**" to start your deployment
 
 ![figure6](./images/cre/62.png)
+
+# PhenoMeNal help and support
+[For feedback and support](http://phenomenal-h2020.eu/home/help/)
