@@ -125,3 +125,63 @@ To check that the PV and PVC have been created, you can execute on the same shel
 - [Galaxy inside Kubernetes](Galaxy-inside-Kubernetes): Both Galaxy and the tools run inside Kubernetes. This is the **preferred route** for both users and developers, and the path requiring less setup. This is a legacy explanations of what would be needed to be done manually if not using Helm. Yaml files might be outdated.
 - [Galaxy outside Kubernetes setup](Galaxy-outside-Kubernetes): This is a legacy of initial versions, where Galaxy was submitting jobs to Kubernetes but was not running inside Kubernetes as the tools deployed. Requires more setup and might be outdated. If you are following this setup, take note of the PVC `metadata:name:` (in the example, it has the value `galaxy-pvc`), as this needs to be used in the Kubernetes runner setup in Galaxy.
 
+
+# Deploy a custom Galaxy inside the PhenoMeNal e-infrastructure
+
+The first step to a custom Galaxy is to create a new branch in our (container-galaxy-k8s-runtime)[https://github.com/phnmnl/container-galaxy-k8s-runtime] repo.
+
+After that has been done, you can do some modifications. When you are finished, you will have to build the docker container image and push it to a docker registry, which can be reached by the PhenoMeNal infrastructure. In our example, we use dockerhub:
+
+```
+docker build -t example/galaxy-k8s-runtime:latest .
+docker push example/galaxy-k8s-runtime:latest
+```
+
+The next step is to deploy a Galaxy instance in the infrastructure. After that has been done, please note the IP address of the Galaxy node:
+
+```
+export KUBE_NODE="1.1.1.1"
+```
+
+Now, log in to the remote node and perform a kubernetes rolling update:
+
+```
+ssh ubuntu@${KUBE_NODE}.nip.io
+
+kubectl rolling-update --image docker.io/example/galaxy-k8s-runtime:latest --image-pull-policy=Always galaxy-k8s
+```
+
+The custom Galaxy is now running under:
+
+```
+http://galaxy.${KUBE_NODE}.nip.io
+```
+
+You can save the server in the environment with:
+
+```
+export GALAXY_SERVER="http://galaxy.${KUBE_NODE}.nip.io"
+```
+
+The Galaxy will automatically have an admin user and will automatically generate an api key. Please log into the custom Galaxy and go to the Admin section. There should be an API key because that is also used to deploy the shared workflows.
+
+Note the api key:
+
+```
+export GALAXY_API_KEY="33ce2cac8b7508fc6478df9991c44f0d"
+```
+
+Now, to add custom users to that Galaxy do the following:
+
+```
+git clone https://github.com/phnmnl/tutorial_utils
+pip install bioblend
+pip install future
+```
+
+```
+./generate_users_list.py -n 9 --username-prefix=testuser --email-domain phenomenal-h2020.eu > _users.csv
+./galaxy_users_manager.py register --server "${GALAXY_SERVER}" --api-key "${GALAXY_API_KEY}"  --users-file _users.csv --output-file _galaxy-users.csv
+```
+
+After that has been done, you will have added 9 custom test users (without admin access).
