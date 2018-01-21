@@ -46,7 +46,7 @@ Super tool, produces unbelievably exact results even with noisy data.
 You can put the tool's paper abstract, or any other description into this section, there is no word limit.
 
 ```
-### Description
+## Description
 For a long time, the field of bioinformatics have longed a tool that can deal with data noise while still producing very exact results. Here we present Super tool.... a paragraph of text or so...
 ```
 
