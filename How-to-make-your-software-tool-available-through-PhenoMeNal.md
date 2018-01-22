@@ -3,7 +3,8 @@
 If you are familiar with docker and other technologies used within our project, you can simply follow the next steps:
 
 - [Create a dockerfile](Dockerfile-Guide), with a repo inside [phnmnl github organization](https://github.com/phnmnl/) named `container-<your-tool>`, for your tool.
-- Once your docker image builds locally, [add it as a job in Jenkins](Jenkins-Guide). You should have authentication details for this already.
+- Once your docker image builds locally, [add it as a job in Jenkins](Jenkins-Guide), using naming pattern `container-<your-tool>`. You should have authentication details for this already.
+- Create a data-related test for your container in Jenkins. The job in Jenkins should be named `test-container-<your-tool>`, following [this guide](Testing-Guide-Proposal-3).
 - Write a Galaxy tool wrapper. An example and explanation on how to write a wrapper can be found on the [Galaxy Wiki](https://wiki.galaxyproject.org/Admin/Tools/AddToolTutorial).
   - Besides this, for PhenoMeNal, we need to add entries for the tool on the `config/job_conf.xml` and on `config/tool_conf.xml`, as explained [here](Setting-up-Galaxy-wrappers-on-PhenoMeNal-Galaxy-Container)
 - Test your Galaxy tool wrapper plus container on a [local deployment of Kubernetes using minikube](https://github.com/phnmnl/phenomenal-h2020/wiki/galaxy-with-k8s). If you already have minikube and helm running, you can skip to [these directions](QuickStart-Installation-for-Local-PhenoMeNal-Workflow#deploy-for-developers-in-minikube) for deploying locally against your development directory.
