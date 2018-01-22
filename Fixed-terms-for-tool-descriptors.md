@@ -1,3 +1,5 @@
+Note: This is ongoing work from Rachel Spicer and others at PhenoMeNal, more details can be seen by requesting access [here](https://docs.google.com/document/d/1TRhBu_APl1BI1sp5fsAnwkKt39877PBsrLOUlm_UsxY/edit), although all details necessary for filling-in tools functionality, approaches and instrument data types are below.
+
 # Functionality
 
 * Preprocessing
