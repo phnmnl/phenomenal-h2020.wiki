@@ -62,7 +62,7 @@ Otherwise, README.md will not be parsed properly. Example:
 ```
 
 - Functionality
-Please select suitable category from https://docs.google.com/document/d/1TRhBu_APl1BI1sp5fsAnwkKt39877PBsrLOUlm_UsxY
+Please select suitable category from (this hierarchy)[Fixed-terms-for-tool-descriptors] or at https://docs.google.com/document/d/1TRhBu_APl1BI1sp5fsAnwkKt39877PBsrLOUlm_UsxY
 Please add "-" at the front of each item. 
 "/" is as the indication for a child node in a tree. Example:
 
@@ -74,7 +74,7 @@ Please add "-" at the front of each item.
 
 
 - Approaches
-Please select suitable category from https://docs.google.com/document/d/1TRhBu_APl1BI1sp5fsAnwkKt39877PBsrLOUlm_UsxY
+Please select suitable category from (this hierarchy)[Fixed-terms-for-tool-descriptors].
 Please add "-" at the front of each item. 
 "/" is as the indication for a child node in a tree.
 
@@ -84,7 +84,7 @@ Please add "-" at the front of each item.
 ```
   
 - Instrument Data Types
-Please select suitable category from https://docs.google.com/document/d/1TRhBu_APl1BI1sp5fsAnwkKt39877PBsrLOUlm_UsxY
+Please select suitable category from (this hierarchy)[Fixed-terms-for-tool-descriptors] or https://docs.google.com/document/d/1TRhBu_APl1BI1sp5fsAnwkKt39877PBsrLOUlm_UsxY .
 Please add "-" at the front of each item. 
 "/" is as the indication for a child node in a tree.
 
