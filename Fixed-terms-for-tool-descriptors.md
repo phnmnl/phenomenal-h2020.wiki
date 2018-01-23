@@ -22,6 +22,7 @@ Note: This is ongoing work from Rachel Spicer and others at PhenoMeNal, more det
    * study dataset download
    * study dataset deposition
    * semantic validation (provision for future tools)
+* optimization
    * parameter selection optimization 
 
 
