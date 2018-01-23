@@ -12,7 +12,6 @@ Note: This is ongoing work from Rachel Spicer and others at PhenoMeNal, more det
 * Post-processing
 * Statistical Analysis
 * Workflows 
-* Other Tools[e]
 * Data Management
    * study metadata creation from study design
    * study metadata extraction from raw data
