@@ -29,6 +29,9 @@ See the links below for further general information:
 ## Workflow Tutorials
 While CREs are usually deployed by more technical users, end-users such as clinicians or biochemists can simply use the Galaxy workflow management system therein. We have dedicated significant resources to build reproducible workflows, accompanied by detailed documentation and tutorials so that end-users can directly start using them. More tutorials and workflows will follow in the future.
 
+Examples of Galaxy Tools for metadata tracking:
+- [Study Design ISA Creation](How-to-create-ISA-metadata-file)
+
 Examples of reproducible computational workflows:
 - [Fluxomics](fluxomics-workflow)
 - [MS MetFrag XCMS](MS-MetFrag-XCMS-Workflow)
