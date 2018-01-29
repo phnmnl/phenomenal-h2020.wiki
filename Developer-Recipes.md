@@ -1,0 +1,78 @@
+PhenoMeNal Developer Recipes are a collection of scripts/tricks to make contributing and testing in the PhenoMeNal project a little bit easier. Feel free to add your own!
+
+- [Minikube with local Galaxy runtime recipe](#minikube-with-local-galaxy-runtime)
+
+# Minikube with local Galaxy runtime
+Added by [David](https://github.com/djcomlab). Based on scripts from [Pierrick](https://github.com/pkrog).
+
+Commands here are used in OSX. Might be similar in Linux, but not sure.
+
+### Overview
+When developing tools for PhenoMeNal, testing them in `container-galaxy-k8s-runtime` on minikube is needed to make sure the tool wrappers works well with the tool containers. The commands here can help with setting up running a local Galaxy instance inside k8s. 
+
+A lot of this is already described in [QuickStart Installation for Local PhenoMeNal Workflow](https://github.com/phnmnl/phenomenal-h2020/wiki/QuickStart-Installation-for-Local-PhenoMeNal-Workflow), but I found these steps below much easier to digest.
+
+### Ingredients
+
+- Installed [minikube](https://kubernetes.io/docs/tasks/tools/install-minikube/)
+- Installed [helm](https://github.com/kubernetes/helm/releases)
+- Checked out of GitHub [container-galaxy-k8s-runtime](https://github.com/phnmnl/container-galaxy-k8s-runtime) repository
+
+### Steps
+
+Clean up minikube:
+```
+minikube delete
+rm -r $HOME/.helm
+minikube start
+minikube ssh
+sudo rm -rf /data/galaxy-data
+exit
+```
+
+Open minikube dashboard in your browser with:
+```
+minikube dashboard
+```
+
+Build `container-galaxy-k8s-runtime` (make sure you run this from inside where you checked out the container's project, otherwise the `docker build` bit will not work:
+```
+helm init
+helm repo add galaxy-helm-repo https://pcm32.github.io/galaxy-helm-charts
+eval $(minikube docker-env)
+docker build -t my-galaxy .
+```
+
+Install and run on minikube. This runs the image you built and tagged `my-galaxy:latest` but with the tools in development found in `/Users/Alice/Development/container-galaxy-k8s-runtime`. Make sure you update this path to where your `container-galaxy-k8s-runtime` was checked out.
+```
+helm install --set galaxy_image="my-galaxy",galaxy_image_registry="",pv_minikube="yes",galaxy_pull_policy="IfNotPresent",galaxy_admin_email="a@b.com",galaxy_admin_password="pheno123",galaxy_api_key="qwertyuio",development_folder=/Users/Alice/Development/container-galaxy-k8s-runtime galaxy-helm-repo/galaxy
+```
+
+It takes a while for Galaxy to start. You can open up the Galaxy instance being launched in your browser with:
+```
+open http://$(minikube ip):30700
+```
+
+If you want to check the status of your Galaxy being launched, you can do:
+```
+kubectl get pods  # to get the pod name. Should be something like galaxy-k8s-ahash
+kubectl logs -f galaxy-k8s-ahash  # replace galaxy-k8s-ahash with your galaxy pod
+```
+to view the live logs being written to `stdout`.
+
+If you want to restart your Galaxy runtime container, do somethings like:
+```
+helm list  # to get your instance name
+helm delete grumpy-goat  # or something similar
+kubectl delete secrets/galaxy-admin-secret
+kubectl delete configmaps/galaxy-admin-user
+kubectl delete configmaps/db-connection
+kubectl delete secrets/galaxy-postgres-secret
+```
+
+Build your container image again and restart with `helm install` as before.
+
+---
+**Add your recipes at the bottom of the page (please leave this notice here though)!**
+
+**Don't forget to add it to the list of recipes at the top of the page.**
