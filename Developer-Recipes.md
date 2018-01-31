@@ -91,12 +91,16 @@ From your tool container project directory, do a local `docker build` and tag it
 docker build -t container-my-tool .
 ```
 
+Add `--no-cache` if an upstream base image has been updated and you have previously built locally (and may have cached a tagged image already).
+```
+docker build --no-cache -t container-my-tool .
+```
+
 To run the tests that you have defined in your tool container, do a `docker run` but with the entrypoint pointing to your test script.
 
 ```
 docker run --entrypoint "run_test.sh" container-my-tool
 ```
-
 ---
 **Add your recipes at the bottom of the page (please leave this notice here though)!**
 
