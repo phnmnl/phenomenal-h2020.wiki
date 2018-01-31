@@ -1,6 +1,7 @@
 PhenoMeNal Developer Recipes are a collection of scripts/tricks to make contributing and testing in the PhenoMeNal project a little bit easier. Feel free to add your own!
 
 - [Minikube with local Galaxy runtime recipe](#minikube-with-local-galaxy-runtime)
+- [Testing your tool containers](#testing-your-tool-containers)
 
 # Minikube with local Galaxy runtime
 Added by [David](https://github.com/djcomlab). Based on scripts from [Pierrick](https://github.com/pkrog).
@@ -71,6 +72,30 @@ kubectl delete secrets/galaxy-postgres-secret
 ```
 
 Build your container image again and restart with `helm install` as before.
+
+# Testing your tool containers
+Added by [David](https://github.com/djcomlab).
+
+### Overview
+Might be obvious, but I always forget how to run my container tests when developing my tool containers.
+
+### Ingredients
+- Docker
+- Your tool container repo, e.g. `phnmnl/container-my-tool`
+
+### Steps
+
+From your tool container project directory, do a local `docker build` and tag it with something easy to remember.
+
+```
+docker build -t container-my-tool .
+```
+
+To run the tests that you have defined in your tool container, do a `docker run` but with the entrypoint pointing to your test script.
+
+```
+docker run --entrypoint "run_test.sh" container-my-tool
+```
 
 ---
 **Add your recipes at the bottom of the page (please leave this notice here though)!**
