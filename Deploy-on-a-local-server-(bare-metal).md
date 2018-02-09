@@ -2,64 +2,69 @@ This tutorial provides an overview of the steps involved in setting up a CRE on 
 
 **Note**: Please follow [[Starting a PhenoMeNal CRE on a public or private cloud provider|Starting-a-PhenoMeNal-CRE-on-a-public-or-private-cloud-provider]] for the general prerequisites for a deployment on a private of public cloud provider. 
 
+# Deploy on Bare metal (KVM)
+
+This tutorial provides an overview of the steps involved in setting up a CRE on a local server (bare metal) using command-line.
+
+**Note**: Please follow [[Starting a PhenoMeNal CRE on a public or private cloud provider|Starting-a-PhenoMeNal-CRE-on-a-public-or-private-cloud-provider]] for the general prerequisites for a deployment on a private of public cloud provider.
+
 ## **Server specific prerequisites**
 
 - You have a Linux server (tested on Ubuntu 16.04 and Centos 7) with [KVM](https://www.linux-kvm.org/page/Main_Page) and [libvirt](https://libvirt.org/) installed.
 
 ## **Configuration**
 
-All of the commands in this documentation are meant to be run in the cloud-deploy-kubenow directory on your KVM host.
+All of the commands in this documentation are meant to be run in the config directory created by the command below.
 
-Start by creating your configuration file: ``config.kvm.sh`` There is a template that you can use for your convenience:
+Start by creating a configuration directory:
 
-    mv config.kvm.sh-template config.kvm.sh
+    kn --preset phenomenal init kvm my-vre-config-dir
+    cd my-vre-config-dir
 
-In this configuration file you will need to set:
+Inside this configuration directory you will need to edit the file `config.tfvars` where you will need to set:
 
 *Cluster*
-
-- **`TF_VAR_cluster_prefix`**: every resource in your tenancy will be named with this prefix
-- **`TF_VAR_kubenow_dir`**: directory on the local host where KubeNow settings and images will be stored 
-- **`TF_VAR_kubenow_image`**: name of current KubeNow image (usually not to be changed)
+- **`cluster_prefix`**: every resource in your tenancy will be named with this prefix
 
 *Master configuration*
-- **`TF_VAR_master_as_edge`**: master is acting as gateway for accessing services
-- **`TF_VAR_master_vcpu`**: number of virtual cpu:s to assign
-- **`TF_VAR_master_memory`**: size of memory to assign (in Megabyte, MB)
+- **`master_as_edge`**: master is acting as gateway for accessing services
+- **`master_vcpu`**: number of virtual cpu:s to assign
+- **`master_memory`**: size of memory to assign (in Megabyte, MB)
 
 *Storage configuration*
-- **`TF_VAR_volume_pool`**: libvirt virtual disk storage pool name
-- **`TF_VAR_phenomenal_pvc_size`**: storage size that can be used for PhenoMenal services
-
-- **`TF_VAR_master_extra_disk_size`**: if this option is set a extra virtual disk image is created and attached to VM as storage for PhenoMenal services
-
-- **`TF_VAR_hostpath_vol_size`**: if this option is set a directory of host is mounted via virtio as storage for PhenoMenal services (Only supported on Ubuntu host)
-- **`TF_VAR_hostpath_vol_path`**: host directory to be mounted on guest
-
-- **`TF_VAR_nfs_vol_size`**: if this option an existing NFS server are used as storage for PhenoMenal services
-- **`TF_VAR_nfs_server`**: ip-number or hostname of server
-- **`TF_VAR_nfs_path`**: path on NFS server to be used as storage
+- **`master_extra_disk_size`**: an extra virtual disk image is created and attached to VM as storage for PhenoMenal services
 
 *Cloudflare (optional)* - See: KubeNow [Cloudflare documentation.](http://kubenow.readthedocs.io/en/latest/getting_started/install-core.html#cloudflare-account-configuration)
-- **`TF_VAR_use_cloudflare`**: wether you want to use cloudflare as dns provider
-- **`TF_VAR_cloudflare_email`**: the mail that you used to register your Cloudflare account
-- **`TF_VAR_cloudflare_token`**: an authentication token that you can generate from the Cloudflare web interface
-- **`TF_VAR_cloudflare_domain`**: a zone that you created in your Cloudflare account. This typically matches your domain name (e.g. somedomain.com)
+- **`use_cloudflare`**: wether you want to use cloudflare as dns provider
+- **`cloudflare_email`**: the mail that you used to register your Cloudflare account
+- **`cloudflare_token`**: an authentication token that you can generate from the Cloudflare web interface
+- **`cloudflare_domain`**: a zone that you created in your Cloudflare account. This typically matches your domain name (e.g. somedomain.com)
 
-*Galaxy*
-- **`TF_VAR_galaxy_admin_email`**: the local galaxy admin (you?)
-- **`TF_VAR_galaxy_admin_password`**: min 6 characters admin password
+*Galaxy* - (In the `provision` sub-section of the config.tfvars config file)
+- **`galaxy_admin_email`**: the local galaxy admin (you?)
+- **`galaxy_admin_password`**: min 6 characters admin password
 
-*Jupyter*
-- **`TF_VAR_jupyter_password`**: password for your notebook
+*Jupyter* - (In the `provision` sub-section of the config.tfvars config file)
+In the provision-section of the config.tfvars config file
+- **`jupyter_password`**: password for your notebook
 
-*Kubernetes dashboard*
-- **`TF_VAR_dashboard_username`**: username to access your kubernetes dashboard
-- **`TF_VAR_dashboard_password`**: password for your kubernetes dashboard
+*Kubernetes dashboard* - (In the `provision` sub-section of the config.tfvars config file)
+In the provision-section of the config.tfvars config file
+- **`dashboard_username`**: username to access your kubernetes dashboard
+- **`dashboard_password`**: password for your kubernetes dashboard
+
+*Pachyderm + Minio (optional)*
+- **`pachyderm_release_name`**: a release name for the Pachyderm service
+- **`pachyderm_etcd_pvc_size`**: storage dedicated for etcd (In GB)
+- **`minio_release_name`**: release name for the Minio service
+- **`minio_pvc_size`**: storage dedicated for the Minio service (In GB)
+- **`minio_accesskey`**: access key for the S3 endpoint
+- **`minio_secretkey`**: secret key for the S3 endpoint
+- **`minio_replicas`**: number of replicas of the Minio service
 
 **Once you are done with your settings you are ready to deploy the cluster:**
 
-    ./phenomenal.sh deploy kvm
+    kn apply
 
   when deployment is finished then you should be able to reach the services at:
 
@@ -67,17 +72,20 @@ In this configuration file you will need to set:
     Jupyter        = http://notebook.<your-prefix>.<yourdomain>
     Luigi          = http://luigi.<your-prefix>.<yourdomain>
     Kube-dashboard = http://dashboard.<your-prefix>.<yourdomain>
+    Pachyderm      = ssh into the master node and install patchctl:
+
+    curl -o /tmp/pachctl.deb -L https://github.com/pachyderm/pachyderm/releases/download/v1.6.6/pachctl_1.6.6_amd64.deb && sudo dpkg -i /tmp/pachctl.deb
+
+  Please note that the `pachctl` version should correspond with the pachd service version. For more information please consult: http://pachyderm.readthedocs.io/en/latest/index.html. You can see an example on how to create pipelines here: https://github.com/pharmbio/MTBLS233-Pachyderm
+
 
   and if you want to ssh into the master node:
-    
-    # first add your private key to your ssh-agent:
-    ssh-add deployments/id-phnmnl-config.kvm/vre.key
-    # then
-    ssh ubuntu@master.<yourdomain>
+
+    kn ssh
 
   and to destroy use:
 
-    ./phenomenal.sh destroy kvm
+    kn destroy
 
 # PhenoMeNal help and support
 [For feedback and help](http://phenomenal-h2020.eu/home/help/)
