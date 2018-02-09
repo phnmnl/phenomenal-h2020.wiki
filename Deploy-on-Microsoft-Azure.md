@@ -2,61 +2,78 @@ This tutorial provides an overview of the steps involved in setting up a CRE on 
 
 **Note**: Please follow [[Starting a PhenoMeNal CRE on a public or private cloud provider|Starting-a-PhenoMeNal-CRE-on-a-public-or-private-cloud-provider]] for the general prerequisites for a deployment on public or private cloud provider. 
 
-**Azure specific prerequisites**
+## **Azure specific prerequisites**
 
 - You have created an application API key (Service Principal) in your Microsoft Azure subscription: (https://www.terraform.io/docs/providers/azurerm/authenticating_via_service_principal.html#creating-a-service-principal)
 
-**Configuration**
+## **Configuration**
 
-Start by creating your configuration file: ``config.azure.sh`` There is a template that you can use for your convenience:
+All of the commands in this documentation are meant to be run in the config directory created by the command below.
 
-    mv config.azure.sh-template config.azure.sh
+Start by creating a configuration directory:
 
-In this configuration file you will need to set:
+    kn --preset phenomenal init azure my-vre-config-dir
+    cd my-vre-config-dir
+
+Inside this configuration directory you will need to edit the file `config.tfvars` where you will need to set:
 
 *Cluster*
-- **`TF_VAR_cluster_prefix`**: every resource in your tenancy will be named with this prefix
-- **`TF_VAR_location`**: some Azure location (e.g. ``West Europe``)
+- **`cluster_prefix`**: every resource in your tenancy will be named with this prefix
+- **`location`**: some Azure location (e.g. ``West Europe``)
 
-- **`TF_VAR_subscription_id`**: your subscription id
-- **`TF_VAR_client_id`**: your client id (also called appId)
-- **`TF_VAR_client_secret`**: your client secret (also called password)
-- **`TF_VAR_tenant_id`**: your tenant id
+- **`subscription_id`**: your subscription id
+- **`client_id`**: your client id (also called appId)
+- **`client_secret`**: your client secret (also called password)
+- **`tenant_id`**: your tenant id
 
 *Master configuration*
-- **`TF_VAR_master_vm_size`**: the vm size for the master (e.g. ``Standard_DS2_v2``) (e.g. ``Standard_DS2_v2``)
-- **`TF_VAR_master_as_edge`**:
+- **`master_vm_size`**: the vm size for the master (e.g. ``Standard_DS2_v2``) (e.g. ``Standard_DS2_v2``)
+- **`master_as_edge`**:
 
 *Node configuration*
-- **`TF_VAR_node_count`**: number of Kubernetes nodes to be created (no floating IP is needed for these nodes)
-- **`TF_VAR_node_vm_size`**: the vm size for the Kubernetes nodes (e.g. ``Standard_DS2_v2``)
+- **`node_count`**: number of Kubernetes nodes to be created (no floating IP is needed for these nodes)
+- **`node_vm_size`**: the vm size for the Kubernetes nodes (e.g. ``Standard_DS2_v2``)
 
 *Gluster configuration*
-- **`TF_VAR_glusternode_count`**: number of egde nodes to be created (1 - 3 depending on preferred replication factor)
-- **`TF_VAR_glusternode_vm_size`**: the vm size for the glusternodes
-- **`TF_VAR_glusternode_extra_disk_size`**: disk size of the fileserver size in GB
+- **`glusternode_count`**: number of egde nodes to be created (1 - 3 depending on preferred replication factor)
+- **`glusternode_vm_size`**: the vm size for the glusternodes
+- **`glusternode_extra_disk_size`**: disk size of the fileserver size in GB
 
 *Edge configuration (optional)*
-- **`TF_VAR_edge_count`**: number of egde nodes to be created
-- **`TF_VAR_edge_vm_size`**: the vm size for the the edge nodes
+- **`edge_count`**: number of egde nodes to be created
+- **`edge_vm_size`**: the vm size for the the edge nodes
 
 *Cloudflare (optional)* - See: KubeNow [Cloudflare documentation.](http://kubenow.readthedocs.io/en/latest/getting_started/install-core.html#cloudflare-account-configuration)
-- **`TF_VAR_use_cloudflare`**: wether you want to use cloudflare as dns provider
-- **`TF_VAR_cloudflare_email`**: the mail that you used to register your Cloudflare account
-- **`TF_VAR_cloudflare_token`**: an authentication token that you can generate from the Cloudflare web interface
-- **`TF_VAR_cloudflare_domain`**: a zone that you created in your Cloudflare account. This typically matches your domain name (e.g. somedomain.com)
+- **`use_cloudflare`**: wether you want to use cloudflare as dns provider
+- **`cloudflare_email`**: the mail that you used to register your Cloudflare account
+- **`cloudflare_token`**: an authentication token that you can generate from the Cloudflare web interface
+- **`cloudflare_domain`**: a zone that you created in your Cloudflare account. This typically matches your domain name (e.g. somedomain.com)
 
-*Galaxy*
-- **`TF_VAR_galaxy_admin_email`**: the local galaxy admin (you?)
-- **`TF_VAR_galaxy_admin_password`**: min 6 characters admin password
+*Galaxy* - (In the `provision` sub-section of the config.tfvars config file)
+- **`galaxy_admin_email`**: the local galaxy admin (you?)
+- **`galaxy_admin_password`**: min 6 characters admin password
 
-*Jupyter*
-- **`TF_VAR_jupyter_password`**: password for your notebook
+*Jupyter* - (In the `provision` sub-section of the config.tfvars config file)
+In the provision-section of the config.tfvars config file
+- **`jupyter_password`**: password for your notebook
 
+*Kubernetes dashboard* - (In the `provision` sub-section of the config.tfvars config file)
+In the provision-section of the config.tfvars config file
+- **`dashboard_username`**: username to access your kubernetes dashboard
+- **`dashboard_password`**: password for your kubernetes dashboard
+
+*Pachyderm + Minio (optional)*
+- **`pachyderm_release_name`**: a release name for the Pachyderm service
+- **`pachyderm_etcd_pvc_size`**: storage dedicated for etcd (In GB)
+- **`minio_release_name`**: release name for the Minio service
+- **`minio_pvc_size`**: storage dedicated for the Minio service (In GB)
+- **`minio_accesskey`**: access key for the S3 endpoint
+- **`minio_secretkey`**: secret key for the S3 endpoint
+- **`minio_replicas`**: number of replicas of the Minio service
 
 **Once you are done with your settings you are ready to deploy the cluster:**
 
-    ./phenomenal.sh deploy azure
+    kn apply
 
   when deployment is finished then you should be able to reach the services at:
 
@@ -64,10 +81,20 @@ In this configuration file you will need to set:
     Jupyter        = http://notebook.<your-prefix>.<yourdomain>
     Luigi          = http://luigi.<your-prefix>.<yourdomain>
     Kube-dashboard = http://dashboard.<your-prefix>.<yourdomain>
+    Pachyderm      = ssh into the master node and install patchctl:
+
+    curl -o /tmp/pachctl.deb -L https://github.com/pachyderm/pachyderm/releases/download/v1.6.6/pachctl_1.6.6_amd64.deb && sudo dpkg -i /tmp/pachctl.deb
+
+  Please note that the `pachctl` version should correspond with the pachd service version. For more information please consult: http://pachyderm.readthedocs.io/en/latest/index.html. You can see an example on how to create pipelines here: https://github.com/pharmbio/MTBLS233-Pachyderm
+
+
+  and if you want to ssh into the master node:
+
+    kn ssh
 
   and to destroy use:
 
-    ./phenomenal.sh destroy azure
+    kn destroy
 
 # PhenoMeNal help and support
 [For feedback and help](http://phenomenal-h2020.eu/home/help/)
