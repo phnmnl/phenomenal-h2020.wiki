@@ -8,65 +8,77 @@ This tutorial provides an overview of the steps involved in setting up a CRE on 
 
 ## **Configuration**
 
-All of the commands in this documentation are meant to be run in the cloud-deploy-kubenow directory.
+All of the commands in this documentation are meant to be run in the config directory created by the command below.
 
-Start by creating your configuration file: ``config.ostack.sh`` There is a template that you can use for your convenience:
+Start by creating a configuration directory:
 
-    mv config.ostack.sh-template config.ostack.sh
+    kn --preset phenomenal init openstack my-vre-config-dir
+    cd my-vre-config-dir
 
-In this configuration file you will need to set:
+Inside this configuration directory you will need to edit the file `config.tfvars` where you will need to set:
 
 *Cluster*
+- **`cluster_prefix`**: every resource in your tenancy will be named with this prefix
 
-- **`TF_VAR_cluster_prefix`**: every resource in your tenancy will be named with this prefix
-
-- **`TF_VAR_os_credentials_file`**: your openstack credentials file: [How to download your credentials file](https://access.redhat.com/documentation/en-US/Red_Hat_Enterprise_Linux_OpenStack_Platform/4/html/End_User_Guide/cli_openrc.html)
-
-- **`TF_VAR_external_network_uuid`**: the uuid of the external network in the OpenStack tenancy - usually this is called `ext-net` or `public`, to find out you either look in your openstack web interface or via terminal command `neutron net-list`. [Here is the link to a detailed detailed guide of how to list networks in the KubeNow documentation](http://kubenow.readthedocs.io/en/stable/getting_started/bootstrap.html#bootstrap-kubernetes)
-
-- **`TF_VAR_floating_ip_pool`**: a floating IP pool name (this is usually the name of the external network, see parameter above)
-
-- **`TF_VAR_dns_nameservers`**: (optional, only needed if you want to use other dns-servers than default 8.8.8.8 and 8.8.4.4)
+*Network*
+- **`external_network_uuid`**: the uuid of the external network in the OpenStack tenancy - usually this is called `ext-net` or `public`, to find out you either look in your openstack web interface or via terminal command `neutron net-list`. [Here is the link to a detailed detailed guide of how to list networks in the KubeNow documentation](http://kubenow.readthedocs.io/en/stable/getting_started/bootstrap.html#bootstrap-kubernetes)
+- **`floating_ip_pool`**: a floating IP pool name (this is usually the name of the external network, see parameter above)
+- **`dns_nameservers`**: (optional, only needed if you want to use other dns-servers than default 8.8.8.8 and 8.8.4.4)
 
 *Master configuration*
-- **`TF_VAR_master_flavor`**: an instance flavor for the master - [Here is the link to the detailed guide of how to list flavors in the KubeNow documentation](http://kubenow.readthedocs.io/en/stable/getting_started/bootstrap.html#bootstrap-kubernetes) of how to list and find available flavors in your OpenStack teenancy.
-- **`TF_VAR_master_as_edge`**: master is acting as gateway for accessing services
+- **`master_flavor`**: an instance flavor for the master - [Here is the link to the detailed guide of how to list flavors in the KubeNow documentation](http://kubenow.readthedocs.io/en/stable/getting_started/bootstrap.html#bootstrap-kubernetes) of how to list and find available flavors in your OpenStack teenancy.
+- **`master_as_edge`**: master is acting as gateway for accessing services
 
 *Node configuration*
-- **`TF_VAR_node_count`**: number of Kubernetes nodes to be created (no floating IP is needed for these nodes)
-- **`TF_VAR_node_flavor`**: an instance flavor name for the Kubernetes nodes
+- **`node_count`**: number of Kubernetes nodes to be created (no floating IP is needed for these nodes)
+- **`node_flavor`**: an instance flavor name for the Kubernetes nodes
 
 *Gluster configuration*
-- **`TF_VAR_glusternode_count`**: number of egde nodes to be created (1 - 3 depending on preferred replication factor)
-- **`TF_VAR_glusternode_flavor`**: an instance flavor for the glusternodes
-- **`TF_VAR_glusternode_extra_disk_size`**: disk size of the fileserver size in GB
+- **`glusternode_count`**: number of egde nodes to be created (1 - 3 depending on preferred replication factor)
+- **`glusternode_flavor`**: an instance flavor for the glusternodes
+- **`glusternode_extra_disk_size`**: disk size of the fileserver size in GB
 
 *Edge configuration (optional)*
-- **`TF_VAR_edge_count`**: number of egde nodes to be created
-- **`TF_VAR_edge_flavor`**: an instance flavor for the edge nodes
+- **`edge_count`**: number of egde nodes to be created
+- **`edge_flavor`**: an instance flavor for the edge nodes
 
 *Cloudflare (optional)* - See: KubeNow [Cloudflare documentation.](http://kubenow.readthedocs.io/en/latest/getting_started/install-core.html#cloudflare-account-configuration)
-- **`TF_VAR_use_cloudflare`**: wether you want to use cloudflare as dns provider
-- **`TF_VAR_cloudflare_email`**: the mail that you used to register your Cloudflare account
-- **`TF_VAR_cloudflare_token`**: an authentication token that you can generate from the Cloudflare web interface
-- **`TF_VAR_cloudflare_domain`**: a zone that you created in your Cloudflare account. This typically matches your domain name (e.g. somedomain.com)
+- **`use_cloudflare`**: wether you want to use cloudflare as dns provider
+- **`cloudflare_email`**: the mail that you used to register your Cloudflare account
+- **`cloudflare_token`**: an authentication token that you can generate from the Cloudflare web interface
+- **`cloudflare_domain`**: a zone that you created in your Cloudflare account. This typically matches your domain name (e.g. somedomain.com)
 
-*Galaxy*
-- **`TF_VAR_galaxy_admin_email`**: the local galaxy admin (you?)
-- **`TF_VAR_galaxy_admin_password`**: min 6 characters admin password
+*Galaxy* - (In the `provision` sub-section of the config.tfvars config file)
+- **`galaxy_admin_email`**: the local galaxy admin (you?)
+- **`galaxy_admin_password`**: min 6 characters admin password
 
-*Jupyter*
-- **`TF_VAR_jupyter_password`**: password for your notebook
+*Jupyter* - (In the `provision` sub-section of the config.tfvars config file)
+In the provision-section of the config.tfvars config file
+- **`jupyter_password`**: password for your notebook
 
-*Kubernetes dashboard*
-- **`TF_VAR_dashboard_username`**: username to access your kubernetes dashboard
-- **`TF_VAR_dashboard_password`**: password for your kubernetes dashboard
+*Kubernetes dashboard* - (In the `provision` sub-section of the config.tfvars config file)
+In the provision-section of the config.tfvars config file
+- **`dashboard_username`**: username to access your kubernetes dashboard
+- **`dashboard_password`**: password for your kubernetes dashboard
 
-
+*Pachyderm + Minio (optional)*
+- **`pachyderm_release_name`**: a release name for the Pachyderm service
+- **`pachyderm_etcd_pvc_size`**: storage dedicated for etcd (In GB)
+- **`minio_release_name`**: release name for the Minio service
+- **`minio_pvc_size`**: storage dedicated for the Minio service (In GB)
+- **`minio_accesskey`**: access key for the S3 endpoint
+- **`minio_secretkey`**: secret key for the S3 endpoint
+- **`minio_replicas`**: number of replicas of the Minio service
 
 **Once you are done with your settings you are ready to deploy the cluster:**
 
-    ./phenomenal.sh deploy ostack
+Now you need to source your openstack-rc-credentials file:
+
+    source /path/to/openstack/credentials
+
+And then create the VRE:
+
+    kn apply
 
   when deployment is finished then you should be able to reach the services at:
 
@@ -74,17 +86,20 @@ In this configuration file you will need to set:
     Jupyter        = http://notebook.<your-prefix>.<yourdomain>
     Luigi          = http://luigi.<your-prefix>.<yourdomain>
     Kube-dashboard = http://dashboard.<your-prefix>.<yourdomain>
+    Pachyderm      = ssh into the master node and install patchctl:
+
+    curl -o /tmp/pachctl.deb -L https://github.com/pachyderm/pachyderm/releases/download/v1.6.6/pachctl_1.6.6_amd64.deb && sudo dpkg -i /tmp/pachctl.deb
+
+  Please note that the `pachctl` version should correspond with the pachd service version. For more information please consult: http://pachyderm.readthedocs.io/en/latest/index.html. You can see an example on how to create pipelines here: https://github.com/pharmbio/MTBLS233-Pachyderm
+
 
   and if you want to ssh into the master node:
-    
-    # first add your private key to your ssh-agent:
-    ssh-add deployments/id-phnmnl-config.ostack/vre.key
-    # then
-    ssh ubuntu@master.<yourdomain>
+
+    kn ssh
 
   and to destroy use:
 
-    ./phenomenal.sh destroy ostack
+    kn destroy
 
 # PhenoMeNal help and support
 [For feedback and help](http://phenomenal-h2020.eu/home/help/)
