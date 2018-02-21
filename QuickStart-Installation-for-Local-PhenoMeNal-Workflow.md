@@ -49,30 +49,45 @@ Please note below that `jdoe` is the account for "John Doe", a fictional charact
 ### On macOS, user John Doe
 
 ```
-$ helm install --set galaxy_admin_email="youremail@yourdomain",galaxy_admin_password="yourpassword",galaxy_api_key="qwertyuio",development_folder=/Users/jdoe/Development/where-galaxy-config-tools-are,pv_minikube="yes" galaxy-helm-repo/galaxy
+$ helm install --set galaxy_admin_email="youremail@yourdomain",\
+galaxy_admin_password="yourpassword",\
+galaxy_api_key="qwertyuio",\
+tool2container_mapping_file="phenomenal_tools2container.yaml",\
+development_folder=/Users/jdoe/Development/where-galaxy-config-tools-are,pv_minikube="yes" \
+galaxy-helm-repo/galaxy
 ```
 
-Please note fields `galaxy_admin_email` and `galaxy_admin_password` require your attention.
+Please note fields `galaxy_admin_email` and `galaxy_admin_password` require your attention. Also note the new field **tool2container_mapping_file** required for the new dynamic destination setting.
 
 ### On linux, user John Doe
 
 Please note that when running on linux, the mount point inside the minikube VM changes from `/home` to `/hosthome` (so files on `/home/your-user/your-dev-files` would be visible on minikube and Kubernetes on `/hosthome/your-user/your-dev-files`) so the `development_folder` variable needs to be set accordingly on linux:
 
 ```
-$ helm install --set galaxy_admin_email="youremail@yourdomain",galaxy_admin_password="yourpassword",galaxy_api_key="qwertyuio",development_folder=/hosthome/jdoe/Development/where-galaxy-config-tools-are,pv_minikube="yes" galaxy-helm-repo/galaxy
+$ helm install --set galaxy_admin_email="youremail@yourdomain",\
+galaxy_admin_password="yourpassword",\
+galaxy_api_key="qwertyuio",\
+tool2container_mapping_file="phenomenal_tools2container.yaml",\
+development_folder=/hosthome/jdoe/Development/where-galaxy-config-tools-are,pv_minikube="yes" \
+galaxy-helm-repo/galaxy
 ```
 
-Please note the difference on the **development_folder** setting, unique to Linux. Fields `galaxy_admin_email` and `galaxy_admin_password` require your attention.
+Please note the difference on the **development_folder** setting, unique to Linux. Fields `galaxy_admin_email` and `galaxy_admin_password` require your attention. Also note the new field **tool2container_mapping_file** required for the new dynamic destination setting.
 
 ### On Windows, user John Doe
 
 Please note that when running on Windows, the mount point inside the minikube VM changes from C:\Users to /c/Users (so files on C:\Users\your-user\your-dev-files would be visible on minikube and Kubernetes on /c/Users/your-user/your-dev-files) so the development_folder variable needs to be set accordingly on Windows:
 
 ```
-$ helm install --set galaxy_admin_email="youremail@yourdomain",galaxy_admin_password="yourpassword",galaxy_api_key="qwertyuio",development_folder=/c/Users/jdoe/Development/where-galaxy-config-tools-are,pv_minikube="yes" galaxy-helm-repo/galaxy
+$ helm install --set galaxy_admin_email="youremail@yourdomain",\
+galaxy_admin_password="yourpassword",\
+galaxy_api_key="qwertyuio",\
+tool2container_mapping_file="phenomenal_tools2container.yaml",\
+development_folder=/c/Users/jdoe/Development/where-galaxy-config-tools-are,pv_minikube="yes" \
+galaxy-helm-repo/galaxy
 ```
 
-Please not the difference on the **development_folder** setting, unique to Windows. Fields `galaxy_admin_email` and `galaxy_admin_password` require your attention.
+Please not the difference on the **development_folder** setting, unique to Windows. Fields `galaxy_admin_email` and `galaxy_admin_password` require your attention. Also note the new field **tool2container_mapping_file** required for the new dynamic destination setting.
 
 ### Custom deployment
 
