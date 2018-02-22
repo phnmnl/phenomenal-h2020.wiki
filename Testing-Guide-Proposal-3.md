@@ -97,7 +97,7 @@ The following steps are meant to work on the [PhenoMeNal Jenkins instance](http:
 
 ### Steps for Jenkins job
 
-- Create a new item, with name `test-your-tool-t3t1` (for this example `test-mzml2isa-t3t1`), copying existing item `test-template-type3`, as shown below. Press "Ok".
+- Create a new item, with name `test-container-<your-tool-name>` (for this example `test-conatiner-mzml2isa`), copying existing item `test-template-type3`, as shown below (names on the screenshots below might be outdated). Press "Ok".
 ![create-test-type3-s1](images/testing-guide/config-job-t3-1.png)
 - On the following page, go to `Build triggers` check `Build after other projects are built` and add the name of the project that normally builds the container that you want to test.
 ![create-test-type3-s2](images/testing-guide/config-job-t3-2.png)
