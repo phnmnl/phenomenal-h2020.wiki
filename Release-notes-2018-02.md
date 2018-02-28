@@ -41,6 +41,17 @@ More details available on the PhenoMeNal Galaxy container [README file](https://
 # PhenoMeNal Gateway Portal
 
 The [PhenoMeNal Gateway Portal](http://portal.phenomenal-h2020.eu/) Cerebellin release includes:
+* General reorganisation of the User Interface (UI):
+	* user profile indication (user profile menu)
+	* new CRE menu to rapidly reach the main functionalities related the management of CREs
+	* new card layout for creating new CREs
+	* new CRE dashboard which introduces
+		* more details for every CRE:
+			* creation/destroy time
+			* rapid links to the deployed services (Jupyter, Galaxy, Luigi)
+		* direct access to deployment logs from a CRE card
+	* new page for analyzing deployment logs
+* Validation of Cloud Provider credentials (only AWS supported at the moment)
 * Development of User Audit Metadata Storage 
 * Containerisation of PhenoMeNal Portal Components
   * The App Library
@@ -50,6 +61,7 @@ The [PhenoMeNal Gateway Portal](http://portal.phenomenal-h2020.eu/) Cerebellin r
   * User Audit Database
 * Fully deployable on Kubernetes through Portal [helm charts](https://github.com/phnmnl/helm-charts)
 * OpenStack API Integration into PhenoMeNal Portal (this will be enabled in short time)
+
 
 # KubeNow
 
