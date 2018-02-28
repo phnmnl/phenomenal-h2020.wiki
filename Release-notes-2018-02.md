@@ -52,13 +52,6 @@ The [PhenoMeNal Gateway Portal](http://portal.phenomenal-h2020.eu/) Cerebellin r
 		* direct access to deployment logs
 	* new page for analyzing deployment logs
 * Validation of Cloud Provider credentials (only AWS supported at the moment)
-<!--* Development of User Audit Metadata Storage 
-* Containerisation of PhenoMeNal Portal Components
-  * The App Library
-  * The Wiki
-  * The PhenoMeNal Portal Frontend
-  * User Audit Metadata Storage
-  * User Audit Database-->
 * Fully deployable on Kubernetes through Portal [helm charts](https://github.com/phnmnl/helm-charts)
 * Support CRE deployment on Amazon Web Services (AWS) and Google Cloud Platform (GCP); OpenStack support will be available in short time
 
