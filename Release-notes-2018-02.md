@@ -36,7 +36,9 @@ The Cerebellin release of the PhenoMeNal Galaxy container includes:
   * Multi-omics univariate/multivariate analysis Workflow (W4M)
   * W4M Omics generic biosigner feature selection statistics
 
-More details available on the PhenoMeNal Galaxy container [README file](https://github.com/phnmnl/container-galaxy-k8s-runtime/blob/v17.09-pheno-cerebellin/README.md)
+This PhenoMeNal Galaxy release provides increased reliability for high loads on Kubernetes clusters by setting resources (CPU/RAM) limits for each tool. It includes a new Galaxy composite datatype for the ISA archive standard, and tools that can harness it. Tools are now arranged in an improved thematic layout to facilitate navigation.
+
+More details available on the PhenoMeNal Galaxy container [README file](https://github.com/phnmnl/container-galaxy-k8s-runtime/blob/v17.09-pheno-cerebellin/README.md) and on the [CI job built](http://phenomenal-h2020.eu/jenkins/job/container-galaxy-k8s-runtime/175/).
 
 # PhenoMeNal Gateway Portal
 
