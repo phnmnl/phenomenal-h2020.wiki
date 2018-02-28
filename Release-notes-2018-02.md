@@ -32,7 +32,7 @@ The Cerebellin release of the PhenoMeNal Galaxy container includes:
   * 3 Fluxomics 13C-labeled MS Workflow, with different inputs, with and without final visualization.
   * 1D NMR Workflow
   * LC-MS/MS XCMS-Metfrag Workflow
-  * Start-to-end MS workflow
+  * Metabolomics LCMS/MS processing, quantification, annotation, identification and statistics
   * Multi-omics univariate/multivariate analysis Workflow (W4M)
   * W4M Omics generic biosigner feature selection statistics
 
