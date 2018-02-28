@@ -15,19 +15,28 @@ The main deployment components of the release are:
 
 # PhenoMeNal Galaxy workflow environment
 
-The Bucetine release of the PhenoMeNal Galaxy container includes:
-* \>150 Galaxy tools, based on more than \>50 containers, including
-  * 7 NMR Tools
-  * 26 MS Tools (plus 97 MS tools from OpenMS)
-  * 14 Data transfer/ISA processing tools.
-  * 6 Statistics tools.
-* 4 Workflows pre-assembled as example
-  * Fluxomics 13C-labeled MS Workflow
+The Cerebellin release of the PhenoMeNal Galaxy container includes:
+* \>180 Galaxy tools, based on more than \>50 containers, including
+  * 5 Tools for data transfer.
+  * 3 Tools for metadata creation (ISA related).
+  * 5 Tools for metadata exploration (ISA related).
+  * 2 Tools for metadata conversion (W4M, ISA).
+  * 1 Tool for metadata validation.
+  * 12 Tools for NMR data analysis.
+  * 8 XCMS modules for MS data analysis
+  * 97 OpenMS modules for MS data analysis
+  * 26 Tools for MS feature annotation (CAMERA, metfrag, W4M, others)
+  * 6 Tools for MS based 13C Fluxomics
+  * 12 Tools for Statistical analysis/postprocessing.
+* 8 Workflows pre-assembled as example
+  * 3 Fluxomics 13C-labeled MS Workflow, with different inputs, with and without final visualization.
   * 1D NMR Workflow
   * LC-MS/MS XCMS-Metfrag Workflow
+  * Start-to-end MS workflow
   * Multi-omics univariate/multivariate analysis Workflow (W4M)
+  * W4M Omics generic biosigner feature selection statistics
 
-More details available on the PhenoMeNal Galaxy container [README file](https://github.com/phnmnl/container-galaxy-k8s-runtime/blob/v17.05-pheno-bucetin/README.md)
+More details available on the PhenoMeNal Galaxy container [README file](https://github.com/phnmnl/container-galaxy-k8s-runtime/blob/v17.09-pheno-cerebellin/README.md)
 
 # PhenoMeNal Gateway Portal
 
