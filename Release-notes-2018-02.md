@@ -3,14 +3,14 @@ The 2018-02 release of PhenoMeNal, also known as “Cerebellin”, was released 
 TODO: Update below
 
 The main user facing components of the release are:
-* [PhenoMenal Galaxy workflow environment](#PhenoMeNal-Galaxy-workflow-environment) container version [v17.05-pheno_cv1.2.99](http://phenomenal-h2020.eu/jenkins/job/container-galaxy-k8s-runtime/99/) with [>150 tools (based on >50 containers on fixed versions)](https://github.com/phnmnl/container-galaxy-k8s-runtime/blob/v17.05-pheno-bucetin/README.md).
+* [PhenoMenal Galaxy workflow environment](#phenoMeNal-galaxy-workflow-environment) container version [v17.05-pheno_cv1.2.99](http://phenomenal-h2020.eu/jenkins/job/container-galaxy-k8s-runtime/99/) with [>150 tools (based on >50 containers on fixed versions)](https://github.com/phnmnl/container-galaxy-k8s-runtime/blob/v17.05-pheno-bucetin/README.md).
 * Luigi workflow environment container version [v2.6.0_cv0.1.6](http://phenomenal-h2020.eu/jenkins/job/container-luigi/6/).
 * Jupyter Notebooks container version [v387f29b6ca83_cv0.4.9](http://phenomenal-h2020.eu/jenkins/job/container-jupyter/9/).
 
 The main deployment components of the release are:
-* [PhenoMeNal Gateway Portal](#PhenoMeNal-Gateway-Portal) container version [v1.0.0_cv0.3.35](http://phenomenal-h2020.eu/jenkins/job/container-phenomenal-portal/35/)
+* [PhenoMeNal Gateway Portal](#phenomenal-gateway-portal) container version [v1.0.0_cv0.3.35](http://phenomenal-h2020.eu/jenkins/job/container-phenomenal-portal/35/)
 * [Deployment logic cloud-deploy-kubenow](#cloud-deploy-kubenow) (KubeNow wrap-up for the EBI Portal) version [0.3](https://github.com/phnmnl/cloud-deploy-kubenow/tree/master)
-* [KubeNow](#kubenow) command line client version [0.3.0](https://github.com/kubenow/KubeNow/tree/phenomenal/stable) with PhenoMeNal plugin [phnmnl/KubeNow-plugin](#PhenoMeNal-plugin-for-KubeNow-command-line-tool)
+* [KubeNow](#kubenow) command line client version [0.3.0](https://github.com/kubenow/KubeNow/tree/phenomenal/stable) with PhenoMeNal plugin [phnmnl/KubeNow-plugin](#phenomenal-plugin-for-kubeNow-command-line-tool)
 * [Galaxy Helm Chart](#Galaxy-Helm-Chart) version [0.3.1](https://github.com/pcm32/galaxy-helm-charts/tree/develop/galaxy)
 
 # PhenoMeNal Galaxy workflow environment
