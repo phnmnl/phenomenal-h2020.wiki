@@ -61,9 +61,9 @@ Cloud deployment backend of PhenoMeNal Gateway Portal and standalone Command Lin
 # KubeNow
 
 * A Kubernetes cluster up and running in less than 10 minutes (provisioned with kubeadm)
-* Supports deployment on Amazon Web Services, Google Cloud Platform and OpenStack
-* Simple usage via Dockerzed command line client
-* Weave networking
+* Supports deployment on Amazon Web Services, Google Cloud Platform, Microsoft Azure, OpenStack and KVM.
+* Simple usage via Dockerized command line client kn
+* Flannel networking
 * Traefik HTTP reverse proxy and load balancer
 * Cloudflare dynamic DNS integration
 * GlusterFS distributed file system
