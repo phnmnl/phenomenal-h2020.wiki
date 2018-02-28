@@ -49,7 +49,7 @@ The [PhenoMeNal Gateway Portal](http://portal.phenomenal-h2020.eu/) Cerebellin r
 		* more details for every CRE:
 			* creation/destroy time
 			* rapid links to the deployed services (Jupyter, Galaxy, Luigi)
-		* direct access to deployment logs from a CRE card
+		* direct access to deployment logs
 	* new page for analyzing deployment logs
 * Validation of Cloud Provider credentials (only AWS supported at the moment)
 * Development of User Audit Metadata Storage 
