@@ -60,7 +60,7 @@ The [PhenoMeNal Gateway Portal](http://portal.phenomenal-h2020.eu/) Cerebellin r
   * User Audit Metadata Storage
   * User Audit Database
 * Fully deployable on Kubernetes through Portal [helm charts](https://github.com/phnmnl/helm-charts)
-* Support CRE deployment on Amazon Web Services (AWS) and Google Cloud Platform (GCP) (OpenStack support will available in short time)
+* Support CRE deployment on Amazon Web Services (AWS) and Google Cloud Platform (GCP); OpenStack support will be available in short time.
 
 
 # KubeNow
