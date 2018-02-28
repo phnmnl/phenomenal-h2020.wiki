@@ -51,13 +51,6 @@ The [PhenoMeNal Gateway Portal](http://portal.phenomenal-h2020.eu/) Cerebellin r
 * Fully deployable on Kubernetes through Portal [helm charts](https://github.com/phnmnl/helm-charts)
 * OpenStack API Integration into PhenoMeNal Portal (this will be enabled in short time)
 
-# Cloud deploy KubeNow
-Cloud deployment backend of PhenoMeNal Gateway Portal and standalone Command Line Client for rapid and customized deployment of PhenoMeNal CRE
-
-* Supports Amazon Web Services, Google Cloud Platform and OpenStack
-* Simple usage via Dockerzed command line client
-* Extended logging capabilities
-
 # KubeNow
 
 * A Kubernetes cluster up and running in less than 10 minutes (provisioned with kubeadm)
@@ -67,6 +60,18 @@ Cloud deployment backend of PhenoMeNal Gateway Portal and standalone Command Lin
 * Traefik HTTP reverse proxy and load balancer
 * Cloudflare dynamic DNS integration
 * GlusterFS distributed file system
+
+# PhenoMeNal plugin for KubeNow command line tool
+Standalone Command Line Client for rapid and customized deployment of PhenoMeNal CRE
+* Supports deployment on Amazon Web Services, Google Cloud Platform, Microsoft Azure, OpenStack and KVM.
+* Simple usage via Dockerized command line client kn
+
+# Cloud deploy KubeNow
+Cloud deployment backend of PhenoMeNal Gateway Portal and standalone Command Line Client for rapid and customized deployment of PhenoMeNal CRE
+
+* Supports Amazon Web Services, Google Cloud Platform and OpenStack
+* Simple usage via Dockerzed command line client
+* Extended logging capabilities
 
 # Galaxy Helm Chart
 
