@@ -10,7 +10,7 @@ The main user facing components of the release are:
 The main deployment components of the release are:
 * [PhenoMeNal Gateway Portal](#phenomenal-gateway-portal) container version [v1.0.0_cv0.3.35](http://phenomenal-h2020.eu/jenkins/job/container-phenomenal-portal/35/)
 * [Deployment logic cloud-deploy-kubenow](#cloud-deploy-kubenow) (KubeNow wrap-up for the EBI Portal) version [0.3](https://github.com/phnmnl/cloud-deploy-kubenow/tree/master)
-* [KubeNow](#kubenow) command line client version [0.3.0](https://github.com/kubenow/KubeNow/tree/phenomenal/stable) with PhenoMeNal plugin [phnmnl/KubeNow-plugin](#phenomenal-plugin-for-kubeNow-command-line-tool)
+* [KubeNow](#kubenow) command line client version [0.3.0](https://github.com/kubenow/KubeNow/tree/phenomenal/stable) with PhenoMeNal plugin [KubeNow-plugin](#phenomenal-plugin-for-kubenow-command-line-tool)
 * [Galaxy Helm Chart](#Galaxy-Helm-Chart) version [0.3.1](https://github.com/pcm32/galaxy-helm-charts/tree/develop/galaxy)
 
 # PhenoMeNal Galaxy workflow environment
