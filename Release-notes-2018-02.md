@@ -69,9 +69,7 @@ Standalone Command Line Client for rapid and customized deployment of PhenoMeNal
 # Cloud deploy KubeNow
 Cloud deployment backend of PhenoMeNal Gateway Portal and standalone Command Line Client for rapid and customized deployment of PhenoMeNal CRE
 
-* Supports Amazon Web Services, Google Cloud Platform and OpenStack
-* Simple usage via Dockerzed command line client
-* Extended logging capabilities
+* Supports deployment on Amazon Web Services, Google Cloud Platform, Microsoft Azure, OpenStack
 
 # Galaxy Helm Chart
 
