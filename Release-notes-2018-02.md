@@ -42,7 +42,7 @@ More details available on the PhenoMeNal Galaxy container [README file](https://
 
 The [PhenoMeNal Gateway Portal](http://portal.phenomenal-h2020.eu/) Cerebellin release includes:
 * General reorganisation of the User Interface (UI):
-	* user profile indication (user profile menu)
+	* user profile indication through a user menu
 	* new CRE menu to rapidly reach the main functionalities to manage CREs
 	* new card layout for creating CREs
 	* new CRE dashboard which introduces
