@@ -40,7 +40,7 @@ More details available on the PhenoMeNal Galaxy container [README file](https://
 
 # PhenoMeNal Gateway Portal
 
-The [PhenoMeNal Gateway Portal](http://portal.phenomenal-h2020.eu/) Bucetine release includes:
+The [PhenoMeNal Gateway Portal](http://portal.phenomenal-h2020.eu/) Cerebellin release includes:
 * Development of User Audit Metadata Storage 
 * Containerisation of PhenoMeNal Portal Components
   * The App Library
