@@ -25,6 +25,7 @@ The Cerebellin release of the PhenoMeNal Galaxy container includes:
   * 12 Tools for NMR data analysis.
   * 8 XCMS modules for MS data analysis
   * 97 OpenMS modules for MS data analysis
+  * 8 tools for direct infusion MS data processing (DIMSpy) 
   * 26 Tools for MS feature annotation (CAMERA, metfrag, W4M, others)
   * 6 Tools for MS based 13C Fluxomics
   * 12 Tools for Statistical analysis/postprocessing.
