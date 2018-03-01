@@ -5,6 +5,7 @@ The main user facing components of the release are:
 * [PhenoMenal Galaxy workflow environment](#phenoMeNal-galaxy-workflow-environment) container version [v17.09-pheno-lr_cv1.6.175](http://phenomenal-h2020.eu/jenkins/job/container-galaxy-k8s-runtime/175/) with [\>180 tools (based on \>50 containers on fixed versions)](https://github.com/phnmnl/container-galaxy-k8s-runtime/blob/v17.09-pheno-cerebellin/README.md).
 * Luigi workflow environment container version [v2.6.0_cv0.1.6](http://phenomenal-h2020.eu/jenkins/job/container-luigi/6/).
 * Jupyter Notebooks container version [v387f29b6ca83_cv0.4.9](http://phenomenal-h2020.eu/jenkins/job/container-jupyter/9/).
+* Pachyderm workflow environment [v1.6.6](https://github.com/kubernetes/charts/tree/master/stable/pachyderm).
 
 The main deployment components of the release are:
 * [PhenoMeNal Gateway Portal](#phenomenal-gateway-portal) container version [v2.0.0_cv0.5.66](http://phenomenal-h2020.eu/jenkins/job/container-phenomenal-portal/66/)
