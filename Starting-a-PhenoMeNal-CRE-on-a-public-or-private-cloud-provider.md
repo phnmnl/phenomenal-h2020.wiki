@@ -22,7 +22,9 @@ Now follow the links below depending on your cloud provider:
 
 [Deploy on Microsoft Azure](Deploy-on-Microsoft-Azure)
 
-[Deploy on Openstack](Deploy--on-OpenStack)
+[Deploy on Openstack](Deploy-on-OpenStack)
+
+[Deploy on European Open Science Cloud (EOSC)](Deploy-on-European-Open-Science-Cloud-(EOSC))
 
 [Deploy on Bare metal (KVM)](Deploy-on-a-local-server-(bare-metal))
 
