@@ -4,7 +4,9 @@ This tutorial provides an overview of the steps involved in setting up a CRE on 
 
 ## **EOSC specific prerequisites**
 
-Start by creating an openstack (Currently only EOSC openstack clouds are supported) configuration directory:
+First, if you not already is a member, then you need join a (EGI)-Virtual Organization that have resources on the EGI-FedCloud. - For examplel Elixir research Infrastructure (https://www.elixir-europe.org/intranet)
+
+Then you can go on creating an openstack (Currently only EOSC openstack clouds are supported) configuration directory:
     
     kn --preset phenomenal init openstack my-vre-config-dir
     cd my-vre-config-dir
