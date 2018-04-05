@@ -1,0 +1,1 @@
+Deploy on European Open Science Cloud (EOSC)
