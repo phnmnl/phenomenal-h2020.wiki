@@ -8,11 +8,11 @@ This tutorial is designed to help you set-up your cloud research environment (CR
 
 **Note:** The PhenoMeNal portal page can be accessed by clicking on the "**portal**" tab on the main menu of the PhenoMeNal **[project website](http://phenomenal-h2020.eu/home/)**.
 
-2. Click on "**Elixir SSO**" tab to register/login. 
+2. Click on "**Continue**" tab to sign in with ELIXIR AAI. 
 
 ![figure2](./images/cre/54.png)
 
-**Note**: The ELIXIR Single Sign-On (SSO) is an authentication and authorisation infrastructure (AAI) provided by ELIXIR. It enables people from the biomedical community to use their own credentials for registering and logging in a new service.)
+**Note**: The ELIXIR AAI is an authentication and authorisation infrastructure (AAI) provided by ELIXIR. It allows authentication through institution or through several oauth-compliant services (e.g., ORCID, Google, LinkedIn)
 
 3. Use your Google, LinkedIn, Orcid or Institutional account to login.
 
