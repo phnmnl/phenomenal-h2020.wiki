@@ -51,3 +51,6 @@ PhenoMeNal provisions services as containers in an scalable infrastructure and m
 
 ![PhenoMeNal components](images/architecture/ph-container-devel.png)
 **Figure 3:** Overview of the continuous development and operation in PhenoMeNal.
+
+# Related materials
+See webinar from Ola on [Challenges and Opportunities with Virtual Research Environments](http://phenomenal-h2020.eu/home/training-online/)
