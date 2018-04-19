@@ -22,6 +22,10 @@ This tutorial is designed to help you set-up your cloud research environment (CR
 
 ![figure3](./images/cre/67.png)
 
+Click **"Yes, continue"** to release your personal information. For details click the privacy policy for the EMBL-EBI Authentication Gateway.
+
+![figure3](./images/cre/63.png)
+
 4. Click **"I Agree"** to agree to the terms and conditions.
 
 ![figure3](./images/cre/64.png)
