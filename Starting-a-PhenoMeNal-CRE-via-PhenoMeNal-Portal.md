@@ -22,23 +22,23 @@ This tutorial is designed to help you set-up your cloud research environment (CR
 
 ![figure3](./images/cre/67.png)
 
-Click **"Yes, continue"** to release your personal information. For details click the privacy policy for the EMBL-EBI Authentication Gateway.
+* Click **"Yes, continue"** to release your personal information. For details click the privacy policy for the EMBL-EBI Authentication Gateway.
 
 ![figure3](./images/cre/63.png)
 
 3b. Login using your **LinkedIn account**
 
-Enter your LinkedIn Credentials
+* Enter your LinkedIn Credentials
 
 ![figure3](./images/cre/68.png)
 
-Click **Register** to create an ELIXIR ID.
+* New users click **Register** to create an ELIXIR ID.
 
 ![figure3](./images/cre/69.png)
 
 **Note** Returning users can link their existing LinkedIn account to access ELIXIR services.
 
-Enter your **"Name"**, **"Email"** and **Username** and click **"Submit"**
+* To register enter your **"Name"**, **"Email"** and **Username** and click **"Submit"**
 
 ![figure3](./images/cre/70.png)
 
