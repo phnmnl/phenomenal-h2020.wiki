@@ -22,5 +22,10 @@ This tutorial describes the steps required to start a PhenoMeNal cloud research 
 
 ![Figure3](./images/cre/75.png)
 
+4. Explore the PhenoMeNal Galaxy homepage to view available tools and workflows. New Galaxy users can click on workflow tutorials Fluxomics, LC-MS, NMR and Statistics to view step-by-step documentation about the workflows. Alternatively, use the "interactive tours" feature to run an example workflow.
+
+![Figure3](./images/cre/76.png)
+
+
 # PhenoMeNal help and support
 [For feedback and help](http://phenomenal-h2020.eu/home/help/)
