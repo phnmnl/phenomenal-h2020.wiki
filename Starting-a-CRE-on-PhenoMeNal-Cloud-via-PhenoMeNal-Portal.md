@@ -12,7 +12,7 @@ This tutorial describes the steps required to start a PhenoMeNal cloud research 
 
 **Note:** This deployment is not suitable for private or sensitive data.
 
-2. Create a password for your CRE services
+2. Create a password for your CRE services and click **"Next"**
 
 ![Figure2](./images/cre/74.png)
 
