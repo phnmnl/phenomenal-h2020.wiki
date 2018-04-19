@@ -22,4 +22,8 @@ The European e-Infrastructure landscape contains several key projects that are e
 * The [Helix Nebula Science Cloud](http://www.hnscicloud.eu/) (HNSciCloud) Initiative is a partnership between industry, space and science to establish a dynamic ecosystem, benefiting from open cloud services for the seamless integration of science into a business environment.
   * We succeeded in deploying KubeNow in the HNSciCloud Open Telekom Cloud provider, hence KubeNow-based PhenoMeNal CREs can now run in such environment.
 
+* The [Glenna2](https://wiki.neic.no/wiki/Glenna) project aims to provide added value to the Nordic national cloud and data intensive computing initiatives by supporting national cloud initiatives and using such national resources to establish an internationally leading collaboration on data intensive computing in collaboration with user communities.
+  * PhenoMeNal was selected as one of Use Case providers for Glenna2, highlights the importance of Glenna2 to support and leverage pooled competency on cloud operations and big data.
+  * PhenoMeNal developers participate/present at Glenna2's workshops and conferences under the [NeIC](https://neic.no/) umbrella
+
 An extensive updated mapping of (e-)infrastructures relevant to PhenoMeNal is available [here](http://phenomenal-h2020.eu/home/wp-content/uploads/2016/03/D2.3.pdf). 
