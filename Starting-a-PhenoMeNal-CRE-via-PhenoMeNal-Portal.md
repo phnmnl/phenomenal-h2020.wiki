@@ -18,10 +18,6 @@ This tutorial is designed to help you set-up your cloud research environment (CR
 
 ![figure3](./images/cre/55.png)
 
-**Note**: For a step-by-step the process of creating a user account see "**[How to register](https://github.com/phnmnl/phenomenal-h2020/wiki/How-to-register)**"
-
-[Click here for tutorial on Login using ORCID](Starting-a-PhenoMeNal-CRE-via-PhenoMeNal-Portal---Login-using-ORCID)
-
 4. Click **"I Agree"** to agree to the terms and conditions.
 
 ![figure3](./images/cre/64.png)
