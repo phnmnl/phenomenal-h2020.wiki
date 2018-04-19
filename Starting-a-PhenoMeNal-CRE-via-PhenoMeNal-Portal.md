@@ -14,7 +14,7 @@ This tutorial is designed to help you set-up your cloud research environment (CR
 
 **Note**: The ELIXIR AAI is an authentication and authorisation infrastructure (AAI) provided by ELIXIR. It allows authentication through institution or through several oauth-compliant services (e.g., ORCID, Google, LinkedIn)
 
-3. Use your Google, LinkedIn, Orcid or Institutional account to login.
+3. Use your **Google**, **LinkedIn**, **Orcid** or **Institutional** account to login.
 
 ![figure3](./images/cre/55.png)
 
