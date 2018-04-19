@@ -2,7 +2,7 @@ This tutorial describes the steps required to start a PhenoMeNal cloud research 
 
 **Note:** Please make sure to switch off the deployment after use to avoid continued use of your AWS credita.
 
-1. Click Amazon web services on the Setup New Cloud Research Environment page.
+1. Click **Amazon web services** on the Setup New Cloud Research Environment page.
 
 ![figure1](./images/cre/77.png)
 
