@@ -143,7 +143,9 @@ Finally, go back to your tool development directory, and run Planemo pointing to
 cd /path/to/my/tools/
 planemo serve --galaxy_root /path/to/phnmnl/galaxy --no_cache_galaxy
 ```
+
 This recipe may not be needed once the ISA datatype implementation has been successfully pulled into the main Galaxy project.
+
 ---
 **Add your recipes at the bottom of the page (please leave this notice here though)!**
 
