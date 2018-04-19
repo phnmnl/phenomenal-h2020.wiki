@@ -20,6 +20,8 @@ This tutorial is designed to help you set-up your cloud research environment (CR
 
 3a. Login using your **Google account**
 
+* Enter your Google username and password
+
 ![figure3](./images/cre/67.png)
 
 * Click **"Yes, continue"** to release your personal information. For details click the privacy policy for the EMBL-EBI Authentication Gateway.
