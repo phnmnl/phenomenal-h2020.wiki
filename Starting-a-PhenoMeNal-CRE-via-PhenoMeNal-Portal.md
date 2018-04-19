@@ -18,7 +18,7 @@ This tutorial is designed to help you set-up your cloud research environment (CR
 
 ![figure3](./images/cre/55.png)
 
-3a. Login using your Google account
+3a. Login using your **Google account**
 
 ![figure3](./images/cre/67.png)
 
