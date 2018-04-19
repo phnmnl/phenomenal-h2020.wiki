@@ -6,6 +6,10 @@ This tutorial describes the steps required to start a PhenoMeNal cloud research 
 
 ![Figure2](./images/cre/72.png)
 
+2. Click **"Register"**
+
+![Figure2](./images/cre/73.png)
+
 **Note:** This deployment is not suitable for private or sensitive data.
 
 2. Create a **"Galaxy username", "Email"** and **"password"** to register.
