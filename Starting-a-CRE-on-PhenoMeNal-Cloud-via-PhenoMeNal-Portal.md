@@ -4,7 +4,7 @@ This tutorial describes the steps required to start a PhenoMeNal cloud research 
 
 1. Click "**PhenoMeNal Cloud**" on Setup New Cloud Research Environment page.
 
-![Figure 1](images/CRE/66.png)
+![Figure2](./images/cre/66.png)
 
 **Note:** This deployment is not suitable for private or sensitive data.
 
