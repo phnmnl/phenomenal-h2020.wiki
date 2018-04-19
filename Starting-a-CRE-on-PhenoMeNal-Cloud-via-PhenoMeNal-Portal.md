@@ -20,9 +20,7 @@ This tutorial describes the steps required to start a PhenoMeNal cloud research 
 
 3. Click "**Login**" to access the PhenoMeNal deployed Galaxy instance.
 
-![Figure3](./images/cre/12.png)
-
-**Note:** Returning users can directly go to [https://public.phenomenal-h2020.eu](https://public.phenomenal-h2020.eu) to access the PhenoMeNal Galaxy instance.
+![Figure3](./images/cre/75.png)
 
 # PhenoMeNal help and support
 [For feedback and help](http://phenomenal-h2020.eu/home/help/)
