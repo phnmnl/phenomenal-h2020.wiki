@@ -26,6 +26,22 @@ Click **"Yes, continue"** to release your personal information. For details clic
 
 ![figure3](./images/cre/63.png)
 
+3b. Login using your **LinkedIn account**
+
+Enter your LinkedIn Credentials
+
+![figure3](./images/cre/68.png)
+
+Click **Register** to create an ELIXIR ID.
+
+![figure3](./images/cre/69.png)
+
+**Note** Returning users can link their existing LinkedIn account to access ELIXIR services.
+
+Enter your **"Name"**, **"Email"** and **Username** and click **"Submit"**
+
+![figure3](./images/cre/70.png)
+
 4. Click **"I Agree"** to agree to the terms and conditions.
 
 ![figure3](./images/cre/64.png)
