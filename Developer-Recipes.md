@@ -113,6 +113,37 @@ To run the tests that you have defined in your tool container, do a `docker run`
 ```
 docker run --entrypoint "run_test.sh" container-my-tool
 ```
+
+# Developing tools with Planemo and `phnmnl/galaxy`
+Added by [David](https://github.com/djcomlab).
+
+### Overview
+When developing tools for PhenoMeNal, testing them in `container-galaxy-k8s-runtime` on can be a bit heavy. Ideally we should be able to develop our Galaxy tools in vanilla Galaxy first using Planemo. However, at the moment if we want to develop tools against the ISA datatypes (`isa-tab` and `isa-json`) we have to rely on our own flavour of Galaxy with the datatype implementation.
+
+### Ingredients
+
+- Installed [planemo](https://planemo.readthedocs.io)
+- Checked out of GitHub [phnmnl/galaxy](https://github.com/phnmnl/galaxy/) repository
+
+### Steps
+The most straightforward way to use Galaxy with the ISA datatype is to checkout the latest PhenoMeNal Galaxy release, at time of writing is Cerebellin.
+
+```
+cd /path/to/phnmnl/galaxy
+git checkout release_17.09_plus_isa_k8s_resource_limts
+```
+You will need to add the following line to the `pinned-requirements.txt` that is hard-linked to `requirements.txt` in the root directory of the galaxy Git repository that you checked out:
+```
+isa-rwval==0.10.0
+```
+This is missing because in the `container-galaxy-k8s-runtime` project it installs `isa-rwval` via Docker rather than in the Galaxy `requirements.txt`.
+
+Finally, go back to your tool development directory, and run Planemo pointing to the Galaxy source using the `--galaxy_root` parameter:
+```
+cd /path/to/my/tools/
+planemo serve --galaxy_root /path/to/phnmnl/galaxy --no_cache_galaxy
+```
+This recipe may not be needed once the ISA datatype implementation has been successfully pulled into the main Galaxy project.
 ---
 **Add your recipes at the bottom of the page (please leave this notice here though)!**
 
