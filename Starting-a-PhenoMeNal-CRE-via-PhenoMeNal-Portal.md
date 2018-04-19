@@ -28,6 +28,10 @@ This tutorial is designed to help you set-up your cloud research environment (CR
 
 **Note**: It is required that you are aware the Ethical, Legal and Social Implications (ELSI) requirements and use **only** anonymised data in any public PhenoMeNal CRE.
 
+5. Click on **"Plus"** tab.
+
+![figure3](./images/cre/65.png)
+
 4. Select your Cloud provider; OpenStack, AWS or Google Cloud Platform for the CRE deployment. Alternately, choose PhenoMeNal Cloud, the free cloud service, to create your own CRE. 
 
 ![figure4](./images/cre/37.png)
