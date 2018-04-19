@@ -22,6 +22,12 @@ This tutorial is designed to help you set-up your cloud research environment (CR
 
 [Click here for tutorial on Login using ORCID](Starting-a-PhenoMeNal-CRE-via-PhenoMeNal-Portal---Login-using-ORCID)
 
+4. Click **"I Agree"** to agree to the terms and conditions.
+
+![figure3](./images/cre/64.png)
+
+**Note**: It is required that you are aware the Ethical, Legal and Social Implications (ELSI) requirements and use **only** anonymised data in any public PhenoMeNal CRE.
+
 4. Select your Cloud provider; OpenStack, AWS or Google Cloud Platform for the CRE deployment. Alternately, choose PhenoMeNal Cloud, the free cloud service, to create your own CRE. 
 
 ![figure4](./images/cre/37.png)
