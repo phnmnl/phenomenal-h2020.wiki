@@ -60,7 +60,7 @@ Login using your **Orcid account**
 
 ![figure3](./images/cre/65.png)
 
-6. Select your Cloud provider; OpenStack, AWS or Google Cloud Platform for the CRE deployment. Alternately, choose PhenoMeNal Cloud, the free cloud service, to create your own CRE. 
+6. Select your Cloud provider: **OpenStack**, **AWS** or **Google Cloud Platform** for the CRE deployment. Alternately, choose PhenoMeNal Cloud, the free cloud service, to create your own CRE. 
 
 ![figure4](./images/cre/66.png)
 
