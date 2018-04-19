@@ -9,4 +9,4 @@ This tutorial describes the steps required to start a PhenoMeNal cloud research 
 2. Enter your **"Amazon AWS Access Key ID"** and **"Secret Access Key"**.
 For tutorial on how to get these access tokens see [How to obtain AWS credentials](How-to-obtain-AWS-credentials)
 
- ![figure2](./images/cre/14.png)
+ ![figure2](./images/cre/78.png)
