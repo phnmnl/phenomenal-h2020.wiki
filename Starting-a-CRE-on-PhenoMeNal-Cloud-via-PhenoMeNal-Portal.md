@@ -12,9 +12,11 @@ This tutorial describes the steps required to start a PhenoMeNal cloud research 
 
 **Note:** This deployment is not suitable for private or sensitive data.
 
-2. Create a **"Galaxy username", "Email"** and **"password"** to register.
+2. Create a password for your CRE services
 
-![Figure2](./images/cre/11.png)
+![Figure2](./images/cre/74.png)
+
+**Note:** The password must be 8 characters long and must include letters and numbers
 
 3. Click "**Login**" to access the PhenoMeNal deployed Galaxy instance.
 
