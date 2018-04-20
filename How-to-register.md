@@ -34,9 +34,9 @@ This tutorial describes step-by-step the process of creating a user account to a
 
 <kbd>![Register](images/generic/register.png)</kbd>
 
-2. Create a **"Galaxy username", "Email"** and **"password"** to register.
+2. Create a **"password"** to register.
 
-<kbd>![figure11](./images/cre/11.png)</kbd>
+<kbd>![figure11](./images/cre/74.png)</kbd>
 
 
 3. Click "**Login**" to access the PhenoMeNal deployed Galaxy instance.
