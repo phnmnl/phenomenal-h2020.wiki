@@ -38,6 +38,6 @@ The MetFrag workflow will be enhanced by the usage of file databases that can be
 
 The processing of multiple mzML files originating from several samples will also be part of the workflow in one of the future releases. Although, the modules are already included in the current PhenoMeNal to enable the workflow to process multiple mzML files, we decided to keep it as simple as possible. However, more complex MS/MS workflows will be made available in the next releases. This also includes the integration of [OpenMS](https://www.openms.de/) and teaming it with XCMS and CAMERA to be more flexible in the functionality and usage of different tools available.
 
-##Additional material##
+## Additional material
 For a step-by-step video tutorial of the work flow see webinar on [LC/MS data analysis with XCMS and MetFrag on PhenoMeNal](https://www.ebi.ac.uk/training/online/course/lcms-data-analysis-xcms-and-metfrag-phenomenal)
  
