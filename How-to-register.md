@@ -10,9 +10,9 @@ This tutorial describes step-by-step the process of creating a user account to a
 
 <kbd>![Login](images/generic/AAI.png)</kbd>
 
-3. Login is trough our [**Elixir Single Sign-On (SSO)** collaboration service](https://www.elixir-europe.org/services/compute/aai-overview), using your ORCID, LinkedIn, Google, or institutional account (eduGAIN). The figure below shows sign in using Google.
+3. Login is through our [**Elixir Authentication and Authorisation Infrastructure (AAI)** collaboration service](https://www.elixir-europe.org/services/compute/aai-overview), using your ORCID, LinkedIn, Google, or institutional account (eduGAIN). The figure below shows sign in using Google.
 
-<kbd>![Elixir SSO](images/generic/sso_elixir.png)</kbd>
+<kbd>![Elixir SSO](images/generic/sign-in.png)</kbd>
 
 4. Click on "**Yes continue**" to give consent about securely releasing basic personal information to EMBL-EBI Elixir SSO service.
 
