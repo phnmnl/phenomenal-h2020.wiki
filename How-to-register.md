@@ -6,7 +6,7 @@ This tutorial describes step-by-step the process of creating a user account to a
 
 <kbd>![Home](images/generic/home.png)</kbd>
 
-2. Click on the "**ELIXIR SSO**" tab.
+2. Click on the "**Continue**" tab.
 
 <kbd>![Login](images/generic/login_button.png)</kbd>
 
