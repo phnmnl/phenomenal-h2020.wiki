@@ -8,7 +8,7 @@ This tutorial describes step-by-step the process of creating a user account to a
 
 2. Click on the "**Continue**" tab.
 
-<kbd>![Login](images/generic/sso_elixir.png)</kbd>
+<kbd>![Login](images/generic/AAI.png)</kbd>
 
 
 **Note:** Returning users can use the “[reset password option](https://public.phenomenal-h2020.eu/user/reset_password)” to reset their password if this is forgotten or lost.
