@@ -52,4 +52,4 @@ This tutorial describes step-by-step the process of creating a user account to a
 
 
 ---
-By [**Michael van Vliet**](https://www.universiteitleiden.nl/en/staffmembers/michael-van-vliet#tab-1) (last updated: 2017-10-04 by Kenneth Haug)
+By [**Michael van Vliet**](https://www.universiteitleiden.nl/en/staffmembers/michael-van-vliet#tab-1) (last updated: 2018-04-20 by Namrata Kale)
