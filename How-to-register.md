@@ -10,9 +10,6 @@ This tutorial describes step-by-step the process of creating a user account to a
 
 <kbd>![Login](images/generic/AAI.png)</kbd>
 
-
-**Note:** Returning users can use the “[reset password option](https://public.phenomenal-h2020.eu/user/reset_password)” to reset their password if this is forgotten or lost.
-
 3. Login is trough our [**Elixir Single Sign-On (SSO)** collaboration service](https://www.elixir-europe.org/services/compute/aai-overview), using your ORCID, LinkedIn, Google, or institutional account (eduGAIN). The figure below shows sign in using Google.
 
 <kbd>![Elixir SSO](images/generic/sso_elixir.png)</kbd>
