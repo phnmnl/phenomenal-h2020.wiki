@@ -3,6 +3,7 @@ PhenoMeNal Developer Recipes are a collection of scripts/tricks to make contribu
 - [Minikube with local Galaxy runtime recipe](#minikube-with-local-galaxy-runtime)
 - [Quick rebuild and start helm script](#quick-rebuild-and-start-helm)
 - [Testing your tool containers](#testing-your-tool-containers)
+- [Developing tools with Planemo and phnmnl/galaxy](#developing-tools-with-planemo-and-phnmnl-galaxy)
 
 # Minikube with local Galaxy runtime
 Added by [David](https://github.com/djcomlab). Based on scripts from [Pierrick](https://github.com/pkrog).
