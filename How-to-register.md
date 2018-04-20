@@ -41,7 +41,7 @@ This tutorial describes step-by-step the process of creating a user account to a
 
 3. Click "**Login**" to access the PhenoMeNal deployed Galaxy instance.
 
-<kbd>![figure12](./images/cre/12.png)</kbd>
+<kbd>![figure12](./images/generic/login.png)</kbd>
 
 Note: Returning users can directly go to [https://public.phenomenal-h2020.eu](https://public.phenomenal-h2020.eu) to access the PhenoMeNal Galaxy instance.
 
