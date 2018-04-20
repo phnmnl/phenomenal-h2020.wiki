@@ -2,7 +2,7 @@ This tutorial describes step-by-step the process of creating a user account to a
 
 # How to create a login for the PhenoMeNal gateway
 
-1. From your web browser go to the [PhenoMeNal Gateway](https://portal.phenomenal-h2020.eu) home page and click on the **"Login"** button on the top right corner of the screen. 
+1. From your web browser go to the [PhenoMeNal Gateway](https://portal.phenomenal-h2020.eu) home page and click on the **"Sign-in"** button on the top right corner of the screen. 
 
 <kbd>![Home](images/generic/home.png)</kbd>
 
