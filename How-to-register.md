@@ -32,20 +32,20 @@ This tutorial describes step-by-step the process of creating a user account to a
 
 1. Click  **"Register"** 
 
-<kbd>![Register](images/generic/register.png)</kbd>
+![Register](./images/generic/register.png)
 
 2. Create a **"password"** to register.
 
-<kbd>![figure11](./images/cre/74.png)</kbd>
+![figure11](./images/cre/74.png)
 
 
 3. Click "**Login**" to access the PhenoMeNal deployed Galaxy instance.
 
-<kbd>![figure12](./images/generic/login.png)</kbd>
+![figure12](./images/generic/login.png)
 
 4. Returning users can directly go to [https://public.phenomenal-h2020.eu](https://public.phenomenal-h2020.eu) to access the PhenoMeNal Galaxy instance.
 
-<kbd>![figure12](./images/generic/galaxy.png)</kbd>
+![figure12](./images/generic/galaxy.png)
 
 # PhenoMeNal help and support
 [For feedback and help](http://phenomenal-h2020.eu/home/help/)
