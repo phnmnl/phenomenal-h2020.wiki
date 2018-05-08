@@ -8,16 +8,16 @@ This tutorial describes step-by-step the process of creating a user account to a
 
 2. Click on the "**Continue**" tab.
 
-<kbd>![Login](images/generic/AAI.png)</kbd>
+![figure1](./images/generic/AAI.png)
 
 3. Login is through our [**Elixir Authentication and Authorisation Infrastructure (AAI)** collaboration service](https://www.elixir-europe.org/services/compute/aai-overview), using your ORCID, LinkedIn, Google, or institutional account (eduGAIN). The figure below shows sign in using Google.
 
-<kbd>![Elixir SSO](images/generic/sign-in.png)</kbd>
+![Elixir SSO](./images/generic/sign-in.png)
 
 4. Click on "**Yes continue**" to give consent about securely releasing basic personal information to EMBL-EBI Elixir SSO service.
 
 
-<kbd>![Elixir SSO](images/generic/elixir_consent.png)</kbd>
+![Elixir SSO](./images/generic/elixir_consent.png)
 
 
 5. You have to confirm the following checkboxes before you can press "**Continue**":
@@ -26,7 +26,7 @@ This tutorial describes step-by-step the process of creating a user account to a
 * you only use [anonymised data](http://phenomenal-h2020.eu/home/help/login/elsi-diagrams/) in any PhenoMeNal CRE, and
 * you accept the [terms and conditions](http://phenomenal-h2020.eu/home/wp-content/uploads/2017/03/Phenomenal-Terms-of-Use-version-1.0.pdf)
 
-<kbd>![Elixir SSO](images/generic/after_elixir_consent.png)</kbd>
+![Elixir SSO](./images/generic/after_elixir_consent.png)
 
 # How to register to deploy your Cloud Research Environment (CRE) on the PhenoMeNal cloud
 
