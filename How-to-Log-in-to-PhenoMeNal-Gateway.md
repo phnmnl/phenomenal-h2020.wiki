@@ -1,1 +1,0 @@
-In order to access the services provided by the PhenoMeNal Cloud Research Environment Portal This tutorial provides a step-by-step guidance to create a user account
