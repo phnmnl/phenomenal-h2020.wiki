@@ -1,3 +1,4 @@
+- [Overview of PhenoMeNal Architecture and Components](https://github.com/phnmnl/phenomenal-h2020/wiki/Overview-of-PhenoMeNal-Architecture-and-Components)
 - [Installation for Local PhenoMeNal Workflow using Galaxy on MiniKube](QuickStart-Installation-for-Local-PhenoMeNal-Workflow)
 - [Uninstallation of Local PhenoMeNal Workflow using Galaxy on MiniKube](Uninstallation-of-Local-PhenoMeNal-Workflow)
 - [How to make your software tool available through PhenoMeNal](How-to-make-your-software-tool-available-through-PhenoMeNal)
