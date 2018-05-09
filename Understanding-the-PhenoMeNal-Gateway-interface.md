@@ -8,9 +8,15 @@ The PhenoMeNal CRE portal can be accessed by visiting https://portal.phenomenal-
 
 # Top menu
 
-The CRE portal homepage has a top menu consisting of 5 tabs: Home, CRE, App Library, Help and Sign in
+The CRE portal homepage has a top menu consisting of 5 tabs: **Home**, **CRE**, **App Library**,** Help** and **Sign in**
  
 ![Figure 2 ](./images/interface/picture1.png)
+
+## Home Button
+
+The Home button displays the portal landing or home page. It provides links to starting your private CRE by clicking "**Create your Cloud Research Environment**". Alternatively the user can choose to test drive the free instance by clicking "**Try our free Public Instance**".
+
+![Figure 3 ](./images/interface/picture2.png)
 
 
 
