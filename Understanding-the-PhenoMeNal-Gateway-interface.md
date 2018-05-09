@@ -8,7 +8,7 @@ The PhenoMeNal CRE portal can be accessed by visiting https://portal.phenomenal-
 
 # Top menu
 
-The CRE portal homepage has a top menu consisting of 5 tabs: **Home**, **CRE**, **App Library**,** Help** and **Sign in**
+The CRE portal homepage has a top menu consisting of 5 tabs: **Home**, **CRE**, **App Library**,**Help** and **Sign in**
  
 ![Figure 2 ](./images/interface/picture1.png)
 
