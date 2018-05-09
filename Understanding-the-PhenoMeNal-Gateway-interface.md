@@ -12,11 +12,24 @@ The CRE portal homepage has a top menu consisting of 5 tabs: **Home**, **CRE**, 
  
 ![Figure 2 ](./images/interface/picture1.png)
 
-## Home Button
+## Home
+
+### Start your CRE
 
 The Home button displays the portal landing or home page. It provides links to starting your private CRE by clicking "**Create your Cloud Research Environment**". Alternatively the user can choose to test drive the free instance by clicking "**Try our free Public Instance**".
 
 ![Figure 3 ](./images/interface/picture2.png)
+
+### Navigate the App Library
+
+Click "Browse App Library" to access the open-source service catalogue of metabolomics data analysis tools available within the CRE. 
+
+![Figure 4 ](./images/interface/picture3.png)
+
+
+
+
+
 
 
 
