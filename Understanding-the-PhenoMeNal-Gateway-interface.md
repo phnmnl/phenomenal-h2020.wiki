@@ -45,6 +45,7 @@ Click "**CRE**" on the top menu to go to the ** Cloud Research Environment ** pa
 If you want a local installation of the CRE, click "Find our more about local installation" and follow the steps that are prompted.
 
 
+![Figure 7 ](./images/interface/Picture6.png)
 
 
 
