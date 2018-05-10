@@ -72,6 +72,9 @@ Click **"Sign in"** to go directly to the CRE page to start your deployment.
 
 ![Figure 12 ](./images/interface/Picture11.png)
 
+# PhenoMeNal help and support
+[For feedback and help](http://phenomenal-h2020.eu/home/help/)
+
 
 
 
