@@ -60,6 +60,13 @@ Click on tool to get more information about the tool features, link to code on G
 
 ![Figure 10 ](./images/interface/Picture8.png)
 
+## Help
+
+Click the **Help** button to access all user and technical documentation for using our services including tool and workflows.
+
+![Figure 11 ](./images/interface/Picture10.png)
+
+
 
 
 
