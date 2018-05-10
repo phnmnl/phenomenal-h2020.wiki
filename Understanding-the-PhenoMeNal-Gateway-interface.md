@@ -18,11 +18,11 @@ The "**Home tab**" takes you to the PhenoMeNal portal homepage. The homepage pro
 
 ### Start your CRE
 
-Clicking "**Create your Cloud Research Environment**" to start a CRE on cloud provider of your choice. Alternatively click "**Try our free Public Instance**" the user can choose to test drive the free PhenoMeNal instance.
+Click "**Create your Cloud Research Environment**" to start a CRE on cloud provider of your choice. Alternatively click "**Try our free Public Instance**" the user can choose to test drive the free PhenoMeNal instance.
 
 ![Figure 3 ](./images/interface/picture2.png)
 
-Note:
+To create an account see [How to register](https://github.com/phnmnl/phenomenal-h2020/wiki/How-to-register)
 
 ### Navigate the App Library
 
