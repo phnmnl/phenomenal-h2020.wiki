@@ -26,23 +26,23 @@ To create an account see [How to register](https://github.com/phnmnl/phenomenal-
 
 ### Navigate the App Library
 
-Click "Browse App Library" to access the open-source service catalogue of metabolomics data analysis tools available within the CRE. 
+Click "**Browse App Library**" to access the open-source service catalogue of metabolomics data analysis tools available within the CRE. 
 
 ![Figure 4 ](./images/interface/picture3.png)
 
 ### Train online with our user tutorials
 
-Click "See tutorials" or visit our YouTube channel for our webinars and video demonstrations of software tools, workflows.
+Click "**See tutorials**" or visit our YouTube channel for our webinars and video demonstrations of software tools, workflows.
 
 ![Figure 5 ](./images/interface/Picture4.png)
 
 ## CRE
 
-Click "**CRE**" on the top menu to go to the ** Cloud Research Environment ** page. If you have existing credentials for a cloud provider like AWS or GCP, click "**Create your Cloud Research Environment**" to start deploying your private CRE. Alternatively, you can click "Try our free Public Instance" for a free trial.
+Click "**CRE**" on the top menu to go to the **Cloud Research Environment ** page. If you have existing credentials for a cloud provider like AWS or GCP, click **"Create your Cloud Research Environment"** to start deploying your private CRE. Alternatively, you can click "Try our free Public Instance" for a free trial.
 
 ![Figure 6 ](./images/interface/Picture5.png)
 
-If you want a local installation of the CRE, click "Find our more about local installation" and follow the steps that are prompted.
+If you want a local installation of the CRE, click **"Find our more about local installation"** and follow the steps that are prompted.
 
 ![Figure 7 ](./images/interface/Picture6.png)
 
@@ -62,10 +62,15 @@ Click on tool to get more information about the tool features, link to code on G
 
 ## Help
 
-Click the **Help** button to access all user and technical documentation for using our services including tool and workflows.
+Click the **"Help"** button to access all user and technical documentation for using our services including tool and workflows.
 
 ![Figure 11 ](./images/interface/Picture10.png)
 
+## Sign in
+
+Click **"Sign in"** to go directly to the CRE page to start your deployment.
+
+![Figure 12 ](./images/interface/Picture11.png)
 
 
 
