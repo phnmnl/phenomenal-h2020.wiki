@@ -36,6 +36,14 @@ Click "See tutorials" or visit our YouTube channel for our webinars and video de
 
 ![Figure 5 ](./images/interface/Picture4.png)
 
+## CRE
+
+Click "**CRE**" on the top menu to go to the ** Cloud Research Environment ** page. If you have existing credentials for a cloud provider like AWS or GCP, click "**Create your Cloud Research Environment**" to start deploying your private CRE. Alternatively, you can click "Try our free Public Instance" for a free trial.
+
+![Figure 6 ](./images/interface/Picture5.png)
+
+If you want a local installation of the CRE, click "Find our more about local installation" and follow the steps that are prompted.
+
 
 
 
