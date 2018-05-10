@@ -30,6 +30,12 @@ Click "Browse App Library" to access the open-source service catalogue of metabo
 
 ![Figure 4 ](./images/interface/picture3.png)
 
+### Train online with our user tutorials
+
+Click "See tutorials" or visit our YouTube channel for our webinars and video demonstrations of software tools, workflows.
+
+![Figure 5 ](./images/interface/Picture4.png)
+
 
 
 
