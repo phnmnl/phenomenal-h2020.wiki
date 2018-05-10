@@ -44,8 +44,13 @@ Click "**CRE**" on the top menu to go to the ** Cloud Research Environment ** pa
 
 If you want a local installation of the CRE, click "Find our more about local installation" and follow the steps that are prompted.
 
-
 ![Figure 7 ](./images/interface/Picture6.png)
+
+## App Library
+
+Click "**App Library**" to view our service catalogues of tools that are available via Galaxy workflows and Jupyter libraries through the CRE. You can use free text search to find a tool of your choice or view all available tools in a "List" or "Grid" version. 
+
+![Figure 8 ](./images/interface/Picture7.png)
 
 
 
