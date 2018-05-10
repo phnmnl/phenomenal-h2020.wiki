@@ -14,13 +14,15 @@ The CRE portal homepage has a top menu consisting of 5 tabs: **Home**, **CRE**, 
 
 ## Home
 
-The "**Home tab**" takes you to the PhenoMeNal portal homepage. The homepage provides links to **starting a CRE**, **free PhenoMeNal instance**, **app library** and **online user training**.
+The "**Home tab**" takes you to the PhenoMeNal portal homepage. The homepage provides links to: **starting a CRE**, **free PhenoMeNal instance**, **app library** and **online user training**.
 
 ### Start your CRE
 
-The Home button displays the portal landing or home page. It provides links to starting your private CRE by clicking "**Create your Cloud Research Environment**". Alternatively the user can choose to test drive the free instance by clicking "**Try our free Public Instance**".
+Clicking "**Create your Cloud Research Environment**" to start a CRE on cloud provider of your choice. Alternatively click "**Try our free Public Instance**" the user can choose to test drive the free PhenoMeNal instance.
 
 ![Figure 3 ](./images/interface/picture2.png)
+
+Note:
 
 ### Navigate the App Library
 
