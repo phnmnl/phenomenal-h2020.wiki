@@ -52,9 +52,13 @@ Click "**App Library**" to view our service catalogues of tools that are availab
 
 ![Figure 8 ](./images/interface/Picture7.png)
 
+You can narrow your search results by selecting a **"Functionality"**, **"Approach"** or an **"Instrument Data type"**.
+
+![Figure 9 ](./images/interface/Picture9.png)
+
 Click on tool to get more information about the tool features, link to code on Github, installation and usage instructions.
 
-![Figure 9 ](./images/interface/Picture8.png)
+![Figure 10 ](./images/interface/Picture8.png)
 
 
 
