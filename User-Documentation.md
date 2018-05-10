@@ -1,4 +1,5 @@
 - [PhenoMeNal eInfrastructure Landscape](https://github.com/phnmnl/phenomenal-h2020/wiki/Phenomenal-eInfrastructure-Landscape)
+- [Understanding the PhenoMeNal Gateway interface](https://github.com/phnmnl/phenomenal-h2020/wiki/Understanding-the-PhenoMeNal-Gateway-interface)
 - [PhenoMeNal Accessing Metabolomics Workflows in Galaxy](PhenoMeNal-Accessing-Metabolomics-Workflows-in-Galaxy)
 - [How to register](How-to-register)
 - [How to obtain OpenStack credentials](How-to-obtain-OpenStack-credentials)
