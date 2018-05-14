@@ -60,9 +60,13 @@ Login using your **Orcid account**
 
 ![figure3](./images/cre/65.png)
 
+**Note**: Returning users can use the drop-down menu of "**CRE**" tab to view their current CRE's **(MY CREs)** or start a deployment on the **Public CRE** or **Create a new CRE**.
+
+![figure4](./images/cre/79.png)
+
 6. Select your Cloud provider: **OpenStack**, **AWS** or **Google Cloud Platform** for the CRE deployment. Alternately, choose PhenoMeNal Cloud, the free cloud service, to create your own CRE. 
 
-![figure4](./images/cre/66.png)
+![figure5](./images/cre/66.png)
 
 Now follow the links below depending on your cloud provider:
 
