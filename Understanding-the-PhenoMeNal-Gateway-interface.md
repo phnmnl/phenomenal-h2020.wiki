@@ -72,6 +72,8 @@ Click **"Sign in"** to go directly to the CRE page to start your deployment.
 
 ![Figure 12 ](./images/interface/Picture11.png)
 
+For step-by-step instructions to start a CRE see [Starting a PhenoMeNal CRE via PhenoMeNal Portal](https://github.com/phnmnl/phenomenal-h2020/wiki/Starting-a-PhenoMeNal-CRE-via-PhenoMeNal-Portal)
+
 # PhenoMeNal help and support
 [For feedback and help](http://phenomenal-h2020.eu/home/help/)
 
