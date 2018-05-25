@@ -27,3 +27,18 @@ The Galaxy release procedure aims to fix all versions of tools used by Galaxy, a
 7. Commit changes for the tool to the release branch, and push to the branch. The CI will create from release branches an `rc_` tagged container image and a latest, so make sure that the commit doesn't break Galaxy startup (previous point).
 
 As all tools are fixed to a version, and the Galaxy instance is working correctly, make a symbolic pull request from the release branch to master, and ask for reviews of other core developers. When this is accepted, lift the ban to push to master, finalise the git flow release process for the Galaxy container locally, and then push these changes. You have now a PhenoMeNal Galaxy release tagged and build to be part of a major PhenoMeNal release.
+
+## Updating a running Galaxy instance ##
+
+If you want to upgrade a running Galaxy to a newer version you can follow this recipe:
+The packaging of the services is managed with helm, see also our [Developer Recipes](https://github.com/phnmnl/phenomenal-h2020/wiki/Developer-Recipes#quick-rebuild-and-start-helm). Within a release you will usually keep the same helm chart for Galaxy, but you might want to adjust e.g. the image tag. It is recommended to keep 
+a `mygalaxy-config.yaml` that contains all variables required by the helm chart together with the deployment.
+You can then edit/update the image tag in the config file, commit and then execute e.g. `helm install -f publicdev-config.yaml --version 1.5.4 galaxy-helm-repo/galaxy-stable`.
+
+
+
+
+
+
+
+
