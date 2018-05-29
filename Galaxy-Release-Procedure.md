@@ -33,7 +33,7 @@ As all tools are fixed to a version, and the Galaxy instance is working correctl
 If you want to upgrade a running Galaxy to a newer version you can follow this recipe:
 The packaging of the services is managed with helm, see also our [Developer Recipes](https://github.com/phnmnl/phenomenal-h2020/wiki/Developer-Recipes#quick-rebuild-and-start-helm). Within a release you will usually keep the same helm chart for Galaxy, but you might want to adjust e.g. the image tag. It is recommended to keep 
 a `mygalaxy-config.yaml` that contains all variables required by the helm chart together with the deployment.
-You can then edit/update the image tag in the config file, commit and then execute e.g. `helm install -f publicdev-config.yaml --version 1.5.4 galaxy-helm-repo/galaxy-stable`. If you have set an environment variable `KUBECONFIG=/path/to/admin.conf` this allows to run `kubectl` and also `helm` remotely.
+You can then edit/update the image tag in the config file, commit and then execute e.g. `helm install -f publicdev-config.yaml --version 1.5.4 galaxy-helm-repo/galaxy-stable`. If you have set an environment variable `KUBECONFIG=/path/to/admin.conf` this allows to run `kubectl` and also `helm` remotely. The less you work inside the K8S master itself, the more disposable the cluster is. It is good practice to keep your deployment configuration files in git version control as well. 
 
 
 
