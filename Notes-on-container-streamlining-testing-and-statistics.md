@@ -1,4 +1,5 @@
 # Naming conventions (containers, jenkins, git repo)
+
 For a tool named my-app version x.y, we use the following naming scheme:
 
 ```Docker container name (owner/tool:version) : phnmnl/my-app:x.y```
@@ -16,12 +17,7 @@ Preferably owned by phnmnl github organization, or else forked from the original
 Dockerfile
 ```FROM <choose-base-image-wisely> PhenoMeNal-H2020 Project ( phenomenal-h2020-users@googlegroups.com )```
 
-# Testing inside containers
-TODO
+# Container guidelines
 
-# Lightweight docker images
-TODO
-
-# Workflow savvy docker images (for script-based executions)
-TODO
+Our container building guidelines are [here](https://github.com/phnmnl/phenomenal-h2020/wiki/Dockerfile-Guide). This includes testing and lightweight containers, among others.
 
