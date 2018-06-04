@@ -47,8 +47,15 @@ docker build -t my-galaxy .
 ```
 
 Install and run on minikube. This runs the image you built and tagged `my-galaxy:latest` but with the tools in development found in `/Users/Alice/Development/container-galaxy-k8s-runtime`. Make sure you update this path to where your `container-galaxy-k8s-runtime` was checked out.
+
+For current Cerebellin release:
 ```
 helm install --set galaxy_image="my-galaxy",galaxy_image_registry="",pv_minikube="yes",galaxy_pull_policy="IfNotPresent",galaxy_admin_email="a@b.com",galaxy_admin_password="pheno123",galaxy_api_key="qwertyuio" galaxy-helm-repo/galaxy
+```
+
+OR for Galaxy 18.01 migration:
+```
+helm install --set galaxy_image="my-galaxy",galaxy_image_tag="",galaxy_image_registry="",pv_minikube="yes",galaxy_pull_policy="IfNotPresent",log_file_to_track="galaxy.log" galaxy-helm-repo/galaxy
 ```
 
 It takes a while for Galaxy to start. You can open up the Galaxy instance being launched in your browser with:
