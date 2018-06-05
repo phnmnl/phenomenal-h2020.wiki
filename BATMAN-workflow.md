@@ -4,13 +4,12 @@
 
 1. [Background](#1)
 2. [Tutorial](#2)
-
-#	[Step 1: Register and login](#step_1)
-#	[Step 2: Create new workflow](#step_2)
-#	[Step 3: Select BATMAN tool](#step_1)
-#	[Step 4: Upload data](#step_1)
-#	[Step 5: Modify and run BATMAN workflow](#step_5)
-#	[Step 6: Interpretation of the results](#step_6)
+ 	- [Step 1: Register and login](#step_1)
+ 	- [Step 2: Create new workflow](#step_2)
+ 	- [Step 3: Select BATMAN tool](#step_3)
+	- [Step 4: Upload data](#step_4)
+	- [Step 5: Modify and run BATMAN workflow](#step_5)
+	- [Step 6: Export results](#step_6)
 3. [VIDEO tutorial](#3)
 
 
@@ -117,8 +116,8 @@ _Figure 6. Workflow has been successfully submitted and the in the history menu 
 
 Now, on the right side, in 'History', you can see the progress of the workflows.
 Please note, depending on the queue, sometimes it takes several minutes before the history is visible. It is worth mentioning that  BATMAN is a Bayesian deconvolution method has high computational need. When the tasks in the history queue will be all colored in green means that the analysis will have been finished and successfully completed.
-
-### Step 5: Export results
+<a name="step_6"></a>
+### Step 6: Export results
 
 - On right side menu, "History", click on tags of green tabs.
 - Press download icon. 
