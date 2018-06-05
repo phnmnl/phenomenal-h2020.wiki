@@ -67,7 +67,7 @@ _Figure 2. Create a new workflow_
 <a name="step_3"></a>
 ### Step 3: Select BATMAN tool
 
-- In left side menu, "Tool", press the sub-menu "NMR DATA ANALYSIS TOOLS" and press "NMR".
+- In left side menu, "Tool", find the tool category "NMR DATA ANALYSIS TOOLS" and press "NMR".
 - Press to "BATMAN" and the BATMAN tool will appear in the "Workflow Canvas".
 - Press the cogwheel symbol, in the right top corner of the "WorkFlow Canvas".
 - Press save. 
@@ -111,7 +111,7 @@ The 4 white fields must be filled to run the workflow.
 _Figure 5. Workflow task menu._
 ![Visual](https://github.com/vagelishand/phenomenal_photo/blob/master/batman_select_files.jpg)
 
-_Figure 6. Workflow has been successfully submitted and the in the history menu the tasks are in the queue._
+_Figure 6. Workflow has been successfully submitted and the tasks are in the queue in the history menu (right menu)._
 ![Visual](https://github.com/vagelishand/phenomenal_photo/blob/master/succefully_submission.jpg)
 
 Now, on the right side, in 'History', you can see the progress of the workflows.
