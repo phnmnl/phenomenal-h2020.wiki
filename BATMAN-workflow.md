@@ -117,4 +117,4 @@ If all went well you should see something that looks like the screenshot below. 
 
 
 The presented BATMAN tutorial can be viewed in action by watching the following video tutorial:
-[![BATMAN workflow](/container-batman/BATMAN_logo.gif)](https://www.youtube.com/watch?v=pHB9pN2jXMA)
+[![BATMAN workflow](https://github.com/phnmnl/container-batman/blob/master/BATMAN_logo.gif)](https://www.youtube.com/watch?v=pHB9pN2jXMA)
