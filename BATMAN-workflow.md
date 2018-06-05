@@ -22,5 +22,5 @@ access the visualisations.
 Step 1: Register or login
 On the welcome page of Galaxy you will find a menu item "Login or register". Please make sure you are logged in before proceeding to step two. If you don't have an account yet, you can use the registration form to request access. To get an account on the PhenoMeNal public instance please check this tutorial. If you proceed without an account you will not be able to import the workflow and run it.
 
-
+![](D:\Vagelis)
 
