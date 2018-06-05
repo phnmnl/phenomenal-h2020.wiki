@@ -4,9 +4,9 @@ Bayesian AuTtomated Metabolite ANalyzer (BATMAN) for NMR is a protocol for autom
 
 The following publications provide detailed information of several aspects of BATMAN tool:
 
-Hao, J., Astle, W., De Iorio, M., & Ebbels, T. M. (2012). BATMAN—an R package for the automated quantification of metabolites from nuclear magnetic resonance spectra using a Bayesian model. Bioinformatics, 28(15), 2088-2090.
+Hao, J., Astle, W., De Iorio, M., & Ebbels, T. M. (2012). BATMAN—an R package for the automated quantification of metabolites from nuclear magnetic resonance spectra using a Bayesian model. Bioinformatics, 28(15), 2088-2090. [[Link](https://academic.oup.com/bioinformatics/article/28/15/2088/236639)]
+Hao, J., Liebeke, M., Astle, W., De Iorio, M., Bundy, J. G., & Ebbels, T. M. (2014). Bayesian deconvolution and quantification of metabolites in complex 1D NMR spectra using BATMAN. Nature protocols, 9(6), 1416. [[Link](https://www.nature.com/articles/nprot.2014.090)]
 
-Hao, J., Liebeke, M., Astle, W., De Iorio, M., Bundy, J. G., & Ebbels, T. M. (2014). Bayesian deconvolution and quantification of metabolites in complex 1D NMR spectra using BATMAN. Nature protocols, 9(6), 1416.
 # **2. Tutorial** 
 
 The purpose of this tutorial is to show you how to use and run BATMAN for your own analyses.
@@ -19,7 +19,7 @@ More detailed, in this tutorial will be demonstrated how to:
 - create a workflow
 - import the necessary files for BATMAN modification
 - download results
-- visualize results
+- visualize results.
 
 To run this tutorial, download following files:
 
@@ -32,39 +32,39 @@ The file are available to [this link](https://github.com/phnmnl/phenomenal-h2020
 
 ## STEPS
 
-### Step 3: Register or login
-On the welcome page of Galaxy you will find a menu item "Login". Please make sure you are logged in before proceeding to step two. If you don't have an account yet, you can use the registration form to request access. To get an account on the PhenoMeNal public instance please check [this link](https://github.com/phnmnl/phenomenal-h2020/wiki/How-to-register). If you proceed without an account you will not be able to import the following workflow as well as run it.
+### Step 1: Register or login
+On the welcome page of Galaxy, on the top main menu, you will find the item "Login". Please make sure you are logged in before proceeding to step two. If you don't have an account yet, you can use the registration form to request access. To get an account on the PhenoMeNal public instance please check [this link](https://github.com/phnmnl/phenomenal-h2020/wiki/How-to-register). If you proceed without an account you will not be able to import the following workflow as well as run it.
 
 !PHOTO 1
 
 ### Step 2: Create new workflow
-- In the main top bar menu, on the top, select the menu item "Workflow". 
+- In the top main menu, select the menu item "Workflow". 
 - Create an new workflow by pressing the "plus" symbol. 
 - Add name and annotation to the workflow filling the fields and press "Create"
 
-The "WorkFlow Canvas" is now displayed in the middle of the interface. 
+The "WorkFlow Canvas" is now displayed in the middle of the page. 
 
 !PHOTO 2
 
 ### Step 3: Select BATMAN tool
 
 - In left side menu, "Tool", press the sub-menu "NMR DATA ANALYSIS TOOLS" and press "NMR".
-- Press to "BATMAN" and the BATMAN tool will appear in the "Workflow Canvas"
-- Press the cogwheel symbol, in the right top corner of the "WorkFlow Canvas"
-- Press save 
-- Press close 
+- Press to "BATMAN" and the BATMAN tool will appear in the "Workflow Canvas".
+- Press the cogwheel symbol, in the right top corner of the "WorkFlow Canvas".
+- Press save. 
+- Press close. 
 
 !PHOTO 3
 
 ### Step 4: Upload data
 
-- In the left side menu, "Tools", press "Get Data" 
-- Press "Upload File"
-- To the pop-up window, "Download for web or upload from disk", select the tab "Regular"
-- Press "Choose local file"
-- Find the path that contains the 4 demo files
-- Select these 4 demo files
-- Press "open" 
+- In the left side menu, "Tools", press "Get Data". 
+- Press "Upload File".
+- To the pop-up window, "Download for web or upload from disk", select the tab "Regular".
+- Press "Choose local file".
+- Find the path that contains the 4 demo files.
+- Select these 4 demo files.
+- Press "open". 
 
 The 4 files will be appear in the rectangular of the pop up window.
 
@@ -73,17 +73,17 @@ The 4 files will be appear in the rectangular of the pop up window.
 !PHOTO 4
 
 ### Step 5: Modify and Run BATMAN workflow
-- At main top bar menu, select the menu item "Workflow" 
-- Find the workflow that you have created on step 2
-- Press on workflow
-- Press run
+- At top main menu, select the menu item "Workflow". 
+- Find the workflow that you have created on step 2.
+- Press on workflow.
+- Press run.
 
 In the middle of the page,  it will be available the workflow steps of the created workflow. 
 
 The 4 white fields must be filled to run the workflow. 
 - Press the arrow to each of them and select the right file.
-- Press the "pencil button" at the end of the workflow and fill the numbers of the CPUs** 
-- Press the button "Run workflow" in the top menu
+- Press the "pencil button" at the end of the workflow and fill the numbers of the CPUs**.
+- Press the button "Run workflow" in the top menu.
 
 ** By default is one. Before you run the workflow, please be sure about the maximum number of CPUs that you can use. 
 
@@ -92,12 +92,12 @@ Please note, depending on the queu, sometimes it takes several minutes before th
 
 ### Step 5: Export results
 
-- On right side menu, "History", click on tags of green tabs. 
-- Press download icon 
-- To the pop up window, give a name to the file
-- Press save
+- On right side menu, "History", click on tags of green tabs.
+- Press download icon. 
+- To the pop up window, give a name for the exported file.
+- Press save.
 
-Important! Before we run the workflow we have to provide it with the correct input parameters. The provided files has been modified for this Tutorial and they cannot be used as default setup files. 
+Important! Before we run the workflow we have to provide it with the correct input parameters. The provided files has been modified for this Tutorial and they cannot be used as default setup files to other analysis. 
 
 If all went well you should see something that looks like the screenshot below. Galaxy will automatically try to map the available data from the history on the right to the required input parameters by the workflow tools. 
  
