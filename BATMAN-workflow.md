@@ -4,12 +4,19 @@
 
 1. [Background](#1)
 2. [Tutorial](#2)
+
 	[Step 1: Register and login](#step_1)
+
 	[Step 2: Create new workflow](#step_2)
+
 	[Step 3: Select BATMAN tool](#step_1)
+
 	[Step 4: Upload data](#step_1)
+
 	[Step 5: Modify and run BATMAN workflow](#step_5)
+
 	[Step 6: Interpretation of the results](#step_6)
+
 3. [Feedback and help](#3)
 4. [Acknowledgements](#4)
 
