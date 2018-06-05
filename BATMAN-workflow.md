@@ -130,7 +130,7 @@ _Figure 7. BATMAN Workflow results._
 ![Visual](https://github.com/vagelishand/phenomenal_photo/blob/master/Batman_results.jpg)
 
 ### Comment
-Important! If we want to run a BATMAN workflow for our data, we have to modified the input files using suitable parameters. The provided files has been modified for this tutorial and they cannot be used as default setup files to other analysis. 
+Important! If we want to run a BATMAN workflow for our data, we have to modified the input files using suitable parameters. The provided files has been modified for this tutorial and they cannot be used as default setup files for other analysis. 
 
 <a name="3"></a>
 ## VIDEO tutorial
