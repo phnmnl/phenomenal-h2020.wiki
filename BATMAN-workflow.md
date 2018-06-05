@@ -39,9 +39,9 @@ On the welcome page of Galaxy you will find a menu item "Login". Please make sur
 !PHOTO 1
 
 ### Step 2: Create new workflow
-* On the main bar menu, on the top select the menu item "Workflow". 
-* Create an new workflow by pressing the "plus" symbol. 
-* Add name and annotation to the workflow filling the fields and press "Create"
+-  On the main bar menu, on the top select the menu item "Workflow". 
+-  Create an new workflow by pressing the "plus" symbol. 
+-  Add name and annotation to the workflow filling the fields and press "Create"
 
 A "WorkFlow Canvas" is available. 
 
@@ -59,30 +59,30 @@ A "WorkFlow Canvas" is available.
 
 ### Step 4: Upload data
 
-*On the main of "Workflow Canvas" menu, press the sub-menu 
-*Press "Upload File"
-*To the pop-up window "Download for web or upload from disk", select the tab "Regular"
-*Press "Choose local file"
-*Find the path with 4 demo files
-*Select these 4 demo files
-*Press "open" 
+- On the main of "Workflow Canvas" menu, press the sub-menu 
+- Press "Upload File"
+- To the pop-up window "Download for web or upload from disk", select the tab "Regular"
+- Press "Choose local file"
+- Find the path with 4 demo files
+- Select these 4 demo files
+- Press "open" 
 The 4 file will be appear in rectangular of the pop up window.
-*Press "Start" on the bottom of the window
+- Press "Start" on the bottom of the window
 
 !PHOTO 4
 
 ### Step 5: Modify and Run BATMAN workflow
-* On the main bar menu, on the top select the menu item "Workflow" 
-* Find the workflow that you have created on step 2
-* Press on workflow
-* Press run
+- On the main bar menu, on the top select the menu item "Workflow" 
+- Find the workflow that you have created on step 2
+- Press on workflow
+- Press run
 
 In the middle of the page,  it will be available the workflow steps of the created workflow. 
 
 The 4 white fields must be filled to run the workflow. 
-* Press the arrow to each of them and select the right file.
-* Press the "pencil button" that is the last modification and fill the number of the CPUs** 
-* Press the button "Run workflow" in the top of the menu
+- Press the arrow to each of them and select the right file.
+- Press the "pencil button" that is the last modification and fill the number of the CPUs** 
+- Press the button "Run workflow" in the top of the menu
 
 ** By default is one. Be sure that you are eligible about the maximum number that you can use. 
 
@@ -90,10 +90,10 @@ Please note, depending on the queu, sometimes it takes several minutes before th
 
 ### Step 5: Export results
 
-* On right side menu, "History", click on tags of green tabs. 
-* Press download icon 
-* To the pop up window, give a name to the file
-* Press save
+- On right side menu, "History", click on tags of green tabs. 
+- Press download icon 
+- To the pop up window, give a name to the file
+- Press save
 
 Important! before we can run the workflow we have to provide it with the correct input parameters. If all went well you should see something that looks like the screenshot below. Galaxy will automatically try to map the available data from the history on the right to the required input parameters by the workflow tools. Before we click on "Run workflow" shown in the top right corner of the page we have to correct the input parameters where needed. Carefully check if the selected files are correct, and if not, correct them as shown here.
 
