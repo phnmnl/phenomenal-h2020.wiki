@@ -28,13 +28,12 @@ To run this tutorial, download following files:
 - multi_data_user.csv
 - metabolitesList.csv
 
-The file are available to the following link:
-* LINK  -----------
+The file are available to [this link](https://github.com/phnmnl/phenomenal-h2020/wiki/How-to-register)
 
 ## STEPS
 
 ### Step 3: Register or login
-On the welcome page of Galaxy you will find a menu item "Login". Please make sure you are logged in before proceeding to step two. If you don't have an account yet, you can use the registration form to request access. To get an account on the PhenoMeNal public instance please check . If you proceed without an account you will not be able to import the following workflow as well as run it.
+On the welcome page of Galaxy you will find a menu item "Login". Please make sure you are logged in before proceeding to step two. If you don't have an account yet, you can use the registration form to request access. To get an account on the PhenoMeNal public instance please check [this link](https://github.com/phnmnl/phenomenal-h2020/wiki/How-to-register). If you proceed without an account you will not be able to import the following workflow as well as run it.
 
 !PHOTO 1
 
