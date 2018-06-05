@@ -56,7 +56,7 @@ _Figure 2. Create a new workflow_
 - Press save. 
 - Press close. 
 
-_Figure 3. View of interface after having been imported BATMAN tool to the workflow._
+_Figure 3. View of interface after BATMAN tool has been imported to the workflow._
 ![Visual](https://github.com/vagelishand/phenomenal_photo/blob/master/save_batman%20project.jpg)
 
 
