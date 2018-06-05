@@ -38,40 +38,42 @@ On the welcome page of Galaxy you will find a menu item "Login". Please make sur
 !PHOTO 1
 
 ### Step 2: Create new workflow
--  On the main bar menu, on the top select the menu item "Workflow". 
--  Create an new workflow by pressing the "plus" symbol. 
--  Add name and annotation to the workflow filling the fields and press "Create"
+- In the main top bar menu, on the top, select the menu item "Workflow". 
+- Create an new workflow by pressing the "plus" symbol. 
+- Add name and annotation to the workflow filling the fields and press "Create"
 
-A "WorkFlow Canvas" is available. 
+The "WorkFlow Canvas" is now displayed in the middle of the interface. 
 
 !PHOTO 2
 
 ### Step 3: Select BATMAN tool
 
-*On left side menu, "Tool", press the sub-menu "NMR DATA ANALYSIS TOOLS" and press "NMR".
-*Press to "BATMAN" and the BATMAN tool will appear in the "Workflow Canvas"
-*On the main of "Workflow Canvas" menu, in the to of the canvas, press the cogwheel symbol
-*Press save 
-*Press close 
+- In left side menu, "Tool", press the sub-menu "NMR DATA ANALYSIS TOOLS" and press "NMR".
+- Press to "BATMAN" and the BATMAN tool will appear in the "Workflow Canvas"
+- Press the cogwheel symbol, in the right top corner of the "WorkFlow Canvas"
+- Press save 
+- Press close 
 
 !PHOTO 3
 
 ### Step 4: Upload data
 
-- On the main of "Workflow Canvas" menu, press the sub-menu 
+- In the left side menu, "Tools", press "Get Data" 
 - Press "Upload File"
-- To the pop-up window "Download for web or upload from disk", select the tab "Regular"
+- To the pop-up window, "Download for web or upload from disk", select the tab "Regular"
 - Press "Choose local file"
-- Find the path with 4 demo files
+- Find the path that contains the 4 demo files
 - Select these 4 demo files
 - Press "open" 
-The 4 file will be appear in rectangular of the pop up window.
+
+The 4 files will be appear in the rectangular of the pop up window.
+
 - Press "Start" on the bottom of the window
 
 !PHOTO 4
 
 ### Step 5: Modify and Run BATMAN workflow
-- On the main bar menu, on the top select the menu item "Workflow" 
+- At main top bar menu, select the menu item "Workflow" 
 - Find the workflow that you have created on step 2
 - Press on workflow
 - Press run
@@ -80,11 +82,12 @@ In the middle of the page,  it will be available the workflow steps of the creat
 
 The 4 white fields must be filled to run the workflow. 
 - Press the arrow to each of them and select the right file.
-- Press the "pencil button" that is the last modification and fill the number of the CPUs** 
-- Press the button "Run workflow" in the top of the menu
+- Press the "pencil button" at the end of the workflow and fill the numbers of the CPUs** 
+- Press the button "Run workflow" in the top menu
 
-** By default is one. Be sure that you are eligible about the maximum number that you can use. 
+** By default is one. Before you run the workflow, please be sure about the maximum number of CPUs that you can use. 
 
+Now, on the right side, in 'History', you can see the progress of the workflows.
 Please note, depending on the queu, sometimes it takes several minutes before the history is visible. It is worth mentioning that  BATMAN is a Bayesian deconvolution method has high computational need. When the tasks in the history queu will be all colored in green means that the analysis will have been finished and successfully completed.
 
 ### Step 5: Export results
@@ -94,9 +97,10 @@ Please note, depending on the queu, sometimes it takes several minutes before th
 - To the pop up window, give a name to the file
 - Press save
 
-Important! before we can run the workflow we have to provide it with the correct input parameters. If all went well you should see something that looks like the screenshot below. Galaxy will automatically try to map the available data from the history on the right to the required input parameters by the workflow tools. Before we click on "Run workflow" shown in the top right corner of the page we have to correct the input parameters where needed. Carefully check if the selected files are correct, and if not, correct them as shown here.
+Important! Before we run the workflow we have to provide it with the correct input parameters. The provided files has been modified for this Tutorial and they cannot be used as default setup files. 
 
+If all went well you should see something that looks like the screenshot below. Galaxy will automatically try to map the available data from the history on the right to the required input parameters by the workflow tools. 
  
-Step 6: Interpretation of the results   
+###  Step 6: Interpretation of the results   
 
 
