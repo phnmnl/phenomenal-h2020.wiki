@@ -111,10 +111,14 @@ Important! Before we run the workflow we have to provide it with the correct inp
 
 If all went well you should see something that looks like the screenshot below. Galaxy will automatically try to map the available data from the history on the right to the required input parameters by the workflow tools. 
  
-###  Step 6: Interpretation of the results   
+###  Step 6: Interpretation of the results  
+
+ 
+_Figure 7. BATMAN Workflow results._
+![Visual](https://github.com/vagelishand/phenomenal_photo/blob/master/Batman_results.jpg)
 
 
 
-
+## VIDEO TUTORIAL
 The presented BATMAN tutorial can be viewed in action by watching the following video tutorial:
 [![BATMAN workflow](https://github.com/phnmnl/container-batman/blob/master/BATMAN_logo.gif)](https://www.youtube.com/watch?v=pHB9pN2jXMA)
