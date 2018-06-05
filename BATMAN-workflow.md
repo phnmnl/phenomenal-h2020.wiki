@@ -17,7 +17,7 @@ More detailed in this tutorial will be demonstrated how to:
 
 - login 
 - create a workflow
-- import the necessary files for BATMAN modification,
+- import the necessary files for BATMAN modification
 - download results
 - visualize results
 
