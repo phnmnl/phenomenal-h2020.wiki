@@ -90,7 +90,10 @@ The 4 white fields must be filled to run the workflow.
 - Press the "pencil button" at the end of the workflow and fill the numbers of the CPUs**.
 - Press the button "Run workflow" in the top menu.
 
-_Figure 5. Workflow has been successfully submitted and the in the history menu the tasks are in the queue._
+_Figure 5. Workflow task menu._
+![Visual](https://github.com/vagelishand/phenomenal_photo/blob/master/batman_select_files.jpg)
+
+_Figure 6. Workflow has been successfully submitted and the in the history menu the tasks are in the queue._
 ![Visual](https://github.com/vagelishand/phenomenal_photo/blob/master/succefully_submission.jpg)
 
 ** By default is one. Before you run the workflow, please be sure about the maximum number of CPUs that you can use. 
