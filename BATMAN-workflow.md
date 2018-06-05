@@ -5,21 +5,15 @@
 1. [Background](#1)
 2. [Tutorial](#2)
 
-	[Step 1: Register and login](#step_1)
+#	[Step 1: Register and login](#step_1)
+#	[Step 2: Create new workflow](#step_2)
+#	[Step 3: Select BATMAN tool](#step_1)
+#	[Step 4: Upload data](#step_1)
+#	[Step 5: Modify and run BATMAN workflow](#step_5)
+#	[Step 6: Interpretation of the results](#step_6)
+3. [VIDEO tutorial](#3)
 
-	[Step 2: Create new workflow](#step_2)
-
-	[Step 3: Select BATMAN tool](#step_1)
-
-	[Step 4: Upload data](#step_1)
-
-	[Step 5: Modify and run BATMAN workflow](#step_5)
-
-	[Step 6: Interpretation of the results](#step_6)
-
-3. [Feedback and help](#3)
-4. [Acknowledgements](#4)
-
+<a name="1"></a>
 # **1.  Background**
 
 Bayesian AuTtomated Metabolite ANalyzer (BATMAN) for NMR is a protocol for automated metabolite deconvolution and quantification from complex NMR spectra. BATMAN deconvolves resonances from 1-dimensional NMR spectra and assigns them to specific metabolites from a target list and obtains concentration estimates. It applies a Markov Chain Monte Carlo (MCMC) algorithm to sample from a joint posterior distribution of the model parameters and obtains concentration estimates with reduced error compared with conventional numerical integration and comparable to manual deconvolution by experienced spectroscopists. BATMAN is available for PhenoMeNal galaxy users.
