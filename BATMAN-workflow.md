@@ -13,6 +13,7 @@
 #	[Step 6: Interpretation of the results](#step_6)
 3. [VIDEO tutorial](#3)
 
+
 <a name="1"></a>
 # **1.  Background**
 
@@ -132,7 +133,7 @@ _Figure 7. BATMAN Workflow results._
 ![Visual](https://github.com/vagelishand/phenomenal_photo/blob/master/Batman_results.jpg)
 
 
-
-## VIDEO TUTORIAL
+<a name="3"></a>
+## VIDEO tutorial
 The presented BATMAN tutorial can be viewed in action by watching the following video tutorial:
 [![BATMAN workflow](https://github.com/phnmnl/container-batman/blob/master/BATMAN_logo.gif)](https://www.youtube.com/watch?v=pHB9pN2jXMA)
