@@ -32,7 +32,8 @@ The file are available to the following link:
 * LINK  -----------
 
 ## STEPS
-Step 1: Register or login
+
+### Step 3: Register or login
 On the welcome page of Galaxy you will find a menu item "Login". Please make sure you are logged in before proceeding to step two. If you don't have an account yet, you can use the registration form to request access. To get an account on the PhenoMeNal public instance please check this tutorial. If you proceed without an account you will not be able to import the workflow and run it.
 
 !PHOTO 1
