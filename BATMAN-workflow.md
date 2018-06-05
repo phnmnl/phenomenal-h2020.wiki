@@ -1,3 +1,18 @@
+
+<a name="contents"></a>
+## Contents
+
+1. [Background](#1)
+2. [Tutorial](#2)
+	[Step 1: Register and login](#step_1)
+	[Step 2: Create new workflow](#step_2)
+	[Step 3: Select BATMAN tool](#step_1)
+	[Step 4: Upload data](#step_1)
+	[Step 5: Modify and run BATMAN workflow](#step_5)
+	[Step 6: Interpretation of the results](#step_6)
+3. [Feedback and help](#3)
+4. [Acknowledgements](#4)
+
 # **1.  Background**
 
 Bayesian AuTtomated Metabolite ANalyzer (BATMAN) for NMR is a protocol for automated metabolite deconvolution and quantification from complex NMR spectra. BATMAN deconvolves resonances from 1-dimensional NMR spectra and assigns them to specific metabolites from a target list and obtains concentration estimates. It applies a Markov Chain Monte Carlo (MCMC) algorithm to sample from a joint posterior distribution of the model parameters and obtains concentration estimates with reduced error compared with conventional numerical integration and comparable to manual deconvolution by experienced spectroscopists. BATMAN is available for PhenoMeNal galaxy users.
@@ -29,16 +44,16 @@ To run this tutorial, download following files:
 - multi_data_user.csv
 - metabolitesList.csv
 
-The file are available to [this link](https://github.com/phnmnl/phenomenal-h2020/wiki/How-to-register)
+The file are available to [this link](https://github.com/vagelishand/phenomenal_photo/tree/master/BATMAN_files)
 
 ## STEPS
-
+<a name="step_1"></a>
 ### Step 1: Register or login
 On the welcome page of Galaxy, on the top main menu, you will find the item "Login". Please make sure you are logged in before proceeding to step two. If you don't have an account yet, you can use the registration form to request access. To get an account on the PhenoMeNal public instance please check [this link](https://github.com/phnmnl/phenomenal-h2020/wiki/How-to-register). If you proceed without an account you will not be able to import the following workflow as well as run it.
 
 _Figure 1. Login to "PhenoMeNal galaxy"_
 ![Visual](https://github.com/vagelishand/phenomenal_photo/blob/master/Login_galaxy.jpg)
-
+<a name="step_2"></a>
 ### Step 2: Create new workflow
 - In the top main menu, select the menu item "Workflow". 
 - Create an new workflow by pressing the "plus" symbol. 
@@ -48,7 +63,7 @@ The "WorkFlow Canvas" is now displayed in the middle of the page.
 
 _Figure 2. Create a new workflow_
 ![Visual](https://github.com/vagelishand/phenomenal_photo/blob/master/create_new_project.jpg)
-
+<a name="step_3"></a>
 ### Step 3: Select BATMAN tool
 
 - In left side menu, "Tool", press the sub-menu "NMR DATA ANALYSIS TOOLS" and press "NMR".
@@ -60,7 +75,7 @@ _Figure 2. Create a new workflow_
 _Figure 3. View of interface after BATMAN tool has been imported to the workflow._
 ![Visual](https://github.com/vagelishand/phenomenal_photo/blob/master/save_batman%20project.jpg)
 
-
+<a name="step_4"></a>
 ### Step 4: Upload data
 
 - In the left side menu, "Tools", press "Get Data". 
@@ -77,8 +92,8 @@ The 4 files will be appear in the rectangular of the pop up window.
 
 _Figure 4. Import your experimental data and BATMAN modification files._
 ![Visual](https://github.com/vagelishand/phenomenal_photo/blob/master/upload_data.jpg)
-
-### Step 5: Modify and Run BATMAN workflow
+<a name="step_5"></a>
+### Step 5: Modify and run BATMAN workflow
 - At top main menu, select the menu item "Workflow". 
 - Find the workflow that you have created on step 2.
 - Press on workflow.
@@ -111,10 +126,7 @@ Please note, depending on the queue, sometimes it takes several minutes before t
 Important! Before we run the workflow we have to provide it with the correct input parameters. The provided files has been modified for this Tutorial and they cannot be used as default setup files to other analysis. 
 
 If all went well you should see something that looks like the screenshot below. Galaxy will automatically try to map the available data from the history on the right to the required input parameters by the workflow tools. 
- 
-###  Step 6: Interpretation of the results  
 
- 
 _Figure 7. BATMAN Workflow results._
 ![Visual](https://github.com/vagelishand/phenomenal_photo/blob/master/Batman_results.jpg)
 
