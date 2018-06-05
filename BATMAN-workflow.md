@@ -28,13 +28,16 @@ To run this tutorial, download following files:
 - multi_data_user.csv
 - metabolitesList.csv
 
+The file are available to the following link:
+* LINK  -----------
 
+## STEPS
 Step 1: Register or login
 On the welcome page of Galaxy you will find a menu item "Login or register". Please make sure you are logged in before proceeding to step two. If you don't have an account yet, you can use the registration form to request access. To get an account on the PhenoMeNal public instance please check this tutorial. If you proceed without an account you will not be able to import the workflow and run it.
 
 !PHOTO 1
 
-Step 2: Create new workflow
+### Step 2: Create new workflow
 * On the main bar menu, on the top select the menu item "Workflow". 
 * Create an new workflow by pressing the "plus" symbol. 
 * Add name and annotation to the workflow filling the fields and press "Create"
@@ -43,22 +46,56 @@ A "WorkFlow Canvas" is available.
 
 !PHOTO 2
 
-Step 3: Select BATMAN tool
+### Step 3: Select BATMAN tool
 
-*From the left side menu, "Tool", find the sub-menu "NMR DATA ANALYSIS TOOLS" and press "NMR".
+*From the left side menu, "Tool", press the sub-menu "NMR DATA ANALYSIS TOOLS" and press "NMR".
 *Press to "BATMAN" and the BATMAN tool will appear in the "Workflow Canvas"
 *On the main of "Workflow Canvas" menu, in the to of the canvas, press the cogwheel symbol
 *Press save 
+*Press close 
 
 !PHOTO 3
 
-Step 4: Modify and run BATMAN tool
+### Step 4: Upload data
 
-*On the main of "Workflow Canvas" menu, in the to of the canvas, press run
-*In the 
+*On the main of "Workflow Canvas" menu, press the sub-menu 
+*Press "Upload File"
+*To the pop-up window "Download for web or upload from disk", select the tab "Regular"
+*Press "Choose local file"
+*Find the path with 4 demo files
+*Select these 4 demo files
+*Press "open" 
+The 4 file will be appear in rectangular of the pop up window.
+*Press "Start" on the bottom of the window
+
+!PHOTO 4
+
+### Step 5: Modify and Run BATMAN workflow
+* On the main bar menu, on the top select the menu item "Workflow" 
+* Find the workflow that you have created on step 2
+* Press on workflow
+* Press run
+
+In the middle of the page,  it will be available the workflow steps of the created workflow. 
+
+The 4 white fields must be filled to run the workflow. 
+* Press the arrow to each of them and select the right file.
+* Press the "pencil button" that is the last modification and fill the number of the CPUs** 
+* Press the button "Run workflow" in the top of the menu
+
+** By default is one. Be sure that you are eligible about the maximum number that you can use. 
+
+  
+   
+The BATMAN menu is available
+A "WorkFlow Canvas" is available. 
+
+Modify and run BATMAN tool
 
 
- 
+
+ in the to of the canvas, press run
+*From the left side menu, "Tool", press the tool "Ge" upload the provided for this tutorial files   
  
 Step 2: Load the example data/ 
 The BATMAN tool need 4 files. The data for this tutorial are available to the following link:
