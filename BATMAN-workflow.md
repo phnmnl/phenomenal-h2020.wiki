@@ -13,14 +13,54 @@ The purpose of this tutorial is to show you how to use and run BATMAN for your o
 
 The workflow has been created for the PhenoMeNal and it is available at our public instance and on deployed PhenoMeNal Cloud Research Environments (CRE).
 
-More detailed shows you how to:
+More detailed in this tutorial will be demonstrated how to:
 
-import the necessary files for BATMAM modification,
-workflow into your own account,
-access the visualisations.
+login 
+create a workflow
+import the necessary files for BATMAN modification,
+download results
+visualize results
+
+To run this tutorial, download following files:
+
+* NMRdata.txt
+* batmanoptions.txt
+* multi_data_user.csv
+* metabolitesList.csv
+
 
 Step 1: Register or login
 On the welcome page of Galaxy you will find a menu item "Login or register". Please make sure you are logged in before proceeding to step two. If you don't have an account yet, you can use the registration form to request access. To get an account on the PhenoMeNal public instance please check this tutorial. If you proceed without an account you will not be able to import the workflow and run it.
 
-![](D:\Vagelis)
+!PHOTO 1
+
+Step 2: Create new workflow
+* On the main bar menu, on the top select the menu item "Workflow". 
+* Create an new workflow by pressing the "plus" symbol. 
+* Add name and annotation to the workflow filling the fields and press "Create"
+
+A "WorkFlow Canvas" is available. 
+
+!PHOTO 2
+
+Step 3: Select BATMAN tool
+
+*From the left side menu, "Tool", find the sub-menu "NMR DATA ANALYSIS TOOLS" and press "NMR".
+*Press to "BATMAN" and the BATMAN tool will appear in the "Workflow Canvas"
+*On the main of "Workflow Canvas" menu, in the to of the canvas, press the cogwheel symbol
+*Press save 
+
+!PHOTO 3
+
+Step 4: Modify and run BATMAN tool
+
+*On the main of "Workflow Canvas" menu, in the to of the canvas, press run
+*In the 
+
+
+ 
+ 
+Step 2: Load the example data/ 
+The BATMAN tool need 4 files. The data for this tutorial are available to the following link:
+
 
