@@ -45,7 +45,7 @@ To run this tutorial, download following files:
 - multi_data_user.csv
 - metabolitesList.csv
 
-The file are available to [this link](https://github.com/vagelishand/phenomenal_photo/tree/master/BATMAN_files)
+The files are available to [this link](https://github.com/vagelishand/phenomenal_photo/tree/master/BATMAN_files)
 
 ## STEPS
 <a name="step_1"></a>
@@ -58,16 +58,16 @@ _Figure 1. Login to "PhenoMeNal galaxy"_
 ### Step 2: Create new workflow
 - In the top main menu, select the menu item "Workflow". 
 - Create an new workflow by pressing the "plus" symbol. 
-- Add name and annotation to the workflow filling the fields and press "Create"
+- Add name and annotation to the workflow filling the fields and press "Create".
 
-The "WorkFlow Canvas" is now displayed in the middle of the page. 
+Now, the "WorkFlow Canvas" has been displayed in the middle of the page. 
 
 _Figure 2. Create a new workflow_
 ![Visual](https://github.com/vagelishand/phenomenal_photo/blob/master/create_new_project.jpg)
 <a name="step_3"></a>
 ### Step 3: Select BATMAN tool
 
-- In left side menu, "Tool", find the tool category "NMR DATA ANALYSIS TOOLS" and press "NMR".
+- On the left side menu, in "Tools", find the tool category "NMR DATA ANALYSIS TOOLS" and press "NMR".
 - Press to "BATMAN" and the BATMAN tool will appear in the "Workflow Canvas".
 - Press the cogwheel symbol, in the right top corner of the "WorkFlow Canvas".
 - Press save. 
@@ -79,7 +79,7 @@ _Figure 3. View of interface after BATMAN tool has been imported to the workflow
 <a name="step_4"></a>
 ### Step 4: Upload data
 
-- In the left side menu, "Tools", press "Get Data". 
+- In the left side menu, in "Tools", press "Get Data". 
 - Press "Upload File".
 - To the pop-up window, "Download for web or upload from disk", select the tab "Regular".
 - Press "Choose local file".
@@ -96,8 +96,7 @@ _Figure 4. Import your experimental data and BATMAN modification files._
 <a name="step_5"></a>
 ### Step 5: Modify and run BATMAN workflow
 - At top main menu, select the menu item "Workflow". 
-- Find the workflow that you have created on step 2.
-- Press on workflow.
+- Find the workflow that you have created on step 2 and press on it.
 - Press run.
 
 In the middle of the page,  it will be available the workflow steps of the created workflow. 
@@ -106,6 +105,7 @@ The 4 white fields must be filled to run the workflow.
 - Press the arrow to each of them and select the right file.
 - Press the "pencil button" at the end of the workflow and fill the numbers of the CPUs**.
 - Press the button "Run workflow" in the top menu.
+
 ** By default is one. Before you run the workflow, please be sure about the maximum number of CPUs that you can use. 
 
 _Figure 5. Workflow task menu._
@@ -114,12 +114,12 @@ _Figure 5. Workflow task menu._
 _Figure 6. Workflow has been successfully submitted and the tasks are in the queue in the history menu (right menu)._
 ![Visual](https://github.com/vagelishand/phenomenal_photo/blob/master/succefully_submission.jpg)
 
-Now, on the right side, in 'History', you can see the progress of the workflows.
-Please note, depending on the queue, sometimes it takes several minutes before the history is visible. It is worth mentioning that  BATMAN is a Bayesian deconvolution method has high computational need. When the tasks in the history queue will be all colored in green means that the analysis will have been finished and successfully completed.
+Now, on the right side menu, in 'History', you can see the progress of the workflows.
+Please note, depending on the queue, sometimes it takes several minutes before the history is visible. It is worth mentioning that  BATMAN is a Bayesian deconvolution method has high computational needs. When the tasks in the history queue will be all colored in green means that the analysis will have been finished and successfully completed.
 <a name="step_6"></a>
 ### Step 6: Export results
 
-- On right side menu, "History", click on tags of green tabs.
+- In right side menu, in "History", click on tags of green tabs.
 - Press download icon. 
 - To the pop up window, give a name for the exported file.
 - Press save.
