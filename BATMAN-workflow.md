@@ -45,7 +45,7 @@ To run this tutorial, download following files:
 - multi_data_user.csv
 - metabolitesList.csv
 
-The files are available to [this link](https://github.com/vagelishand/phenomenal_photo/tree/master/BATMAN_files)
+The files are available to [this link.](https://github.com/vagelishand/phenomenal_photo/tree/master/BATMAN_files)
 
 ## STEPS
 <a name="step_1"></a>
