@@ -15,18 +15,18 @@ The workflow has been created for the PhenoMeNal and it is available at our publ
 
 More detailed in this tutorial will be demonstrated how to:
 
-- **login 
-- **create a workflow
-- **import the necessary files for BATMAN modification,
-- **download results
-- **visualize results
+- login 
+- create a workflow
+- import the necessary files for BATMAN modification,
+- download results
+- visualize results
 
 To run this tutorial, download following files:
 
-- ** NMRdata.txt
-- ** batmanoptions.txt
-- ** multi_data_user.csv
-- ** metabolitesList.csv
+- NMRdata.txt
+- batmanoptions.txt
+- multi_data_user.csv
+- metabolitesList.csv
 
 
 Step 1: Register or login
