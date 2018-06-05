@@ -89,14 +89,13 @@ The 4 white fields must be filled to run the workflow.
 - Press the arrow to each of them and select the right file.
 - Press the "pencil button" at the end of the workflow and fill the numbers of the CPUs**.
 - Press the button "Run workflow" in the top menu.
+** By default is one. Before you run the workflow, please be sure about the maximum number of CPUs that you can use. 
 
 _Figure 5. Workflow task menu._
 ![Visual](https://github.com/vagelishand/phenomenal_photo/blob/master/batman_select_files.jpg)
 
 _Figure 6. Workflow has been successfully submitted and the in the history menu the tasks are in the queue._
 ![Visual](https://github.com/vagelishand/phenomenal_photo/blob/master/succefully_submission.jpg)
-
-** By default is one. Before you run the workflow, please be sure about the maximum number of CPUs that you can use. 
 
 Now, on the right side, in 'History', you can see the progress of the workflows.
 Please note, depending on the queue, sometimes it takes several minutes before the history is visible. It is worth mentioning that  BATMAN is a Bayesian deconvolution method has high computational need. When the tasks in the history queue will be all colored in green means that the analysis will have been finished and successfully completed.
@@ -115,3 +114,7 @@ If all went well you should see something that looks like the screenshot below. 
 ###  Step 6: Interpretation of the results   
 
 
+
+
+The presented BATMAN tutorial can be viewed in action by watching the following video tutorial:
+[![BATMAN workflow](/container-batman/BATMAN_logo.gif)](https://www.youtube.com/watch?v=pHB9pN2jXMA)
