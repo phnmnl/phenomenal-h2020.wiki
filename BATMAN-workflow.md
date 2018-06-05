@@ -35,7 +35,7 @@ The file are available to [this link](https://github.com/phnmnl/phenomenal-h2020
 ### Step 1: Register or login
 On the welcome page of Galaxy, on the top main menu, you will find the item "Login". Please make sure you are logged in before proceeding to step two. If you don't have an account yet, you can use the registration form to request access. To get an account on the PhenoMeNal public instance please check [this link](https://github.com/phnmnl/phenomenal-h2020/wiki/How-to-register). If you proceed without an account you will not be able to import the following workflow as well as run it.
 
-!PHOTO 1
+![Visual](https://github.com/vagelishand/phenomenal_photo/blob/master/Login_galaxy.jpg)
 
 ### Step 2: Create new workflow
 - In the top main menu, select the menu item "Workflow". 
