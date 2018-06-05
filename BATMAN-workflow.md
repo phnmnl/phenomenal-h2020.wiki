@@ -102,7 +102,7 @@ _Figure 4. Import your experimental data and BATMAN modification files._
 In the middle of the page,  it will be available the workflow steps of the created workflow. 
 
 The 4 white fields must be filled to run the workflow. 
-- Press the arrow to each of them and select the right file.
+- Press on the white fields and select the right file.
 - Press the "pencil button" at the end of the workflow and fill the numbers of the CPUs**.
 - Press the button "Run workflow" in the top menu.
 
