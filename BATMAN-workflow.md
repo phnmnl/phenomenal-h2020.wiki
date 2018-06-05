@@ -15,18 +15,18 @@ The workflow has been created for the PhenoMeNal and it is available at our publ
 
 More detailed in this tutorial will be demonstrated how to:
 
-login 
-create a workflow
-import the necessary files for BATMAN modification,
-download results
-visualize results
+- **login 
+- **create a workflow
+- **import the necessary files for BATMAN modification,
+- **download results
+- **visualize results
 
 To run this tutorial, download following files:
 
-* NMRdata.txt
-* batmanoptions.txt
-* multi_data_user.csv
-* metabolitesList.csv
+- ** NMRdata.txt
+- ** batmanoptions.txt
+- ** multi_data_user.csv
+- ** metabolitesList.csv
 
 
 Step 1: Register or login
@@ -62,5 +62,15 @@ Step 4: Modify and run BATMAN tool
  
 Step 2: Load the example data/ 
 The BATMAN tool need 4 files. The data for this tutorial are available to the following link:
+
+ramid - exchange file: ramidin_wd.csv, contains the values of isototopolog abundances, signal intensities, additional descriptors, and names of corresponding netCDF files, written by a mass spectrometer.
+ramid - data files (.zip): wd.zip, zip file containing the CDF files with raw data used by ramid to evaluate mas spectra of the metabolites of interest.
+iso2flux - tracing model: tracing_model.csv, with the propagation rules accounting for the transitions in carbon positions, between substrates and products, including also the correspondence between model metabolites and the measured isotopologues
+iso2flux - SBML file: sbml_model.sbml, a sbml description of the model with all metabolites involved and the reaction steps included with their corresponding stoichiometry
+iso2flux - contraints settings: constraints.csv, a file accounting for reaction fluxes, with fixed upper and lower bounds.
+escher-fluxomics - visualisation layout settings: map_w_layout.json, a file with the visualization layout settings for scheme generation"
+Download this archive and extract it on your local PC or laptop.
+
+Next is to make the data available in Galaxy. This can be done in serveral ways, for this tutorial we will be using the build-in file uploader of Galaxy. The file uploader is available in the menu on the left as the first option under "Get Data". Click on the "Upload File" link to open the pop-up. Either use the "Choose local file" option at the bottom of the pop-up, or drag and drop the files listed above from the archive (.zip) to upload the data. When done correctly, you should see the files listed as shown below.
 
 
