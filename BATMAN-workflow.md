@@ -35,6 +35,7 @@ The file are available to [this link](https://github.com/phnmnl/phenomenal-h2020
 ### Step 1: Register or login
 On the welcome page of Galaxy, on the top main menu, you will find the item "Login". Please make sure you are logged in before proceeding to step two. If you don't have an account yet, you can use the registration form to request access. To get an account on the PhenoMeNal public instance please check [this link](https://github.com/phnmnl/phenomenal-h2020/wiki/How-to-register). If you proceed without an account you will not be able to import the following workflow as well as run it.
 
+_Figure 1. Login to "PhenoMeNal galaxy"_
 ![Visual](https://github.com/vagelishand/phenomenal_photo/blob/master/Login_galaxy.jpg)
 
 ### Step 2: Create new workflow
@@ -44,7 +45,8 @@ On the welcome page of Galaxy, on the top main menu, you will find the item "Log
 
 The "WorkFlow Canvas" is now displayed in the middle of the page. 
 
-!PHOTO 2
+_Figure 2. Create a new workflow_
+![Visual](https://github.com/vagelishand/phenomenal_photo/blob/master/create_new_project.jpg)
 
 ### Step 3: Select BATMAN tool
 
@@ -54,7 +56,9 @@ The "WorkFlow Canvas" is now displayed in the middle of the page.
 - Press save. 
 - Press close. 
 
-!PHOTO 3
+_Figure 3. View of interface after having been imported BATMAN tool to the workflow._
+![Visual](https://github.com/vagelishand/phenomenal_photo/blob/master/save_batman%20project.jpg)
+
 
 ### Step 4: Upload data
 
@@ -70,7 +74,8 @@ The 4 files will be appear in the rectangular of the pop up window.
 
 - Press "Start" on the bottom of the window
 
-!PHOTO 4
+_Figure 4. Import your experimental data and BATMAN modification files._
+![Visual](https://github.com/vagelishand/phenomenal_photo/blob/master/upload_data.jpg)
 
 ### Step 5: Modify and Run BATMAN workflow
 - At top main menu, select the menu item "Workflow". 
@@ -85,10 +90,13 @@ The 4 white fields must be filled to run the workflow.
 - Press the "pencil button" at the end of the workflow and fill the numbers of the CPUs**.
 - Press the button "Run workflow" in the top menu.
 
+_Figure 5. Workflow has been successfully submitted and the in the history menu the tasks are in the queue._
+![Visual](https://github.com/vagelishand/phenomenal_photo/blob/master/succefully_submission.jpg)
+
 ** By default is one. Before you run the workflow, please be sure about the maximum number of CPUs that you can use. 
 
 Now, on the right side, in 'History', you can see the progress of the workflows.
-Please note, depending on the queu, sometimes it takes several minutes before the history is visible. It is worth mentioning that  BATMAN is a Bayesian deconvolution method has high computational need. When the tasks in the history queu will be all colored in green means that the analysis will have been finished and successfully completed.
+Please note, depending on the queue, sometimes it takes several minutes before the history is visible. It is worth mentioning that  BATMAN is a Bayesian deconvolution method has high computational need. When the tasks in the history queue will be all colored in green means that the analysis will have been finished and successfully completed.
 
 ### Step 5: Export results
 
