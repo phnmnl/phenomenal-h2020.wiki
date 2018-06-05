@@ -124,12 +124,13 @@ Please note, depending on the queue, sometimes it takes several minutes before t
 - To the pop up window, give a name for the exported file.
 - Press save.
 
-Important! Before we run the workflow we have to provide it with the correct input parameters. The provided files has been modified for this Tutorial and they cannot be used as default setup files to other analysis. 
-
 If all went well you should see something that looks like the screenshot below. Galaxy will automatically try to map the available data from the history on the right to the required input parameters by the workflow tools. 
 
 _Figure 7. BATMAN Workflow results._
 ![Visual](https://github.com/vagelishand/phenomenal_photo/blob/master/Batman_results.jpg)
+
+### Comment
+Important! Before we want to run a workflow for our data, we have to provide it with the correct input parameters. The provided files has been modified for this Tutorial and they cannot be used as default setup files to other analysis. 
 
 
 <a name="3"></a>
