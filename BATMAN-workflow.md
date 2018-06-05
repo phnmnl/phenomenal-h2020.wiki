@@ -13,7 +13,7 @@ The purpose of this tutorial is to show you how to use and run BATMAN for your o
 
 The workflow has been created for the PhenoMeNal and it is available at our public instance and on deployed PhenoMeNal Cloud Research Environments (CRE).
 
-More detailed in this tutorial will be demonstrated how to:
+More detailed, in this tutorial will be demonstrated how to:
 
 - login 
 - create a workflow
