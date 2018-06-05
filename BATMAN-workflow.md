@@ -57,7 +57,7 @@ _Figure 1. Login to "PhenoMeNal galaxy"_
 <a name="step_2"></a>
 ### Step 2: Create new workflow
 - In the top main menu, select the menu item "Workflow". 
-- Create an new workflow by pressing the "plus" symbol. 
+- Create an new workflow pressing the "plus" symbol. 
 - Add name and annotation to the workflow filling the fields and press "Create".
 
 Now, the "WorkFlow Canvas" has been displayed in the middle of the page. 
