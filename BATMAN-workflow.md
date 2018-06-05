@@ -48,7 +48,7 @@ A "WorkFlow Canvas" is available.
 
 ### Step 3: Select BATMAN tool
 
-*From the left side menu, "Tool", press the sub-menu "NMR DATA ANALYSIS TOOLS" and press "NMR".
+*On left side menu, "Tool", press the sub-menu "NMR DATA ANALYSIS TOOLS" and press "NMR".
 *Press to "BATMAN" and the BATMAN tool will appear in the "Workflow Canvas"
 *On the main of "Workflow Canvas" menu, in the to of the canvas, press the cogwheel symbol
 *Press save 
@@ -85,29 +85,18 @@ The 4 white fields must be filled to run the workflow.
 
 ** By default is one. Be sure that you are eligible about the maximum number that you can use. 
 
-  
-   
-The BATMAN menu is available
-A "WorkFlow Canvas" is available. 
+Please note, depending on the queu, sometimes it takes several minutes before the history is visible. It is worth mentioning that  BATMAN is a Bayesian deconvolution method has high computational need. When the tasks in the history queu will be all colored in green means that the analysis will have been finished and successfully completed.
 
-Modify and run BATMAN tool
+### Step 5: Export results
 
+* On right side menu, "History", click on tags of green tabs. 
+* Press download icon 
+* To the pop up window, give a name to the file
+* Press save
 
+Important! before we can run the workflow we have to provide it with the correct input parameters. If all went well you should see something that looks like the screenshot below. Galaxy will automatically try to map the available data from the history on the right to the required input parameters by the workflow tools. Before we click on "Run workflow" shown in the top right corner of the page we have to correct the input parameters where needed. Carefully check if the selected files are correct, and if not, correct them as shown here.
 
- in the to of the canvas, press run
-*From the left side menu, "Tool", press the tool "Ge" upload the provided for this tutorial files   
  
-Step 2: Load the example data/ 
-The BATMAN tool need 4 files. The data for this tutorial are available to the following link:
-
-ramid - exchange file: ramidin_wd.csv, contains the values of isototopolog abundances, signal intensities, additional descriptors, and names of corresponding netCDF files, written by a mass spectrometer.
-ramid - data files (.zip): wd.zip, zip file containing the CDF files with raw data used by ramid to evaluate mas spectra of the metabolites of interest.
-iso2flux - tracing model: tracing_model.csv, with the propagation rules accounting for the transitions in carbon positions, between substrates and products, including also the correspondence between model metabolites and the measured isotopologues
-iso2flux - SBML file: sbml_model.sbml, a sbml description of the model with all metabolites involved and the reaction steps included with their corresponding stoichiometry
-iso2flux - contraints settings: constraints.csv, a file accounting for reaction fluxes, with fixed upper and lower bounds.
-escher-fluxomics - visualisation layout settings: map_w_layout.json, a file with the visualization layout settings for scheme generation"
-Download this archive and extract it on your local PC or laptop.
-
-Next is to make the data available in Galaxy. This can be done in serveral ways, for this tutorial we will be using the build-in file uploader of Galaxy. The file uploader is available in the menu on the left as the first option under "Get Data". Click on the "Upload File" link to open the pop-up. Either use the "Choose local file" option at the bottom of the pop-up, or drag and drop the files listed above from the archive (.zip) to upload the data. When done correctly, you should see the files listed as shown below.
+Step 6: Interpretation of the results   
 
 
