@@ -151,10 +151,9 @@ The structure of the provided files by this tutorial can be used as templates.
  
 - NMRdata.txt: This file contains information regarding the ppm value and real part of the NMR spectrum.
 
-- batmanoptions.txt: This file contains the necessary parameters for BATMAN function. This file contains modifications for the following parameters like ppm range, truncation threshold for negative intensities, intensity scale factor, number of burn-in iterations, thinning factor for MCMC state, etc.
+- batmanoptions.txt: This file contains the necessary parameters for BATMAN function. It contains modifications for the following parameters like ppm range, truncation threshold for negative intensities, intensity scale factor, number of burn-in iterations, thinning factor for MCMC state, etc.
  
-- multi_data_user.csv: The user can modify the parameters obtained from the online Human Metabolome Database (HMDB) version 2.5. More detailed, necessary parameters to run the BATMAN are the following, name of metabolite that the multiplets belongs to, the ppm position of the center of the multiplets, the J constant that contains the offsets in Hz for peaks of a mutiplet positioned at "pos_in_ppm", the relative intensity that corresponds to the number of protons in each multiple
-etc. 
+- multi_data_user.csv: The user can modify the parameters in the template file and specify ppm positions, and normal distribution truncation of ppm shift parameters. More detailed, this file contains information related to the ppm position of the center of the multiplets, the J constant that contains the offsets in Hz for peaks of a mutiplet positioned at "pos_in_ppm", the relative intensity that corresponds to the number of protons in each multiple etc. 
 
 - metabolitesList.csv: This file contains the metabolite names that are fitted to analysis.
 
