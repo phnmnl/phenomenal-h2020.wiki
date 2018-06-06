@@ -47,6 +47,7 @@ To run this tutorial, download following files:
 
 The files are available to [this link.](https://github.com/vagelishand/phenomenal_photo/tree/master/BATMAN_files)
 
+
 ## STEPS
 <a name="step_1"></a>
 ### Step 1: Register or login
@@ -138,3 +139,21 @@ Important! If we want to run a BATMAN workflow for our data, we have to modified
 ## VIDEO tutorial
 The presented BATMAN tutorial can be viewed in action by watching the following video tutorial:
 [![BATMAN workflow](https://github.com/phnmnl/container-batman/blob/master/BATMAN_logo.gif)](https://www.youtube.com/watch?v=pHB9pN2jXMA)
+
+## Supplementary material
+
+<a name="sup_1"></a>
+### Information about BATMAN modification files  
+## Adding parameters to BATMAN 
+
+<a name="sup_1"></a>
+It is suggested parameters of BATMAN file be added by expertise.
+It is suggested that the parameters of BATMAN file be added by expertise. 
+ 
+- batmanOptions.txt: This file contains the necessary parameters for BATMAN fuction. The structure of the provided file by this tutorial can be used as template. This file contains modifications for the following parameters like ppm range, truncation threshold for negative intensities, intensity scale factor, number of burn-in iterations, thinning factor for MCMC state, etc. 
+- multi_data.csv: The user can modify the parameters obtained from the online Human Metabolome Database (HMDB) version 2.5. More detailed, necessary parameters to run the BATMAN are the following, name of metabolite that the multiplets belongs to, the ppm position of the center of the multiplets, the J constant that contains the offsets in Hz for peaks of a mutiplet positioned at "pos_in_ppm", the relative intensity that corresponds to the number of protons in each multiple
+etc. 
+- metabolites.csv: This file contains the metabolite names that are fitted to analysis.
+
+BATMAN modification files are extensively described to [[this link  ]( https://rdrr.io/rforge/batman/man/Batman-Input.html)]
+
