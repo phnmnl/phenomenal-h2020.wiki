@@ -142,7 +142,7 @@ The presented BATMAN tutorial can be viewed in action by watching the following 
 
 
 <a name="sup_1"></a>
-### Information about BATMAN files  
+## Information about BATMAN files  
 
 It is suggested parameters of BATMAN file be added by expertise. 
 It is suggested that the parameters of BATMAN file be added by expertise.
