@@ -38,7 +38,7 @@ More detailed, in this tutorial will be demonstrated how to:
 - download results
 - visualize results.
 
-To run this tutorial, download following files:
+Also before you run this tutorial following the instructions of the session 'STEPS', download following files:
 
 - NMRdata.txt
 - batmanoptions.txt
@@ -117,7 +117,7 @@ _Figure 5. Workflow task menu._
 _Figure 6. Workflow has been successfully submitted and the tasks are in the queue in the history menu (right menu)._
 ![Visual](https://github.com/vagelishand/phenomenal_photo/blob/master/succefully_submission.jpg)
 
-Now, on the right side menu, in 'History', you can see the progress of the workflows.
+On the right side menu, in 'History', you can see the progress of the workflow.
 Please note, depending on the queue, sometimes it takes several minutes before the history is visible. It is worth mentioning that  BATMAN is a Bayesian deconvolution method has high computational needs. When the tasks in the history queue will be all colored in green means that the analysis will have been finished and successfully completed.
 <a name="step_6"></a>
 ### Step 6: Export results
