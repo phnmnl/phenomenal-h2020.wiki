@@ -50,7 +50,9 @@ The files are available to [this link.](https://github.com/vagelishand/phenomena
 ## STEPS
 <a name="step_1"></a>
 ### Step 1: Register or login
-On the welcome page of Galaxy, on the top main menu, you will find the item "Login". Please make sure you are logged in before proceeding to step two. If you don't have an account yet, you can use the registration form to request access. To get an account on the PhenoMeNal public instance please check [this link](https://github.com/phnmnl/phenomenal-h2020/wiki/How-to-register). If you proceed without an account you will not be able to import the following workflow as well as run it.
+- On the welcome page of Galaxy, on the top main menu, you will find the item "Login". 
+
+Please make sure you are logged in before proceeding to step two. If you don't have an account yet, you can use the registration form to request access. To get an account on the PhenoMeNal public instance please check [this link](https://github.com/phnmnl/phenomenal-h2020/wiki/How-to-register). If you proceed without an account you will not be able to import the following workflow as well as run it.
 
 _Figure 1. Login to "PhenoMeNal galaxy"_
 ![Visual](https://github.com/vagelishand/phenomenal_photo/blob/master/Login_galaxy.jpg)
