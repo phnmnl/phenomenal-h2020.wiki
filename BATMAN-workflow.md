@@ -11,7 +11,7 @@
 	- [Step 5: Modify and run BATMAN workflow](#step_5)
 	- [Step 6: Export results](#step_6)
 3. [VIDEO tutorial](#3)
-
+4. [Information about BATMAN files](#sup_1)
 
 <a name="1"></a>
 # **1.  Background**
@@ -144,14 +144,13 @@ The presented BATMAN tutorial can be viewed in action by watching the following 
 <a name="sup_1"></a>
 ## Information about BATMAN files  
 
-It is suggested parameters of BATMAN file be added by expertise. 
-It is suggested that the parameters of BATMAN file be added by expertise.
+It is suggested that the parameters of BATMAN files be setup by experts.
  
 The structure of the provided files by this tutorial can be used as templates. 
  
 - NMRdata.txt: This file contains information regarding the ppm value and real part of the NMR spectrum.
 
-- batmanoptions.txt: This file contains the necessary parameters for BATMAN function (ppm range, truncation threshold for negative intensities, intensity scale factor, number of burn-in iterations, thinning factor for MCMC state, etc).
+- batmanoptions.txt: This file contains the necessary parameters for BATMAN function (e.g. ppm range, truncation threshold for negative intensities, intensity scale factor, number of burn-in iterations, thinning factor for MCMC state, etc).
  
 - multi_data_user.csv: The user can modify the parameters in the template file and specify ppm positions, and normal distribution truncation of ppm shift parameters. More detailed, this file contains information related to the ppm position of the center of the multiplets, the J constant that contains the offsets in Hz for peaks of a mutiplet positioned at "pos_in_ppm", the relative intensity that corresponds to the number of protons in each multiple etc. 
 
