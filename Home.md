@@ -53,6 +53,7 @@ This section contains technical documentation for developers, both from within t
   - [Dockerfile creation](Dockerfile-Guide)
   - [Addition of containers to Jenkins](Jenkins-Guide)
   - [Container release procedures](Tool-container-release-process)
+- [How to update your software tool in PhenoMeNal](How-to-update-your-software-tool-in-PhenoMeNal)
 - [Guideline for creating a container GitHub Respository README.md](The-Guideline-for-Container-GitHub-Respository-README.md-Creation)
 - [Using Docker](Using-Docker)
 
