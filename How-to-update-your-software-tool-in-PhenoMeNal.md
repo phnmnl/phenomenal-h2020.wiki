@@ -10,7 +10,7 @@ Updating software tools requires checking in a few different places to ensure al
 * Update your software tool container
    * bump version if you change anything here (version of underlying software + version of Dockerfile)
 * Build your software tool container in Jenkins
-   * container should be built automatically once changes pushed to the container GitHub project
+   * container should be built automatically once changes are pushed to the container GitHub project
 * Update `container-k8s-galaxy-runtime` with your updated Galaxy XML and the container image tag from Jenkins)
    * clone repository (develop branch?)
    * place Galaxy XML into the correct location in container-galaxy-k8s-runtime/tools/phenomenal/
