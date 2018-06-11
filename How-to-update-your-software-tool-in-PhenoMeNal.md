@@ -7,6 +7,7 @@ Updating software tools requires checking in a few different places to ensure al
 * Update your Galaxy XML definition
 * Update your software tool container
 * Build your software tool container in Jenkins
+   * container should be built automatically once changes pushed to the container github project
 * Update `container-k8s-galaxy-runtime` with your updated Galaxy XML and the container image tag from Jenkins).
    * container-galaxy-k8s-runtime/config/phenomenal_tools2container.yaml needs the new version from the Jenkins build
 
