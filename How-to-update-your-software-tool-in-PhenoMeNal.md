@@ -5,7 +5,10 @@ If you want to add a new tool to PhenoMeNal, check in the guide "[How to make yo
 Updating software tools requires checking in a few different places to ensure all the components required to run the software tools in PhenoMeNal Galaxy work together.
 
 * Update your Galaxy XML definition
+   * bump version if you change anything here
+   * add short release note in the NEWS section of your Galaxy XML
 * Update your software tool container
+   * bump version if you change anything here (version of software / version of Dockerfile)
 * Build your software tool container in Jenkins
    * container should be built automatically once changes pushed to the container GitHub project
 * Update `container-k8s-galaxy-runtime` with your updated Galaxy XML and the container image tag from Jenkins)
