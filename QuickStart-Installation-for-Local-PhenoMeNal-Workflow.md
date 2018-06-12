@@ -39,6 +39,49 @@ $ helm repo add galaxy-helm-repo https://pcm32.github.io/galaxy-helm-charts
 
 If you delete your minikube VM with `minikube delete` for any reason, you will need to do the `helm init` step again. Otherwise, the above steps need to be done only once.
 
+# Newer galaxy-stable chart
+
+The new galaxy-stable chart uses containers based on the community docker-galaxy-stable/compose images, which bring improved Galaxy web deployment (UWGSI based with multiple threads and multiprocessor), separate web process and job handling processes and sftp access among others. This also reduces the maintenance burden for PhenoMeNal, as we mostly rely on the community for the Galaxy images and only the flavouring/tools remains to be maintained.
+
+## Building containers locally for galaxy-stable
+
+The provided script `simplified_galaxy_stable_container_creation.sh` allows you to create all the required docker images locally. This script also holds the current setup in terms of the desired commit to use from ansible-galaxy-extras config repo, the PhenoMeNal Galaxy checkout with the changes that haven't made it yet to a Galaxy release, and the correct commit to use from docker-galaxy-stable/compose. Make sure that you have made a recursive git pull of the repo (container-galaxy-phenomenal-runtime) to include submodules.
+
+To build the images, set the following env variables:
+
+```
+export CONTAINER_USER=your-dockerhub-user 
+```
+and then execute:
+
+```
+bash simplified_galaxy_stable_container_creation.sh
+```
+
+make sure that you are using a good internet connection and go an enjoy a coffee, as the first time it will take a while.
+
+In the end, the script will output something like:
+
+```
+Relevant containers:
+Web:          pcm32/galaxy-web-k8s:v18.01-pheno-dev
+Init Flavour: pcm32/galaxy-init-pheno-flavoured:v18.01-pheno-dev
+Postgres:     pcm32/galaxy-postgres:9.6.5_for_18.01
+Proftpd:      pcm32/galaxy-proftpd:for_galaxy_v18.01
+```
+
+where `pcm32` will be changed for your dockerhub user. The script will push all images to your docker account.
+
+Then, write a config yaml file like [this one](https://github.com/galaxyproject/galaxy-kubernetes/blob/5068421e2887432dc1e0eb0778e5d7ff156d865d/example_configs/galaxy-stable-phenomenal-18.01-minikube.yaml), available at https://github.com/galaxyproject/galaxy-kubernetes, where you change the repository and tag for galaxy.init.image (based on Init flavour above), galaxy.image (based on Web), postgres_for_galaxy.postgres_image and postgres_image_tag (based on Postgres) and proftpd.image.repository and tag (based on Proftpd above). The key of course is to set Web and Init flavour containers, as they will include the changes needed. After that, do:
+
+```
+helm install -f <your-config.yaml> --version 1.5.5 galaxy-helm-repo/galaxy-stable
+```
+
+Please note that we are working on version 2.0 with the Galaxy community and it will bring a lot of changes in terms of variable naming.
+
+# Older galaxy chart
+
 ## Deploy for developers in minikube
 
 Here we deploy Galaxy using helm injecting a path where your Galaxy development files (config and tools) are sitting, through the `development_folder` variable. The `development_folder` variable needs to point to the folder where you have the Galaxy `config` and `tools` folders, for development purposes. This could be, for instance, the directory resulting from `git clone https://github.com/phnmnl/container-galaxy-k8s-runtime`, which will contain a `config` and a `tools` folder populated with the adequate files. **The deployment will fail if you use a directory that doesn't contain the expected files.**
