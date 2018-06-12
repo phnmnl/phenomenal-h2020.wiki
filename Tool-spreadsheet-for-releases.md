@@ -12,4 +12,4 @@ We suggest that the release manager duplicates the created for Cerebellin (highl
 
 * Needs new release for <release-name>: A manually set column by the developer of the container or the release managers that defines whether a new release needs to be done for the tool container, to be later fixed on Galaxy. This is used for some status counts.
 
-The summary tab aims to be a place where you can capture time snapshots of the state of the release (see examples there for Cerebellin). This could be replicated for each new release.
+The summary tab aims to be a place where you can capture time snapshots of the state of the release (see examples there for [Cerebellin](https://docs.google.com/spreadsheets/d/1EOiszG8BjzdfJoY5tr7Zg0-0wVOJLHdkpaZw9_8c0jU/edit#gid=1816966185)). This could be replicated for each new release.
