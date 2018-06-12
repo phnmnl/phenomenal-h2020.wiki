@@ -1,4 +1,4 @@
-The [spreasheet](https://docs.google.com/spreadsheets/d/1A4GBzIeBuiR49gt_zOIi5hlT8P-s1w4F24VfxeA7_ng/edit#gid=1816966185) for container releases contains all relevant data for tracking the container release process in a single place. It draws information directly from Jenkins (builds data) and GitHub (revisions and changes on the different branches), as well as the intended state.
+The [spreadsheet](https://docs.google.com/spreadsheets/d/1A4GBzIeBuiR49gt_zOIi5hlT8P-s1w4F24VfxeA7_ng/edit#gid=1816966185) for container releases contains all relevant data for tracking the container release process in a single place. It draws information directly from Jenkins (builds data) and GitHub (revisions and changes on the different branches), as well as the intended state.
 
 # For a new Release
 
