@@ -47,6 +47,7 @@ This section contains technical documentation for developers, both from within t
 ### Public release information
 - [Schedule](Release-information)
 - [Galaxy release procedure](Galaxy-Release-Procedure)
+- [Tool spreadsheet](Tool-spreadsheet-for-releases)
 
 ### Guidelines for tool developers
 - [How to make your software tool available through PhenoMeNal](How-to-make-your-software-tool-available-through-PhenoMeNal), including:
