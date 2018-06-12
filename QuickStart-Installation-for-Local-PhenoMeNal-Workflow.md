@@ -45,7 +45,8 @@ The new galaxy-stable chart uses containers based on the community docker-galaxy
 
 ## Building containers locally for galaxy-stable
 
-The provided script `simplified_galaxy_stable_container_creation.sh` allows you to create all the required docker images locally. This script also holds the current setup in terms of the desired commit to use from ansible-galaxy-extras config repo, the PhenoMeNal Galaxy checkout with the changes that haven't made it yet to a Galaxy release, and the correct commit to use from docker-galaxy-stable/compose. Make sure that you have made a recursive git pull of the repo (container-galaxy-phenomenal-runtime) to include submodules.
+The script `simplified_galaxy_stable_container_creation.sh` provided as part of `container-galaxy-k8s-runtime
+` allows you to create all the required docker images locally. This script also holds the current setup in terms of the desired commit to use from ansible-galaxy-extras config repo, the PhenoMeNal Galaxy checkout with the changes that haven't made it yet to a Galaxy release, and the correct commit to use from docker-galaxy-stable/compose. Make sure that you have made a recursive git pull of the repo (container-galaxy-phenomenal-runtime) to include submodules.
 
 To build the images, set the following env variables:
 
