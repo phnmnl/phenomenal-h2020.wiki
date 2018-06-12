@@ -8,7 +8,7 @@ Updating software tools requires checking in a few different places to ensure al
    * bump version if you change anything here
    * add short release note in the NEWS section of your Galaxy XML
 * Update your software tool container
-   * bump version if you change anything here (version of underlying software + version of Dockerfile)
+   * bump version if you change anything here (version of underlying software + version of Dockerfile). Please follow versioning conventions available on the container creation guide (TODO please link to that guide).
 * Build your software tool container in Jenkins
    * container should be built automatically once changes are pushed to the container GitHub project
 * Update `container-k8s-galaxy-runtime` with your updated Galaxy XML and the container image tag from Jenkins)
