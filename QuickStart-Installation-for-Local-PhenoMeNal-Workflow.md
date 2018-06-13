@@ -46,7 +46,13 @@ The new galaxy-stable chart uses containers based on the community docker-galaxy
 ## Building containers locally for galaxy-stable
 
 The script `simplified_galaxy_stable_container_creation.sh` provided as part of `container-galaxy-k8s-runtime
-` allows you to create all the required docker images locally. This script also holds the current setup in terms of the desired commit to use from ansible-galaxy-extras config repo, the PhenoMeNal Galaxy checkout with the changes that haven't made it yet to a Galaxy release, and the correct commit to use from docker-galaxy-stable/compose. Make sure that you have made a recursive git pull of the repo (`git clone --recurse-submodules  https://github.com/phnmnl/container-galaxy-k8s-runtime.git`) to include submodules.
+` allows you to create all the required docker images locally. This script also holds the current setup in terms of the desired commit to use from ansible-galaxy-extras config repo, the PhenoMeNal Galaxy checkout with the changes that haven't made it yet to a Galaxy release, and the correct commit to use from docker-galaxy-stable/compose. Make sure that you have made a recursive git pull of the repo to include submodules and that you update the submodule when changing branches:
+
+```
+git clone --recurse-submodules  https://github.com/phnmnl/container-galaxy-k8s-runtime.git
+git checkout feature/<where-you-are-working>
+git submodule update
+```
 
 To build the images, set the following env variables:
 
@@ -71,7 +77,9 @@ Postgres:     pcm32/galaxy-postgres:9.6.5_for_18.01
 Proftpd:      pcm32/galaxy-proftpd:for_galaxy_v18.01
 ```
 
-where `pcm32` will be changed for your dockerhub user. The script will push all images to your docker account.
+where `pcm32` will be changed for your dockerhub user (tags might be different as well, depending on how old this doc is). The script will push all images to your docker account.
+
+## Run new helm chart with your containers
 
 Then, write a config yaml file like [this one](https://github.com/galaxyproject/galaxy-kubernetes/blob/5068421e2887432dc1e0eb0778e5d7ff156d865d/example_configs/galaxy-stable-phenomenal-18.01-minikube.yaml), available at https://github.com/galaxyproject/galaxy-kubernetes, where you change the repository and tag for galaxy.init.image (based on Init flavour above), galaxy.image (based on Web), postgres_for_galaxy.postgres_image and postgres_image_tag (based on Postgres) and proftpd.image.repository and tag (based on Proftpd above). The key of course is to set Web and Init flavour containers, as they will include the changes needed. After that, do:
 
@@ -79,7 +87,7 @@ Then, write a config yaml file like [this one](https://github.com/galaxyproject/
 helm install -f <your-config.yaml> --version 1.5.5 galaxy-helm-repo/galaxy-stable
 ```
 
-Please note that we are working on version 2.0 with the Galaxy community and it will bring a lot of changes in terms of variable naming.
+Please note that we are working on version 2.0.0 of the Helm chart with the Galaxy community and it will bring a lot of changes in terms of variable naming.
 
 # Older galaxy chart
 
