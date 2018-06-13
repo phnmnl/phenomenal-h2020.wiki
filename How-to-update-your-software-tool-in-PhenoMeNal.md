@@ -15,7 +15,7 @@ Updating software tools requires checking in a few different places to ensure al
    * clone repository (develop branch?)
    * if you changed your Galaxy XML, place it into the correct location in container-galaxy-k8s-runtime/tools/phenomenal/
    * container-galaxy-k8s-runtime/config/phenomenal_tools2container.yaml needs the new version tag from the Jenkins build (or "latest")
-   * **Important:** Test your changes in Galaxy. Please refer to "[QuickStart Installation for Local PhenoMeNal Workflow](QuickStart-Installation-for-Local-PhenoMeNal-Workflow)"
+   * **Important:** Test your changes in Galaxy. Please refer to "[QuickStart Installation for Local PhenoMeNal Workflow](QuickStart-Installation-for-Local-PhenoMeNal-Workflow)" to setup a local testing environment via minikube.
    * perform pull request to integrate your changes in the official PhenoMeNal develop branch of container-galaxy-k8s-runtime
 
 **Note 1:** This reference manual only tells you how to make your updated tool available in the develop branch used for testing and development. To freeze your tool changes and make them available in a release you still need to make your changes available in the stable branch. Please see [Tool container release process](Tool-container-release-process).
