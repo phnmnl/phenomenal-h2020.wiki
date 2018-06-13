@@ -53,7 +53,7 @@ To build the images, set the following env variables:
 ```
 export CONTAINER_USER=your-dockerhub-user 
 ```
-and then execute:
+log in via `docker login` and then execute:
 
 ```
 bash simplified_galaxy_stable_container_creation.sh
