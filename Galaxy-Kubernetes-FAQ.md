@@ -14,6 +14,11 @@ Traceback (most recent call last):
     raise HTTPError(resp.status_code, payload["message"])
 HTTPError: jobs.batch "galaxy-1" is forbidden: User "system:serviceaccount:default:default" cannot get jobs.batch in the namespace "default"
 ```
+Usually these messages can be retrieved by running 
+```
+supervisorctl tail -5000 galaxy:handler0 stderr
+```
+in the Galaxy pod on one of the job handlers (here: handler0, alternative: handler1)
 
   * **A:** This probably a misconfiguration of the RBAC settings. Make sure that you called the helm repo (galaxy or galaxy-stable) with rbac_needed=true variable.
 
