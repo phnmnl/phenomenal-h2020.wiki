@@ -75,4 +75,4 @@ This section contains technical documentation for developers, both from within t
 - [de.NBI Summer school cloud computing 2017](de.NBI-summer-school-2017-on-cloud-computing)
 
 
-If you aim to contribute to this wiki, please read the [wiki contribution guidelines](Wiki-contribution-guidelines) before making changes.
+If you aim to contribute to this wiki, please read the [wiki contribution guidelines](Wiki-contribution-guidelines) before making changes. 
