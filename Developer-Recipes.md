@@ -58,13 +58,6 @@ OR for Galaxy 18.01 migration:
 helm install --set galaxy_image="my-galaxy",galaxy_image_tag="",galaxy_image_registry="",pv_minikube="yes",galaxy_pull_policy="IfNotPresent",log_file_to_track="galaxy.log" galaxy-helm-repo/galaxy
 ```
 
-Please note! If your tools are not executed, and remain waiting in Galaxy you should check the Galaxy pod log file as described below. It may be the permissions are not set correctly, if so please run the following commands:
-
-```
-kubectl delete --ignore-not-found clusterrolebinding permissive-binding
-kubectl create clusterrolebinding permissive-binding --clusterrole=cluster-admin --user=admin --user=kubelet --group=system:serviceaccounts
-```
-
 It takes a while for Galaxy to start. You can open up the Galaxy instance being launched in your browser with:
 ```
 open http://$(minikube ip):30700
@@ -76,6 +69,13 @@ kubectl get pods  # to get the pod name. Should be something like galaxy-k8s-aha
 kubectl logs -f galaxy-k8s-ahash  # replace galaxy-k8s-ahash with your galaxy pod
 ```
 to view the live logs being written to `stdout`.
+
+Please note! If your tools are not executed, and remain waiting in Galaxy you should check the Galaxy pod log file as described above. It may be the permissions are not set correctly, if so please run the following commands:
+
+```
+kubectl delete --ignore-not-found clusterrolebinding permissive-binding
+kubectl create clusterrolebinding permissive-binding --clusterrole=cluster-admin --user=admin --user=kubelet --group=system:serviceaccounts
+```
 
 If you want to restart your Galaxy runtime container, do somethings like:
 ```
