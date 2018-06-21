@@ -58,6 +58,13 @@ OR for Galaxy 18.01 migration:
 helm install --set galaxy_image="my-galaxy",galaxy_image_tag="",galaxy_image_registry="",pv_minikube="yes",galaxy_pull_policy="IfNotPresent",log_file_to_track="galaxy.log" galaxy-helm-repo/galaxy
 ```
 
+Please note! If your tools are not executed, and remain waiting in Galaxy you should check the Galaxy pod log file as described below. It may be the permissions are not set correctly, if so please run the following commands:
+
+```
+kubectl delete --ignore-not-found clusterrolebinding permissive-binding
+kubectl create clusterrolebinding permissive-binding --clusterrole=cluster-admin --user=admin --user=kubelet --group=system:serviceaccounts
+```
+
 It takes a while for Galaxy to start. You can open up the Galaxy instance being launched in your browser with:
 ```
 open http://$(minikube ip):30700
