@@ -28,6 +28,9 @@ We could also replace Fluentd by Fluent Bit, which is a lighter log forwarder bu
 
 When you will access Kibana for the first time, you need to configure your first index. If you did not change Fluentd's default configuration, the index name/pattern is `logstash-YYYY-MM-DD`. You can use a wildcard to catch all index beginning with `logstash-` by using `logstash-*`.
 
+Example - What button to push in the panel?
+
+
 # Monitoring the Cluster
 Monitoring an application's current state is one of the most effective ways to anticipate problems and discover bottlenecks in a production environment. Yet it is also currently one of the biggest challenges faced by almost all software development organizations.
 
