@@ -10,7 +10,7 @@ Why bother setting up such a stack of tools when a user can just run `docker log
 
 ## The Elastichsearch, Fluentd, Kibana (EFK) Stack
 
-![Simplified schema of an EFK](https://blog.ptrk.io/content/images/2018/04/elk.png)
+![Simplified schema of an EFK](images/infrastructure/elk.png)
 
 Basically, [Elasticsearch](https://www.elastic.co/products/elasticsearch) is a search engine that is responsible for storing our logs and allowing for them to be queried. [Fluentd](https://www.fluentd.org/) sends log messages from Kubernetes to Elasticsearch, whereas [Kibana](https://www.elastic.co/products/kibana) is a graphical interface for viewing and querying the logs stored in Elasticsearch.
 
