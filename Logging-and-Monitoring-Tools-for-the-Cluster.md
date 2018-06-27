@@ -24,13 +24,6 @@ could be both in-memory or on-disk. Last but not least, its memory footprint is 
 
 We could also replace Fluentd by Fluent Bit, which is a lighter log forwarder but has fewer functionalities than the first one.
 
-## Kibana's First Access - Basic Setup
-
-When you will access Kibana for the first time, you need to configure your first index. If you did not change Fluentd's default configuration, the index name/pattern is `logstash-YYYY-MM-DD`. You can use a wildcard to catch all index beginning with `logstash-` by using `logstash-*`.
-
-Example - What button to push in the panel?
-
-
 # Monitoring the Cluster
 Monitoring an application's current state is one of the most effective ways to anticipate problems and discover bottlenecks in a production environment. Yet it is also currently one of the biggest challenges faced by almost all software development organizations.
 
@@ -87,13 +80,23 @@ In such a file password for all various dashboard are usually listed under the `
 
 **Note:** Such secrets are carefully encrypted before being ingested into the related Kubernetes' namespaces.
 
+## Kibana's First Access - Basic Setup
+
+When you will access Kibana for the first time, as first and foremost step, **you need to configure your first index in order to retrieve data from Elasticsearch indices for things like visualizations.** If you did not change Fluentd's default configuration, the index name/pattern is `logstash-YYYY-MM-DD`. You can use a wildcard to catch all index beginning with `logstash-...` by using `logstash-*`.
+
+Next you can specify some settings, in particular it is highly recommended to setup a "_Time Filter field name_" by usually selecting the default suggested one: `@timestamp` . Finally click on the blue button "_Create index pattern_". Once confirmed, you should be displayed with a list of the found _Fields_ associated to the just created index. Usually logs files follow the json syntax, thus _Data_ are represented by name/value pairs. The _Fields_ are none other than the _name_ (or _key_ if you will) from all the various pairs collected up to a certain moment in your instance.
+
+Finally, on the left navigation panel click on "_Discover_" in order to start see the logs being collected. 
+
+Here you can find the official [getting started for Kibana](https://www.elastic.co/guide/en/kibana/6.2/getting-started.html). 
+
 ## Grafana First Access - Basic Setup
 
 When you will access Grafana for the first time, some basic configuration is required. As explained in the paragraph above, you will be initially requested to enter the username and password before attempting to do any setup. Once successfully logged in, then the primarily configuration is to add a so called "_Data Source_". Like we mentioned earlier, Grafana is a web dashboard for visualizing time series data collected by a data source (i.e. Prometheus in our specific case, but Grafana can work with several others).
 
-The procedure is quite straightforward:
+The procedure is quite straightforward. On the Home you will be shown with a top panel suggesting first setup actions:
 
-  - Click on "Add data source" button.
+  - Click on "Add data source" button. (**Note: if you have already added a source, then such button will be labeled differently cause the action have been already completed once.**)
   - Enter an helpful and meaningful name for such source.
   - Select "_Prometheus_" from the "_Type_" drop-down menu.
   - Under the "_HTTP_" section, the "_URL_" field represents the source address from where data will be collected. Thus, enter your `prometheus-server`'s host IP (do not forget to place `http://` before, e.g. `http://prometheus.34.244.118.105.nip.io`). Regarding the field "_Access_", you can leave selected the default option (which at the current used version should be "_Server(Default)_").
@@ -117,3 +120,37 @@ For both the aforementioned steps, we would like to recommend the following coup
 
   - **Specifically about the procedures of adding a Data Source and import a Dashboard:** https://youtu.be/jxNRXslYmrU?t=18m42s (**NOTE:** Web GUI is slightly older in such video, thus some differences will be noticed).
   - **The official Grafana's Youtube Screencasts playlist:** https://www.youtube.com/playlist?list=PLDGkOdUX1Ujo3wHw9-z5Vo12YLqXRjzg2
+
+As well as the official [getting started for Grafana](http://docs.grafana.org/guides/getting_started/).
+
+# How to Use the Logging and Monitoring Tools' Interfaces
+As stated at the beginning of this Wiki, logging and monitoring tools can help you understand what is happening inside your cluster, anticipate problems and discover bottlenecks. In order words, having a well equipped armory in order to deal with one of the oldest yet necessary IT ritual of all: debugging.
+
+Let's image that something was wrong with one of the running dockerized applications. How could one look for logs specific to such docker container? Thanks to the EFK stack this should be "relatively" easy. Among the various features, Kibana allows to perform query in order to retrieve valuable info from the gathered logs.
+
+By having Fluentd deployed as a [DaemonSet](https://kubernetes.io/docs/concepts/workloads/controllers/daemonset/) which spawns a pod on each node that reads logs generated by kubelet, container runtime and containers installed, then among the available _Fields_ one should most likely find many related to the Kubernetes environment of course. For example:  `kubernetes.namespace_name`,  `kubernetes.pod_name`, `kubernetes.container_name`, `kubernetes.labels.app`, `kubernetes.hosts`, etc...
+
+**NOTE: In order for Kibana to be able to visualize any logs generated by containers, it is assumed that the latter have been at least correctly started and have run for a while, otherwise no logs will be available.**
+
+Therefore, let's suppose for instance that we want to look for logs associated to the docker container related to the Galaxy application. By knowing its docker's name (which should be something like `galaxy-k8s`), we could then perform a simple query in Kibana in order to get all those logs which are a match, as shown in this screenshot:
+
+(Enter related screenshot)
+
+Once all the match have been returned, by clicking on one of them you will see all the related details displayed in a more human readable fashion (i.e. a table). Nonetheless the original Json format is available as well. More often than not, a user debugging would be likely interested in messages of any kind which usually are represented by the value associated to the field `"log":` , as shown here:
+
+(Enter related screenshot)
+
+This is a good place where to start. However, an abundance of very useful information are gathered in such Kubernetes' logs, so it's definitely worthy to go through them in order to get a broader perspective for any cluster resources such as a pod, container, etc...
+
+Last but not least, what about the monitoring tools? Grafana is essentially a visualization layer to display metrics stored in the Prometheus time-series database. Instead of writing queries directly into the Prometheus server, you use Grafana UI boards to query metrics from Prometheus server at an interval that you choose at the top-right corner of the Grafana Dashboard and displays them graphically in its Dashboard as a whole. The Grafana's community has developed some quite useful dashboard tailored for Kubernetes (whose IDs have been mentioned in the above section), e.g. to query metrics related to specifically pods, deployment and/or the all nodes.
+
+Thence, let's imagine that something funky was going on with the Kibana's pod memory usage. Thanks to a tailored Grafana's dashboard (ID: 5327) that specifically fetches metrics about Kubernetes' pods, a user can filter by the namespace and/or pod's name to start gathering metrics about its memory usage for example:
+
+(Enter related screenshot)
+
+Same theory goes for CPU or disk usage, storage spikes or even application exceptions, or simply put any important DevOps' practice and procedure. The features offered by the combination of tools such as Prometheus and Grafana are pretty ample. 
+
+For more advanced scenarios to be built with Kibana and Grafana, we recommend deep diving into their official documentations available at the following URLs:
+
+- [Kibana's Docs](https://www.elastic.co/guide/en/kibana/6.2/index.html)
+- [Grafana's Docs](http://docs.grafana.org/)
