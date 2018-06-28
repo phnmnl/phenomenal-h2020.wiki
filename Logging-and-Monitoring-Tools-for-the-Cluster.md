@@ -149,7 +149,7 @@ Thence, let's imagine that something funky was going on with the Kibana's pod me
 ![Example of querying metrics for pods in Grafana](images/infrastructure/01-Grafana-pod-monitoring.png)
 (**Right-click with the mouse and select "View Image"**)
 
-Same theory goes for CPU or disk usage, storage spikes or even application exceptions, or simply put any important DevOps' practice and procedure. The features offered by the combination of tools such as Prometheus and Grafana are pretty ample. 
+Same theory goes for CPU or disk usage, storage spikes, even application exceptions or simply put any important DevOps' practice and procedure. The features offered by the combination of tools such as Prometheus and Grafana are pretty ample. 
 
 For more advanced scenarios to be built with Kibana and Grafana, we recommend deep diving into their official documentations available at the following URLs:
 
