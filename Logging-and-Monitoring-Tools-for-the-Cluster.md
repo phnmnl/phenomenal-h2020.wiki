@@ -87,7 +87,7 @@ When you will access Kibana for the first time, as first and foremost step, **yo
 Next you can specify some settings, in particular it is highly recommended to setup a "_Time Filter field name_" by usually selecting the default suggested one: `@timestamp` . Finally click on the blue button "_Create index pattern_". Once confirmed, you should be displayed with a list of the found _Fields_ associated to the just created index. Usually logs files follow the json syntax, thus _Data_ are represented by name/value pairs. The _Fields_ are none other than the _name_ (or _key_ if you will) from all the various pairs collected up to a certain moment in your instance.
 
 ![Create an Index in Kibana](images/infrastructure/01-Kibana-create-Index.png)
-(Right-click with the mouse and select "View Image")
+(**Right-click with the mouse and select "View Image"**)
 
 Finally, on the left navigation panel click on "_Discover_" in order to start see the logs being collected. 
 
@@ -138,7 +138,7 @@ By having Fluentd deployed as a [DaemonSet](https://kubernetes.io/docs/concepts/
 Therefore, let's suppose for instance that we want to look for logs associated to the docker container related to the Galaxy application. By knowing its docker's name (which should be something like `galaxy-k8s`), we could then perform a simple query in Kibana in order to get all those logs which are a match. Once all the match have been returned, by clicking on one of them you will see all the related details displayed in a more human readable fashion (i.e. a table). Nonetheless the original Json format is available as well. More often than not, a user debugging would be likely interested in messages of any kind which usually are represented by the value associated to the field `"log":` , as shown here:
 
 ![Example of querying logs in Kibana](images/infrastructure/02-Kibana-query-logs.png)
-(Right-click with the mouse and select "View Image")
+(**Right-click with the mouse and select "View Image"**)
 
 This is a good place where to start. However, an abundance of very useful information are gathered in such Kubernetes' logs, so it's definitely worthy to go through them in order to get a broader perspective for any cluster resources such as a pod, container, etc...
 
@@ -147,7 +147,7 @@ Last but not least, what about the monitoring tools? Grafana is essentially a vi
 Thence, let's imagine that something funky was going on with the Kibana's pod memory usage. Thanks to a tailored Grafana's dashboard (ID: 5327) that specifically fetches metrics about Kubernetes' pods, a user can filter by the namespace and/or pod's name to start gathering metrics about its memory usage for example:
 
 ![Example of querying metrics for pods in Grafana](images/infrastructure/01-Grafana-pod-monitoring.png)
-(Right-click with the mouse and select "View Image")
+(**Right-click with the mouse and select "View Image"**)
 
 Same theory goes for CPU or disk usage, storage spikes or even application exceptions, or simply put any important DevOps' practice and procedure. The features offered by the combination of tools such as Prometheus and Grafana are pretty ample. 
 
