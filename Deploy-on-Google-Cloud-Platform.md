@@ -43,12 +43,12 @@ You need to save your credentials file as....
 - **`glusternode_disk_size`**: Size in GB, default `20` is enough for normal deployments
 - **`glusternode_extra_disk_size`**: disk size of the fileserver disk in GB (depending on the size of your dataset)
 
-*Edge configuration (optional)*
+*Edge configuration (**optional**)*
 - **`edge_count`**: number of egde nodes to be created
 - **`edge_flavor`**: an instance flavor for the edge nodes
 - **`edge_disk_size`**: Size in GB, default `20` is enough for normal deployments
 
-*Cloudflare (optional)* - See: KubeNow [Cloudflare documentation.](http://kubenow.readthedocs.io/en/latest/getting_started/install-core.html#cloudflare-account-configuration)
+*Cloudflare (**optional**)* - See: KubeNow [Cloudflare documentation.](http://kubenow.readthedocs.io/en/latest/getting_started/install-core.html#cloudflare-account-configuration)
 - **`use_cloudflare`**: wether you want to use cloudflare as dns provider
 - **`cloudflare_email`**: the mail that you used to register your Cloudflare account
 - **`cloudflare_token`**: an authentication token that you can generate from the Cloudflare web interface
