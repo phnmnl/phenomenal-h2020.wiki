@@ -4,9 +4,9 @@ This tutorial provides an overview of the steps involved in setting up a CRE on 
 
 ## **Google cloud specific prerequisites**
 
- - You have enabled the Google Compute Engine API: API Manager > Library > Compute Engine API > Enable
+ - You have enabled the Google Compute Engine API: API Manager > Library > Compute Engine API > Enable [Detailed instructions here](https://github.com/phnmnl/phenomenal-h2020/wiki/How-to-obtain-GCE-credentials)
 
- - You have created and downloaded a service account file for your GCE project: Api manager > Credentials > Create credentials > Service account key
+ - You have created and downloaded a service account file for your GCE project: Api manager > Credentials > Create credentials > Service account key [Detailed instructions here](https://github.com/phnmnl/phenomenal-h2020/wiki/How-to-obtain-GCE-credentials)
 
 ## **Configuration**
 
