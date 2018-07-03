@@ -40,7 +40,8 @@ You need to save your credentials file as....
 *Gluster configuration*
 - **`glusternode_count`**: number of egde nodes to be created (1 - 3 depending on preferred replication factor)
 - **`glusternode_flavor`**: an instance flavor for the glusternodes
-- **`glusternode_extra_disk_size`**: disk size of the fileserver size in GB
+- **`glusternode_disk_size`**: Size in GB, default `20` is enough for normal deployments
+- **`glusternode_extra_disk_size`**: disk size of the fileserver disk in GB (depending on the size of your dataset)
 
 *Edge configuration (optional)*
 - **`edge_count`**: number of egde nodes to be created
