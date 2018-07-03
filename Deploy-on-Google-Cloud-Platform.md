@@ -29,6 +29,7 @@ You need to save your credentials file as....
 
 *Master configuration*
 - **`master_flavor`**: an instance flavor for the master
+- **`master_disk_size`**: Size in GB, default `20` is enough for normal deployments
 - **`master_as_edge`**: master is acting as gateway for accessing services
 
 *Node configuration*
