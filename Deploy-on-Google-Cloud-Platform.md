@@ -24,7 +24,7 @@ Inside this configuration directory you will need to edit the file `config.tfvar
 
 *Google credentials*
 You need to save your credentials file as....
-- **`gce_project`**: your project id (e.g. ``strange-animal-111222``)
+- **`gce_project`**: your project id (e.g. `strange-animal-111222`)
 - **`gce_zone`**: Some [GCE zone](https://cloud.google.com/compute/docs/regions-zones/) for your deployment (e.g. ``europe-west1-b``)
 
 *Master configuration*
@@ -48,11 +48,16 @@ You need to save your credentials file as....
 - **`edge_flavor`**: an instance flavor for the edge nodes
 - **`edge_disk_size`**: Size in GB, default `20` is enough for normal deployments
 
-*Cloudflare (**optional**)* - See: KubeNow [Cloudflare documentation.](http://kubenow.readthedocs.io/en/latest/getting_started/install-core.html#cloudflare-account-configuration)
+*Cloudflare (**optional**)* - See: KubeNow [Cloudflare documentation.](http://kubenow.readthedocs.io/en/stable/advanced_topics/cloudflare-dns.html)
 - **`use_cloudflare`**: wether you want to use cloudflare as dns provider
 - **`cloudflare_email`**: the mail that you used to register your Cloudflare account
 - **`cloudflare_token`**: an authentication token that you can generate from the Cloudflare web interface
 - **`cloudflare_domain`**: a zone that you created in your Cloudflare account. This typically matches your domain name (e.g. somedomain.com)
+- **`cloudflare_subdomain`**: "a subdomain for this deployment"
+
+*Cloudflare proxy (**optional**)* - See: KubeNow [Cloudflare proxy documentation.](http://kubenow.readthedocs.io/en/stable/advanced_topics/cloudflare-proxied.html)
+- **`cloudflare_proxied:`**: to proxy or not, e.g. ``true``
+- **`cloudflare_record_texts`**: name on services to be proxied
 
 *Galaxy* - (In the `provision` sub-section of the config.tfvars config file)
 - **`galaxy_admin_email`**: the local galaxy admin (you?)
