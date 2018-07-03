@@ -1,5 +1,5 @@
 # General concept of Jenkins
-## What/Why is Jenkins?
+## What/Why Jenkins?
 As software developers, we would love to focus more on writing code and have less worries about testing and deployment. This is exactly what Jenkins helps us achieve!
 Jenkins makes software project testing and deployment automatic!
 
