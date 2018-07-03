@@ -22,9 +22,10 @@ Inside this configuration directory you will need to edit the file `config.tfvar
 *Cluster*
 - **`cluster_prefix`**: every resource in your tenancy will be named with this prefix
 
-- **`gce_credentials_file`**: path to your service account file
-- **`gce_region`**: the zone for your project (e.g. ``europe-west1-b``)
-- **`gce_project`**: your project id
+*Google credentials*
+You need to save your credentials file as....
+- **`gce_project`**: your project id (e.g. ``strange-animal-111222``)
+- **`gce_zone`**: Some [GCE zone](https://cloud.google.com/compute/docs/regions-zones/) for your deployment (e.g. ``europe-west1-b``)
 
 *Master configuration*
 - **`master_flavor`**: an instance flavor for the master
