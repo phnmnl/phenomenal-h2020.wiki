@@ -45,7 +45,8 @@ You need to save your credentials file as....
 
 *Edge configuration (optional)*
 - **`edge_count`**: number of egde nodes to be created
-- **`edge_iflavor`**: an instance flavor for the edge nodes
+- **`edge_flavor`**: an instance flavor for the edge nodes
+- **`edge_disk_size`**: Size in GB, default `20` is enough for normal deployments
 
 *Cloudflare (optional)* - See: KubeNow [Cloudflare documentation.](http://kubenow.readthedocs.io/en/latest/getting_started/install-core.html#cloudflare-account-configuration)
 - **`use_cloudflare`**: wether you want to use cloudflare as dns provider
