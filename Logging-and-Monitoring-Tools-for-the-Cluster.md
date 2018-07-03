@@ -74,7 +74,7 @@ logmon        prometheus-server              prometheus.34.244.118.105.nip.io   
 ```
 
 
-Copy one of the Ingresses' Hosts listed in your output and paste it in a browser window. You will be prompted with a pop-up dialogue box asking for credentials. You can find them in the `config.tfvars` file generated when you initialize your working directory with the command `kn init provider my-deployment`.
+Copy one of the `logmon` Ingresses' Hosts listed in your output and paste it in a browser window. You will be prompted with a pop-up dialogue box asking for credentials. You can find them in the `config.tfvars` file generated when you initialize your working directory with the command `kn init provider my-deployment`.
 
 In such a file password for all various dashboard are usually listed under the `provision` block ([check here for further documentation](https://kubenow.readthedocs.io/en/latest/advanced_topics/provision.html)), specifically in the `extra_vars` field of an `action` block. Password can be of course customized. However, strong password are required to be used otherwise during the initialization of the cluster a pre-init check will return an error informing that the password/s saved in the  `config.tfvars` file is/are too weak.
 
