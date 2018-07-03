@@ -30,11 +30,12 @@ You need to save your credentials file as....
 *Master configuration*
 - **`master_flavor`**: an instance flavor for the master
 - **`master_disk_size`**: Size in GB, default `20` is enough for normal deployments
-- **`master_as_edge`**: master is acting as gateway for accessing services
+- **`master_as_edge`**: master is acting as gateway for accessing services (leave `true` if you are unsure)
 
 *Node configuration*
 - **`node_count`**: number of Kubernetes nodes to be created (no floating IP is needed for these nodes)
 - **`node_flavor`**: an instance flavor name for the Kubernetes nodes
+- **`node_disk_size`**: Size in GB, default `20` is enough for normal deployments
 
 *Gluster configuration*
 - **`glusternode_count`**: number of egde nodes to be created (1 - 3 depending on preferred replication factor)
