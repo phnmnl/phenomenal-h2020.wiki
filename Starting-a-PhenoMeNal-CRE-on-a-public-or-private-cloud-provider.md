@@ -5,7 +5,7 @@ This tutorial is designed to help users to set up a PhenoNeNal CRE on [Amazon](h
 ## Prerequisites
 
 The only prerequisite that need to be installed on your local machine is:
-- [Docker](https://www.docker.com/community-edition) to run the container with all other dependencies (needed by kn command line client). [Install instructions](https://www.docker.com/community-edition)
+- [Docker](https://www.docker.com/community-edition) to run the container with all other dependencies (needed by kn command line client). [Install instructions.](https://www.docker.com/community-edition)
 
 ## Install KubeNow command line client that includes the PhenoMeNal plugin
 
