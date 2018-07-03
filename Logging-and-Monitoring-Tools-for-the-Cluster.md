@@ -82,7 +82,7 @@ In such a file password for all various dashboard are usually listed under the `
 
 ## Kibana's First Access - Basic Setup
 
-When you will access Kibana for the first time, as first and foremost step, **you need to configure your first index in order to retrieve data from Elasticsearch indices for things like visualizations.** If you did not change Fluentd's default configuration, the index name/pattern is `logstash-YYYY-MM-DD`. You can use a wildcard to catch all index beginning with `logstash-...` by using `logstash-*`.
+When you will access Kibana for the first time, as explained in the paragraph above, you will be initially requested to enter the username and password before attempting to do any setup. Once successfully logged in, **the first and foremost step as user is to configure an index in order to retrieve data from Elasticsearch indices for things like visualizations.** If Fluentd's default configuration has not be changed, then the index name/pattern is `logstash-YYYY-MM-DD`. The wildcard `logstash-*` for matching all index beginning with `logstash-...` is recommended.
 
 Next you can specify some settings, in particular it is highly recommended to setup a "_Time Filter field name_" by usually selecting the default suggested one: `@timestamp` . Finally click on the blue button "_Create index pattern_". Once confirmed, you should be displayed with a list of the found _Fields_ associated to the just created index. Usually logs files follow the json syntax, thus _Data_ are represented by name/value pairs. The _Fields_ are none other than the _name_ (or _key_ if you will) from all the various pairs collected up to a certain moment in your instance.
 
