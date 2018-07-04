@@ -23,7 +23,7 @@ Inside this configuration directory you will need to edit the file `config.tfvar
 - **`cluster_prefix`**: every resource in your tenancy will be named with this prefix
 
 *Google credentials*
-You need to save your credentials file as....
+- **`gce_credentials_file`**: You need to save your GCE service account file as `service-account.json` in config-dir
 - **`gce_project`**: your project id (e.g. `strange-animal-111222`)
 - **`gce_zone`**: Some [GCE zone](https://cloud.google.com/compute/docs/regions-zones/) for your deployment (e.g. ``europe-west1-b``)
 
@@ -37,13 +37,13 @@ You need to save your credentials file as....
 - **`node_flavor`**: an instance flavor name for the Kubernetes nodes
 - **`node_disk_size`**: Size in GB, default `20` is enough for normal deployments
 
-*Gluster configuration*
+*Gluster configuration* - See: KubeNow [Edge documentation.](https://kubenow.readthedocs.io/en/stable/advanced_topics/glusterfs-nodes.html)
 - **`glusternode_count`**: number of egde nodes to be created (1 - 3 depending on preferred replication factor)
 - **`glusternode_flavor`**: an instance flavor for the glusternodes
 - **`glusternode_disk_size`**: Size in GB, default `20` is enough for normal deployments
 - **`glusternode_extra_disk_size`**: disk size of the fileserver disk in GB (depending on the size of your dataset)
 
-*Edge configuration (**optional**)*
+*Edge configuration (**optional**)* - See: KubeNow [Edge documentation.](https://kubenow.readthedocs.io/en/stable/advanced_topics/edge-nodes.html)
 - **`edge_count`**: number of egde nodes to be created
 - **`edge_flavor`**: an instance flavor for the edge nodes
 - **`edge_disk_size`**: Size in GB, default `20` is enough for normal deployments
