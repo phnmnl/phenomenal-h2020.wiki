@@ -59,17 +59,17 @@ Inside this configuration directory you will need to edit the file `config.tfvar
 - **`cloudflare_proxied:`**: to proxy or not, e.g. ``true``
 - **`cloudflare_record_texts`**: name on services to be proxied
 
-In the **provision** sub-section of the `config.tfvars` config file you can edit the following parameters: (Also see KubeNow [Provisioning documentation.](https://kubenow.readthedocs.io/en/master/advanced_topics/provision.html))
+In the *provision* sub-section of the `config.tfvars` config file you can edit the following parameters: (Also see KubeNow [Provisioning documentation.](https://kubenow.readthedocs.io/en/master/advanced_topics/provision.html))
 
-*Galaxy* - ()
+*Galaxy*
 - **`galaxy_admin_email`**: the local galaxy admin (you?)
 - **`galaxy_admin_password`**: min 6 characters admin password
 
-*Jupyter* - (In the `provision` sub-section of the config.tfvars config file)
+*Jupyter*
 In the provision-section of the config.tfvars config file
 - **`jupyter_password`**: password for your notebook
 
-*Kubernetes dashboard* - (In the `provision` sub-section of the config.tfvars config file)
+*Kubernetes dashboard*
 In the provision-section of the config.tfvars config file
 - **`dashboard_username`**: username to access your kubernetes dashboard
 - **`dashboard_password`**: password for your kubernetes dashboard
