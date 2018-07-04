@@ -1,13 +1,13 @@
 This tutorial provides an overview of the steps involved in setting up a CRE on the European Open Science Cloud (EOSC) using command-line.
 
-**Note:** Please follow [[Starting a PhenoMeNal CRE on a public or private cloud provider|Starting-a-PhenoMeNal-CRE-on-a-public-or-private-cloud-provider]] for the general prerequisites for a deployment on a private of public cloud provider. 
+**Note:** Please follow [[Starting a PhenoMeNal CRE on a public or private cloud provider|Starting-a-PhenoMeNal-CRE-on-a-public-or-private-cloud-provider]] for the general prerequisites for a deployment on a private of public cloud provider.
 
 ## **EOSC specific prerequisites**
 
 First, if you not already is a member, then you need join a (EGI)-Virtual Organization that have resources on the EGI-FedCloud. - For examplel Elixir research Infrastructure (https://www.elixir-europe.org/intranet)
 
 Then you can go on creating an openstack (Currently only EOSC openstack clouds are supported) configuration directory:
-    
+
     kn --preset phenomenal init openstack my-vre-config-dir
     cd my-vre-config-dir
 
@@ -42,50 +42,54 @@ Inside this configuration directory you will need to edit the file `config.tfvar
 
 *Cluster*
 - **`cluster_prefix`**: every resource in your tenancy will be named with this prefix
-
-*Network*
-
-To list available networks you can use command `kn openstack network list`
-
-- **`external_network_uuid`**: the uuid of the external network in the OpenStack tenancy - usually this is called `ext-net` or `public`, to find out you either look in your openstack web interface or via terminal command `neutron net-list`. [Here is the link to a detailed detailed guide of how to list networks in the KubeNow documentation](http://kubenow.readthedocs.io/en/stable/getting_started/bootstrap.html#bootstrap-kubernetes)
+- **`external_network_uuid`**: the uuid of the external network in the OpenStack tenancy - usually this is called `ext-net` or `public`, to find out you either look in your openstack web interface or via terminal command `kn openstack network list`. [Here is the link to a detailed detailed guide of how to list networks in the KubeNow documentation](http://kubenow.readthedocs.io/en/master/getting_started/bootstrap.html#bootstrap-kubernetes)
 - **`floating_ip_pool`**: a floating IP pool name (this is usually the name of the external network, see parameter above)
 - **`dns_nameservers`**: (optional, only needed if you want to use other dns-servers than default 8.8.8.8 and 8.8.4.4)
 
 *Master configuration*
-
-To list available flavors you can use command `kn openstack flavor list`
-
-- **`master_flavor`**: an instance flavor for the master - [Here is the link to the detailed guide of how to list flavors in the KubeNow documentation](http://kubenow.readthedocs.io/en/stable/getting_started/bootstrap.html#bootstrap-kubernetes) of how to list and find available flavors in your OpenStack teenancy.
+- **`master_flavor`**: an instance flavor for the master - [Here is the link to the detailed guide of how to list flavors in the KubeNow documentation](http://kubenow.readthedocs.io/en/master/getting_started/bootstrap.html#bootstrap-kubernetes) of how to list and find available flavors in your OpenStack teenancy.
 - **`master_as_edge`**: master is acting as gateway for accessing services
 
 *Node configuration*
 - **`node_count`**: number of Kubernetes nodes to be created (no floating IP is needed for these nodes)
 - **`node_flavor`**: an instance flavor name for the Kubernetes nodes
 
-*Gluster configuration*
+*Gluster configuration* - See: KubeNow [Gluster documentation.](https://kubenow.readthedocs.io/en/master/advanced_topics/glusterfs-nodes.html)
 - **`glusternode_count`**: number of egde nodes to be created (1 - 3 depending on preferred replication factor)
 - **`glusternode_flavor`**: an instance flavor for the glusternodes
-- **`glusternode_extra_disk_size`**: disk size of the fileserver size in GB
+- **`glusternode_extra_disk_size`**: disk size of the fileserver disk in GB (depending on the size of your dataset)
 
 *Edge configuration (optional)*
 - **`edge_count`**: number of egde nodes to be created
 - **`edge_flavor`**: an instance flavor for the edge nodes
 
-*Cloudflare (optional)* - See: KubeNow [Cloudflare documentation.](http://kubenow.readthedocs.io/en/latest/getting_started/install-core.html#cloudflare-account-configuration)
+*Cloudflare (**optional**)* - See: KubeNow [Cloudflare documentation.](http://kubenow.readthedocs.io/en/master/advanced_topics/cloudflare-dns.html)
 - **`use_cloudflare`**: wether you want to use cloudflare as dns provider
 - **`cloudflare_email`**: the mail that you used to register your Cloudflare account
 - **`cloudflare_token`**: an authentication token that you can generate from the Cloudflare web interface
 - **`cloudflare_domain`**: a zone that you created in your Cloudflare account. This typically matches your domain name (e.g. somedomain.com)
+- **`cloudflare_subdomain`**: "a subdomain for this deployment"
 
-*Galaxy* - (In the `provision` sub-section of the config.tfvars config file)
+*Cloudflare proxy (**optional**)* - See: KubeNow [Cloudflare proxy documentation.](http://kubenow.readthedocs.io/en/master/advanced_topics/cloudflare-proxied.html)
+- **`cloudflare_proxied:`**: to proxy or not, e.g. ``true``
+- **`cloudflare_record_texts`**: name on services to be proxied
+
+In the *provision* sub-section of the `config.tfvars` config file you can edit the following parameters: (Also see KubeNow [Provisioning documentation.](https://kubenow.readthedocs.io/en/master/advanced_topics/provision.html))
+
+*Galaxy*
 - **`galaxy_admin_email`**: the local galaxy admin (you?)
 - **`galaxy_admin_password`**: min 6 characters admin password
 
-*Jupyter* - (In the `provision` sub-section of the config.tfvars config file)
+*Jupyter*
 In the provision-section of the config.tfvars config file
 - **`jupyter_password`**: password for your notebook
 
-*Kubernetes dashboard* - (In the `provision` sub-section of the config.tfvars config file)
+*Luigi*
+In the provision-section of the config.tfvars config file
+- **`luigi_username`**: username to access your luigi service
+- **`luigi_password`**: password for your luigi service
+
+*Kubernetes dashboard*
 In the provision-section of the config.tfvars config file
 - **`dashboard_username`**: username to access your kubernetes dashboard
 - **`dashboard_password`**: password for your kubernetes dashboard
@@ -119,6 +123,5 @@ In the provision-section of the config.tfvars config file
 
     kn destroy
 
-## PhenoMeNal help and support
+# PhenoMeNal help and support
 [For feedback and help](http://phenomenal-h2020.eu/home/help/)
-
