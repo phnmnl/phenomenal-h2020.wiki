@@ -1,6 +1,6 @@
 This tutorial provides an overview of the steps involved in setting up a CRE on a local server (bare metal) using command-line.
 
-**Note**: Please follow [[Starting a PhenoMeNal CRE on a public or private cloud provider|Starting-a-PhenoMeNal-CRE-on-a-public-or-private-cloud-provider]] for the general prerequisites for a deployment on a private of public cloud provider. 
+**Note**: Please follow [[Starting a PhenoMeNal CRE on a public or private cloud provider|Starting-a-PhenoMeNal-CRE-on-a-public-or-private-cloud-provider]] for the general prerequisites for a deployment on a private of public cloud provider.
 
 # Deploy on Bare metal (KVM)
 
@@ -27,33 +27,45 @@ Inside this configuration directory you will need to edit the file `config.tfvar
 - **`cluster_prefix`**: every resource in your tenancy will be named with this prefix
 
 *Master configuration*
-- **`master_as_edge`**: master is acting as gateway for accessing services
 - **`master_vcpu`**: number of virtual cpu:s to assign
 - **`master_memory`**: size of memory to assign (in Megabyte, MB)
+- **`master_as_edge`**: master is acting as gateway for accessing services
 
 *Storage configuration*
 - **`master_extra_disk_size`**: an extra virtual disk image is created and attached to VM as storage for PhenoMenal services
 
-*Cloudflare (optional)* - See: KubeNow [Cloudflare documentation.](http://kubenow.readthedocs.io/en/latest/getting_started/install-core.html#cloudflare-account-configuration)
+*Cloudflare (**optional**)* - See: KubeNow [Cloudflare documentation.](http://kubenow.readthedocs.io/en/master/advanced_topics/cloudflare-dns.html)
 - **`use_cloudflare`**: wether you want to use cloudflare as dns provider
 - **`cloudflare_email`**: the mail that you used to register your Cloudflare account
 - **`cloudflare_token`**: an authentication token that you can generate from the Cloudflare web interface
 - **`cloudflare_domain`**: a zone that you created in your Cloudflare account. This typically matches your domain name (e.g. somedomain.com)
+- **`cloudflare_subdomain`**: "a subdomain for this deployment"
 
-*Galaxy* - (In the `provision` sub-section of the config.tfvars config file)
+*Cloudflare proxy (**optional**)* - See: KubeNow [Cloudflare proxy documentation.](http://kubenow.readthedocs.io/en/master/advanced_topics/cloudflare-proxied.html)
+- **`cloudflare_proxied:`**: to proxy or not, e.g. ``true``
+- **`cloudflare_record_texts`**: name on services to be proxied
+
+In the *provision* sub-section of the `config.tfvars` config file you can edit the following parameters: (Also see KubeNow [Provisioning documentation.](https://kubenow.readthedocs.io/en/master/advanced_topics/provision.html))
+
+*Galaxy*
 - **`galaxy_admin_email`**: the local galaxy admin (you?)
 - **`galaxy_admin_password`**: min 6 characters admin password
 
-*Jupyter* - (In the `provision` sub-section of the config.tfvars config file)
+*Jupyter*
 In the provision-section of the config.tfvars config file
 - **`jupyter_password`**: password for your notebook
 
-*Kubernetes dashboard* - (In the `provision` sub-section of the config.tfvars config file)
+*Luigi*
+In the provision-section of the config.tfvars config file
+- **`luigi_username`**: username to access your luigi service
+- **`luigi_password`**: password for your luigi service
+
+*Kubernetes dashboard*
 In the provision-section of the config.tfvars config file
 - **`dashboard_username`**: username to access your kubernetes dashboard
 - **`dashboard_password`**: password for your kubernetes dashboard
 
-*Pachyderm + Minio (optional)*
+*Pachyderm + Minio (optional)* - See: [Pachyderm tutorial with MTBLS data](https://github.com/phnmnl/MTBLS233-Pachyderm)
 - **`pachyderm_release_name`**: a release name for the Pachyderm service
 - **`pachyderm_etcd_pvc_size`**: storage dedicated for etcd (In GB)
 - **`minio_release_name`**: release name for the Minio service
@@ -72,12 +84,7 @@ In the provision-section of the config.tfvars config file
     Jupyter        = http://notebook.<your-prefix>.<yourdomain>
     Luigi          = http://luigi.<your-prefix>.<yourdomain>
     Kube-dashboard = http://dashboard.<your-prefix>.<yourdomain>
-    Pachyderm      = ssh into the master node and install patchctl:
-
-    curl -o /tmp/pachctl.deb -L https://github.com/pachyderm/pachyderm/releases/download/v1.6.6/pachctl_1.6.6_amd64.deb && sudo dpkg -i /tmp/pachctl.deb
-
-  Please note that the `pachctl` version should correspond with the pachd service version. For more information please consult: http://pachyderm.readthedocs.io/en/latest/index.html. You can see an example on how to create pipelines here: https://github.com/pharmbio/MTBLS233-Pachyderm
-
+    Pachyderm      = ssh into the master node and use pachctl. Pachyderm tutorial: https://github.com/phnmnl/MTBLS233-Pachyderm
 
   and if you want to ssh into the master node:
 
