@@ -69,6 +69,11 @@ In the *provision* sub-section of the `config.tfvars` config file you can edit t
 In the provision-section of the config.tfvars config file
 - **`jupyter_password`**: password for your notebook
 
+*Luigi*
+In the provision-section of the config.tfvars config file
+- **`luigi_username`**: username to access your luigi service
+- **`luigi_password`**: password for your luigi service
+
 *Kubernetes dashboard*
 In the provision-section of the config.tfvars config file
 - **`dashboard_username`**: username to access your kubernetes dashboard
