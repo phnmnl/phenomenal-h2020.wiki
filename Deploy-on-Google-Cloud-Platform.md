@@ -37,7 +37,7 @@ Inside this configuration directory you will need to edit the file `config.tfvar
 - **`node_flavor`**: an instance flavor name for the Kubernetes nodes
 - **`node_disk_size`**: Size in GB, default `20` is enough for normal deployments
 
-*Gluster configuration* - See: KubeNow [Edge documentation.](https://kubenow.readthedocs.io/en/stable/advanced_topics/glusterfs-nodes.html)
+*Gluster configuration* - See: KubeNow [Gluster documentation.](https://kubenow.readthedocs.io/en/stable/advanced_topics/glusterfs-nodes.html)
 - **`glusternode_count`**: number of egde nodes to be created (1 - 3 depending on preferred replication factor)
 - **`glusternode_flavor`**: an instance flavor for the glusternodes
 - **`glusternode_disk_size`**: Size in GB, default `20` is enough for normal deployments
