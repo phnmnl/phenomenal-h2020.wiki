@@ -37,25 +37,25 @@ Inside this configuration directory you will need to edit the file `config.tfvar
 - **`node_flavor`**: an instance flavor name for the Kubernetes nodes
 - **`node_disk_size`**: Size in GB, default `20` is enough for normal deployments
 
-*Gluster configuration* - See: KubeNow [Gluster documentation.](https://kubenow.readthedocs.io/en/stable/advanced_topics/glusterfs-nodes.html)
+*Gluster configuration* - See: KubeNow [Gluster documentation.](https://kubenow.readthedocs.io/en/master/advanced_topics/glusterfs-nodes.html)
 - **`glusternode_count`**: number of egde nodes to be created (1 - 3 depending on preferred replication factor)
 - **`glusternode_flavor`**: an instance flavor for the glusternodes
 - **`glusternode_disk_size`**: Size in GB, default `20` is enough for normal deployments
 - **`glusternode_extra_disk_size`**: disk size of the fileserver disk in GB (depending on the size of your dataset)
 
-*Edge configuration (**optional**)* - See: KubeNow [Edge documentation.](https://kubenow.readthedocs.io/en/stable/advanced_topics/edge-nodes.html)
+*Edge configuration (**optional**)* - See: KubeNow [Edge documentation.](https://kubenow.readthedocs.io/en/master/advanced_topics/edge-nodes.html)
 - **`edge_count`**: number of egde nodes to be created
 - **`edge_flavor`**: an instance flavor for the edge nodes
 - **`edge_disk_size`**: Size in GB, default `20` is enough for normal deployments
 
-*Cloudflare (**optional**)* - See: KubeNow [Cloudflare documentation.](http://kubenow.readthedocs.io/en/stable/advanced_topics/cloudflare-dns.html)
+*Cloudflare (**optional**)* - See: KubeNow [Cloudflare documentation.](http://kubenow.readthedocs.io/en/master/advanced_topics/cloudflare-dns.html)
 - **`use_cloudflare`**: wether you want to use cloudflare as dns provider
 - **`cloudflare_email`**: the mail that you used to register your Cloudflare account
 - **`cloudflare_token`**: an authentication token that you can generate from the Cloudflare web interface
 - **`cloudflare_domain`**: a zone that you created in your Cloudflare account. This typically matches your domain name (e.g. somedomain.com)
 - **`cloudflare_subdomain`**: "a subdomain for this deployment"
 
-*Cloudflare proxy (**optional**)* - See: KubeNow [Cloudflare proxy documentation.](http://kubenow.readthedocs.io/en/stable/advanced_topics/cloudflare-proxied.html)
+*Cloudflare proxy (**optional**)* - See: KubeNow [Cloudflare proxy documentation.](http://kubenow.readthedocs.io/en/master/advanced_topics/cloudflare-proxied.html)
 - **`cloudflare_proxied:`**: to proxy or not, e.g. ``true``
 - **`cloudflare_record_texts`**: name on services to be proxied
 
