@@ -19,7 +19,7 @@ Inside this configuration directory you will need to edit the file `config.tfvar
 
 *Cluster*
 - **`cluster_prefix`**: every resource in your tenancy will be named with this prefix
-- **`external_network_uuid`**: the uuid of the external network in the OpenStack tenancy - usually this is called `ext-net` or `public`, to find out you either look in your openstack web interface or via terminal command `neutron net-list`. [Here is the link to a detailed detailed guide of how to list networks in the KubeNow documentation](http://kubenow.readthedocs.io/en/master/getting_started/bootstrap.html#bootstrap-kubernetes)
+- **`external_network_uuid`**: the uuid of the external network in the OpenStack tenancy - usually this is called `ext-net` or `public`, to find out you either look in your openstack web interface or via terminal command `kn openstack network list`. [Here is the link to a detailed detailed guide of how to list networks in the KubeNow documentation](http://kubenow.readthedocs.io/en/master/getting_started/bootstrap.html#bootstrap-kubernetes)
 - **`floating_ip_pool`**: a floating IP pool name (this is usually the name of the external network, see parameter above)
 - **`dns_nameservers`**: (optional, only needed if you want to use other dns-servers than default 8.8.8.8 and 8.8.4.4)
 
