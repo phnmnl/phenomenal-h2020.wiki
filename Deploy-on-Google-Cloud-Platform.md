@@ -24,7 +24,7 @@ Inside this configuration directory you will need to edit the file `config.tfvar
 
 *Google credentials*
 - **`gce_credentials_file`**: You need to save your GCE service account file as `service-account.json` in config-dir
-- **`gce_project`**: your project id (e.g. `strange-animal-111222`)
+- **`gce_project`**: your project id (e.g. `strange-animal-111222`) - Can be found in your GCE service account file
 - **`gce_zone`**: Some [GCE zone](https://cloud.google.com/compute/docs/regions-zones/) for your deployment (e.g. ``europe-west1-b``)
 
 *Master configuration*
