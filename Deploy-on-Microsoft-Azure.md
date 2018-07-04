@@ -1,6 +1,6 @@
-This tutorial provides an overview of the steps involved in setting up a CRE on Azure using command-line.  
+This tutorial provides an overview of the steps involved in setting up a CRE on Azure using command-line.
 
-**Note**: Please follow [[Starting a PhenoMeNal CRE on a public or private cloud provider|Starting-a-PhenoMeNal-CRE-on-a-public-or-private-cloud-provider]] for the general prerequisites for a deployment on public or private cloud provider. 
+**Note**: Please follow [[Starting a PhenoMeNal CRE on a public or private cloud provider|Starting-a-PhenoMeNal-CRE-on-a-public-or-private-cloud-provider]] for the general prerequisites for a deployment on public or private cloud provider.
 
 ## **Azure specific prerequisites**
 
@@ -34,30 +34,42 @@ Inside this configuration directory you will need to edit the file `config.tfvar
 - **`node_count`**: number of Kubernetes nodes to be created (no floating IP is needed for these nodes)
 - **`node_vm_size`**: the vm size for the Kubernetes nodes (e.g. ``Standard_DS2_v2``)
 
-*Gluster configuration*
+*Gluster configuration* - See: KubeNow [Gluster documentation.](https://kubenow.readthedocs.io/en/master/advanced_topics/glusterfs-nodes.html)
 - **`glusternode_count`**: number of egde nodes to be created (1 - 3 depending on preferred replication factor)
 - **`glusternode_vm_size`**: the vm size for the glusternodes
-- **`glusternode_extra_disk_size`**: disk size of the fileserver size in GB
+- **`glusternode_extra_disk_size`**: disk size of the fileserver disk in GB (depending on the size of your dataset)
 
 *Edge configuration (optional)*
 - **`edge_count`**: number of egde nodes to be created
 - **`edge_vm_size`**: the vm size for the the edge nodes
 
-*Cloudflare (optional)* - See: KubeNow [Cloudflare documentation.](http://kubenow.readthedocs.io/en/latest/getting_started/install-core.html#cloudflare-account-configuration)
+*Cloudflare (**optional**)* - See: KubeNow [Cloudflare documentation.](http://kubenow.readthedocs.io/en/master/advanced_topics/cloudflare-dns.html)
 - **`use_cloudflare`**: wether you want to use cloudflare as dns provider
 - **`cloudflare_email`**: the mail that you used to register your Cloudflare account
 - **`cloudflare_token`**: an authentication token that you can generate from the Cloudflare web interface
 - **`cloudflare_domain`**: a zone that you created in your Cloudflare account. This typically matches your domain name (e.g. somedomain.com)
+- **`cloudflare_subdomain`**: "a subdomain for this deployment"
 
-*Galaxy* - (In the `provision` sub-section of the config.tfvars config file)
+*Cloudflare proxy (**optional**)* - See: KubeNow [Cloudflare proxy documentation.](http://kubenow.readthedocs.io/en/master/advanced_topics/cloudflare-proxied.html)
+- **`cloudflare_proxied:`**: to proxy or not, e.g. ``true``
+- **`cloudflare_record_texts`**: name on services to be proxied
+
+In the *provision* sub-section of the `config.tfvars` config file you can edit the following parameters: (Also see KubeNow [Provisioning documentation.](https://kubenow.readthedocs.io/en/master/advanced_topics/provision.html))
+
+*Galaxy*
 - **`galaxy_admin_email`**: the local galaxy admin (you?)
 - **`galaxy_admin_password`**: min 6 characters admin password
 
-*Jupyter* - (In the `provision` sub-section of the config.tfvars config file)
+*Jupyter*
 In the provision-section of the config.tfvars config file
 - **`jupyter_password`**: password for your notebook
 
-*Kubernetes dashboard* - (In the `provision` sub-section of the config.tfvars config file)
+*Luigi*
+In the provision-section of the config.tfvars config file
+- **`luigi_username`**: username to access your luigi service
+- **`luigi_password`**: password for your luigi service
+
+*Kubernetes dashboard*
 In the provision-section of the config.tfvars config file
 - **`dashboard_username`**: username to access your kubernetes dashboard
 - **`dashboard_password`**: password for your kubernetes dashboard

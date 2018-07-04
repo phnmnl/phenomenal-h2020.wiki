@@ -46,6 +46,13 @@ Inside this configuration directory you will need to edit the file `config.tfvar
 - **`edge_instance_type`**: an instance flavor for the edge nodes
 - **`edge_disk_size`**: Size in GB, default `20` is enough for normal deployments
 
+*Cloudflare (**optional**)* - See: KubeNow [Cloudflare documentation.](http://kubenow.readthedocs.io/en/master/advanced_topics/cloudflare-dns.html)
+- **`use_cloudflare`**: wether you want to use cloudflare as dns provider
+- **`cloudflare_email`**: the mail that you used to register your Cloudflare account
+- **`cloudflare_token`**: an authentication token that you can generate from the Cloudflare web interface
+- **`cloudflare_domain`**: a zone that you created in your Cloudflare account. This typically matches your domain name (e.g. somedomain.com)
+- **`cloudflare_subdomain`**: "a subdomain for this deployment"
+
 *Cloudflare proxy (**optional**)* - See: KubeNow [Cloudflare proxy documentation.](http://kubenow.readthedocs.io/en/master/advanced_topics/cloudflare-proxied.html)
 - **`cloudflare_proxied:`**: to proxy or not, e.g. ``true``
 - **`cloudflare_record_texts`**: name on services to be proxied
