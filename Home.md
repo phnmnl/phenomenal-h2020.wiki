@@ -7,7 +7,7 @@ The PhenoMeNal infrastructure is available for deployment on public/private clou
 - [Introduction to PhenoMeNal](Introduction-to-PhenoMeNal)
 - [PhenoMeNal and the e-infrastructure landscape](Phenomenal-eInfrastructure-Landscape)
 - [Introduction to PhenoMeNal architecture and components](Overview-of-PhenoMeNal-Architecture-and-Components)
-- [[PhenoMeNal security approach]]
+- [Security Approach in PhenoMeNal](Security-Approach-in-PhenoMeNal)
 - [Vocabulary and definitions in PhenoMeNal](Vocabulary-and-definitions-in-PhenoMeNal)
 
 ### Creating PhenoMeNal Cloud Research Environments
