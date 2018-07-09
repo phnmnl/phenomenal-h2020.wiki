@@ -15,9 +15,9 @@ Generally speaking, there exist two main approaches in order to achieve federati
 
 It can be achieved by providing two major building blocks:
 
-* Sync resources across clusters: Federation provides the ability to keep resources in multiple clusters in sync. For example, you can ensure that the same deployment exists in multiple clusters.
+I. **Sync resources across clusters**: Federation provides the ability to keep resources in multiple clusters in sync. For example, you can ensure that the same deployment exists in multiple clusters.
 
-* Cross cluster discovery: Federation provides the ability to auto-configure DNS servers and load balancers with backends from all clusters. For example, you can ensure that a global VIP or DNS record can be used to access backends from multiple clusters.
+II. **Cross cluster discovery**: Federation provides the ability to auto-configure DNS servers and load balancers with backends from all clusters. For example, you can ensure that a global VIP or DNS record can be used to access backends from multiple clusters.
 
 Some other use cases that federation enables are:
 
