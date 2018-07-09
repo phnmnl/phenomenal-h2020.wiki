@@ -21,12 +21,16 @@ Conversion notes:
 
 **Original contributors**: Ola Spjuth, Pablo Moreno, Marco Capuccini, Anders Larsson, Jon Ander Novella, Kristian Peters, Matteo Carone
 
+[Background and challenges](#background-and-challenges)
+The PhenoMeNal approach to security
+Potential attacks
+ELSI/GDPR approach
+Security Roadmap
+Security Review
 
-[TOC]
 
 
-
-## Background and challenges {#background-and-challenges}
+## Background and challenges
 
 Scientific research is rapidly moving towards cloud computing, especially in computationally intensive areas like physics and life sciences. Work traditionally carried out in High Performance Computer Systems (HPC), inside secure intranets, is now also increasingly migrating to decentralized data centers run by various cloud providers. As such, security concerns that were deemed less relevant due to running inside a private network are now brought into the light. 
 
@@ -37,7 +41,7 @@ When users launch a PhenoMeNal VRE, they instantiate and configure a virtual inf
 Items below marked with _ROADMAP_ are not yet in place and is to be considered for implementation based on prioritization.
 
 
-## The PhenoMeNal approach to security {#the-phenomenal-approach-to-security}
+## The PhenoMeNal approach to security
 
 **General approach**
 
@@ -102,7 +106,7 @@ Analysis tools in PhenoMeNal are available as software containers. The actual to
     *   Security could be further improved by only allowing for CI system/user to push. _ROADMAP_
 
 
-## Potential attacks {#potential-attacks}
+## Potential attacks
 
 Because the network to the VRE is encrypted and it is only reachable by http/https/ssh ports, we consider the largest potential risks to be from the long-running services offering a web UI/API. These are protected by passwords, however if attacker manages to acquire this master password or gain access via code injection, then attacker could potentially exploit security holes in the services (e.g. Galaxy, Jupyter) and possibly take over the cluster.
 
@@ -125,7 +129,7 @@ Because the network to the VRE is encrypted and it is only reachable by http/htt
     *   Cloudflare has some protection in place for this
 
 
-## ELSI/GDPR approach {#elsi-gdpr-approach}
+## ELSI/GDPR approach
 
 Phenomenal provides an e-infrastructure which can be used by researchers worldwide to process and analyse metabolomics and related data. As such, there are ethical, legal and social implications (ELSI) of its use. Importantly, the EU has recently adopted new legislation, the General Data Protection Regulation ([GDPR](https://www.eugdpr.org/)) coming into legal force on 25th May 2018. The new regulation replaces previous EU data protection legislation, and has additional restrictions and much larger penalties for infringement. PhenoMeNal has been designed to accommodate cases where sensitive data needs to be processed. In particular the key design principles flowing from ELSI considerations are:
 
@@ -144,7 +148,7 @@ Phenomenal provides an e-infrastructure which can be used by researchers worldwi
         *   Regulation (EU) 2016/679 of the European Parliament and of the Council of 27 April 2016 on the protection of natural persons with regard to the processing of personal data and on the free movement of such data, and repealing Directive 95/46/EC (General Data Protection Regulation).
 
 
-## Security Roadmap {#security-roadmap}
+## Security Roadmap
 
 This list contains aspects in PhenoMeNal that are relevant from a security perspective. This list is not ordered here but is for public discussion and prioritization into the development process.
 
@@ -175,7 +179,7 @@ This list contains aspects in PhenoMeNal that are relevant from a security persp
 *   Set up CIDR rules at the cloud provider that asks traffic to come only proxied from cloudflare.
 
 
-## Security Review {#security-review}
+## Security Review
 
 A security discussion/review was conducted between the PhenoMeNal H2020 project (http://phenomenal-h2020.eu/) and NeIC-Tryggve2 (https://neic.no/tryggve2/) experts as well as other invited experts. The objective was to discuss the security approach taken by PhenoMeNal, to evaluate current status, identify the biggest risks, and to offer advice on future activities to strengthen the security in the project components. A summary of the outcome is available: TBC
 
