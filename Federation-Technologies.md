@@ -1,4 +1,3 @@
-![Work In Progress...](https://www.thedebutanteball.com/wp-content/uploads/2016/11/work-in-progress.jpg)
 
 # Federation - What Does It Mean
 In Information Technology Federation is principally related to the networking domain and refers to a model for establishing a large scale and diverse infrastructure for applications. This mostly occurs by making different computing entities adhering to a certain standard of operations in a collective manner to facilitate communication.
