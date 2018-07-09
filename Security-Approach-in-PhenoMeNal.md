@@ -15,10 +15,6 @@ Conversion notes:
 * Source doc: https://docs.google.com/open?id=1ZraLOuTUIe7pcC812qh-eC3wArqNJ-r_WrzwV8kmSzk
 ----->
 
-
-
-# Security approach in PhenoMeNal
-
 **Original contributors**: Ola Spjuth, Pablo Moreno, Marco Capuccini, Anders Larsson, Jon Ander Novella, Kristian Peters, Matteo Carone
 
 - [Background and challenges](#background-and-challenges)
