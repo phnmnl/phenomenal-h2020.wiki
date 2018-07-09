@@ -7,6 +7,7 @@ The PhenoMeNal infrastructure is available for deployment on public/private clou
 - [Introduction to PhenoMeNal](Introduction-to-PhenoMeNal)
 - [PhenoMeNal and the e-infrastructure landscape](Phenomenal-eInfrastructure-Landscape)
 - [Introduction to PhenoMeNal architecture and components](Overview-of-PhenoMeNal-Architecture-and-Components)
+- [[PhenoMeNal security approach]]
 - [Vocabulary and definitions in PhenoMeNal](Vocabulary-and-definitions-in-PhenoMeNal)
 
 ### Creating PhenoMeNal Cloud Research Environments
@@ -71,8 +72,9 @@ This section contains technical documentation for developers, both from within t
 ### Guidelines for portal developers
 - [PhenoMeNal Portal Infrastructure](PhenoMeNal-Portal-Infrastructure)
 
-### Technical tutorials
+### Technical documents and tutorials
 - [de.NBI Summer school cloud computing 2017](de.NBI-summer-school-2017-on-cloud-computing)
-
+- [Logging and Monitoring Tools](Logging-and-Monitoring-Tools-for-the-Cluster)
+- [Data and Compute Federation in PhenoMeNal](Federation-Technologies)
 
 If you aim to contribute to this wiki, please read the [wiki contribution guidelines](Wiki-contribution-guidelines) before making changes. 
