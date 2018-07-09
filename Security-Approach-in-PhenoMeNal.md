@@ -21,14 +21,12 @@ Conversion notes:
 
 **Original contributors**: Ola Spjuth, Pablo Moreno, Marco Capuccini, Anders Larsson, Jon Ander Novella, Kristian Peters, Matteo Carone
 
-[Background and challenges](#background-and-challenges)
-[The PhenoMeNal approach to security](#the-PhenoMeNal-approach-to-security)
-[Potential attacks](#Potential-attacks)
-[ELSI/GDPR approach]
-[Security Roadmap]
-[Security Review]
-
-
+- [Background and challenges](#background-and-challenges)
+- [The PhenoMeNal approach to security](#the-phenomenal-approach-to-security)
+- [Potential attacks](#potential-attacks)
+- [ELSI/GDPR approach](#elsi-gdpr-approach)
+- [Security Roadmap](#security-roadmap)
+- [Security Review](#security-review)
 
 ## Background and challenges
 
