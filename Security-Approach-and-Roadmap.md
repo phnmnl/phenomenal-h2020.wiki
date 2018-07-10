@@ -82,7 +82,7 @@ Kubernetes is used for container orchestration. PhenoMeNal relies on KubeAdm for
 *   Galaxy
     *   How do we secure Galaxy? Galaxy has essentially a user-passwd mechanism only. It could be attached to more complex user management / security schemes.
 *   Jupyter is not run in privileged mode, so is confined to its container. However Jupyter exposes a terminal that is root on container.
-*   Luigi provides a web interface which only allows for inspecting what is running. It is not protected by a password, we could add basic AUTH. _ROADMAP_
+*   Luigi provides a web interface which only allows for inspecting what is running. It is secured with basic auth behind https and a non-trivial password.
 *   Pachyderm can only be reached via SSH into the master node.
 *   We currently offer the possibility to deploy Kubernetes dashboard, which can expose certain low level access to the cluster that can easily compromise it or the running services. It is however secured with basic auth behind https and a non-trivial password.
 *   As mentioned above, we only allow strong master passwords for all long-running services.
@@ -151,8 +151,6 @@ This list contains aspects in PhenoMeNal that are relevant from a security persp
 
 *   Set up network between Cloudflare and VRE is with encryption in the KubeNow deployment script.
     *   This should be doable without too much work.
-*   Strengthen Luigi web interface with a password, e.g. basic AUTH.
-    *   Probably not too important. Can only inspect what is running.
 *   Containers should be signed and VRE should only allow to install signed containers.
     *   It would probably be more for reproducibility purposes than security.
 *   Security could be improved if all accepted containers came from the same, secure, hardened base container that is continuously patched.
