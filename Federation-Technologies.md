@@ -159,12 +159,8 @@ In such a file password for all various dashboard are usually listed under the `
 **Note:** Such secrets are carefully encrypted before being ingested into the related Kubernetes' namespaces.
 
 # How to Configure Federation Sharing in Owncloud
-To do: add steps and some screenshots from live instance
-
-
-For the aforementioned steps, we would like to recommend the official [documentation](https://doc.owncloud.org/server/latest/admin_manual/configuration/files/federated_cloud_sharing_configuration.html?highlight=federation)
+We would like to recommend the official [documentation](https://doc.owncloud.org/server/latest/admin_manual/configuration/files/federated_cloud_sharing_configuration.html?highlight=federation)
 
 # How to Mount External Storage in Owncloud
 To do: add steps some screenshots from live instance
-
-Also here, for the previous described steps we would like to recommend the official [documentation](https://doc.owncloud.org/server/latest/admin_manual/configuration/files/external_storage_configuration_gui.html?highlight=external%20storage)
+We would like to recommend the official [documentation](https://doc.owncloud.org/server/latest/admin_manual/configuration/files/external_storage_configuration_gui.html?highlight=external%20storage)
