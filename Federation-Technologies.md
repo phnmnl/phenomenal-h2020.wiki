@@ -162,4 +162,4 @@ In such a file password for all various dashboard are usually listed under the `
 We would like to recommend the official [documentation](https://doc.owncloud.org/server/latest/admin_manual/configuration/files/federated_cloud_sharing_configuration.html?highlight=federation)
 
 # How to Mount External Storage in Owncloud
-We would like to recommend the official [documentation](https://doc.owncloud.org/server/latest/admin_manual/configuration/files/external_storage_configuration_gui.html?highlight=external%20storage)
+Same here, we recommend the official [documentation](https://doc.owncloud.org/server/latest/admin_manual/configuration/files/external_storage_configuration_gui.html?highlight=external%20storage)
