@@ -60,8 +60,8 @@ Inside this configuration directory you will need to edit the file `config.tfvar
 In the *provision* sub-section of the `config.tfvars` config file you can edit the following parameters: (Also see KubeNow [Provisioning documentation.](https://kubenow.readthedocs.io/en/master/advanced_topics/provision.html))
 
 *Services*
-- **`password_all_services`**: password for all your services (e.g. Galaxy, Jupyter, Luigi ....)
-- **`username_all_services`**: username for all your services (e.g. Galaxy, Jupyter, Luigi ....)
+- **`password_all_services`**: password for all your services (e.g. Galaxy, Jupyter etc.)
+- **`username_all_services`**: username for all your services (e.g. Galaxy, Jupyter etc.)
 
 *Galaxy*
 - **`galaxy_include`**: should service be deployed in cluster (true/false)
