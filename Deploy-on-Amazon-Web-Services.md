@@ -74,7 +74,6 @@ In the *provision* sub-section of the `config.tfvars` config file you can edit t
 - **`luigi_include`**: should service be deployed in cluster (true/false)
 
 *Kubernetes dashboard*
-In the provision-section of the config.tfvars config file
 - **`dashboard_include`**: should service be deployed in cluster (true/false)
 
 *Logging and monitoring services* - See: [Logging and monitoring wiki](https://github.com/phnmnl/phenomenal-h2020/wiki/Logging-and-Monitoring-Tools-for-the-Cluster)
