@@ -76,23 +76,25 @@ Inside this configuration directory you will need to edit the file `config.tfvar
 
 In the *provision* sub-section of the `config.tfvars` config file you can edit the following parameters: (Also see KubeNow [Provisioning documentation.](https://kubenow.readthedocs.io/en/master/advanced_topics/provision.html))
 
+*Services*
+- **`password_all_services`**: password for all your services (e.g. Galaxy, Jupyter etc.)
+- **`username_all_services`**: username for all your services (e.g. Galaxy, Jupyter etc.)
+
 *Galaxy*
+- **`galaxy_include`**: should service be deployed in cluster (true/false)
 - **`galaxy_admin_email`**: the local galaxy admin (you?)
-- **`galaxy_admin_password`**: min 6 characters admin password
 
 *Jupyter*
-In the provision-section of the config.tfvars config file
-- **`jupyter_password`**: password for your notebook
+- **`jupyter_include`**: should service be deployed in cluster (true/false)
 
 *Luigi*
-In the provision-section of the config.tfvars config file
-- **`luigi_username`**: username to access your luigi service
-- **`luigi_password`**: password for your luigi service
+- **`luigi_include`**: should service be deployed in cluster (true/false)
 
 *Kubernetes dashboard*
-In the provision-section of the config.tfvars config file
-- **`dashboard_username`**: username to access your kubernetes dashboard
-- **`dashboard_password`**: password for your kubernetes dashboard
+- **`dashboard_include`**: should service be deployed in cluster (true/false)
+
+*Logging and monitoring services* - See: [Logging and monitoring wiki](https://github.com/phnmnl/phenomenal-h2020/wiki/Logging-and-Monitoring-Tools-for-the-Cluster)
+- **`logmon_include`**: should service be deployed in cluster (true/false)
 
 *Pachyderm + Minio (optional)* - See: [Pachyderm tutorial with MTBLS data](https://github.com/phnmnl/MTBLS233-Pachyderm)
 - **`pachyderm_release_name`**: a release name for the Pachyderm service
