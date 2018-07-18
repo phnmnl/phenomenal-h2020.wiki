@@ -91,7 +91,7 @@ Build your container image again and restart with `helm install` as before.
 
 # Quick rebuild and start helm
 
-I made a script called `build_restart_helm.sh` that compliments the above recipe, so when testing the Galaxy runtime I just run the script to kill the running helm release, secrets that need resetting, rebuild the Galaxy docker image, and then run `helm install` again.
+I made a script called `quick_restart.sh` that compliments the above recipe, so when testing the Galaxy runtime I just run the script to kill the running helm release, secrets that need resetting, rebuild the Galaxy docker image, and then run `helm install` again.
 ```
 helm ls --short | xargs -L1 helm delete
 kubectl delete secrets/galaxy-admin-secret
@@ -99,6 +99,8 @@ kubectl delete configmaps/galaxy-admin-user
 docker build -t my-galaxy .
 helm install --set galaxy_image="my-galaxy",galaxy_image_registry="",pv_minikube="yes",galaxy_pull_policy="IfNotPresent",galaxy_admin_email="a@b.com",galaxy_admin_password="pheno123",galaxy_api_key="qwertyuio" galaxy-helm-repo/galaxy
 ```
+
+See https://gist.github.com/djcomlab/7ebdafbbfedf80870a9ba278c192b0bf
 
 # Testing your tool containers
 Added by [David](https://github.com/djcomlab).
