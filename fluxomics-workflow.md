@@ -70,7 +70,7 @@ When all files have been uploaded they will show up marked in green, and the sta
 <a name="step_3"></a>
 ### Step 3: Load the workflow
 
-Next is to load the "shared" workflow to you account. This option can be found in the "Shared Data" menu at this top of the screen. Click on the "Workflows" button to proceed to the selection step.
+Next is to load the "shared" workflow to your account (not required when logged in with the Galaxy administrator account). This option can be found in the "Shared Data" menu at this top of the screen. Click on the "Workflows" button to proceed to the selection step.
 
 ![Import shared workflow](images/workflows/flux/import_shared_workflow_menu.png)
 
