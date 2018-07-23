@@ -13,3 +13,8 @@ For step-by-step tutorials on:
 4. [Deploy on OpenStack](https://github.com/phnmnl/phenomenal-h2020/wiki/Deploy-on-OpenStack)
 5. [Deploy on European Open Science Cloud (EOSC)](https://github.com/phnmnl/phenomenal-h2020/wiki/Deploy-on-European-Open-Science-Cloud-(EOSC))
 6. [Deploy on a local server (bare metal)](https://github.com/phnmnl/phenomenal-h2020/wiki/Deploy-on-a-local-server-(bare-metal))
+
+# Workflows
+
+1. [MS MetFrag XCMS Workflow](https://github.com/phnmnl/phenomenal-h2020/wiki/MS-MetFrag-XCMS-Workflow)
+2. [BATMAN workflow](https://github.com/phnmnl/phenomenal-h2020/wiki/BATMAN-workflow). 
