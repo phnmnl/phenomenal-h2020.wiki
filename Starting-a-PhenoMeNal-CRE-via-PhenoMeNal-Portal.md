@@ -40,7 +40,7 @@ This tutorial is designed to help you set-up your cloud research environment (CR
 
 ![figure3](./images/cre/70.png)
 
-Login using your **Orcid account**
+3c. Login using your **Orcid account**
 
 * Enter your Orcid account details
 
