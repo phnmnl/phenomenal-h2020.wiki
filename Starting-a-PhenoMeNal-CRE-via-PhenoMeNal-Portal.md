@@ -72,8 +72,6 @@ Now follow the links below depending on your cloud provider:
 
 * [Starting a CRE on PhenoMeNal Cloud via PhenoMeNal Portal](Starting-a-CRE-on-PhenoMeNal-Cloud-via-PhenoMeNal-Portal)
 * [Starting a CRE on Amazon cloud via PhenoMeNal Portal](Starting-a-CRE--on-Amazon-cloud-via-PhenoMeNal-Portal)
-* Deploy on Google cloud platform
-* Deploy on OpenStack (coming soon)
 
 # Supporting material
 
