@@ -1,5 +1,7 @@
 This tutorial describes the steps required to start a PhenoMeNal cloud research environment (CRE) on PhenoMeNal cloud.
 
+**Note**: This tutorial is a sub-section of [Starting a PhenoMeNal CRE via PhenoMeNal Portal](https://github.com/phnmnl/phenomenal-h2020/wiki/Starting-a-PhenoMeNal-CRE-via-PhenoMeNal-Portal)
+
 # Start your CRE on PhenoMeNal Cloud
 
 1. Click "**PhenoMeNal Cloud**" on Setup New Cloud Research Environment page.
