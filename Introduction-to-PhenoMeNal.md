@@ -37,4 +37,4 @@ PhenoMeNal offers [training and support](http://phenomenal-h2020.eu/home/trainin
 
 # Relevant materials
 
-[Phenomenal: Metabolomics data analysis in the cloud](https://www.ebi.ac.uk/training/online/course/phenomenal-metabolomics-data-analysis-cloud): Webinar
+[PhenoMeNal Gateway: Metabolomics data analysis in the cloud](https://www.ebi.ac.uk/training/online/course/phenomenal-gateway-metabolomics-data-analysis-cloud)
