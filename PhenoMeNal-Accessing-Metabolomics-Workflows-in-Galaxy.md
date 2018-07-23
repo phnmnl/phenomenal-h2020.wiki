@@ -1,11 +1,11 @@
 For step-by-step tutorials on:
 
-* #Starting a PhenoMeNal CRE via PhenoMeNal Portal
+#Starting a PhenoMeNal CRE via PhenoMeNal Portal
 
 1. [Starting a CRE on PhenoMeNal Cloud via PhenoMeNal Portal](https://github.com/phnmnl/phenomenal-h2020/wiki/Starting-a-CRE-on-PhenoMeNal-Cloud-via-PhenoMeNal-Portal)
 2. [Starting a CRE on Amazon cloud via PhenoMeNal Portal](https://github.com/phnmnl/phenomenal-h2020/wiki/Starting-a-CRE--on-Amazon-cloud-via-PhenoMeNal-Portal)
 
-* # [Starting a PhenoMeNal CRE on a public or private cloud provider](https://github.com/phnmnl/phenomenal-h2020/wiki/Starting-a-PhenoMeNal-CRE-on-a-public-or-private-cloud-provider)
+# [Starting a PhenoMeNal CRE on a public or private cloud provider](https://github.com/phnmnl/phenomenal-h2020/wiki/Starting-a-PhenoMeNal-CRE-on-a-public-or-private-cloud-provider)
 
 1. [Deploy on Amazon Web Services](https://github.com/phnmnl/phenomenal-h2020/wiki/Deploy-on-Amazon-Web-Services)
 2. [Deploy on Google Cloud Platform](https://github.com/phnmnl/phenomenal-h2020/wiki/Deploy-on-Google-Cloud-Platform)
