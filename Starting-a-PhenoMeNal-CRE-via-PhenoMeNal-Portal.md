@@ -75,5 +75,8 @@ Now follow the links below depending on your cloud provider:
 * Deploy on Google cloud platform
 * Deploy on OpenStack (coming soon)
 
+# Supporting material
+
+For a video demonstration see webinar [Getting started with PhenoMeNal](https://www.ebi.ac.uk/training/online/course/phenomenal-metabolomics-data-analysis-cloud)
 # PhenoMeNal help and support
 [For feedback and help](http://phenomenal-h2020.eu/home/help/)
