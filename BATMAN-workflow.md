@@ -53,7 +53,7 @@ The files are available to [this link.](https://github.com/vagelishand/phenomena
 ### Step 1: Register or login
 - On the welcome page of Galaxy, on the top main menu, you will find the item "Login". 
 
-Please make sure you are logged in before proceeding to step two. If you don't have an account yet, you can use the registration form to request access. To get an account on the PhenoMeNal public instance please check [this link](https://github.com/phnmnl/phenomenal-h2020/wiki/How-to-register). If you proceed without an account you will not be able to import the following workflow as well as run it.
+Please make sure you are logged in before proceeding to step two. Without logging into your account, you will neither be able to duplicate the following steps of this tutorial nor to import the following workflow and run it. To get an account on the PhenoMeNal public instance please check [this link](https://github.com/phnmnl/phenomenal-h2020/wiki/How-to-register).
 
 _Figure 1. Login to "PhenoMeNal galaxy"_
 ![Visual](https://github.com/vagelishand/phenomenal_photo/blob/master/Login_galaxy.jpg)
@@ -63,7 +63,7 @@ _Figure 1. Login to "PhenoMeNal galaxy"_
 - Create an new workflow pressing the "plus" symbol. 
 - Add name and annotation to the workflow filling the fields and press "Create".
 
-Now, the "WorkFlow Canvas" has been displayed in the middle of the page. 
+Now, the "WorkFlow Canvas" has been displayed in the middle panel of the page. 
 
 _Figure 2. Create a new workflow_
 ![Visual](https://github.com/vagelishand/phenomenal_photo/blob/master/create_new_project.jpg)
