@@ -1,5 +1,5 @@
 # Overview
-The PhenoMeNal Portal is also branded as [PhenoMeNal Gateway](https://portal.phenomenal-h2020.eu/home), that allows users to deploy their own Cloud Research Environment on different cloud platforms. The PhenoMeNal Portal now supports OpenStack, Amazon Web Services, Microsoft Azure and Google Cloud Engine.
+The PhenoMeNal Portal is also branded as [PhenoMeNal Gateway](https://portal.phenomenal-h2020.eu/home), that allows users to deploy their own Cloud Research Environment on different cloud platforms. The PhenoMeNal Portal now supports OpenStack, Amazon Web Services, Microsoft Azure and Google Cloud Engine. 
 
 # Infrastructure of the PhenoMeNal Portal
 The PhenoMeNal Portal consists of a number of components which have been containerised in docker containers and can run in Kubernetes cluster.
