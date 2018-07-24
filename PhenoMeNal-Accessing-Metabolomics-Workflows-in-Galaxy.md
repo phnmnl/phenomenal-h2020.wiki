@@ -18,3 +18,5 @@ For step-by-step tutorials on:
 
 1. [MS MetFrag XCMS Workflow](https://github.com/phnmnl/phenomenal-h2020/wiki/MS-MetFrag-XCMS-Workflow)
 2. [BATMAN workflow](https://github.com/phnmnl/phenomenal-h2020/wiki/BATMAN-workflow). 
+3. [fluxomics workflow](https://github.com/phnmnl/phenomenal-h2020/wiki/fluxomics-workflow)
+4. [Sacurine statistical workflow](https://github.com/phnmnl/phenomenal-h2020/wiki/Sacurine-statistical-workflow)

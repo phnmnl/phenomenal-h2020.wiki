@@ -30,7 +30,7 @@ Federation is not helpful unless you have multiple clusters. Some of the reasons
 
 * Fault isolation: It might be better to have multiple small clusters rather than a single large cluster for fault isolation (for example: multiple clusters in different availability zones of a cloud provider).
 
-* Scalability: There are scalability limits to a single kubernetes cluster (this should not be the case for most users.
+* Scalability: There are scalability limits to a single kubernetes cluster (this should not be the case for most users).
 
 * Hybrid cloud: You can have multiple clusters on different cloud providers or on-premises data centers.
 
@@ -53,7 +53,7 @@ This definition seems to be based on the following concepts:
 
 * Data virtualization: Data federation is a form of data virtualization. Note that not all forms of data virtualization imply data federation. For example, if an organization wants to virtualize the database of one application, no need exists for data federation. But data federation always results in data virtualization.
 
-* Heterogeneous set of data stores: data federation should make it possible to access, modify and bring data together from data stores using different storage structures, different access languages,  different type of database servers, files with different format and different APIs.
+* Heterogeneous set of data stores: data federation should make it possible to access, modify and bring data together from data stores using different storage structures, different access languages, different types of database servers, files with different format and different APIs.
 
 * Autonomous data stores: Data stores accessed by data federation are able to operate independently; in other words, they can be used outside the scope of data federation.
 
@@ -63,7 +63,7 @@ This definition seems to be based on the following concepts:
 
 ### Data Integration
 
-In its broadest sense, integration means combining parts of something so that they work together or form a whole. Thus, if data from different data sources is brought together, we talk about data integration. In other words, data integration is the process of combining data from a heterogeneous set of data stores to create one unified view of all that data.Furthermore, it often involves joining data, transforming data values, enriching data, and cleansing data values.
+In its broadest sense, integration means combining parts of something so that they work together or form a whole. Thus, if data from different data sources is brought together, we talk about data integration. In other words, data integration is the process of combining data from a heterogeneous set of data stores to create one unified view of all that data. Furthermore, it often involves joining data, transforming data values, enriching data, and cleansing data values.
 
 # Data Federation Tools
 
@@ -87,7 +87,7 @@ Here you can find the extensive and official [getting started for iRODS](https:/
 ## ONEDATA
 [Onedata](https://github.com/onedata/onedata) is a global data management system, providing easy access to distributed storage resources, supporting wide range of use cases from personal data management to data-intensive scientific computations by perform heavy computations on huge datasets while allowing accessing to data in a dropbox-like fashion regardless of its location. Furthermore, it gives users the option to publish and share your results with public or closed communities.
 
-With Onedata, users can access, store, process and publish data using global data storage backed by computing centers and storage providers worldwide. On the same time, it focuses on instant, transparent access to distributed data sets, without unnecessary staging and migration, allowing access to the data directly from your local computer or worker node.
+With Onedata, users can access, store, process and publish data using global data storage backed by computing centers and storage providers worldwide. At the same time, it focuses on instant, transparent access to distributed data sets, without unnecessary staging and migration, allowing access to the data directly from your local computer or worker node.
 
 Onedata is composed of several components:
 
@@ -105,7 +105,7 @@ Here you can find the official [getting started for ONEDATA](https://onedata.org
 
 
 ## Owncloud and Nextcloud
-Both [Owncloud](https://github.com/owncloud) and [Nextcloud](https://github.com/nextcloud) are a suite of client–server software for creating file hosting services that allows to access, modify and transfer substantially large amounts of data. They are functionally very similar to the widely used Dropbox, with the primary functional difference being that the Server Editions are free and open-source, and thereby allowing anyone to install and operate it without charge on a private server. Furthermore, they both provide integration of external storage, end-to-end encryption and last but not least they enable full federation, which simply puts it means allowing users to have shared files and folders even when using different server instances.
+Both [Owncloud](https://github.com/owncloud) and [Nextcloud](https://github.com/nextcloud) are a suite of client–server software for creating file hosting services that allows for access, modification and transfer of substantially large amounts of data. They are functionally very similar to the widely used Dropbox, with the primary functional difference being that the Server Editions are free and open-source, and thereby allowing anyone to install and operate it without charge on a private server. Furthermore, they both provide integration of external storage, end-to-end encryption and last but not least they enable full federation, which simply puts it means allowing users to have shared files and folders even when using different server instances.
 
 Here you can find the official getting started for both projects:
 
@@ -120,11 +120,11 @@ In fact, the original Owncloud developer Frank Karlitschek forked Owncloud and c
 ## Owncloud in PhenoMeNal
 Our goal has been the one to select a user-friendly, lightweight and reliable tool to be easily deployed within the context of a kubernetes-based application.
 
-Although iRODS is an impressive, mature and advanced project, its scope is mostly related to a low level implementation, which requires both more advanced technical skills and to be accustomed of not having a GUI where performing management actions and settings configuration. Otherwise when it comes down to choosing an open-source tool for data virtualization that is simultaneously production-ready, reliable and aimes at deployment in mission critical environments, then iRODS is definitely the way to go. Which is why it will be kept in high consideration for any possible future development of the PhenoMeNal project.
+Although iRODS is an impressive, mature and advanced project, its scope is mostly related to a low level implementation, which requires both more advanced technical skills and to be accustomed of not having a GUI where performing management actions and settings configuration. Otherwise, when it comes down to choosing an open-source tool for data virtualization that is simultaneously production-ready, reliable and aims at deployment in mission critical environments, then iRODS is definitely the way to go. Which is why it will be kept in high consideration for any possible future development of the PhenoMeNal project.
 
 A second quite suitable candidate on the list is Onedata. Such project has developed a tool that could potentially fill the gap between the advanced, low level implementation nature of iRODS and the need of a more web-based, user-friendly data management system that provides easy access to distributed storage resources. Despite such project has all what it takes to be promoted to the role of perfect candidate, we couldn't ignore the fact that both deploying and configuring Onedata is somewhat convoluted and eager in terms of resources; on top of that, the available documentation is not often helpful, sometimes quite inconsistent by leaving certain blanks to the interpretation of the user and/or his experience. Furthermore, Onedata doesn't currently support a kubernetes ready and compatible release (e.g. an official helm chart) which we consider a basic requirement in our PhenoMeNal project. Therefore despite its attractiveness, we find Onedata a still young project with surely lots of potential and certainly to be kept into account for any future integration in case a stable helm chart was released.
 
-Eventually, we come to Owncloud or Nextcloud as third viable option. They pretty much offer the same essential functionalities when it comes down to provide a suite of client-server tools for file sharing with the plus option of enabling full federation. So why did we choose Owncloud in the end?
+Eventually, we come to Owncloud or Nextcloud as a third viable option. They pretty much offer the same essential functionalities when it comes down to providing a suite of client-server tools for file sharing with the plus option of enabling full federation. So why did we choose Owncloud in the end?
 Both projects have a solid base, offer reliable support, growing communities and increasing set of addon apps. Though it is fair to say that Nextcloud appears to have more action and “buzz” at the moment but ownCloud appears to be a bit more established, corroborated by an unofficial comment that "_their approach is to make fewer, but larger commits._"
 Since our goal was to opt for a user-friendly, lightweight and reliable tool to be deployed within kubernetes, Owncloud has won the competition over the other projects by supporting an official, [stable kubernetes helm chart](https://github.com/kubernetes/charts/tree/master/stable/owncloud) which we have also had the pleasure of [contributing](https://github.com/kubernetes/charts/pull/2681) by integrating the kubernetes concept of Ingress.
 
@@ -136,7 +136,7 @@ Once your PhenoMeNal cluster has been deployed, run the following command to get
 
 `kn kubectl get ingress --all-namespaces`
 
-or in alternative you can first login into the master via ssh with the command `kn ssh` and then run only `kubectl get ingress --all-namespaces`. You should get a similar output:
+or alternatively you can first login into the master via ssh with the command `kn ssh` and then run only `kubectl get ingress --all-namespaces`. You should get a similar output:
 
 ```
 NAMESPACE     NAME                           HOSTS                                ADDRESS   PORTS     AGE
@@ -154,7 +154,7 @@ federation    server-owncloud                owncloud.34.244.118.105.nip.io     
 
 Copy the `server-owncloud` Ingresses' Hosts listed in your output and paste it in a browser window. You will be prompted with a pop-up dialogue box asking for credentials. You can find them in the `config.tfvars` file generated when you initialize your working directory with the command `kn init provider my-deployment`.
 
-In such a file password for all various dashboard are usually listed under the `provision` block ([check here for further documentation](https://kubenow.readthedocs.io/en/latest/advanced_topics/provision.html)), specifically in the `extra_vars` field of an `action` block. Password can be of course customized. However, strong password are required to be used otherwise during the initialization of the cluster a pre-init check will return an error informing that the password/s saved in the  `config.tfvars` file is/are too weak.
+In such a file, passwords for all various dashboards are usually listed under the `provision` block ([check here for further documentation](https://kubenow.readthedocs.io/en/latest/advanced_topics/provision.html)), specifically in the `extra_vars` field of an `action` block. Password can be of course customized. However, strong password are required to be used otherwise during the initialization of the cluster a pre-init check will return an error informing that the password/s saved in the  `config.tfvars` file is/are too weak.
 
 **Note:** Such secrets are carefully encrypted before being ingested into the related Kubernetes' namespaces.
 

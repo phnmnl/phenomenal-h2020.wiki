@@ -2,6 +2,8 @@
 
 By [**Etienne Thévenot**](http://etiennethevenot.pagesperso-orange.fr/) (last updated: 2017-08-18)
 
+For a video demonstration of the workflow watch webinar [Statistical workflows in PhenoMeNal](https://www.ebi.ac.uk/training/online/course/statistical-workflows-phenomenal) by **Etienne Thévenot**
+
 <a name="contents"></a>
 ## Contents
 

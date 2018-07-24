@@ -30,7 +30,7 @@ Scientific research is rapidly moving towards cloud computing, especially in com
 
 PhenoMeNal ([http://phenomenal-h2020.eu/](http://phenomenal-h2020.eu/home/)) is a European H2020 project that provides the means for users to instantiate Virtual Research Environments (VRE) on top of public and private cloud providers. These VREs are based on tools being available as software containers, which are orchestrated by Kubernetes. For chaining individual tools into analysis pipelines, scientific workflow systems like Galaxy, Luigi, Jupyter, and Pachyderm are used. A recent description of the architecture and example applications are available in the preprint available on [https://www.biorxiv.org/content/early/2017/11/24/213603](https://www.biorxiv.org/content/early/2017/11/24/213603).
 
-When users launch a PhenoMeNal VRE, they instantiate and configure a virtual infrastructure of e.g. compute nodes, storage nodes, networks, DNS. The launch process also configures and starts up a set of services such as Kubernetes, Galaxy and during analyses the system pulls software containers from different repositories that are executed in this environment. There are hence a number of security aspects that need to be considered when developing and running such an environment. This document is intended as a description of the approach taken by PhenoMeNal together with potential attacks, to form a basis for future works to strengthen security on all levels.
+When users launch a PhenoMeNal VRE, they instantiate and configure a virtual infrastructure of e.g. compute nodes, storage nodes, networks, DNS. The launch process also configures and starts up a set of services such as Kubernetes and Galaxy, and during analyses the system pulls software containers from different repositories that are executed in this environment. There are hence a number of security aspects that need to be considered when developing and running such an environment. This document is intended as a description of the approach taken by PhenoMeNal together with potential attacks, to form a basis for future works to strengthen security on all levels.
 
 Items below marked with _ROADMAP_ are not yet in place and is to be considered for implementation based on prioritization.
 
@@ -40,7 +40,7 @@ Items below marked with _ROADMAP_ are not yet in place and is to be considered f
 
 **General approach**
 
-To a large extent PhenoMeNal rely on widely used, community-scrutinized open source software frameworks. These are continuously patched, and high importance is placed on using the latest releases in PhenoMeNal. To this end, the continuous integration system is a key component.
+To a large extent PhenoMeNal relies on widely used, community-scrutinized open source software frameworks. These are continuously patched, and high importance is placed on using the latest releases in PhenoMeNal. To this end, the continuous integration system is a key component.
 
 **Network communication**
 
@@ -56,7 +56,7 @@ Development traffic includes communication to/from PhenoMeNal docker registry an
 
 
 *   Communication to/from PhenoMeNal docker registry ([https://docker-registry.phenomenal-h2020.eu/](https://docker-registry.phenomenal-h2020.eu/)) is encrypted. Only communication between Jenkins and our docker registry is based on trusted hosts (not encrypted) as it happens inside the OpenStack tenancy where it operates.
-*   Kubernetes cluster running Jenkins and docker registry, as well as portal and portaldev, runs on CoreOS, which is a self-updatable, cluster-aware system, with most portions being read-only, made to run everything as a container. It reboots nodes sequentially to avoid lack of availability.
+*   The Kubernetes cluster running Jenkins and docker registry, as well as portal and portaldev, runs on CoreOS, which is a self-updatable, cluster-aware system, with most portions being read-only, made to run everything as a container. It reboots nodes sequentially to avoid lack of availability.
 *   Communication to/from Jenkins is encrypted with https, also protected by 2-factor auth.
 *   Communication to/from KubeNow and Travis CI is fully encrypted (https)
 
@@ -75,12 +75,12 @@ PhenoMeNal VREs are designed to be launched on-demand and terminated after compl
 
 **Services inside VRE**
 
-Kubernetes is used for container orchestration. PhenoMeNal relies on KubeAdm for the setup of Kubernetes, which in itself is not reachable at runtime by default. Only way to access is by having access to the private key stored on the computer where it was launched or via Kubenetes Dashboard (if that is deployed, not the default).
+Kubernetes is used for container orchestration. PhenoMeNal relies on KubeAdm for the setup of Kubernetes, which in itself is not reachable at runtime by default. The only way to access it, is by having access to the private key stored on the computer where it was launched or via Kubenetes Dashboard (if that is deployed, not the default).
 
 
 
 *   Galaxy
-    *   How do we secure Galaxy? Galaxy has essentially a user-passwd mechanism only. It could be attached to more complex user management / security schemes.
+    *   How do we secure Galaxy? Galaxy has essentially a user-password mechanism only. It could be attached to more complex user management / security schemes.
 *   Jupyter is not run in privileged mode, so is confined to its container. However Jupyter exposes a terminal that is root on container.
 *   Luigi provides a web interface which only allows for inspecting what is running. It is secured with basic auth behind https and a non-trivial password.
 *   Pachyderm can only be reached via SSH into the master node.
@@ -97,7 +97,7 @@ Analysis tools in PhenoMeNal are available as software containers. The actual to
 *   Code inspection of containers is too resource-demanding and is not a target for PhenoMeNal. There are utilities though to generate reports of built containers, which we could implement at the CI level, when building them.
 *   Containers should be signed and VRE should only allow to install signed containers. _ROADMAP_
 *   Security could be improved if all accepted containers came from the same, secure, hardened base container that is continuously patched. This would be a rather big undertaking. _ROADMAP_
-*   PhenoMeNal Docker registry is publicly available, but read only. The reverse proxy that exposes the PhenoMeNal docker registry points to a read-only instance of the container running the registry. A second container for docker registry, which is configured as read-write (push-pull), is not mapped to any port in the reverse proxy (so it is not accessible from the outside). Currently, the CI slave machine that push to this read-write instance are inside the same trusted network as this instance of the registry, and they push to it without packets leaving the internal trusted network. If of course the internal OpenStack tenancy trusted network would be compromised, then it would be easy for someone to push to the registry. Making repo private would complicate for users, as we encourage users to use the containers within as well as outside of the VRE without restrictions on having to register and provide passwords on each interaction.
+*   PhenoMeNal Docker registry is publicly available, but read only. The reverse proxy that exposes the PhenoMeNal docker registry points to a read-only instance of the container running the registry. A second container for docker registry, which is configured as read-write (push-pull), is not mapped to any port in the reverse proxy (so it is not accessible from the outside). Currently, the CI slave machine that pushes to this read-write instance are inside the same trusted network as this instance of the registry, and they push to it without packets leaving the internal trusted network. If of course the internal OpenStack tenancy trusted network would be compromised, then it would be easy for someone to push to the registry. Making repo private would complicate for users, as we encourage users to use the containers within as well as outside of the VRE without restrictions on having to register and provide passwords on each interaction.
     *   Security could be further improved by only allowing for CI system/user to push. _ROADMAP_
 
 
@@ -126,7 +126,7 @@ Because the network to the VRE is encrypted and it is only reachable by http/htt
 
 ## ELSI/GDPR approach
 
-Phenomenal provides an e-infrastructure which can be used by researchers worldwide to process and analyse metabolomics and related data. As such, there are ethical, legal and social implications (ELSI) of its use. Importantly, the EU has recently adopted new legislation, the General Data Protection Regulation ([GDPR](https://www.eugdpr.org/)) coming into legal force on 25th May 2018. The new regulation replaces previous EU data protection legislation, and has additional restrictions and much larger penalties for infringement. PhenoMeNal has been designed to accommodate cases where sensitive data needs to be processed. In particular the key design principles flowing from ELSI considerations are:
+Phenomenal provides an e-infrastructure which can be used by researchers worldwide to process and analyse metabolomics and related data. As such, there are ethical, legal and social implications (ELSI) of its use. Importantly, the EU has recently adopted new legislation, the General Data Protection Regulation ([GDPR](https://www.eugdpr.org/)) coming into legal force as of 25th May 2018. The new regulation replaces previous EU data protection legislation, and has additional restrictions and much larger penalties for infringement. PhenoMeNal has been designed to accommodate cases where sensitive data needs to be processed. In particular the key design principles flowing from ELSI considerations are:
 
 
 
@@ -166,7 +166,7 @@ This list contains aspects in PhenoMeNal that are relevant from a security persp
 *   Implement offline VREs, no connection to Internet.
     *   Substantial undertaking but should be possible.
 *   Consider whitelisting containers for workflows.
-    *   We anticipate that this will be quite resource-demanding to keep in sync. Probably not the road we want to go.
+    *   We anticipate that this will be quite resource-demanding to keep in sync. Probably not the road we want to go down.
 *   Consider delete/nullify data since cloud providers do not cryptographically delete data after volumes are destroyed.
     *   For very sensitive data, this could be an aspect. Should not be too difficult.
 *   Set up CIDR rules at the cloud provider that asks traffic to come only proxied from cloudflare.

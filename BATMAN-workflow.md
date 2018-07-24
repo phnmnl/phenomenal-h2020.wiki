@@ -53,7 +53,7 @@ The files are available to [this link.](https://github.com/vagelishand/phenomena
 ### Step 1: Register or login
 - On the welcome page of Galaxy, on the top main menu, you will find the item "Login". 
 
-Please make sure you are logged in before proceeding to step two. If you don't have an account yet, you can use the registration form to request access. To get an account on the PhenoMeNal public instance please check [this link](https://github.com/phnmnl/phenomenal-h2020/wiki/How-to-register). If you proceed without an account you will not be able to import the following workflow as well as run it.
+Please make sure you are logged in before proceeding to step two. Without logging into your account, you will neither be able to duplicate the following steps of this tutorial nor to import the following workflow and run it. To get an account on the PhenoMeNal public instance please check [this link](https://github.com/phnmnl/phenomenal-h2020/wiki/How-to-register).
 
 _Figure 1. Login to "PhenoMeNal galaxy"_
 ![Visual](https://github.com/vagelishand/phenomenal_photo/blob/master/Login_galaxy.jpg)
@@ -63,7 +63,7 @@ _Figure 1. Login to "PhenoMeNal galaxy"_
 - Create an new workflow pressing the "plus" symbol. 
 - Add name and annotation to the workflow filling the fields and press "Create".
 
-Now, the "WorkFlow Canvas" has been displayed in the middle of the page. 
+Now, the "WorkFlow Canvas" has been displayed in the middle panel of the page. 
 
 _Figure 2. Create a new workflow_
 ![Visual](https://github.com/vagelishand/phenomenal_photo/blob/master/create_new_project.jpg)
@@ -82,12 +82,15 @@ _Figure 3. View of interface after BATMAN tool has been imported to the workflow
 <a name="step_4"></a>
 ### Step 4: Upload data
 
+Before you start applying step 4, make sure that you have already downloaded the necessary files for running BATMAN. The demo files for this tutorial are available to [this link.](https://github.com/vagelishand/phenomenal_photo/tree/master/BATMAN_files)
+
+
 - In the left side menu, in "Tools", press "Get Data". 
 - Press "Upload File".
-- To the pop-up window, "Download for web or upload from disk", select the tab "Regular".
+- To the pop-up window, "Download from web or upload from disk", select the tab "Regular". 
 - Press "Choose local file".
-- Find the path that contains the 4 demo files.
-- Select these 4 demo files.
+- Find the directory that contains the 4 downloaded demo files.
+- Select the demo files.
 - Press "open". 
 
 The 4 files will be appear in the rectangular of the pop up window.
