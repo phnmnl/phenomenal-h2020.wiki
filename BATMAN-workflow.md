@@ -82,14 +82,14 @@ _Figure 3. View of interface after BATMAN tool has been imported to the workflow
 <a name="step_4"></a>
 ### Step 4: Upload data
 
+Before you start applying step 4, make sure that you have already downloaded the necessary files for running BATMAN. The demo files for this tutorial are available to [this link.] https://github.com/vagelishand/phenomenal_photo/tree/master/BATMAN_files))
+
 - In the left side menu, in "Tools", press "Get Data". 
 - Press "Upload File".
 - To the pop-up window, "Download from web or upload from disk", select the tab "Regular". 
-
-It is remarked that to this tutorial you need a set of files. The demo files for this tutorial are available to [this link.](https://github.com/vagelishand/phenomenal_photo/tree/master/BATMAN_files))
 - Press "Choose local file".
 - Find the path that contains the 4 demo files.
-- Select these 4 demo files.
+- Select the demo files.
 - Press "open". 
 
 The 4 files will be appear in the rectangular of the pop up window.
