@@ -14,6 +14,7 @@
 * Announce release
  * Blog/site
  * Mailing lists
+* Release notes
 
 
 
