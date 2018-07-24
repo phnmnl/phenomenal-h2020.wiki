@@ -84,7 +84,7 @@ _Figure 3. View of interface after BATMAN tool has been imported to the workflow
 
 - In the left side menu, in "Tools", press "Get Data". 
 - Press "Upload File".
-- To the pop-up window, "Download for web or upload from disk", select the tab "Regular".
+- To the pop-up window, "Download from web or upload from disk", select the tab "Regular". (Demo files for this tutorial are available to [this link.](https://github.com/vagelishand/phenomenal_photo/tree/master/BATMAN_files))
 - Press "Choose local file".
 - Find the path that contains the 4 demo files.
 - Select these 4 demo files.
