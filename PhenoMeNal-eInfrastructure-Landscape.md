@@ -19,6 +19,8 @@ The European e-Infrastructure landscape contains several key projects that are e
   * PhenoMeNal developers interact with EGI developers, and participate/present at workshops and conferences
   * EGI developers visit PhenoMeNal workshops
 
+See article [Deploying PhenoMeNal virtual research environments on the EGI Federated Cloud](https://www.egi.eu/wp-content/uploads/2018/06/Inspired-Issue-31.pdf)published in EGI Newsletter, June 2018.
+
 * The [Helix Nebula Science Cloud](http://www.hnscicloud.eu/) (HNSciCloud) Initiative is a partnership between industry, space and science to establish a dynamic ecosystem, benefiting from open cloud services for the seamless integration of science into a business environment.
   * We succeeded in deploying KubeNow in the HNSciCloud Open Telekom Cloud provider, hence KubeNow-based PhenoMeNal CREs can now run in such environment.
 
