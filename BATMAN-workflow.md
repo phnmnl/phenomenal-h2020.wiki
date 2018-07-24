@@ -89,7 +89,7 @@ Before you start applying step 4, make sure that you have already downloaded the
 - Press "Upload File".
 - To the pop-up window, "Download from web or upload from disk", select the tab "Regular". 
 - Press "Choose local file".
-- Find the path that contains the 4 demo files.
+- Find the directory that contains the 4 downloaded demo files.
 - Select the demo files.
 - Press "open". 
 
