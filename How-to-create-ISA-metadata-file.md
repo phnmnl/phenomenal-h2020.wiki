@@ -68,7 +68,24 @@ The information present in that section is specifically centered on declaring th
 
 ![Report the treatment plans](images/workflows/isa_study_metadata/isa-ga-4.png)
 
-Dropdown lists are available for users to set whether the study is an observation or an intervention study, whether the interventions are single intervention or repeated ones (more than one intervention applied to study subject) or if all possible treatment groups as computed by the tool will be used or not (balanced or unbalanced).
+Dropdown lists are available for users to set whether the study design is a full factorial or a fractional factorial one, whether it is an intervention or an observation study, whether the interventions are single intervention or repeated ones (more than one intervention applied to study subject) or if all possible treatment groups as computed by the tool will be used or not (balanced or unbalanced).
+
+Depending on the selection option, the tool will present a different interface to allow the specifics to be reported. For instance, if selecting 'full factorial design', users will see the following screen:
+
+![Report a full factorial design](images/workflows/isa_study_metadata/isa-ga-4-0.png)
+
+In such setting, the assumption is that the all treatment groups will be of equal sizes and the 'group size' parameter may be used to alter the default value, set to 3 biological replicates. For each intervention type, 3 independent variables allow to specify the range of perturbation agents, the range of intensities and the duration of the perturbations applied to the biological system. This information is fed to the ISA-API create engine to define a core template.
+
+When selecting 'fractional factorial design', the user interface is altered to allow the reporting of the specific study groups.
+
+![Report a fractional factorial design](images/workflows/isa_study_metadata/isa-ga-4-1.png)
+
+It is also possible to adjust the study group sizes when needed (by selecting the 'balanced group' boolean option)
+
+![Report an unbalanced design](images/workflows/isa_study_metadata/isa-ga-4-2.png)
+
+Note that when using the 'Fractional Factorial Option', users need to define the study groups one at a time (by using the '+ study group' button. This is a constraint down to the Galaxy Tool schema, not the ISA-API, which allows more flexibility.
+
 
 Finally the last field of the section is mean to provide the number of experimental units per treatment groups. This corresponds to the number of biological replicates.
 
@@ -80,7 +97,7 @@ Next comes the declaration of the data acquisition conditions. These correspond 
 
 ![activate sample collection plan](images/workflows/isa_study_metadata/isa-ga-5.png)
 
-Upon clicking the **insert sampling plan** button, users are requested to select a type of biological material and specify the number of times such specimen type will be collected over the course of the study. For instance, if plasma samples are collected twice daily for a week, the sample type should be set to **plasma** and the number of sample collections set to **14**.
+Upon clicking the **insert sampling plan** button, users are requested to select a type of biological material from a dropdown list, which contains [UBERON](http://uberon.github.io/) marked up entries and specify the number of times such specimen type will be collected over the course of the study. For instance, if plasma samples are collected twice daily for a week, the sample type should be set to **plasma** and the number of sample collections set to **14**.
 
 ![set sample type and total number of collection](images/workflows/isa_study_metadata/isa-ga-6.png)
 
@@ -139,6 +156,10 @@ There is one thing left: pressing the **Execute** button to send all the user in
 
 
 Please note that depending on the queue, it may take several minutes before the ISA Tab files to be generated. However, the process should be reasonnably  quick, unless large cohorts are being tested along with complex data acquisition modalites and many technical replicates. This conditions lead to a more complex experimental graphs which needs to be built but the API. 
+
+If successful, the resulting ISA document may be viewed as shown below:
+
+![ISA document](images/workflows/isa_study_metadata/isa-ga-16.png)
 
 
 ## Older version(s)
