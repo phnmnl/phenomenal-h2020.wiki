@@ -12,6 +12,7 @@ By [**Philippe Rocca-Serra**](https://www.oerc.ox.ac.uk/people/philippe-rocca-se
 	5. [Step 5: Define Sampling Plans, Assay Plans ](#step_5)
 	6. [Step 6: Define The Quality Control Plan](#step_6)
 	7. [Step 7: Launch Tool Execution](#step_7)
+	8. [Step 8: Visualize ISA-Tab documents in Galaxy](#step_8)
 3. [Feedback and help](#3)
 4. [Acknowledgements](#4)
 
@@ -56,7 +57,8 @@ Using the Galaxy Tool bar on the left hand side, Select from For the 'Create ISA
 <a name="step_3"></a>
 ### Step 3: Provide Basic Study Description
 
-The information reporting is organized around sections. The first one is about provide core information  about the goal of the study in a free text form, as well as record key information about the lead author. The field in this section are prefilling with default value as a guidance but should of course be edited.
+The information reporting is organized around sections. The first one is about provide core information  about the goal of the study in a free text form, as well as record key information about the lead author. The field in this section are pre-filling with default value as a guidance but should of course be edited. This section now contains 2 additional fields allowing the specification of consent and terms for use information, which is a prerequisite for any patient based study. The values should be selected from a controlled vocabulary (the [**Data Use Ontology**](http://www.obofoundry.org/ontology/duo.html), produced by the [**Global Alliance for Genomic Health**](https://www.ga4gh.org/) and used by resources such as the [**European Genome Archive**](https://ega-archive.org/).
+
 
 ![Provide study short description](images/workflows/isa_study_metadata/isa-ga-3.png)
 
@@ -67,7 +69,24 @@ The information present in that section is specifically centered on declaring th
 
 ![Report the treatment plans](images/workflows/isa_study_metadata/isa-ga-4.png)
 
-Dropdown lists are available for users to set whether the study is an observation or an intervention study, whether the interventions are single intervention or repeated ones (more than one intervention applied to study subject) or if all possible treatment groups as computed by the tool will be used or not (balanced or unbalanced).
+Dropdown lists are available for users to set whether the study design is a full factorial or a fractional factorial one, whether it is an intervention or an observation study, whether the interventions are single intervention or repeated ones (more than one intervention applied to study subject) or if all possible treatment groups as computed by the tool will be used or not (balanced or unbalanced).
+
+Depending on the selection option, the tool will present a different interface to allow the specifics to be reported. For instance, if selecting 'full factorial design', users will see the following screen:
+
+![Report a full factorial design](images/workflows/isa_study_metadata/isa-ga-4-0.png)
+
+In such setting, the assumption is that the all treatment groups will be of equal sizes and the 'group size' parameter may be used to alter the default value, set to 3 biological replicates. For each intervention type, 3 independent variables allow to specify the range of perturbation agents, the range of intensities and the duration of the perturbations applied to the biological system. This information is fed to the ISA-API create engine to define a core template.
+
+When selecting 'fractional factorial design', the user interface is altered to allow the reporting of the specific study groups.
+
+![Report a fractional factorial design](images/workflows/isa_study_metadata/isa-ga-4-1.png)
+
+It is also possible to adjust the study group sizes when needed (by selecting the 'balanced group' boolean option)
+
+![Report an unbalanced design](images/workflows/isa_study_metadata/isa-ga-4-2.png)
+
+Note that when using the 'Fractional Factorial Option', users need to define the study groups one at a time (by using the '+ study group' button. This is a constraint down to the Galaxy Tool schema, not the ISA-API, which allows more flexibility.
+
 
 Finally the last field of the section is mean to provide the number of experimental units per treatment groups. This corresponds to the number of biological replicates.
 
@@ -79,7 +98,7 @@ Next comes the declaration of the data acquisition conditions. These correspond 
 
 ![activate sample collection plan](images/workflows/isa_study_metadata/isa-ga-5.png)
 
-Upon clicking the **insert sampling plan** button, users are requested to select a type of biological material and specify the number of times such specimen type will be collected over the course of the study. For instance, if plasma samples are collected twice daily for a week, the sample type should be set to **plasma** and the number of sample collections set to **14**.
+Upon clicking the **insert sampling plan** button, users are requested to select a type of biological material from a dropdown list, which contains [UBERON](http://uberon.github.io/) marked up entries and specify the number of times such specimen type will be collected over the course of the study. For instance, if plasma samples are collected twice daily for a week, the sample type should be set to **plasma** and the number of sample collections set to **14**.
 
 ![set sample type and total number of collection](images/workflows/isa_study_metadata/isa-ga-6.png)
 
@@ -139,6 +158,31 @@ There is one thing left: pressing the **Execute** button to send all the user in
 
 Please note that depending on the queue, it may take several minutes before the ISA Tab files to be generated. However, the process should be reasonnably  quick, unless large cohorts are being tested along with complex data acquisition modalites and many technical replicates. This conditions lead to a more complex experimental graphs which needs to be built but the API. 
 
+If successful, the resulting ISA document may be viewed as shown below:
+
+![ISA document](images/workflows/isa_study_metadata/isa-ga-16.png)
+
+<a name="step8"></a>
+### Step 8: Visualize ISA-Tab documents in Galaxy
+
+A new visualization plugin associated with the ISA Galaxy datatype is now available as part of this new release. In order to use it, one needs to be logged in the the PhenoMenal Galaxy Infrastructure. So once login, the first thing to do is to activate the Galaxy Scratchbook functionality.
+
+![Galaxy Scratchbook activate](images/workflows/isa_study_metadata/isa-ga-17.png)
+
+This triggers a cool feature which allows dedicated visualization windows to be open and tiled.
+
+Then, (rememer you need to be logged-in to be able to use the visualization plugin), go to this history section on the right pane and select the history identifier for ISA. It will expand and reveal a 'histogram' icon, which is the one to click to activate the ISA-Tab viewer plugin.
+
+
+![ISA-Tab viewer activate](images/workflows/isa_study_metadata/isa-ga-18.png)
+
+This will open a new window, courtesy of the Scrapbook function, displaying a rendering version of the ISA documente generated by the ISAcreate Galaxy tool.
+
+Overall Summary:
+![ISA-Tab viewer plugin](images/workflows/isa_study_metadata/isa-ga-19.png)
+
+Viewing an Assay Table:
+![ISA-Tab viewer plugin](images/workflows/isa_study_metadata/isa-ga-20.png)
 
 ## Older version(s)
 ### None

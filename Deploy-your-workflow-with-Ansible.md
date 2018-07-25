@@ -1,2 +1,1 @@
-- Generalize automation with ansible → deploy kubernetes-yaml-rules with ansible throughout the (local) cloud environment → ansible automatically does deployment of all the files + installs all needed packages + libraries !!!
-- This is what we aim at with PhenoMeNal !!!
+For tutorials on workflows see:[Workflows](https://github.com/phnmnl/phenomenal-h2020/wiki/Tutorials)
