@@ -161,3 +161,6 @@ The structure of the provided files by this tutorial can be used as templates.
 
 BATMAN modification files are extensively described to [[this link  ]( https://rdrr.io/rforge/batman/man/Batman-Input.html)]
 
+## Additional material
+
+See webinar by Tim Ebbels on [Metabolomics in the cloud: scaling computational tools to big data](https://www.ebi.ac.uk/training/online/course/metabolomics-cloud-scaling-computational-tools-big-data)
