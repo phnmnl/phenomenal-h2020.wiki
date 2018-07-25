@@ -32,6 +32,7 @@ While CREs are usually deployed by more technical users, end-users such as clini
 
 Examples of Galaxy Tools for metadata tracking:
 - [Study Design ISA Creation](How-to-create-ISA-metadata-file)
+- [ISA Creation, Validation, Visualization and Deposition/Preregistration to EMBL-EBI Metabolights](Create-Validate-Visualize-Deposit-ISA-to-Metabolights-Workflow)
 
 Examples of reproducible computational workflows:
 - [Fluxomics](fluxomics-workflow)
