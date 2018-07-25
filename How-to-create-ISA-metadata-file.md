@@ -56,7 +56,8 @@ Using the Galaxy Tool bar on the left hand side, Select from For the 'Create ISA
 <a name="step_3"></a>
 ### Step 3: Provide Basic Study Description
 
-The information reporting is organized around sections. The first one is about provide core information  about the goal of the study in a free text form, as well as record key information about the lead author. The field in this section are prefilling with default value as a guidance but should of course be edited.
+The information reporting is organized around sections. The first one is about provide core information  about the goal of the study in a free text form, as well as record key information about the lead author. The field in this section are pre-filling with default value as a guidance but should of course be edited. This section now contains 2 additional fields allowing the specification of consent and terms for use information, which is a prerequisite for any patient based study. The values should be selected from a controlled vocabulary (the [**Data Use Ontology**](http://www.obofoundry.org/ontology/duo.html), produced by the [**Global Alliance for Genomic Health**](https://www.ga4gh.org/) and used by resources such as the [**European Genome Archive**](https://ega-archive.org/).
+
 
 ![Provide study short description](images/workflows/isa_study_metadata/isa-ga-3.png)
 
