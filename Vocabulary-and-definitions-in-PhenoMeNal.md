@@ -62,6 +62,15 @@ A VRE is a web-based environment that can be created on-demand through a simple 
 Groups of researchers with similar scientific interests and requirements, who are able to work collaboratively with other members and/or share resources (e.g. data, software, expertise, CPU, storage space), regardless of geographical location.
 
 # EGI
+The European Grid Infrastructure (EGI) is a series of efforts to provide access to high-throughput computing resources across Europe. In EGI, >20 cloud providers and hundreds of data centres are linked. 
+
 # Elixir Compute Platform
+The ELIXIR Compute Platform integrates cloud, compute, storage and access services for the life-science research community. It combines ELIXIR Compute services into a seamless workflow using the ELIXIR Authorisation and Authentication Infrastructure (AAI), and allows users to consolidate their different online identities (university ID, Google ID, ORCID ID) to access all services with just one sign-in.
+
 # Indigo DataCloud
+INDIGO-DataCloud (INtegrating Distributed data Infrastructures for Global ExplOitation) is an EU project 
+developing a data and computing platform targeting scientific communities, deployable on multiple hardware and provisioned over hybrid (private or public) e-infrastructures, and providing simplified installation of scientific software.
+
 # Vagrant
+Vagrant is a system for building and maintaining virtual machine images using 
+different provisioners (e.g. shell scripts, ansible, chef, puppet, ...) to install software, and deploy them via providers for different hypervisors (e.g. for VirtualBox, Hyper-V, ...). 
