@@ -2,11 +2,11 @@
 
 Here we explain the rationale happening behind the curtains when using the helm deployment for testing/developing Galaxy tool wrappers that call containerised software. You are not expected to follow this steps manually anymore, but they explain what in essence is happening when using the [Helm deployment](https://github.com/phnmnl/phenomenal-h2020/wiki/QuickStart-Installation-for-Local-PhenoMeNal-Workflow) with the `development_folder` variable set.
 
-The following setup allows developers to run Galaxy inside Kubernetes, but injecting into it key files/folders that a developer might want to change:
+The following setup allows developers to run Galaxy inside Kubernetes, and inject into it key files/folders that a developer might want to change:
 * Galaxy `config/config.ini`: general Galaxy settings configurations.
 * Galaxy `config/job_conf.xml`: where tools need to be associated to the Kubernetes runner. 
-* Galaxy `config/tool_conf.xml`: where tools order in the sidebar of galaxy is decided. Paths need to be coherent what what is used in the following option.
-* Galaxy `tools/phenomenal`: folder where we will add tools (the developer can populate this as desired, but needs to be coherent with `config/job_conf.xml`).
+* Galaxy `config/tool_conf.xml`: where tools order in the sidebar of galaxy is decided. Paths need to be coherent to what is used in the following option.
+* Galaxy `tools/phenomenal`: folder where we will add tools (the developer can populate this as desired, but it needs to be coherent with `config/job_conf.xml`).
 
 Provided that the Persistent Volume, Persistent Volume Claim and the service have been created (this is done by the Helm deployment for you), consider the following `.yaml` template file for the replication controller, where the key section is what happens under `volumeMounts` and `volumes`:
 
@@ -63,7 +63,7 @@ spec:
             path: [PATHTODEVFILES]/tools/phenomenal
 ```
 
-on deployment with the `development_folder` variable set, Helm with replace `[PATHTODEVFILES]` with the path which would allow us to reach the `config/galaxy.ini`, `config/job_conf.xml`, `config/tool_conf.xml` and the `tools/phenomenal` folder. As starting point, you can use the `config/job_conf.xml`, `config/tool_comf.xml` and `tools` folder available in this [repo](https://github.com/phnmnl/docker-galaxy-k8s-runtime/tree/develop).
+on deployment with the `development_folder` variable set, Helm will replace `[PATHTODEVFILES]` with the path which would allow us to reach the `config/galaxy.ini`, `config/job_conf.xml`, `config/tool_conf.xml` and the `tools/phenomenal` folder. As starting point, you can use the `config/job_conf.xml`, `config/tool_comf.xml` and `tools` folder available in this [repo](https://github.com/phnmnl/docker-galaxy-k8s-runtime/tree/develop).
 
 ## Adding a tool
 
