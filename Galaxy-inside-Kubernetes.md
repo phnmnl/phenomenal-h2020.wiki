@@ -2,7 +2,7 @@
 
 In this installation, the Galaxy server runs as a Kubernetes Pod (controlled by a Replication Controller) inside Kubernetes, and uses the Service Account to communicate to the master nodes to send jobs to run. This simplifies greatly the installation of Galaxy as compared to the other schema, as in this case Galaxy runs inside a container and we only need to specify this to the cluster.
 
-Given that the PVC has already been created, the only necessary thing to do is to create a Service (for access) and a Replication Controller that invokes the desired Galaxy docker image previously configured to run inside Kubernetes. 
+Given that the Persistent Volume Claim (PVC) has already been created, the only necessary thing to do is to create a Service (for access) and a Replication Controller that invokes the desired Galaxy docker image previously configured to run inside Kubernetes. 
 
 To create the service:
 
@@ -93,11 +93,11 @@ kubernetes-dashboard is running at https://192.168.99.100:443/api/v1/proxy/names
 ```
 In this case `192.168.99.100` is the IP of the Kubernetes master. **DO NOT USE HTTPS, BUT HTTP ONLY**.
 
-This means that to access Galaxy, you need to point to your browser to port **30700** (as we fixed that on the svc previously) of your Kubernetes cluster IP. So for our example, Galaxy should be accessible on **http**://192.168.99.100:30700/. Please **DO NOT USE HTTPS, BUT HTTP ONLY**.
+This means that to access Galaxy, you need to point to your browser to port **30700** (as we fixed that on the SVC previously) of your Kubernetes cluster IP. So for our example, Galaxy should be accessible on **http**://192.168.99.100:30700/. Please **DO NOT USE HTTPS, BUT HTTP ONLY**.
 
 ## For Galaxy tool developers
 
-If you want to try Galaxy tools that you're developing within this Galaxy installation, please click to follow [this guide](Galaxy inside Kubernetes for tool developers).
+If you want to try Galaxy tools that you're developing within this Galaxy installation, please click to follow [this guide](https://github.com/phnmnl/phenomenal-h2020/wiki/Galaxy-inside-Kubernetes-for-tool-developers).
 
 
 
