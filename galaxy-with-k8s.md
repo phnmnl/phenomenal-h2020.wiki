@@ -6,7 +6,7 @@ If you don't need to understand the details of what is going on, and you aim for
 
 Galaxy is a workflow environment tool developed by a large Bioinformatics community, mostly by people working on the context of Next Generation Sequencing (NGS) tools. The main site for Galaxy can be found [here](https://galaxyproject.org/) and its main development point at github can be accessed [here](https://github.com/galaxyproject/galaxy). 
 
-Galaxy, as a workflow environment, allows researcher with no programming ability to concatenate common bioinformatics tools to create pipelines or workflows. Galaxy of course uses the original code and binaries of those bioinformatics tools developed elsewhere, and provides tool wrappers for them so that the Galaxy's UI and API can interact with those tools. In a classical installation, normally most tools would be executed serially on the same machine where Galaxy is running. This doesn't scale of course for the purposes of PhenoMeNal. Towards this scalability, and given our model of using tools as microservices, is that the PhenoMeNal project has contributed to the community with a way of connecting galaxy with a container orchestrator.
+Galaxy, as a workflow environment, allows researcher with no programming ability to concatenate common bioinformatics tools to create pipelines or workflows. Galaxy of course uses the original code and binaries of those bioinformatics tools developed elsewhere, and provides tool wrappers for them so that the Galaxy's UI and API can interact with those tools. In a classical installation, normally most tools would be executed serially on the same machine where Galaxy is running. This doesn't scale of course for the purposes of PhenoMeNal. Towards this scalability, and given our model of using tools as microservices, is what the PhenoMeNal project has contributed to the community with a way of connecting galaxy with a container orchestrator.
 
 A container orchestrator is something like "a cluster for containers". [Kubernetes](http://kubernetes.io/), an open source container orchestrator backed up by Google, is today one of the most actively developed projects of this kind. The GitHub project for Kubernetes can be found [here](https://github.com/kubernetes/kubernetes).
 
@@ -35,7 +35,7 @@ The Kubernetes Galaxy runner makes use of Persistent Volume Claim, which is a wa
 
 ### PV for minikube on Linux/Mac
 
-On `minikube` the only accepted persistent volume supported is currently `hostPath`, which is nothing but a directory in the hosting machine being shared to the Pods running. The directory that is shared is specified as part of the PV. We can create a PV for use deployment using the following steps:
+On `minikube` the only accepted persistent volume supported is currently `hostPath`, which is nothing but a directory in the hosting machine being shared to the Pods running. The directory that is shared is specified as part of the PV. We can create a PV for use with deployment using the following steps:
 
 - On a directory of choice, create a file named `pv_minikube_internal.yaml`. This file should be created in the machine where you installed kubectl. Add the following yaml content to that new file:
 
@@ -123,7 +123,7 @@ To check that the PV and PVC have been created, you can execute on the same shel
 ## Setup
 
 - [Galaxy inside Kubernetes](Galaxy-inside-Kubernetes): Both Galaxy and the tools run inside Kubernetes. This is the **preferred route** for both users and developers, and the path requiring less setup. This is a legacy explanations of what would be needed to be done manually if not using Helm. Yaml files might be outdated.
-- [Galaxy outside Kubernetes setup](Galaxy-outside-Kubernetes): This is a legacy of initial versions, where Galaxy was submitting jobs to Kubernetes but was not running inside Kubernetes as the tools deployed. Requires more setup and might be outdated. If you are following this setup, take note of the PVC `metadata:name:` (in the example, it has the value `galaxy-pvc`), as this needs to be used in the Kubernetes runner setup in Galaxy.
+- [Galaxy outside Kubernetes setup](https://github.com/phnmnl/phenomenal-h2020/wiki/Galaxy-outside-Kubernetes): This is a legacy of initial versions, where Galaxy was submitting jobs to Kubernetes but was not running inside Kubernetes as the tools deployed. Requires more setup and might be outdated. If you are following this setup, take note of the PVC `metadata:name:` (in the example, it has the value `galaxy-pvc`), as this needs to be used in the Kubernetes runner setup in Galaxy.
 
 
 # Deploy a custom Galaxy inside the PhenoMeNal e-infrastructure
