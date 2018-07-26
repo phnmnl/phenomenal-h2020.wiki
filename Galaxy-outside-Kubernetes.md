@@ -9,17 +9,13 @@ This installation implies that Galaxy runs as a process in a computer that share
 
 ## Installation and setup for Galaxy
 
-The Kubernetes runner is currently part of the development version of Galaxy, and should be incorporated on stable version 16.07. In the meantime, we need to install the currently bleeding development version of Galaxy.
+The Kubernetes runner is has been incorporated in Galaxy stable version 16.07. 
+The main requirement in terms of Python code for the Kubernetes runner is to have pykube (a Python client library for Kubernetes REST API), which is still an optional Galaxy install. To make sure it is installed by Galaxy on its virtual environment when running, activate Galaxy's virtual
+environment and execute the following pip command :
 
 ```bash
-git clone https://github.com/galaxyproject/galaxy.git
-cd galaxy
-```
-
-The main requirement in terms of Python code for the Kubernetes runner is to have pykube (a Python client library for Kubernetes REST API), which is still an optional Galaxy install. To make sure it is installed by Galaxy on its virtual environment when running:
-
-```bash
-echo "-e git+https://github.com/pcm32/pykube.git@feature/allMergedFeatures#egg=pykube" >> requirements.txt
+. /srv/galaxy/venv/bin/activate
+pip install pykube==0.15.0
 ```
 
 #### Galaxy `job_config.xml` setup
