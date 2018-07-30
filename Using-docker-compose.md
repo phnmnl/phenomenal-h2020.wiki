@@ -64,6 +64,7 @@ Docker-compose can be shut down with the following command:
 ## Using docker-compose on multiple hosts (Work-in-progress)
 
 In master node (192.168.1.95):
+```
 Edit /etc/default/docker or on Ubuntu 16+: /etc/systemd/system/multi-user.target.wants/docker.service
 /usr/bin/docker daemon -H tcp://0.0.0.0:2375 -H unix:///var/run/docker.sock --cluster-advertise=192.168.1.95:2375 --cluster-store=etcd://192.168.1.95:2379 -p /var/run/docker-bootstrap.pid --iptables=false --ip-masq=false --bridge=none --graph=/var/lib/docker-bootstrap
 docker run -d -ti etcd etcd --listen-client-urls http://localhost:2379,http://192.168.1.95:2379 --advertise-client-urls http://192.168.1.95:2379
@@ -72,11 +73,14 @@ docker network ls
 docker network create -d overlay test
 docker network inspect test
 docker run --net test -ti --name alpha debian:jessie bash
+```
 
 Worker nodes:
+```
 /usr/bin/docker daemon -H tcp://0.0.0.0:2375 -H unix:///var/run/docker.sock --cluster-advertise=192.168.1.175:2375 --cluster-store=etcd://192.168.1.95:2379 -p /var/run/docker-bootstrap.pid --iptables=false --ip-masq=false --bridge=none --graph=/var/lib/docker-bootstrap
 docker network ls
 docker network inspect test
 docker run --net test -ti --name beta debian:jessie bash
 docker run --net test -ti --name gamma debian:jessie bash
 docker network inspect test
+```
