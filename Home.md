@@ -39,7 +39,7 @@ Examples of reproducible computational workflows:
 - [MS MetFrag XCMS](MS-MetFrag-XCMS-Workflow)
 - [NMR1d](NMR1d-Workflow)
 - [Univariate and Multivariate Statistics](Sacurine-statistical-workflow)
-- [Eco-Metabolomics workflow(ecomet-workflow)
+- [Eco-Metabolomics workflow](ecomet-workflow)
 <!--
 - [MTBLS-233 Workflow Tutorial](mtbls233-workflow)
 -->
