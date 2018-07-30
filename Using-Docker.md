@@ -69,7 +69,7 @@ If the running docker is compromised by a security exploit, only the content wit
 In order to connect with the outside world, containers can be configured to share filesystems with the host or with each other. In addition, ports can be shared between dockers and be opened and forwarded automatically to provide internet services.
 
 ### Status of containers
-The status of running containers can be shown with the command. The overview also displays ports which are forwarded to the outside. Any container has a unique container id. If no name was specified before, a random name will be chosen by docker. Also displayed will be the image the container is being built upon.
+The status of running containers can be shown with the command ```docker ps```. The overview also displays ports which are forwarded to the outside. Any container has a unique container id. If no name was specified before, a random name will be chosen by docker. Also displayed will be the image the container is being built upon.
 
 ```bash
 $ docker ps 
