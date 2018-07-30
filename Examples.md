@@ -106,7 +106,7 @@
 <li>Starting with <b>raw data</b>. This corresponds to the <a href="https://github.com/phnmnl/phenomenal-h2020/wiki/fluxomics-workflow">provided tutorial</a> and includes a complete analysis using <i>Ramid</i>, <i>Midcor</i>, <i>Iso2flux</i> and <i>escher-fluxomics</i>.</li>
 <li>Starting with <b>corrected data</b> obtained from literature. The applications of <i>Ramid</i> and <i>Midcor</i> are not required, and the workflow must be edited to be like this:</li>
 </ul>
-<img src="./workflow2.png">
+<img src="./images/workflow2.png">
 <p>For visualizations of the maps of central metabolism, <i>escher-fluxomics</i> take advantage of the web-based tool <a href="https://escher.github.io/">Escher</a> and maps available in the <a href="https://github.com/escher/community-maps/">community-maps repository for Escher</a>.</p> 
 <p><i>Iso2flux</i> is based on a heuristic optimization and, accordingly, complex systems as those presented here might require to run several times the workflow with <i>Iso2flux</i> until a succesful fitting is obtained</p>
 
