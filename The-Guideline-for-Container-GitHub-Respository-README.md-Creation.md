@@ -2,7 +2,7 @@
 ##  Objectives
 - To make sure each container Github repository has its own README.md.
 - To make sure each container Github repository follows the structure and same style.
-- To be able to reuse README.md for [PhenoMeNal App Library] (http://portal.phenomenal-h2020.eu/app-library) without extra inputs.
+- To be able to reuse README.md for [PhenoMeNal App Library](http://portal.phenomenal-h2020.eu/app-library) without extra inputs.
 
 ## Guideline
 - Please create the README.md in your container's GitHub Repository root level.
@@ -62,7 +62,7 @@ Otherwise, README.md will not be parsed properly. Example:
 ```
 
 - Functionality
-Please select suitable category from [this hierarchy](Fixed-terms-for-tool-descriptors) or at https://docs.google.com/document/d/1TRhBu_APl1BI1sp5fsAnwkKt39877PBsrLOUlm_UsxY
+Please select suitable category from [this hierarchy](https://github.com/phnmnl/phenomenal-h2020/wiki/Fixed-terms-for-tool-descriptors) or [this Google doc](https://docs.google.com/document/d/1TRhBu_APl1BI1sp5fsAnwkKt39877PBsrLOUlm_UsxY)
 Please add "-" at the front of each item. 
 "/" is as the indication for a child node in a tree. Example:
 
@@ -74,7 +74,7 @@ Please add "-" at the front of each item.
 
 
 - Approaches
-Please select suitable category from [this hierarchy](Fixed-terms-for-tool-descriptors]).
+Please select suitable category from [this hierarchy](https://github.com/phnmnl/phenomenal-h2020/wiki/Fixed-terms-for-tool-descriptors).
 Please add "-" at the front of each item. 
 "/" is as the indication for a child node in a tree.
 
@@ -84,7 +84,7 @@ Please add "-" at the front of each item.
 ```
   
 - Instrument Data Types
-Please select suitable category from [this hierarchy](Fixed-terms-for-tool-descriptors) or https://docs.google.com/document/d/1TRhBu_APl1BI1sp5fsAnwkKt39877PBsrLOUlm_UsxY .
+Please select suitable category from [this hierarchy](https://github.com/phnmnl/phenomenal-h2020/wiki/Fixed-terms-for-tool-descriptors) or [this Goolge doc](https://docs.google.com/document/d/1TRhBu_APl1BI1sp5fsAnwkKt39877PBsrLOUlm_UsxY).
 Please add "-" at the front of each item. 
 "/" is as the indication for a child node in a tree.
 
@@ -168,8 +168,8 @@ IMPORTANT! Publication section must be at the end and cannot be empty.
 
 
 ## Point of Contact
-- Upon the completion of your container README.md, please send the URL of your container GitHub Repository to [Marco Enrico Piras](marcoenrico.piras@crs4.it)
-- Please feel free to contact [Marco Enrico Piras](marcoenrico.piras@crs4.it) if you have any question regarding the creation of README.md.
+- Upon the completion of your container README.md, please send the URL of your container GitHub Repository to [Marco Enrico Piras](mailto:marcoenrico.piras@crs4.it)
+- Please feel free to contact [Marco Enrico Piras](mailto:marcoenrico.piras@crs4.it) if you have any question regarding the creation of README.md.
 
 ## Example Template
 - An example template can be found from the README.md of rNMR (https://github.com/phnmnl/container-rnmr/blob/master/README.md)
