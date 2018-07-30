@@ -14,7 +14,7 @@ If you have administrator rights, please install a recent version of VirtualBox 
 
 # Run mini-kube and deploy galaxy runtime
 
-If you already have VirtualBox (otherwise, please install it, it might be good to have a recent version, so you might want to update yours), start mini-kube (standing on the same directory where the executable is; this step might require administrator privileges):
+If you already have VirtualBox (we highly recommend updating to the latest version), start mini-kube (standing on the same directory where the executable is; this step might require administrator privileges):
 
 ```
 .\minikube-windows-amd64.exe start
@@ -45,6 +45,6 @@ which should have been created by `mini-kube`. Then try the `cluster-info` comma
 
 ## Deploy Galaxy with PhenoMeNal tools
 
-Follow [this tutorial](galaxy with k8s), sticking to the running galaxy inside Kubernetes on minikube strategy, keeping in mind that when the tutorial says `kubectl` you might need to write `.\kubectl.exe`. Always stay in the same directory where the executables where downloaded, or othwerwise add them to your windows `$Path`. Remember that commands are always invoked from your PowerShell, you don't need to log into the mini-kube VM at all.
+Follow [this tutorial](https://github.com/phnmnl/phenomenal-h2020/wiki/galaxy-with-k8s), sticking to the running galaxy inside Kubernetes on minikube strategy. Keep in mind that when the tutorial says `kubectl` you might need to write `.\kubectl.exe`. Always stay in the same directory where the executables where downloaded, or othwerwise add them to your windows `$Path`. Remember that commands are always invoked from your PowerShell, you don't need to log into the mini-kube VM at all.
 
 
