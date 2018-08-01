@@ -1,4 +1,4 @@
-# Tutorial Eco-Metabolomics workflow
+# Tutorial: Eco-Metabolomics workflow
 Following are instructions how to reproduce the results of the study published in [1] & [2].
 
 In the Galaxy welcome screen, click on the "Eco-Metabolomics" entry in the left pane. A list of modules will appear. Click on the module "ecomet_download". This module will download the complete MTBLS520 dataset into your Galaxy history (Fig. 1) [3]. Do not change the value in the field "MetaboLights ID". It is already set to "520" - which is the ID of the dataset in MetaboLights. Please click on the button "Execute" to start the download. It will take several minutes for the download to complete.
