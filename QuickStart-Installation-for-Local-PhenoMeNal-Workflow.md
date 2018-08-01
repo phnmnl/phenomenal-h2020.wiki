@@ -1,8 +1,8 @@
-This QuickStart guide demonstrates how to set up PhenoMeNal Workflow in your local machine. 
+This QuickStart guide demonstrates how to set up PhenoMeNal Workflow on your local machine. 
 
 # Overview
 
-This QuickStart guide can help you to set up PhenoMeNal Workflows, based on Galaxy running top of Kubernetes, in your local machine.
+This QuickStart guide can help you to set up PhenoMeNal Workflows, based on Galaxy running on top of Kubernetes, in your local machine.
 
 Try it out! Here is a link to an example public instance of the [PhenoMeNal Workflow](http://public.phenomenal-h2020.eu/), to get a grasp of what you would get locally.
 
@@ -139,7 +139,7 @@ development_folder=/c/Users/jdoe/Development/where-galaxy-config-tools-are,pv_mi
 galaxy-helm-repo/galaxy
 ```
 
-Please not the difference on the **development_folder** setting, unique to Windows. Fields `galaxy_admin_email` and `galaxy_admin_password` require your attention. Also note the new field **tool2container_mapping_file** required for the new dynamic destination setting.
+Please note the difference on the **development_folder** setting, unique to Windows. Fields `galaxy_admin_email` and `galaxy_admin_password` require your attention. Also note the new field **tool2container_mapping_file** required for the new dynamic destination setting.
 
 ### Custom deployment
 
