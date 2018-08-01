@@ -244,7 +244,7 @@ We see that our model with 2 orthogonal components has significant and quite hig
 
 [Back to "Contents"](#contents)
 
-<a name="4.iv"></a>
+<a name="4iv"></a>
 ### iv) Selection of significant signatures
 
 #### Principle
