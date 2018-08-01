@@ -1,8 +1,8 @@
 To run on a GCP native Kubernetes:
 
 - Create k8s cluster from Google console or through CLI
-- Go to the connect part on GCP console, it will provide a gcloud cli command to setup kubectl to connect to the clusters
-- Create following cluster-binding-role for helm (kubectl create -f <fileWithFollowingContent>:
+- Go to the connect part on GCP console, it will provide a gcloud CLI command to setup kubectl to connect to the clusters
+- Create following cluster-binding-role for helm (```kubectl create -f```) ```<fileWithFollowingContent>```:
 ```
 apiVersion: v1
 kind: ServiceAccount
