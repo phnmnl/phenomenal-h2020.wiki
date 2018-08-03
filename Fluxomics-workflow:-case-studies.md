@@ -100,7 +100,7 @@
      <td style="border-color : #BCBCBC #BCBCBC #BCBCBC #BCBCBC; border-style: solid; background-color: #ccffff;" align="center" ><a href="https://github.com/pdeatauri/case_studies_workflow_for_fluxomics/tree/master/PMID24957033">files</a></td><!-- Col 9 -->
   </tr>
 </table>
-
+complete analysis using [Ramid](https://github.com/phnmnl/phenomenal-h2020/wiki/Ramid), [Midcor](https://github.com/phnmnl/phenomenal-h2020/wiki/Midcor), [Iso2flux](https://github.com/cfoguet/iso2flux) and [escher-fluxomics](https://github.com/phnmnl/container-escher-fluxomics)
 <p>The files required to run each example in the workflow for fluxomics are provided in the last column. There are several possible workflows depending on the selected combination of programs. Among them, two ways of applying the workflow for fluxomics:</p>
 <ul>
 <li>Starting with <b>raw data</b>. This corresponds to the example used in the <a href="https://github.com/phnmnl/phenomenal-h2020/wiki/fluxomics-workflow">fluxomics workflow tutorial</a> and includes a complete analysis using [Ramid](https://github.com/phnmnl/phenomenal-h2020/wiki/Ramid), [Midcor](https://github.com/phnmnl/phenomenal-h2020/wiki/Midcor), [Iso2flux](https://github.com/cfoguet/iso2flux) and [escher-fluxomics](https://github.com/phnmnl/container-escher-fluxomics).</li>
