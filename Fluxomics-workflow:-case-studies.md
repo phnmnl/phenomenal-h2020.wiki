@@ -103,7 +103,7 @@
 
 <p>The files required to run each example in the workflow for fluxomics are provided in the last column. There are several possible workflows depending on the selected combination of programs. Among them, two ways of applying the workflow for fluxomics:</p>
 <ul>
-<li>Starting with <b>raw data</b>. This corresponds to the example used in the <a href="https://github.com/phnmnl/phenomenal-h2020/wiki/fluxomics-workflow">fluxomics workflow tutorial</a> and includes a complete analysis using <a href="https://github.com/phnmnl/phenomenal-h2020/wiki/Ramid"><i>Ramid</i>, [Midcor](https://github.com/phnmnl/phenomenal-h2020/wiki/Midcor), [Iso2flux](https://github.com/cfoguet/iso2flux) and [escher-fluxomics](https://github.com/phnmnl/container-escher-fluxomics).</li>
+<li>Starting with <b>raw data</b>. This corresponds to the example used in the <a href="https://github.com/phnmnl/phenomenal-h2020/wiki/fluxomics-workflow">fluxomics workflow tutorial</a> and includes a complete analysis using <a href="https://github.com/phnmnl/phenomenal-h2020/wiki/Ramid"><i>Ramid</i></a>, [Midcor](https://github.com/phnmnl/phenomenal-h2020/wiki/Midcor), [Iso2flux](https://github.com/cfoguet/iso2flux) and [escher-fluxomics](https://github.com/phnmnl/container-escher-fluxomics).</li>
 <li>Starting with <b>corrected data</b> obtained from literature. The applications of <i>Ramid</i> and <i>Midcor</i> are not required, and the workflow must be edited to be like this:</li>
 </ul>
 <img src="./images/workflow2.png">
