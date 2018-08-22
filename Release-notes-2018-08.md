@@ -3,6 +3,7 @@ The 2018-08 release of PhenoMeNal, also known as “Dalcotidine”, was released
 
 The main user facing components of the release are:
 * [PhenoMenal Galaxy workflow environment](#phenoMeNal-galaxy-workflow-environment) container version [v18.01](http://phenomenal-h2020.eu/jenkins/job/container-galaxy-k8s-runtime/289/) with [\>250 tools](https://github.com/phnmnl/container-galaxy-k8s-runtime/blob/release/v18.01-dalcotidine/README.md). Large number of new tools in comparison to the last release.
+* Luigi workflow environment container version [v2.6.0_cv0.1.7](http://phenomenal-h2020.eu/jenkins/job/container-luigi/7/).
 * Jupyter Notebooks container version [v387f29b6ca83_cv0.4.12](http://phenomenal-h2020.eu/jenkins/job/container-jupyter/12/).
 * Pachyderm workflow environment [v1.6.6](https://github.com/kubernetes/charts/tree/master/stable/pachyderm).
 
