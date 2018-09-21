@@ -43,5 +43,23 @@ We can only help with operational aspects of the PhenoMeNal infrastructure and t
 ## I am getting errors with my data analysis. Can you help me?
 We can only help with operational aspects of the PhenoMeNal infrastructure and the cloud deployment mechanisms available though the PhenoMeNal CRE Portal. Queries such as these can be posted on relevant discussion forums, such as http://www.metabolomics-forum.com/. If you’d like to see additional infrastructure functionality or have queries related to adding new tools to PhenoMeNal, please contact us and we will do our best to accommodate your request.
 
+# Common problems
+
+## Deployment on GCP fails with last log message `{"ok":false,"error":"channel_not_found"}`
+
+Check the logs and scroll a little higher.  You should see a more informative error message starting with the text `Error applying plan`.
+
+## Can I run PhenoMeNal in the free GCP account?
+
+The free GCP account doesn't offer sufficient resources to run PhenoMeNal.  If you try deploying you'll get an error like
+```
+Error applying plan:
+2 error(s) occurred:
+* module.edge.google_compute_instance.instance[0]: 1 error(s) occurred:
+* google_compute_instance.instance.0: Quota 'CPUS' exceeded.  Limit: 8.0 in region europe-west1.
+* module.glusternode.google_compute_disk.extra_standard_disk: 1 error(s) occurred:
+* google_compute_disk.extra_standard_disk: Error creating Disk: googleapi: Error 403: Quota 'SSD_TOTAL_GB' exceeded. Limit: 100.0 in region euro
+```
+
 # Still have questions? 
 [Contact us](http://phenomenal-h2020.eu/home/help/)
