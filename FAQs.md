@@ -60,6 +60,25 @@ Error applying plan:
 * module.glusternode.google_compute_disk.extra_standard_disk: 1 error(s) occurred:
 * google_compute_disk.extra_standard_disk: Error creating Disk: googleapi: Error 403: Quota 'SSD_TOTAL_GB' exceeded. Limit: 100.0 in region euro
 ```
+## The portal says I have "obsolete Application Repositories"
+
+The full error message should be something like
+```
+Your TSI portal account has obsolete Application Repositories called "Phenomenal VRE". 
+You need to delete these directly from the TSI portal.
+```
+
+Perhaps you were a tested early versions of PhenoMeNal (before Dalcotidine).  These older versions of PhenoMeNal left an incompatible application repository in your account on the TSI portal which need to be deleted for the portal to work properly.  Follow these instructions:
+
+1. Go to the TSI portal:  https://portal.tsi.ebi.ac.uk
+2. Log in using the same account you use for the PhenoMeNal portal.
+3. Click on the menu button on the upper left (three little horizontal dashes on top of each other).
+4. Select "Application Repository".
+5. You should now see a card that says "Phenomenal VRE".  Click on it.
+6. Click on the garbage can on the top right.
+
+Now your account on the PhenoMeNal portal should work again.
+
 
 # Still have questions? 
 [Contact us](http://phenomenal-h2020.eu/home/help/)
