@@ -6,4 +6,5 @@ We target to produce stable releases two times per year. Not all tools in a prev
 | August 2017 | Bucetin | 2017-08 |[notes](https://github.com/phnmnl/phenomenal-h2020/wiki/Release-notes-2017-08) |
 | February 2018 | Cerebellin | 2018-02 |[notes](https://github.com/phnmnl/phenomenal-h2020/wiki/Release-notes-2018-02) |
 | August 2018 | Dalcotidine | 2018-08 |[notes](https://github.com/phnmnl/phenomenal-h2020/wiki/Release-notes-2018-08) |
+| July 2019 | Dalcotidine.1 | 2018-08.1 |[notes](https://github.com/phnmnl/phenomenal-h2020/wiki/Release-notes-2018-08.1) |
 | February 2019 | Eucalyptal | 2019-02 | |
