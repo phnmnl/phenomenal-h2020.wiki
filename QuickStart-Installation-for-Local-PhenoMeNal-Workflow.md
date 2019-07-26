@@ -14,8 +14,8 @@ Try it out! Here is a link to an example public instance of the [PhenoMeNal Work
    - **On Linux**, if having problems, use the following command to start minikube: 
 
 ```
-# For linux only (this might be outdated)
-minikube start --iso-url=http://storage.googleapis.com/minikube/iso/minikube-v1.0.1.iso
+# For linux only
+minikube start
 ```
 
 # Deploy Galaxy using Helm
