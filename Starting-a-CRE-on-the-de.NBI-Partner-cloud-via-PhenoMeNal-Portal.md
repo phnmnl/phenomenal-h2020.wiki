@@ -13,4 +13,4 @@ a PhenoMeNal cloud research environment on the Giessen site.
 
 2. Enter your de.NBI cloud **"Username"** and **"Password"**.
 
- ![figure2](./images/cre/78.png)
+ ![figure2](./images/cre/denbi-partner-setup.png)
