@@ -29,4 +29,4 @@ Enter your organisation name and click "**Continue**"
 ![figure6](./images/cre/62.png)
 
 # PhenoMeNal help and support
-[For feedback and support](http://phenomenal-h2020.eu/home/help/)
+[For feedback and support (**target site decommissioned**)]

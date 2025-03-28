@@ -42,7 +42,7 @@ then, you need to make galaxy aware of the containers where your tools will run.
 
 ```xml
 <destination id="iso2flux-container" runner="k8s">
-      <param id="docker_repo_override">container-registry.phenomenal-h2020.eu</param>
+      <param id="docker_repo_override">container-registry.phenomenal-h2020.eu (decommissioned!)</param>
       <param id="docker_owner_override">phnmnl</param>
       <param id="docker_image_override">iso2flux</param>
       <param id="docker_tag_override">latest</param>

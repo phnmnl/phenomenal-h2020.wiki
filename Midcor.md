@@ -48,7 +48,7 @@ git clone https://github.com/seliv55/midcor
 - Way 2. Using docker image of midcor.<br>
  The image can be pulled from repo:
 ```sh
- docker pull container-registry.phenomenal-h2020.eu/phnmnl/midcor
+ docker pull container-registry.phenomenal-h2020.eu (decommissioned!)/phnmnl/midcor
 ```
 or installed locally using a local copy of [this repo](https://github.com/phnmnl/container-midcor):
 ```sh
@@ -89,7 +89,7 @@ docker run -it -v $PWD:/data midcor -i /data/<input.csv> -o /data/<output.csv>
 ```
 To run midcor as a docker image created in the PhenoMeNal repository, execute
 ```sh
-docker run -it -v $PWD:/data container-registry.phenomenal-h2020.eu/phnmnl/midcor -i /data/<input.csv> -o /data/<output.csv>
+docker run -it -v $PWD:/data container-registry.phenomenal-h2020.eu (decommissioned!)/phnmnl/midcor -i /data/<input.csv> -o /data/<output.csv>
 ```
  
 Using the atomic composition of the metabolites, derivatized for gas chromatography, and known natural isotopes composition, MIDcor corrects for naturally occurring isotopes the raw spectra, extracted by RaMID from the CDF files. Moreover, it corrects the possible overlapping of peaks belonging to different substances, as described in [1]. File "midcorout.csv" contains all the data presented in "../RaMID/ramidout.csv" corrected. Further analysis, performed with Iso2flux or Isodyn, consists in simulations of the corrected mass spectra for the specific conditions of the given experiment. "midcorout.csv" can contain data referred to several conditions, e.g. the corrected file produced from CDF collection archived in "roldan.zip" includes data obtained from three cell lines. Since separate simulations needed to reproduce the spectra corresponding to each cell line, MIDcor also separates the data of "midcorout.csv" into the corresponding three files: "A549", "BEAS2B", "NCI". Each of these files is prepared for the subsequent simulation with Iso2flux or Isodyn.

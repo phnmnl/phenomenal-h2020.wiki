@@ -1,12 +1,12 @@
-This tutorial is designed to help you set-up your cloud research environment (CRE) for data analysis using the [PhenoMeNal Gateway Cloud Research Environment Portal](https://portal.phenomenal-h2020.eu/home). The users can choose to deploy the CRE on the PhenoMeNal cloud or cloud provider of their choice.
+This tutorial is designed to help you set-up your cloud research environment (CRE) for data analysis using the [PhenoMeNal Gateway Cloud Research Environment Portal (**target site decommissioned**)]. The users can choose to deploy the CRE on the PhenoMeNal cloud or cloud provider of their choice.
 
 # How to set-up a PhenoMeNal CRE 
 
-1. Click on "**Create Cloud Research Environment**" or "**CRE**" or **Sign-in** tab  on the main menu of the [PhenoMeNal portal home page](https://portal.phenomenal-h2020.eu/home).
+1. Click on "**Create Cloud Research Environment**" or "**CRE**" or **Sign-in** tab  on the main menu of the [PhenoMeNal portal home page (**target site decommissioned**)].
 
 ![figure1](./images/cre/53.png)
 
-**Note:** The PhenoMeNal portal page can be accessed by clicking on the "**portal**" tab on the main menu of the PhenoMeNal **[project website](http://phenomenal-h2020.eu/home/)**.
+**Note:** The PhenoMeNal portal page can be accessed by clicking on the "**portal**" tab on the main menu of the PhenoMeNal **[project website (**target site decommissioned**)]**.
 
 2. Click on "**Continue**" tab to sign in with ELIXIR AAI. 
 
@@ -77,4 +77,4 @@ Now follow the links below depending on your cloud provider:
 
 For a video demonstration see webinar [Getting started with PhenoMeNal](https://www.ebi.ac.uk/training/online/course/phenomenal-metabolomics-data-analysis-cloud)
 # PhenoMeNal help and support
-[For feedback and help](http://phenomenal-h2020.eu/home/help/)
+[For feedback and help (**target site decommissioned**)]

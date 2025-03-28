@@ -1,5 +1,5 @@
 # Overview
-The PhenoMeNal Portal is also branded as [PhenoMeNal Gateway](https://portal.phenomenal-h2020.eu/home), that allows users to deploy their own Cloud Research Environment on different cloud platforms. The PhenoMeNal Portal now supports OpenStack, Amazon Web Services, Microsoft Azure and Google Cloud Engine. 
+The PhenoMeNal Portal is also branded as [PhenoMeNal Gateway (**target site decommissioned**)], that allows users to deploy their own Cloud Research Environment on different cloud platforms. The PhenoMeNal Portal now supports OpenStack, Amazon Web Services, Microsoft Azure and Google Cloud Engine. 
 
 # Infrastructure of the PhenoMeNal Portal
 The PhenoMeNal Portal consists of a number of components which have been containerised in docker containers and can run in Kubernetes cluster.
@@ -17,7 +17,7 @@ In general, Kubernetes cluster continuous releases of well documented and user f
 
 ## Main Frontend for Portal + App Library + Wiki
 
-The main frontend for Portal + App Library + Wiki is a web interface that is publicly hosted at [https://portal.phenomenal-h2020.eu/](https://portal.phenomenal-h2020.eu/home). Its development version of the PhenoMeNal portal is hosted at [https://portaldev.phenomenal-h2020.eu/](https://portaldev.phenomenal-h2020.eu/home)
+The main frontend for Portal + App Library + Wiki is a web interface that is publicly hosted at [https://portal.phenomenal-h2020.eu (decommissioned!)/ (**target site decommissioned**)]. Its development version of the PhenoMeNal portal is hosted at [https://portaldev.phenomenal-h2020.eu (decommissioned!)/ (**target site decommissioned**)]
 
 * Languages used: Angular 2+, HTML5, CSS3
 * Code Base Repo: [https://github.com/phnmnl/ng2-phenomenal-portal](https://github.com/phnmnl/ng2-phenomenal-portal)

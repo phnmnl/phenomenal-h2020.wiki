@@ -2,7 +2,7 @@ Obtaining a Galaxy account for a PhenoMeNal Cloud Research Environment (CRE) dep
 
 ## PhenoMeNal Public Galaxy instance
 
-This is the instance running at https://public.phenomenal-h2020.eu/, which is shared with other users and is not expected to be used for sensitive/private data, but only for trials before deciding to deploy your own PhenoMeNal Cloud Research Environment on a cloud provider where you have an account.
+This is the instance running at https://public.phenomenal-h2020.eu (decommissioned!)/, which is shared with other users and is not expected to be used for sensitive/private data, but only for trials before deciding to deploy your own PhenoMeNal Cloud Research Environment on a cloud provider where you have an account.
 
 To obtain an account on the public instance follow [these directions](How-to-register).
 

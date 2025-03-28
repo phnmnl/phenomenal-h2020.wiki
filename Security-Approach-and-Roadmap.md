@@ -28,7 +28,7 @@ Conversion notes:
 
 Scientific research is rapidly moving towards cloud computing, especially in computationally intensive areas like physics and life sciences. Work traditionally carried out in High Performance Computer Systems (HPC), inside secure intranets, is now also increasingly migrating to decentralized data centers run by various cloud providers. As such, security concerns that were deemed less relevant due to running inside a private network are now brought into the light. 
 
-PhenoMeNal ([http://phenomenal-h2020.eu/](http://phenomenal-h2020.eu/home/)) is a European H2020 project that provides the means for users to instantiate Virtual Research Environments (VRE) on top of public and private cloud providers. These VREs are based on tools being available as software containers, which are orchestrated by Kubernetes. For chaining individual tools into analysis pipelines, scientific workflow systems like Galaxy, Luigi, Jupyter, and Pachyderm are used. A recent description of the architecture and example applications are available in the preprint available on [https://www.biorxiv.org/content/early/2017/11/24/213603](https://www.biorxiv.org/content/early/2017/11/24/213603).
+PhenoMeNal ([http://phenomenal-h2020.eu (decommissioned!)/ (**target site decommissioned**)]) is a European H2020 project that provides the means for users to instantiate Virtual Research Environments (VRE) on top of public and private cloud providers. These VREs are based on tools being available as software containers, which are orchestrated by Kubernetes. For chaining individual tools into analysis pipelines, scientific workflow systems like Galaxy, Luigi, Jupyter, and Pachyderm are used. A recent description of the architecture and example applications are available in the preprint available on [https://www.biorxiv.org/content/early/2017/11/24/213603](https://www.biorxiv.org/content/early/2017/11/24/213603).
 
 When users launch a PhenoMeNal VRE, they instantiate and configure a virtual infrastructure of e.g. compute nodes, storage nodes, networks, DNS. The launch process also configures and starts up a set of services such as Kubernetes and Galaxy, and during analyses the system pulls software containers from different repositories that are executed in this environment. There are hence a number of security aspects that need to be considered when developing and running such an environment. This document is intended as a description of the approach taken by PhenoMeNal together with potential attacks, to form a basis for future works to strengthen security on all levels.
 
@@ -51,11 +51,11 @@ During deployment of PhenoMeNal VRE, KubeNow [[https://github.com/kubenow/KubeNo
 *   All network traffic between user to Cloudflare is encrypted with cloudflare-managed https
 *   Network between Cloudflare and VRE is currently unencrypted. The plan is to set this up in the KubeNow deployment script. _ROADMAP_
 
-Development traffic includes communication to/from PhenoMeNal docker registry and the continuous integration systems Jenkins ([https://phenomenal-h2020.eu/jenkins/](https://phenomenal-h2020.eu/jenkins/)) and Travis ([https://travis-ci.org/kubenow/KubeNow](https://travis-ci.org/kubenow/KubeNow)).
+Development traffic includes communication to/from PhenoMeNal docker registry and the continuous integration systems Jenkins ([https://phenomenal-h2020.eu (decommissioned!)/jenkins/ (**target site decommissioned**)]) and Travis ([https://travis-ci.org/kubenow/KubeNow](https://travis-ci.org/kubenow/KubeNow)).
 
 
 
-*   Communication to/from PhenoMeNal docker registry ([https://docker-registry.phenomenal-h2020.eu/](https://docker-registry.phenomenal-h2020.eu/)) is encrypted. Only communication between Jenkins and our docker registry is based on trusted hosts (not encrypted) as it happens inside the OpenStack tenancy where it operates.
+*   Communication to/from PhenoMeNal docker registry ([https://docker-registry.phenomenal-h2020.eu (decommissioned!)/ (**target site decommissioned**)]) is encrypted. Only communication between Jenkins and our docker registry is based on trusted hosts (not encrypted) as it happens inside the OpenStack tenancy where it operates.
 *   The Kubernetes cluster running Jenkins and docker registry, as well as portal and portaldev, runs on CoreOS, which is a self-updatable, cluster-aware system, with most portions being read-only, made to run everything as a container. It reboots nodes sequentially to avoid lack of availability.
 *   Communication to/from Jenkins is encrypted with https, also protected by 2-factor auth.
 *   Communication to/from KubeNow and Travis CI is fully encrypted (https)
@@ -174,7 +174,7 @@ This list contains aspects in PhenoMeNal that are relevant from a security persp
 
 ## Security Review
 
-A security discussion/review was conducted between the PhenoMeNal H2020 project (http://phenomenal-h2020.eu/) and NeIC-Tryggve2 (https://neic.no/tryggve2/) experts as well as other invited experts. The objective was to discuss the security approach taken by PhenoMeNal, to evaluate current status, identify the biggest risks, and to offer advice on future activities to strengthen the security in the project components. A summary of the outcome is available: TBC
+A security discussion/review was conducted between the PhenoMeNal H2020 project (http://phenomenal-h2020.eu (decommissioned!)/) and NeIC-Tryggve2 (https://neic.no/tryggve2/) experts as well as other invited experts. The objective was to discuss the security approach taken by PhenoMeNal, to evaluate current status, identify the biggest risks, and to offer advice on future activities to strengthen the security in the project components. A summary of the outcome is available: TBC
 
 
 <!-- GD2md-html version 1.0β11 -->

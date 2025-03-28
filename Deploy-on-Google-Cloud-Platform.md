@@ -111,4 +111,4 @@ In the *provision* sub-section of the `config.tfvars` config file you can edit t
     kn destroy
 
 # PhenoMeNal help and support
-[For feedback and help](http://phenomenal-h2020.eu/home/help/)
+[For feedback and help (**target site decommissioned**)]

@@ -39,7 +39,7 @@ git clone https://github.com/seliv55/RaMID
 - Way 2. Using docker image of RaMID.<br>
  The image can be pulled from repo:
 ```sh
- docker pull container-registry.phenomenal-h2020.eu/phnmnl/ramid
+ docker pull container-registry.phenomenal-h2020.eu (decommissioned!)/phnmnl/ramid
 ```
 or installed locally using a local copy of [this repo](https://github.com/phnmnl/container-ramid):
 ```sh
@@ -75,10 +75,10 @@ here the parameters are: 'infile' is the name of a file containing input informa
 ```
 To run RaMID as a docker image created in the PhenoMeNal repository, execute
 ```sh
-docker run -it -v $PWD:/data container-registry.phenomenal-h2020.eu/phnmnl/ramid -i /data/inFile -o /data/ouFile -z /data/data/cdfzip
+docker run -it -v $PWD:/data container-registry.phenomenal-h2020.eu (decommissioned!)/phnmnl/ramid -i /data/inFile -o /data/ouFile -z /data/data/cdfzip
 ```
 
-RaMID can be used also without all the previous steps of downloading the code or docher image installation, but directly as a part of <a href=https://public.phenomenal-h2020.eu/>PhenoMeNal Cloud Research Environment</a>. Go to Fluxomics tool category, and then click on ramid, and fill the expected input files, then press Run. Additionally, the tool can be used as part of a workflow with Midcor, Iso2flux and the Escher-Fluxomics tools. On a PhenoMeNal deployed CRE you should find as well a Fluxomics Stationary workflow, which includes RaMID. This way of using it is described <a href=https://github.com/phnmnl/phenomenal-h2020/wiki/fluxomics-workflow>here</a>.
+RaMID can be used also without all the previous steps of downloading the code or docher image installation, but directly as a part of <a href=https://public.phenomenal-h2020.eu (decommissioned!)/>PhenoMeNal Cloud Research Environment</a>. Go to Fluxomics tool category, and then click on ramid, and fill the expected input files, then press Run. Additionally, the tool can be used as part of a workflow with Midcor, Iso2flux and the Escher-Fluxomics tools. On a PhenoMeNal deployed CRE you should find as well a Fluxomics Stationary workflow, which includes RaMID. This way of using it is described <a href=https://github.com/phnmnl/phenomenal-h2020/wiki/fluxomics-workflow>here</a>.
 
 The repository https://github.com/seliv55/RaMID provides three examples of using RaMID for extraction of MID for metabolites from CDF files of different complexity. 
 

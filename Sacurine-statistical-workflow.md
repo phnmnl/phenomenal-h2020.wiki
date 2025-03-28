@@ -36,7 +36,7 @@ Three **modules** have been developed in Galaxy to perform such statistics:
 - **univariate** for step 2
 - **multivariate** ([**Wold, 2001**](https://doi.org/10.1016/S0169-7439(01)00155-1); [**Trygg and Wold, 2002**](https://doi.org/10.1002/cem.695); [**Thévenot et al, 2015**](https://doi.org/10.1021/acs.jproteome.5b00354)) for steps 1 (Principal Component Analysis) and 3 (Partial Least-Squares)
 - **biosigner** ([**Rinaudo et al, 2016**](https://doi.org/10.3389/fmolb.2016.00026)) for step 4 (significant signatures for either Partial Least Square Discriminant Analysis, Random Forest, or Support Vector Machine classifiers between two groups).
-They are available on the [**Workflow4Metabolomics**](http://workflow4metabolomics.org/) e-infrastructure ([**Guitton et al, 2017**](https://doi.org/10.1016/j.biocel.2017.07.002)), and also on the [**PhenoMeNal instance**](http://public.phenomenal-h2020.eu/) as described in the tutorial below. 
+They are available on the [**Workflow4Metabolomics**](http://workflow4metabolomics.org/) e-infrastructure ([**Guitton et al, 2017**](https://doi.org/10.1016/j.biocel.2017.07.002)), and also on the [**PhenoMeNal instance** (**target site decommissioned**)] as described in the tutorial below. 
 
 These analyses take a input a sample by variable **table of intensities** (e.g. an MS peak table, or an NMR table of bucket intensities) in addition to, for steps 2-3, the values of the **response** (e.g. treatment, body mass index, etc.). They return metrics about samples (e.g. scores) or variables (e.g. **p-values**, loadings, **Variable Importance in Projection**).
 
@@ -45,7 +45,7 @@ These analyses take a input a sample by variable **table of intensities** (e.g. 
 <a name="2"></a>
 ## 2. The "W4M univariate-multivariate-statistics" history (W4M00001)
 
-This history, which is publicly available on the [**PhenoMeNal instance**](http://public.phenomenal-h2020.eu/), is an example of a statistical workflow applied to metabolomics data. The objective is to characterize the **physiological variations** of the **urine metabolome** with age, body mass index (BMI), and **gender** in a **human cohort** ([**Thévenot et al, 2015**](https://doi.org/10.1021/acs.jproteome.5b00354)).
+This history, which is publicly available on the [**PhenoMeNal instance** (**target site decommissioned**)], is an example of a statistical workflow applied to metabolomics data. The objective is to characterize the **physiological variations** of the **urine metabolome** with age, body mass index (BMI), and **gender** in a **human cohort** ([**Thévenot et al, 2015**](https://doi.org/10.1021/acs.jproteome.5b00354)).
 
 The **dataset** (named **sacurine** and available from the MetaboLights repository: [**MTBLS404**](http://www.ebi.ac.uk/metabolights/MTBLS404)) consists of:
 1. a peak table of 183 samples and 110 metabolites
@@ -68,7 +68,7 @@ Note: More details about this history can be found on the [**Workflow4Metabolomi
 
 The purpose of this tutorial is to **show you how to import and re-run the history**, to better understand how to use the statistical modules for your **own analyses**.
 
-The **history** (i.e., the workflow and associated input and ouput data) is **only** available at our [**PhenoMeNal public instance**](http://public.phenomenal-h2020.eu/).
+The **history** (i.e., the workflow and associated input and ouput data) is **only** available at our [**PhenoMeNal public instance** (**target site decommissioned**)].
 
 The tutorial (which you can follow either with the **videos** or with the accompanying **text**) shows you how to:
 - **import the history** into your own account, 
@@ -285,7 +285,7 @@ The **format** of the dataset consists of 3 tables: the **dataMatrix**, the **sa
 <a name="5ii"></a>
 ### 5.ii) Feedback and help
 
-Feel free to **report any feedback** to us by [**email**](mailto:phenomenal-help@ebi.ac.uk) or via the [**Online Feedback Form**](http://phenomenal-h2020.eu/home/help/).
+Feel free to **report any feedback** to us by [**email**](mailto:phenomenal-help@ebi.ac.uk) or via the [**Online Feedback Form** (**target site decommissioned**)].
 
 Other tutorials are available on our website (see the PhenoMeNal [**wiki**](https://github.com/phnmnl/phenomenal-h2020/wiki)). 
 

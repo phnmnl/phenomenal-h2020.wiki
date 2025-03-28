@@ -1,8 +1,8 @@
-This tutorial describes step-by-step the process of creating a user account to access the PhenoMeNal [public Cloud Research Environment](https://public.phenomenal-h2020.eu/) (CRE).
+This tutorial describes step-by-step the process of creating a user account to access the PhenoMeNal [public Cloud Research Environment (**target site decommissioned**)] (CRE).
 
 # How to create a login for the PhenoMeNal gateway
 
-1. From your web browser go to the [PhenoMeNal Gateway](https://portal.phenomenal-h2020.eu) home page and click on the **"Sign-in"** button on the top right corner of the screen. 
+1. From your web browser go to the [PhenoMeNal Gateway (**target site decommissioned**)] home page and click on the **"Sign-in"** button on the top right corner of the screen. 
 
 ![figure1](./images/generic/home.png)
 
@@ -22,9 +22,9 @@ This tutorial describes step-by-step the process of creating a user account to a
 
 5. You have to confirm the following checkboxes before you can press "**Continue**":
 
-* you have read the [ELSI requirements](http://phenomenal-h2020.eu/home/wp-content/uploads/2017/03/PhenoMeNal-ELSI-Terms-of-Use-1.pdf),
-* you only use [anonymised data](http://phenomenal-h2020.eu/home/help/login/elsi-diagrams/) in any PhenoMeNal CRE, and
-* you accept the [terms and conditions](http://phenomenal-h2020.eu/home/wp-content/uploads/2017/03/Phenomenal-Terms-of-Use-version-1.0.pdf)
+* you have read the [ELSI requirements (**target site decommissioned**)],
+* you only use [anonymised data (**target site decommissioned**)] in any PhenoMeNal CRE, and
+* you accept the [terms and conditions (**target site decommissioned**)]
 
 ![Elixir SSO](./images/generic/after_elixir_consent.png)
 
@@ -43,12 +43,12 @@ This tutorial describes step-by-step the process of creating a user account to a
 
 ![figure12](./images/generic/login.png)
 
-4. Returning users can directly go to [https://public.phenomenal-h2020.eu](https://public.phenomenal-h2020.eu) to access the PhenoMeNal Galaxy instance.
+4. Returning users can directly go to [https://public.phenomenal-h2020.eu (decommissioned!) (**target site decommissioned**)] to access the PhenoMeNal Galaxy instance.
 
 ![figure12](./images/generic/galaxy.png)
 
 # PhenoMeNal help and support
-[For feedback and help](http://phenomenal-h2020.eu/home/help/)
+[For feedback and help (**target site decommissioned**)]
 
 
 ---

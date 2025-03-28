@@ -4,7 +4,7 @@ This QuickStart guide demonstrates how to set up PhenoMeNal Workflow on your loc
 
 This QuickStart guide can help you to set up PhenoMeNal Workflows, based on Galaxy running on top of Kubernetes, in your local machine.
 
-Try it out! Here is a link to an example public instance of the [PhenoMeNal Workflow](http://public.phenomenal-h2020.eu/), to get a grasp of what you would get locally.
+Try it out! Here is a link to an example public instance of the [PhenoMeNal Workflow (**target site decommissioned**)], to get a grasp of what you would get locally.
 
 # Prerequisites
 
@@ -173,7 +173,7 @@ If you want a local Helm deployment or using Helm on top of a Kubernetes cluster
 helm install --set galaxy_admin_email="youremail@yourdomain",galaxy_admin_password="yourpassword",galaxy_api_key="qwertyuio",galaxy_image_tag=":rc_v17.05-pheno_cv1.1.86" galaxy-helm-repo/galaxy
 ```
 
-The most relevant part is `…,galaxy_image_tag=":rc_v17.05-pheno_cv1.1.86"` which in this case fixes the version to PhenoMeNal Galaxy release candidate `rc_v17.05-pheno_cv1.1.86`. We have tree types of images for Galaxy: development (image has tag `dev` prefix), release candidate (image tag has`rc` prefix), and release (no prefix on tag). You can find existing tags at the CI server entry http://phenomenal-h2020.eu/jenkins/job/container-galaxy-k8s-runtime/.
+The most relevant part is `…,galaxy_image_tag=":rc_v17.05-pheno_cv1.1.86"` which in this case fixes the version to PhenoMeNal Galaxy release candidate `rc_v17.05-pheno_cv1.1.86`. We have tree types of images for Galaxy: development (image has tag `dev` prefix), release candidate (image tag has`rc` prefix), and release (no prefix on tag). You can find existing tags at the CI server entry http://phenomenal-h2020.eu (decommissioned!)/jenkins/job/container-galaxy-k8s-runtime/.
 
 ## Updating the local version of your helm repository
 

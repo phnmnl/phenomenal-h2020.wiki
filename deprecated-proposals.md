@@ -7,14 +7,14 @@ Tests are written in subsequent Dockerfiles that start `FROM tool_image`, which 
 Consider a docker image built and tagged as:
 
 ```bash
-docker build -t container-registry.phenomenal-h2020.eu/phnmnl/myapp .
-docker push container-registry.phenomenal-h2020.eu/phnmnl/myapp
+docker build -t container-registry.phenomenal-h2020.eu (decommissioned!)/phnmnl/myapp .
+docker push container-registry.phenomenal-h2020.eu (decommissioned!)/phnmnl/myapp
 ```
 
 Then we would have a second image for test 1:
 
 ```docker
-FROM container-registry.phenomenal-h2020.eu/phnmnl/myapp:latest
+FROM container-registry.phenomenal-h2020.eu (decommissioned!)/phnmnl/myapp:latest
 MAINTAINER PhenoMeNal-H2020 Project ( phenomenal-h2020-users@googlegroups.com )
 
 # We get the data
@@ -23,7 +23,7 @@ RUN wget http://url/to/my/data.test1.tar.gz
 RUN exec_myapp -i data.test1.tar.gz
 ```
 
-A real example of this is available at the [midcor testing job](http://phenomenal-h2020.eu/jenkins/view/Tests/job/test-midcor-t1t1/) on the PhenoMeNal Jenkins. Container for that test is available [here](https://github.com/phnmnl/container-test-midcor/tree/develop).
+A real example of this is available at the [midcor testing job (**target site decommissioned**)] on the PhenoMeNal Jenkins. Container for that test is available [here](https://github.com/phnmnl/container-test-midcor/tree/develop).
 
 ### Pros
 - The `tool_image` only keeps  whatever is necessary for the tool and is not augmented in size by any testing dependencies/data.

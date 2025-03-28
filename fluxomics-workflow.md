@@ -29,7 +29,7 @@ The science behind 13C traced MS fluxomics data analysis is explained in this [v
 
 The purpose of this tutorial is to **show you how to load and run a shared workflow** and to better understand how to use the fluxomics workflow for your **own analyses**.
 
-The **workflow** is available at our [**PhenoMeNal public instance**](http://public.phenomenal-h2020.eu/) and on deployed PhenoMeNal Cloud Research Environments (CRE).
+The **workflow** is available at our [**PhenoMeNal public instance** (**target site decommissioned**)] and on deployed PhenoMeNal Cloud Research Environments (CRE).
 
 The tutorial (which you can follow either with the **videos** or with the accompanying **text**) shows you how to:
 - **import the workflow** into your own account, 
@@ -138,7 +138,7 @@ Note, if you are trying an older version of VRE previous to August 2017 (Beta re
 <a name="3"></a>
 ## 3. Feedback and help
 
-Feel free to **report any feedback** to us by [**email**](mailto:phenomenal-help@ebi.ac.uk) or via the [**Online Feedback Form**](http://phenomenal-h2020.eu/home/help/).
+Feel free to **report any feedback** to us by [**email**](mailto:phenomenal-help@ebi.ac.uk) or via the [**Online Feedback Form** (**target site decommissioned**)].
 
 Other tutorials are available on our website (see the PhenoMeNal [**wiki**](https://github.com/phnmnl/phenomenal-h2020/wiki)). 
 

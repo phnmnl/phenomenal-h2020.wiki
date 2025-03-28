@@ -12,7 +12,7 @@ Note that `<tool file="..."/>` points to the path for the tool wrapper relative 
 
 # Tool CPU and memory usage requests and limits
 
-The CPU and memory made available to your tool by PhenoMeNal will be limited to default values. To set more appropriate values, you need to perform the following steps. This feature exists since our Galaxy container build [111](http://phenomenal-h2020.eu/jenkins/job/container-galaxy-k8s-runtime/111/). Remember:  the last number of the tag is the build number.
+The CPU and memory made available to your tool by PhenoMeNal will be limited to default values. To set more appropriate values, you need to perform the following steps. This feature exists since our Galaxy container build [111 (**target site decommissioned**)]. Remember:  the last number of the tag is the build number.
 
 ## Add the tool to container mapping
 
@@ -26,7 +26,7 @@ Option 1: add new entry (if the desired container is not available)
 ...
 - tools_id:
    - my-tool-id
-  docker_repo_override: container-registry.phenomenal-h2020.eu
+  docker_repo_override: container-registry.phenomenal-h2020.eu (decommissioned!)
   docker_owner_override: phnmnl
   docker_image_override: my-tool-id-container
   docker_tag_override: v0.4_cv0.3.11
@@ -40,7 +40,7 @@ Option 2: add your tool id to an existing container definition
 ...
 - tools_id:
    - other-tool-id, my-tool-id
-  docker_repo_override: container-registry.phenomenal-h2020.eu
+  docker_repo_override: container-registry.phenomenal-h2020.eu (decommissioned!)
   docker_owner_override: phnmnl
   docker_image_override: many-tools-container
   docker_tag_override: v0.4_cv0.3.11
@@ -99,11 +99,11 @@ There are two pieces that are added to the file `job_conf.xml` residing on `conf
 
 1.- container destination: this is the container where the tool wrapped expects to run, to be added within the `<destinations>...</destinations>` place holder.
 
-An example of this would be, for a tool called ramid using a container named `container-registry.phenomenal-h2020.eu/phnmnl/ramid:latest`:
+An example of this would be, for a tool called ramid using a container named `container-registry.phenomenal-h2020.eu (decommissioned!)/phnmnl/ramid:latest`:
 
 ```
 <destination id="ramid-container" runner="k8s">
-   <param id="docker_repo_override">container-registry.phenomenal-h2020.eu</param>
+   <param id="docker_repo_override">container-registry.phenomenal-h2020.eu (decommissioned!)</param>
    <param id="docker_owner_override">phnmnl</param>
    <param id="docker_image_override">ramid</param>
    <param id="docker_tag_override">latest</param>

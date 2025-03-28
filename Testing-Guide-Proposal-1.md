@@ -9,7 +9,7 @@ To store this, we create a new repo under [PhenoMeNal GitHub organization](https
 A natural thing to do here would be to create a secondary container with all the required logic for testing (that is, download test data files and run test):
 
 ```
-FROM container-registry.phenomenal-h2020.eu/phnmnl/midcor:latest
+FROM container-registry.phenomenal-h2020.eu (decommissioned!)/phnmnl/midcor:latest
 MAINTAINER PhenoMeNal-H2020 Project ( phenomenal-h2020-users@googlegroups.com )
 
 # get the data
@@ -88,7 +88,7 @@ Please note that the mere addition of the `runTest1.sh` bash script doesn't impl
 From here, our secondary container, stored at the `container-test-midcor` repo would be simpler:
 
 ```
-FROM container-registry.phenomenal-h2020.eu/phnmnl/midcor:latest
+FROM container-registry.phenomenal-h2020.eu (decommissioned!)/phnmnl/midcor:latest
 MAINTAINER PhenoMeNal-H2020 Project ( phenomenal-h2020-users@googlegroups.com )
 
 # run the test file

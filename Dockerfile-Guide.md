@@ -19,7 +19,7 @@ MAINTAINER PhenoMeNal-H2020 Project ( phenomenal-h2020-users@googlegroups.com )
 
 - If possible, try to use ubuntu:16.04 as the base image. If this doesn't work, use what works. Alpine images are interesting to try!
 - Set the maintainer as advised and add your email to that Google group, so that it someone contacts us regarding the container, you can answer.
-- For R containers, use the newest release version of `container-registry.phenomenal-h2020.eu/phnmnl/rbase`. As of this writing that would be `v3.4.1-1xenial0_cv0.2.12`. If your package is sufficiently simple, you could try as well `artemklevtsov/r-alpine:3.3.1`.
+- For R containers, use the newest release version of `container-registry.phenomenal-h2020.eu (decommissioned!)/phnmnl/rbase`. As of this writing that would be `v3.4.1-1xenial0_cv0.2.12`. If your package is sufficiently simple, you could try as well `artemklevtsov/r-alpine:3.3.1`.
 
 ## Metadata
 

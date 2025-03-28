@@ -2,7 +2,7 @@ This tutorial provides a quick tour of the PhenoMeNal Gateway - Cloud Research E
 
 # How do I access the CRE portal as a new user?
 
-The PhenoMeNal CRE portal can be accessed by visiting https://portal.phenomenal-h2020.eu/home or clicking the "**Portal**" tab on the top menu of the PhenoMeNal project website home page at http://phenomenal-h2020.eu/home/.
+The PhenoMeNal CRE portal can be accessed by visiting https://portal.phenomenal-h2020.eu (decommissioned!)/home or clicking the "**Portal**" tab on the top menu of the PhenoMeNal project website home page at http://phenomenal-h2020.eu (decommissioned!)/home/.
 
 ![Figure 1 ](./images/interface/Website.png)
 
@@ -75,7 +75,7 @@ Click **"Sign in"** to go directly to the CRE page to start your deployment.
 For step-by-step instructions to start a CRE see [Starting a PhenoMeNal CRE via PhenoMeNal Portal](https://github.com/phnmnl/phenomenal-h2020/wiki/Starting-a-PhenoMeNal-CRE-via-PhenoMeNal-Portal)
 
 # PhenoMeNal help and support
-[For feedback and help](http://phenomenal-h2020.eu/home/help/)
+[For feedback and help (**target site decommissioned**)]
 
 
 

@@ -1,6 +1,6 @@
 # Portal indexes
 
-The [PhenoMeNal CRE Portal](http://portal.phenomenal-h2020.eu/home) exposes a selected set of pages of this wiki, organised in the categories of User documentation, Tutorials and Developer documentation. To reflect this, there are three md files in the wiki, at the root directory, that contain these selections of entries:
+The [PhenoMeNal CRE Portal (**target site decommissioned**)] exposes a selected set of pages of this wiki, organised in the categories of User documentation, Tutorials and Developer documentation. To reflect this, there are three md files in the wiki, at the root directory, that contain these selections of entries:
 
 - `User-Documentation.md`
 - `Developer-Documentation.md`

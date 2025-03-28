@@ -2,13 +2,13 @@ The 2018-02 release of PhenoMeNal, also known as “Cerebellin”, was released 
 
 
 The main user facing components of the release are:
-* [PhenoMenal Galaxy workflow environment](#phenoMeNal-galaxy-workflow-environment) container version [v17.09-pheno-lr_cv1.6.175](http://phenomenal-h2020.eu/jenkins/job/container-galaxy-k8s-runtime/175/) with [\>180 tools (based on \>50 containers on fixed versions)](https://github.com/phnmnl/container-galaxy-k8s-runtime/blob/v17.09-pheno-cerebellin/README.md).
-* Luigi workflow environment container version [v2.6.0_cv0.1.6](http://phenomenal-h2020.eu/jenkins/job/container-luigi/6/).
-* Jupyter Notebooks container version [v387f29b6ca83_cv0.4.9](http://phenomenal-h2020.eu/jenkins/job/container-jupyter/9/).
+* [PhenoMenal Galaxy workflow environment](#phenoMeNal-galaxy-workflow-environment) container version [v17.09-pheno-lr_cv1.6.175 (**target site decommissioned**)] with [\>180 tools (based on \>50 containers on fixed versions)](https://github.com/phnmnl/container-galaxy-k8s-runtime/blob/v17.09-pheno-cerebellin/README.md).
+* Luigi workflow environment container version [v2.6.0_cv0.1.6 (**target site decommissioned**)].
+* Jupyter Notebooks container version [v387f29b6ca83_cv0.4.9 (**target site decommissioned**)].
 * Pachyderm workflow environment [v1.6.6](https://github.com/kubernetes/charts/tree/master/stable/pachyderm).
 
 The main deployment components of the release are:
-* [PhenoMeNal Gateway Portal](#phenomenal-gateway-portal) container version [v2.0.0_cv0.5.66](http://phenomenal-h2020.eu/jenkins/job/container-phenomenal-portal/66/)
+* [PhenoMeNal Gateway Portal](#phenomenal-gateway-portal) container version [v2.0.0_cv0.5.66 (**target site decommissioned**)]
 * [Deployment logic cloud-deploy-kubenow](#cloud-deploy-kubenow) (KubeNow wrap-up for the EBI Portal) version [0.3](https://github.com/phnmnl/cloud-deploy-kubenow/tree/master)
 * [KubeNow](#kubenow) command line client version [0.3.0](https://github.com/kubenow/KubeNow/tree/phenomenal/stable) with PhenoMeNal plugin [KubeNow-plugin](#phenomenal-plugin-for-kubenow-command-line-tool)
 * [Galaxy Helm Chart](#Galaxy-Helm-Chart) version [0.3.5](https://github.com/pcm32/galaxy-helm-charts/tree/develop/galaxy)
@@ -39,11 +39,11 @@ The Cerebellin release of the PhenoMeNal Galaxy container includes:
 
 This PhenoMeNal Galaxy release provides increased reliability for high loads on Kubernetes clusters by setting resources (CPU/RAM) limits for each tool. It includes a new Galaxy composite datatype for the ISA archive standard, and tools that can harness it. Tools are now arranged in an improved thematic layout to facilitate navigation.
 
-More details available on the PhenoMeNal Galaxy container [README file](https://github.com/phnmnl/container-galaxy-k8s-runtime/blob/v17.09-pheno-cerebellin/README.md) and on the [CI job built](http://phenomenal-h2020.eu/jenkins/job/container-galaxy-k8s-runtime/175/).
+More details available on the PhenoMeNal Galaxy container [README file](https://github.com/phnmnl/container-galaxy-k8s-runtime/blob/v17.09-pheno-cerebellin/README.md) and on the [CI job built (**target site decommissioned**)].
 
 # PhenoMeNal Gateway Portal
 
-The [PhenoMeNal Gateway Portal](http://portal.phenomenal-h2020.eu/) Cerebellin release includes:
+The [PhenoMeNal Gateway Portal (**target site decommissioned**)] Cerebellin release includes:
 * General reorganisation of the User Interface (UI):
 	* user profile indication through a new user menu
 	* new CRE menu to rapidly reach the main functionalities to manage CREs

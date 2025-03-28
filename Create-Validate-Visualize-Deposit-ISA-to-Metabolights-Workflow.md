@@ -28,7 +28,7 @@ The following publications provide more information about ISA format and its app
 
 The purpose of this tutorial is to learn how to take advantage of your study design information to **quickly generate** ISA compliant documents, **validate** them and **deposit** them to EMBL-EBI Metabolights. 
 
-The **workflow** is available at our [**PhenoMeNal public instance**](http://public.phenomenal-h2020.eu/) and on deployed PhenoMeNal Cloud Research Environments (CRE).
+The **workflow** is available at our [**PhenoMeNal public instance** (**target site decommissioned**)] and on deployed PhenoMeNal Cloud Research Environments (CRE).
 
 The tutorial (which you can follow either with the **videos** or with the accompanying **text**) shows you how to:
 - **use the Create ISA study Galaxy Tool**. 
@@ -111,7 +111,7 @@ Once familiar with the tools and setup, you will be able to create,register,depo
 <a name="3"></a>
 ## 3. Feedback and help
 
-Feel free to **report any feedback** to us by [**email**](mailto:phenomenal-help@ebi.ac.uk) or via the [**Online Feedback Form**](http://phenomenal-h2020.eu/home/help/).
+Feel free to **report any feedback** to us by [**email**](mailto:phenomenal-help@ebi.ac.uk) or via the [**Online Feedback Form** (**target site decommissioned**)].
 
 Other tutorials are available on our website (see the PhenoMeNal [**wiki**](https://github.com/phnmnl/phenomenal-h2020/wiki)). 
 

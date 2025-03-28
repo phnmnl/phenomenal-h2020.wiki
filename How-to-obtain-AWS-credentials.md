@@ -33,6 +33,6 @@ This tutorial is designed to help users with an existing [Amazon Web Services](h
 **Note:** The key can be viewed or downloaded only once and cannot be recovered.
 
 # PhenoMeNal help and support
-[For feedback and help](http://phenomenal-h2020.eu/home/help/)
+[For feedback and help (**target site decommissioned**)]
 
 # Click [here](http://docs.aws.amazon.com/IAM/latest/UserGuide/id_credentials_access-keys.html#Using_CreateAccessKey) for related documentation on AWS

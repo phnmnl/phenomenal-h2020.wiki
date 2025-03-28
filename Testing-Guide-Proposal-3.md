@@ -86,14 +86,14 @@ docker run -it --entrypoint=runTest1.sh pcm32/mzml2isa
 - Commit changes through the cli `git commit -m "Adds testing logic to container"` or other git client. 
 - **Optional Git-flow:** close feature `git flow feature finish addTest1`
 - Push changes to the remote repository `git push`, or through your favourite git client.
-- The image should be rebuilt in the [PhenoMeNal Jenkins](http://phenomenal-h2020.eu/jenkins) instance on its own, and pushed to the registry. Check that the job is successful in Jenkins.
+- The image should be rebuilt in the [PhenoMeNal Jenkins (**target site decommissioned**)] instance on its own, and pushed to the registry. Check that the job is successful in Jenkins.
 
 ## Create testing job in Jenkins
 
 Now that we have embedded the testing logic on the original container, we will add this as a job in Jenkins to be executed on the Kubernetes container orchestrator, everytime after the original container is built. 
 As an explanation, what will happen now is that Jenkins, through its slaves, will run helm to deploy the test job based on environment variables that you will setup in the Jenkins job for testing your container.
 
-The following steps are meant to work on the [PhenoMeNal Jenkins instance](http://phenomenal-h2020.eu/jenkins), which has been configured for this.
+The following steps are meant to work on the [PhenoMeNal Jenkins instance (**target site decommissioned**)], which has been configured for this.
 
 ### Steps for Jenkins job
 
@@ -103,7 +103,7 @@ The following steps are meant to work on the [PhenoMeNal Jenkins instance](http:
 ![create-test-type3-s2](images/testing-guide/config-job-t3-2.png)
 - Go to `Build -> Inject environment variables` and set the following environment variables on the text field accordingly (values for this example shown):
   - `POD_PREFIX=mzml2isa` in your case it should match your tool name
-  - `CONTAINER=container-registry.phenomenal-h2020.eu/phnmnl/mzml2isa:latest` in you case it should match your container.
+  - `CONTAINER=container-registry.phenomenal-h2020.eu (decommissioned!)/phnmnl/mzml2isa:latest` in you case it should match your container.
   - `TEST_CMD=runTest1.sh` This one needs to match the test script that you added to the container and that you want to execute.
 ![create-test-type3-s3](images/testing-guide/config-job-t3-3.png)
 - Press "Apply" and then "Save"

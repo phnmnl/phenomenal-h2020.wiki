@@ -43,4 +43,4 @@ This tutorial is intended to help users that already have an existing [Google Cl
 **Note**: Use the complete downloaded key file, in JSON format, for deployment of PhenoMeNal Cloud Research Environment (CRE) onto your Google Cloud.
 
 # PhenoMeNal help and support
-[For feedback and help](http://phenomenal-h2020.eu/home/help/)
+[For feedback and help (**target site decommissioned**)]

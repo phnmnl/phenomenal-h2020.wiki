@@ -11,14 +11,14 @@ We'll describe this procedure in detail in the text below.
 
 * The container is adequately versioned and is compliant with the [Dockerfile creation guide](Dockerfile-Guide).
   * Among other things, this compliancy means that the git repo has both `master` and `develop` branches.
-* The container has been tested and verified to work correctly ([test it with data!](https://github.com/phnmnl/phenomenal-h2020/wiki/Testing-Guide-Proposal-3)). Generally this means that you have configured a test job [here](https://phenomenal-h2020.eu/jenkins/view/%20B.-%20Container%20data%20tests/) to run the `runTest1.sh` (or equivalent) script that you provisioned in your container. The relevant Jenkins jobs shouldn't be failing.
+* The container has been tested and verified to work correctly ([test it with data!](https://github.com/phnmnl/phenomenal-h2020/wiki/Testing-Guide-Proposal-3)). Generally this means that you have configured a test job [here (**target site decommissioned**)] to run the `runTest1.sh` (or equivalent) script that you provisioned in your container. The relevant Jenkins jobs shouldn't be failing.
 * The container works with Galaxy or another workflow runtime environment that we support.
 * If the tool is part of a workflow, then the workflow has been tested, at least manually and the tool has been verified to work in that setting.
 
 
 ## Making the release
 
-Start by **choosing a release name**, which should be the current version tag for your container, without the branch prefix and build number.  For instance, if [this](http://phenomenal-h2020.eu/jenkins/view/%20A.-%20Container%20tools/job/container-iso2flux/27/) would the latest development build of my tool which complies with all pre-requisites, then release name should be `v0.2_cv1.0`; note that we omit the `dev_` prefix and patch number for the container version (the third number after `_cv`) as this varies when we commit.
+Start by **choosing a release name**, which should be the current version tag for your container, without the branch prefix and build number.  For instance, if [this (**target site decommissioned**)] would the latest development build of my tool which complies with all pre-requisites, then release name should be `v0.2_cv1.0`; note that we omit the `dev_` prefix and patch number for the container version (the third number after `_cv`) as this varies when we commit.
 
 Please note that, if since the last release neither the major or minor version number for the container version have changed, your new release tag will be the same as the previous release tag, which git won't allow. **If in this case and there has been no change for the version numbers, please bump the minor version number for the container to avoid failure.**
 

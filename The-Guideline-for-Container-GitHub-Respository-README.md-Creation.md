@@ -2,7 +2,7 @@
 ##  Objectives
 - To make sure each container Github repository has its own README.md.
 - To make sure each container Github repository follows the structure and same style.
-- To be able to reuse README.md for [PhenoMeNal App Library](http://portal.phenomenal-h2020.eu/app-library) without extra inputs.
+- To be able to reuse README.md for [PhenoMeNal App Library (**target site decommissioned**)] without extra inputs.
 
 ## Guideline
 - Please create the README.md in your container's GitHub Repository root level.

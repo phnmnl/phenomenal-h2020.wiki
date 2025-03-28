@@ -51,7 +51,7 @@ spec:
     spec:
       containers:
       - name: galaxy-k8s
-        image: container-registry.phenomenal-h2020.eu/phnmnl/galaxy-k8s-runtime
+        image: container-registry.phenomenal-h2020.eu (decommissioned!)/phnmnl/galaxy-k8s-runtime
         command: ["/bin/bash","-c","mkdir -p /opt/galaxy_data/database-sqlite && ./run.sh --daemon && tail -f paster.log"]
         lifecycle: 
           preStop:
@@ -133,7 +133,7 @@ spec:
     spec:
       containers:
       - name: galaxy-k8s
-        image: container-registry.phenomenal-h2020.eu/phnmnl/galaxy-k8s-runtime
+        image: container-registry.phenomenal-h2020.eu (decommissioned!)/phnmnl/galaxy-k8s-runtime
         imagePullPolicy: Always
         command: ["/bin/bash","-c","mkdir -p /opt/galaxy_data/database-sqlite && ./run.sh --daemon && tail -f paster.log"]
         lifecycle: 

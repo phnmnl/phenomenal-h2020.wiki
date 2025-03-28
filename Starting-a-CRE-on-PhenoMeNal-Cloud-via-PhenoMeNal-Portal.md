@@ -30,4 +30,4 @@ This tutorial describes the steps required to start a PhenoMeNal cloud research 
 
 
 # PhenoMeNal help and support
-[For feedback and help](http://phenomenal-h2020.eu/home/help/)
+[For feedback and help (**target site decommissioned**)]

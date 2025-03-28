@@ -1,9 +1,9 @@
 The Galaxy release procedure aims to fix all versions of tools used by Galaxy, wrapper versions, interactive tour versions, workflow versions and the Galaxy version itself, towards a major PhenoMeNal release. For Galaxy itself, this is achieved as with any other container, through the [container release procedure](Tool-container-release-process). For each tool within Galaxy, for a tool that has a release tag pushed by the CI (Jenkins):
 
-1. Obtain the release tag to be used for the tool container, which is available at [Jenkins](http://phenomenal-h2020.eu/jenkins/) or at the [tracking spreadsheet](https://docs.google.com/spreadsheets/d/1A4GBzIeBuiR49gt_zOIi5hlT8P-s1w4F24VfxeA7_ng) in the column _Latest Release Tag built (Automatic)_. For instance, as of March 2017, the latest release tag for Iso2Flux tool was `v0.2_cv1.0.28` and is produced by this [building job](http://phenomenal-h2020.eu/jenkins/job/container-iso2flux/28/). Tags starting with `dev_` or `rc_` are not release tags, and shouldn't be used for this purpose.
+1. Obtain the release tag to be used for the tool container, which is available at [Jenkins (**target site decommissioned**)] or at the [tracking spreadsheet](https://docs.google.com/spreadsheets/d/1A4GBzIeBuiR49gt_zOIi5hlT8P-s1w4F24VfxeA7_ng) in the column _Latest Release Tag built (Automatic)_. For instance, as of March 2017, the latest release tag for Iso2Flux tool was `v0.2_cv1.0.28` and is produced by this [building job (**target site decommissioned**)]. Tags starting with `dev_` or `rc_` are not release tags, and shouldn't be used for this purpose.
     1.1. The main developer/maintainer of the container should ideally communicate this desired version/tag to the Galaxy container maintainer. If the developer makes a proper release of the tool, the release tag will be visible both on the spreadsheet and on Jenkins, as explained above.
-    1.2. The version of the container should be generating successful test runs, available [here](http://phenomenal-h2020.eu/jenkins/view/%20B.-%20Container%20data%20tests/).
-    1.3. If the tool participates in a Galaxy workflow, it should have a successful integration test for all workflows it participates [here](http://phenomenal-h2020.eu/jenkins/view/%20C.-%20Integration%20tests/).
+    1.2. The version of the container should be generating successful test runs, available [here (**target site decommissioned**)].
+    1.3. If the tool participates in a Galaxy workflow, it should have a successful integration test for all workflows it participates [here (**target site decommissioned**)].
 2. If not open already, a git flow release process should be opened for this Galaxy container release.
 3. Within the release branch of the Galaxy container, make sure that the correct version/tag of the container in process of being added to the release is used in `config/phenomenal_tools2container.yaml` file of the Galaxy container (you can find the up-to-date version of that file [here](https://github.com/phnmnl/container-galaxy-k8s-runtime/blob/develop/config/phenomenal_tools2container.yaml). Following the Iso2flux example, this would look like:
 
@@ -12,7 +12,7 @@ assignment:
 ...
 - tools_id:
    - iso2flux
-  docker_repo_override: container-registry.phenomenal-h2020.eu
+  docker_repo_override: container-registry.phenomenal-h2020.eu (decommissioned!)
   docker_owner_override: phnmnl
   docker_image_override: iso2flux
   docker_tag_override: v0.2_cv1.0.28          
@@ -28,7 +28,7 @@ Please note that more than one Galaxy tool id can be assigned to the same contai
     <destinations default="local">
         ...other destinations...
         <destination id="iso2flux-container" runner="k8s">
-            <param id="docker_repo_override">container-registry.phenomenal-h2020.eu</param>
+            <param id="docker_repo_override">container-registry.phenomenal-h2020.eu (decommissioned!)</param>
             <param id="docker_owner_override">phnmnl</param>
             <param id="docker_image_override">iso2flux</param>
             <param id="docker_tag_override">v0.2_cv1.0.28</param>

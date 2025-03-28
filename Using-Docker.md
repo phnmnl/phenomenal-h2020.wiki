@@ -3,9 +3,9 @@
 ## Docker images
 
 ### The concept
-To avoid building docker containers every time they are started, pre-built docker images can be prepared. These docker images can then be shared on the host, between several hosts, between users within the PhenoMeNal infrastructure or with anybody. In addition to that, docker images can be registered in a docker registry, which can be configured to be accessed from anywhere within the intended infrastructure. Docker images can also be pushed and pulled from public registries such as [dockerhub](https://hub.docker.com/), [quay.io](https://quay.io/) or the [PhenoMeNal docker registry](https://container-registry.phenomenal-h2020.eu/).
+To avoid building docker containers every time they are started, pre-built docker images can be prepared. These docker images can then be shared on the host, between several hosts, between users within the PhenoMeNal infrastructure or with anybody. In addition to that, docker images can be registered in a docker registry, which can be configured to be accessed from anywhere within the intended infrastructure. Docker images can also be pushed and pulled from public registries such as [dockerhub](https://hub.docker.com/), [quay.io](https://quay.io/) or the [PhenoMeNal docker registry (**target site decommissioned**)].
 
-Within PhenoMeNal we aim at providing our own PhenoMeNal docker registry. PhenoMeNal developers can push their images to our docker registry, although this is done by the continuous integration (CI) server, after the developer has pushed a change of his dockerfile to the github repo (which in turn was previously registered with the CI server). Our registry is intended to allow infrastructure users/developers to pull images. Currently, this can be done from [https://container-registry.phenomenal-h2020.eu](https://container-registry.phenomenal-h2020.eu) (pull is passwordless, push requires authentication and only allowed from the continous integration server).
+Within PhenoMeNal we aim at providing our own PhenoMeNal docker registry. PhenoMeNal developers can push their images to our docker registry, although this is done by the continuous integration (CI) server, after the developer has pushed a change of his dockerfile to the github repo (which in turn was previously registered with the CI server). Our registry is intended to allow infrastructure users/developers to pull images. Currently, this can be done from [https://container-registry.phenomenal-h2020.eu (decommissioned!) (**target site decommissioned**)] (pull is passwordless, push requires authentication and only allowed from the continous integration server).
 
 ### Search for docker images
 Before pulling a docker image, you may want to search for it first.
@@ -18,7 +18,7 @@ docker search galaxy
 List all docker images in PhenoMeNal docker registry:
 
 ```bash
-docker search container-registry.phenomenal-h2020.eu
+docker search container-registry.phenomenal-h2020.eu (decommissioned!)
 ```
     
 ### Pull images
@@ -32,7 +32,7 @@ docker pull debian:jessie
 Example how to pull an image from our registry:
 
 ```
-docker pull container-registry.phenomenal-h2020.eu/phnmnl/<image_name:tag>
+docker pull container-registry.phenomenal-h2020.eu (decommissioned!)/phnmnl/<image_name:tag>
 ```
 
 Where tag, again, is optional.

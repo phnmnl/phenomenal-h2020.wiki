@@ -180,7 +180,7 @@ pip install future
 ```
 
 ```
-./generate_users_list.py -n 9 --username-prefix=testuser --email-domain phenomenal-h2020.eu > _users.csv
+./generate_users_list.py -n 9 --username-prefix=testuser --email-domain phenomenal-h2020.eu (decommissioned!) > _users.csv
 ./galaxy_users_manager.py register --server "${GALAXY_SERVER}" --api-key "${GALAXY_API_KEY}"  --users-file _users.csv --output-file _galaxy-users.csv
 ```
 

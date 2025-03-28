@@ -28,4 +28,4 @@ See article [Deploying PhenoMeNal virtual research environments on the EGI Feder
   * PhenoMeNal was selected as one of Use Case providers for Glenna2, highlights the importance of Glenna2 to support and leverage pooled competency on cloud operations and big data.
   * PhenoMeNal developers participate/present at Glenna2's workshops and conferences under the [NeIC](https://neic.no/) umbrella
 
-An extensive updated mapping of (e-)infrastructures relevant to PhenoMeNal is available [here](http://phenomenal-h2020.eu/home/wp-content/uploads/2016/03/D2.3.pdf). 
+An extensive updated mapping of (e-)infrastructures relevant to PhenoMeNal is available [here (**target site decommissioned**)]. 
